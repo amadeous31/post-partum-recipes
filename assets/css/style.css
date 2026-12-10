@@ -3,10 +3,12 @@
   --paper: #ffffff;
   --text: #2a1b12;
   --muted: #5a4638;
-  --red: #8a1c1c;
-  --red-dark: #6a1010;
-  --gold: #d9a520;
-  --gold-soft: #fbeab8;
+  --red: #c98a6b;        /* soft terracotta: borders, accents */
+  --red-dark: #7a3f2a;   /* warm brown: headings, button text (AA on light backgrounds) */
+  --accent-soft: #f6dccd; /* selected buttons, step numbers */
+  --top: #fbe8da;        /* top bar */
+  --gold: #e6c36a;
+  --gold-soft: #fdf1d2;
   --gold-text: #6b4a00;
   --line: #d8c7a6;
   --focus: #0a4fd6;
@@ -383,3 +385,24 @@ body.route-print { background: #d4d0c8; }
   .plan .daylist { gap: .3rem; }
   .credit, .printrow, .weekbtns { display: none !important; }
 }
+
+/* ---------- light theme overrides ---------- */
+.topbar { background: var(--top); color: var(--red-dark); border-bottom: 4px solid var(--gold); }
+.brand { color: var(--red-dark); }
+.seg { border-color: var(--red); background: #fff; }
+.seg button { color: var(--red-dark); }
+.seg button + button { border-left-color: var(--red); }
+.seg button[aria-pressed="true"] { background: var(--accent-soft); color: var(--red-dark); box-shadow: inset 0 -4px 0 var(--red); }
+.seg button:focus-visible { outline-color: var(--focus); }
+.toplink { color: var(--red-dark); background: #fff; border-color: var(--gold); }
+.toplink:hover, .toplink[aria-current="page"] { background: var(--gold-soft); color: var(--red-dark); }
+.toplink.plan { background: var(--gold-soft); color: var(--red-dark); border-color: var(--gold); }
+.toplink.plan:hover, .toplink.plan[aria-current="page"] { background: var(--gold); color: #3a2410; }
+.toplink:focus-visible, .brand:focus-visible { outline-color: var(--focus); }
+.btn[aria-pressed="true"], .chip[aria-pressed="true"] { background: var(--accent-soft); color: var(--red-dark); border-color: var(--red-dark); }
+.btn.primary { background: var(--accent-soft); color: var(--red-dark); border-color: var(--red-dark); }
+.btn.primary:hover { background: #f0c9b4; }
+.step .num { background: var(--accent-soft); color: var(--red-dark); border: 2px solid var(--red); }
+.step.current { border-color: var(--red); background: #fffaf0; box-shadow: 0 0 0 3px var(--gold-soft); }
+.guide .warning { background: #fdf3ef; border-color: var(--red); }
+.badge.diff-hard { color: var(--red-dark); }
