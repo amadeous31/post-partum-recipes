@@ -2,97 +2,150 @@
 id: fakes
 cuisine: greek
 native_name: Φακές
-title_en: Greek lentil soup (fakes)
-title_fr: Soupe grecque aux lentilles (fakes)
+title_en: Greek lentil soup with lemon (fakes)
+title_fr: Soupe grecque aux lentilles et au citron (fakes)
 tags: [soup, vegetarian, iron-rich, recovery, digestion]
 prep_minutes: 15
-cook_minutes: 50
-servings: 6
+cook_minutes: 35
+servings: 3
 difficulty: easy
 wikipedia_en:
 photo:
 photo_credit:
 photo_source:
 sources:
+  - docs/30-day-postpartum-meal-planner.pdf
   - https://www.iefimerida.gr/gastronomie/syntagi-gia-paradosiakes-fakes
 ---
 
 ## EN
 
 ### Summary
-Lentils, onion, leek, carrot and tomato simmer in warm water with cumin and bay leaves until thick and soft. Each bowl is finished with olive oil and a little vinegar.
+Brown or green lentils simmer in vegetable broth with onion, carrot, garlic, tomatoes and a bay leaf. Off the heat, a measured spoon of olive oil, fresh lemon juice and dried oregano are stirred in.
 
 ### Why it helps after delivery
-Lentils give plant iron and protein, and the soup is naturally warm and filling. Olive oil adds healthy fats and energy. The vegetables are cooked until soft, which makes the soup gentle on digestion.
+Lentils give plant iron, folate and zinc, which help the body rebuild its strength after birth. Lemon juice adds vitamin C, which helps the body take up the iron from plants. The soup is warm, soft and easy to digest.
 
 ### Ingredients
-- 400 g brown or fine lentils
-- 1 onion, finely chopped
-- 1 leek, white and light green part only, sliced
-- 2 garlic cloves, sliced
-- 2 carrots, grated
-- 2 ripe tomatoes, grated
-- 2 tablespoons tomato paste (about 30 g)
-- 100 ml olive oil, divided (30 ml to start, 70 ml later)
-- 2 teaspoons ground cumin
-- 2 bay leaves
-- 2 litres warm water
-- Salt and pepper
-- Red wine vinegar, for serving (optional)
+- 200 g brown or green lentils
+- 1 yellow onion, diced (about 120 g)
+- 1 carrot, diced (about 80 g)
+- 2 garlic cloves, finely chopped
+- 1 bay leaf
+- 200 g crushed tomatoes from a can (about half a 400 g can)
+- 1.2 litres vegetable broth, hot
+- 1 tablespoon extra-virgin olive oil (15 ml), measured
+- Juice of 1 lemon (about 30 ml)
+- 1 teaspoon dried oregano
+- Salt and black pepper
+
+### Equipment
+- Medium pot with lid (3 litres)
+- Fine sieve
+- Chopping board and sharp knife
+- Measuring spoons (1 tablespoon, 1 teaspoon)
+- Wooden spoon
+- Lemon squeezer
+- Ladle and soup bowls
 
 ### Steps
-1. Heat 30 ml of the olive oil in a large pot.
-2. Add the onion, leek and garlic and cook for about 5 minutes, until soft.
-3. Add the grated carrot and cook until it softens.
-4. Stir in the tomato paste and the cumin.
-5. Add the lentils and the warm water. Cover, bring to a boil over medium heat and cook for about 25 minutes.
-6. Stir in the remaining 70 ml of olive oil, the grated tomatoes, the salt, the pepper and the bay leaves.
-7. Cover and simmer for 20 more minutes, until thick.
-8. Take off the heat, rest for 10 minutes, then taste and adjust the salt.
-9. Serve hot, with a drizzle of olive oil and a little vinegar, and with bread.
+1. Put the lentils in the sieve and rinse them under cold water. Drain well.
+2. Put the lentils, onion, carrot, garlic, bay leaf and crushed tomatoes in the pot.
+3. Pour in the hot vegetable broth and stir once.
+4. Bring to a boil over medium heat, then lower the heat.
+5. Cover and simmer gently for 30 to 35 minutes, until the lentils are soft.
+6. Take out the bay leaf, then turn off the heat.
+7. Stir in the 1 tablespoon of olive oil, the lemon juice and the oregano.
+8. Add salt and pepper, then taste and adjust.
+9. Let the soup rest for 5 minutes, then serve warm.
 
 ### Tips
-- Sort the lentils by hand before cooking to remove small stones.
-- If the soup is too thick, add hot water. If it is too thin, cook a little longer.
-- Add the salt near the end, as lentils take longer to soften when salted early.
-- Keeps 3 days in the fridge. It thickens, so add water when reheating.
+- For a thicker soup, leave it uncovered for the last 5 minutes of cooking. If it is too thick, add a splash of hot water.
+- Add the oil and lemon off the heat, so their fresh taste stays.
+- Green lentils keep their shape better; brown lentils become softer.
+- Keeps 3 days in the fridge. Reheat gently and add a little water.
+
+### Where to buy
+**Bangkok**
+- Brown or green lentils (ถั่วเลนทิล, thua lenthin): dried-goods shelf at Tops or Villa Market.
+- Canned crushed tomatoes (มะเขือเทศกระป๋อง, ma kheua thet kraphong): canned-goods aisle at Tops, Lotus's or Villa Market.
+- Vegetable stock cubes or powder (ผงซุปผัก, phong sup phak): seasoning aisle at Tops or Lotus's.
+- Dried oregano (ออริกาโนแห้ง, or-ri-ga-no haeng): spice shelf at Villa Market or Gourmet Market. Substitute: a little dried thyme.
+- Lemon (เลมอน, lemon): Gourmet Market or Villa Market produce. Substitute: Thai lime (มะนาว, ma nao), juice only.
+- Extra-virgin olive oil (น้ำมันมะกอกเอ็กซ์ตร้าเวอร์จิ้น): oil shelf at Villa Market or Gourmet Market.
+- Bay leaves (ใบเบย์, bai bay): spice shelf at Gourmet Market. Substitute: leave out.
+
+**France (Dordogne)**
+- Lentilles brunes ou vertes : rayon épicerie « légumes secs » (Leclerc, Carrefour, Intermarché, Super U).
+- Tomates concassées en boîte : rayon épicerie, avec les conserves de tomates.
+- Bouillon de légumes (cube ou bio) : rayon épicerie, près des potages.
+- Origan séché : rayon épices. Substitut : thym séché.
+- Citron : rayon fruits et légumes.
+- Huile d'olive vierge extra : rayon épicerie, huiles.
+- Feuille de laurier : rayon épices.
 
 ## FR
 
 ### Résumé
-Des lentilles, un oignon, un poireau, une carotte et de la tomate mijotent dans de l'eau tiède avec du cumin et des feuilles de laurier, jusqu'à devenir épaisses et tendres. On arrose chaque bol d'huile d'olive et d'un peu de vinaigre.
+Des lentilles brunes ou vertes mijotent dans du bouillon de légumes avec de l'oignon, de la carotte, de l'ail, une feuille de laurier et des tomates concassées. Hors du feu, on ajoute une cuillère à soupe d'huile d'olive, du jus de citron frais et de l'origan séché.
 
 ### Pourquoi c'est bon après l'accouchement
-Les lentilles apportent du fer végétal et des protéines, et la soupe est naturellement chaude et rassasiante. L'huile d'olive apporte des bonnes graisses et de l'énergie. Les légumes bien cuits rendent la soupe douce pour la digestion.
+Les lentilles apportent du fer végétal, de l'acide folique et du zinc, qui aident le corps à reprendre des forces après la naissance. Le jus de citron apporte de la vitamine C, qui aide le corps à mieux absorber le fer des végétaux. La soupe est chaude, douce et facile à digérer.
 
 ### Ingrédients
-- 400 g de lentilles brunes ou fines
-- 1 oignon, finement haché
-- 1 poireau, partie blanche et vert clair seulement, en rondelles
-- 2 gousses d'ail, en lamelles
-- 2 carottes, râpées
-- 2 tomates bien mûres, râpées
-- 2 cuillères à soupe de concentré de tomates (environ 30 g)
-- 100 ml d'huile d'olive, en deux fois (30 ml au début, 70 ml ensuite)
-- 2 cuillères à café de cumin en poudre
-- 2 feuilles de laurier
-- 2 litres d'eau tiède
-- Sel et poivre
-- Vinaigre de vin rouge, pour servir (facultatif)
+- 200 g de lentilles brunes ou vertes
+- 1 oignon jaune, coupé en petits dés (environ 120 g)
+- 1 carotte, coupée en petits dés (environ 80 g)
+- 2 gousses d'ail, hachées finement
+- 1 feuille de laurier
+- 200 g de tomates concassées en boîte (environ la moitié d'une boîte de 400 g)
+- 1,2 litre de bouillon de légumes chaud
+- 1 cuillère à soupe d'huile d'olive vierge extra (15 ml), mesurée
+- Le jus d'un citron (environ 30 ml)
+- 1 cuillère à café d'origan séché
+- Sel et poivre noir
+
+### Ustensiles
+- Casserole moyenne avec couvercle (3 litres)
+- Passoire fine
+- Planche à découper et couteau bien aiguisé
+- Cuillères doseuses (1 cuillère à soupe, 1 cuillère à café)
+- Cuillère en bois
+- Presse-citron
+- Louche et bols à soupe
 
 ### Étapes
-1. Faites chauffer 30 ml d'huile d'olive dans une grande casserole.
-2. Ajoutez l'oignon, le poireau et l'ail, et faites cuire environ 5 minutes, jusqu'à ce que ce soit tendre.
-3. Ajoutez la carotte râpée et faites-la cuire jusqu'à ce qu'elle ramollisse.
-4. Incorporez le concentré de tomates et le cumin.
-5. Ajoutez les lentilles et l'eau tiède. Couvrez, portez à ébullition à feu moyen et laissez cuire environ 25 minutes.
-6. Ajoutez les 70 ml d'huile d'olive restants, les tomates râpées, le sel, le poivre et les feuilles de laurier.
-7. Couvrez et laissez mijoter 20 minutes de plus, jusqu'à ce que la soupe épaississe.
-8. Retirez du feu, laissez reposer 10 minutes, puis goûtez et rectifiez le sel.
-9. Servez bien chaud, avec un filet d'huile d'olive, un peu de vinaigre et du pain.
+1. Rincez les lentilles à l'eau froide dans la passoire, puis égouttez-les bien.
+2. Mettez les lentilles, l'oignon, la carotte, l'ail, la feuille de laurier et les tomates concassées dans la casserole.
+3. Versez le bouillon de légumes chaud et remuez une fois.
+4. Portez à ébullition à feu moyen, puis baissez le feu.
+5. Couvrez et laissez mijoter doucement pendant 30 à 35 minutes, jusqu'à ce que les lentilles soient tendres.
+6. Retirez la feuille de laurier, puis éteignez le feu.
+7. Ajoutez la cuillère à soupe d'huile d'olive, le jus de citron et l'origan, et remuez.
+8. Salez et poivrez, puis goûtez et rectifiez l'assaisonnement.
+9. Laissez reposer 5 minutes, puis servez bien chaud.
 
 ### Astuces
-- Triez les lentilles à la main avant la cuisson pour enlever les petits cailloux.
-- Si la soupe est trop épaisse, ajoutez de l'eau chaude. Si elle est trop liquide, prolongez la cuisson.
-- Salez vers la fin, car le sel ralentit le ramollissement des lentilles.
-- Se garde 3 jours au réfrigérateur. Elle épaissit : ajoutez de l'eau en la réchauffant.
+- Pour une soupe plus épaisse, laissez-la mijoter sans couvercle pendant les 5 dernières minutes. Si elle est trop épaisse, ajoutez un peu d'eau chaude.
+- Ajoutez l'huile et le citron hors du feu pour garder leur goût frais.
+- Les lentilles vertes gardent mieux leur forme ; les brunes sont plus fondantes.
+- Se garde 3 jours au réfrigérateur. Réchauffez doucement en ajoutant un peu d'eau.
+
+### Où acheter
+**Bangkok**
+- Lentilles brunes ou vertes (ถั่วเลนทิล, thua lenthin) : rayon des produits secs de Tops ou Villa Market.
+- Tomates concassées en boîte (มะเขือเทศกระป๋อง, ma kheua thet kraphong) : rayon des conserves de Tops, Lotus's ou Villa Market.
+- Cubes ou poudre de bouillon de légumes (ผงซุปผัก, phong sup phak) : rayon assaisonnements de Tops ou Lotus's.
+- Origan séché (ออริกาโนแห้ง, or-ri-ga-no haeng) : rayon épices de Villa Market ou Gourmet Market. Substitut : un peu de thym séché.
+- Citron (เลมอน, lemon) : Gourmet Market ou Villa Market. Substitut : citron vert thaï (มะนาว, ma nao), seulement le jus.
+- Huile d'olive vierge extra (น้ำมันมะกอกเอ็กซ์ตร้าเวอร์จิ้น) : rayon huiles de Villa Market ou Gourmet Market.
+- Feuilles de laurier (ใบเบย์, bai bay) : rayon épices de Gourmet Market. Substitut : on peut s'en passer.
+
+**France (Dordogne)**
+- Lentilles brunes ou vertes : rayon épicerie « légumes secs » (Leclerc, Carrefour, Intermarché, Super U).
+- Tomates concassées en boîte : rayon épicerie, avec les conserves de tomates.
+- Bouillon de légumes (cube ou bio) : rayon épicerie, près des potages.
+- Origan séché : rayon épices. Substitut : thym séché.
+- Citron : rayon fruits et légumes.
+- Huile d'olive vierge extra : rayon épicerie, huiles.
+- Feuilles de laurier : rayon épices.
