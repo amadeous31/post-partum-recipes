@@ -10,9 +10,9 @@ cook_minutes: 25
 servings: 2
 difficulty: easy
 wikipedia_en: Acquacotta
-photo:
-photo_credit:
-photo_source:
+photo: images/acquacotta.jpg
+photo_credit: Giorgio Minguzzi from Italy, CC BY-SA 2.0, via Wikimedia Commons
+photo_source: https://commons.wikimedia.org/wiki/File:Acquacotta_soup_(cropped).jpg
 sources:
   - docs/30-day-postpartum-meal-planner.pdf
   - https://en.wikipedia.org/wiki/Acquacotta

@@ -10,9 +10,9 @@ cook_minutes: 120
 servings: 4
 difficulty: easy
 wikipedia_en:
-photo:
-photo_credit:
-photo_source:
+photo: images/papaya-fish-soup.svg
+photo_credit: Illustration
+photo_source: 
 sources:
   - https://ph.theasianparent.com/fish_and_papaya_confinement_soup_recipe
 ---

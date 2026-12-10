@@ -10,9 +10,9 @@ cook_minutes: 50
 servings: 3
 difficulty: easy
 wikipedia_en:
-photo:
-photo_credit:
-photo_source:
+photo: images/chicken-red-date-goji-soup.svg
+photo_credit: Illustration
+photo_source: 
 sources:
   - docs/30-day-postpartum-meal-planner.pdf
 ---

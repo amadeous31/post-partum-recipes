@@ -10,9 +10,9 @@ cook_minutes: 70
 servings: 4
 difficulty: easy
 wikipedia_en:
-photo:
-photo_credit:
-photo_source:
+photo: images/mong-gio-ham-dau-phong.svg
+photo_credit: Illustration
+photo_source: 
 sources:
   - https://www.dienmayxanh.com/vao-bep/2-cach-lam-chan-gio-ham-ngu-vi-va-ham-dau-phong-thom-ngon-bo-05730
 ---

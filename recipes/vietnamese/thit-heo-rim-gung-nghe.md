@@ -10,9 +10,9 @@ cook_minutes: 25
 servings: 3
 difficulty: easy
 wikipedia_en:
-photo:
-photo_credit:
-photo_source:
+photo: images/thit-heo-rim-gung-nghe.svg
+photo_credit: Illustration
+photo_source: 
 sources:
   - docs/30-day-postpartum-meal-planner.pdf
 ---

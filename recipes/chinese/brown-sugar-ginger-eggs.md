@@ -10,9 +10,9 @@ cook_minutes: 10
 servings: 2
 difficulty: easy
 wikipedia_en:
-photo:
-photo_credit:
-photo_source:
+photo: images/brown-sugar-ginger-eggs.svg
+photo_credit: Illustration
+photo_source: 
 sources:
   - https://www.daydaycook.com/en/recipe/chinese-wine-infused-rice-egg-soup
   - https://www.healthhub.sg/live-healthy/pregnancy-postnatal-confinement-period

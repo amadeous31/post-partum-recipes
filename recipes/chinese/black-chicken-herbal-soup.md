@@ -10,9 +10,9 @@ cook_minutes: 120
 servings: 10
 difficulty: easy
 wikipedia_en:
-photo:
-photo_credit:
-photo_source:
+photo: images/black-chicken-herbal-soup.svg
+photo_credit: Illustration
+photo_source: 
 sources:
   - https://thewoksoflife.com/black-chicken-soup/
 ---

@@ -10,9 +10,9 @@ cook_minutes: 150
 servings: 6
 difficulty: easy
 wikipedia_en:
-photo:
-photo_credit:
-photo_source:
+photo: images/peanut-pork-trotter-soup.svg
+photo_credit: Illustration
+photo_source: 
 sources:
   - https://thewoksoflife.com/postpartum-pig-feet-papaya-soup/
   - https://www.food.com/recipe/peanut-soup-with-pig-trotters-455273

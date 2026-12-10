@@ -10,9 +10,9 @@ cook_minutes: 10
 servings: 2
 difficulty: easy
 wikipedia_en:
-photo:
-photo_credit:
-photo_source:
+photo: images/sesame-oil-pork-liver.svg
+photo_credit: Illustration
+photo_source: 
 sources:
   - https://omnivorescookbook.com/pork-liver-soup/
   - https://stirandstyle.squarespace.com/recipes/how-to-make-postpartum-pork-liver-porridge

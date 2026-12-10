@@ -427,7 +427,9 @@
 
     var hero = h('div', { class: 'hero has-media' }, []);
     var left = h('div', {}, [media(r, true)]);
-    if (r.photo && r.photo_credit) {
+    if (r.photo && r.photo_credit === 'Illustration') {
+      left.appendChild(h('div', { class: 'credit' }, [T('illustrationNote')]));
+    } else if (r.photo && r.photo_credit) {
       var cr = h('div', { class: 'credit' }, [T('photoBy') + ' ']);
       if (/^https?:/.test(r.photo_source)) cr.appendChild(h('a', { href: r.photo_source, target: '_blank', rel: 'noopener' }, [r.photo_credit]));
       else cr.appendChild(document.createTextNode(r.photo_credit));

@@ -10,9 +10,9 @@ cook_minutes: 25
 servings: 4
 difficulty: easy
 wikipedia_en:
-photo:
-photo_credit:
-photo_source:
+photo: images/canh-bi-do.svg
+photo_credit: Illustration
+photo_source: 
 sources:
   - https://hoanghamobile.com/tin-tuc/cach-nau-canh-bi-do/
   - https://www.dienmayxanh.com/vao-bep/cach-nau-canh-bi-do-thit-bam-ngon-ngot-hap-dan-cho-bua-com-10185

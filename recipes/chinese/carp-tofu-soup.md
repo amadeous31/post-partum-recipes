@@ -10,9 +10,9 @@ cook_minutes: 35
 servings: 2
 difficulty: medium
 wikipedia_en:
-photo:
-photo_credit:
-photo_source:
+photo: images/carp-tofu-soup.svg
+photo_credit: Illustration
+photo_source: 
 sources:
   - https://thewoksoflife.com/milky-fish-soup-tofu-chinese/
 ---

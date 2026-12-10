@@ -10,9 +10,9 @@ cook_minutes: 60
 servings: 6
 difficulty: easy
 wikipedia_en:
-photo:
-photo_credit:
-photo_source:
+photo: images/riz-au-lait.svg
+photo_credit: Illustration
+photo_source: 
 sources:
   - https://dubocalalassiette.fr/blog/riz-au-lait-creme-patissiere/
 ---

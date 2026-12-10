@@ -10,9 +10,9 @@ cook_minutes: 45
 servings: 4
 difficulty: medium
 wikipedia_en:
-photo:
-photo_credit:
-photo_source:
+photo: images/ca-kho-to.svg
+photo_credit: Illustration
+photo_source: 
 sources:
   - https://vnexpress.net/ca-ro-kho-to-kieu-nam-bo-4511289.html
 ---

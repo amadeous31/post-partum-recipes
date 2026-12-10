@@ -10,9 +10,9 @@ cook_minutes: 75
 servings: 4
 difficulty: easy
 wikipedia_en:
-photo:
-photo_credit:
-photo_source:
+photo: images/canh-mong-gio-du-du.svg
+photo_credit: Illustration
+photo_source: 
 sources:
   - https://vov.vn/doi-song/mong-gio-ham-du-du-co-thuc-su-loi-sua-cach-nau-don-gian-tai-nha-post1323153.vov
 ---

@@ -10,9 +10,9 @@ cook_minutes: 15
 servings: 2
 difficulty: easy
 wikipedia_en: Acqua pazza (food)
-photo:
-photo_credit:
-photo_source:
+photo: images/pesce-acqua-pazza.jpg
+photo_credit: titanium22, CC BY-SA 2.0, via Wikimedia Commons
+photo_source: https://commons.wikimedia.org/wiki/File:Acqua_pazza.jpg
 sources:
   - docs/30-day-postpartum-meal-planner.pdf
   - https://en.wikipedia.org/wiki/Acqua_pazza_(food)

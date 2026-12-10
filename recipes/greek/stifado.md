@@ -10,9 +10,9 @@ cook_minutes: 120
 servings: 5
 difficulty: medium
 wikipedia_en:
-photo:
-photo_credit:
-photo_source:
+photo: images/stifado.svg
+photo_credit: Illustration
+photo_source: 
 sources:
   - https://mygreekdish.com/recipe/beef-stifado/
   - https://www.food.com/recipe/stifado-traditional-greek-stew-58578

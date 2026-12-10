@@ -10,9 +10,9 @@ cook_minutes: 135
 servings: 8
 difficulty: easy
 wikipedia_en:
-photo:
-photo_credit:
-photo_source:
+photo: images/millet-porridge.svg
+photo_credit: Illustration
+photo_source: 
 sources:
   - https://thewoksoflife.com/chinese-postpartum-confinement-porridge/
   - https://thewoksoflife.com/millet-porridge/

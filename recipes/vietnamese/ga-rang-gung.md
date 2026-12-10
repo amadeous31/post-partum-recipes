@@ -10,9 +10,9 @@ cook_minutes: 30
 servings: 4
 difficulty: easy
 wikipedia_en:
-photo:
-photo_credit:
-photo_source:
+photo: images/ga-rang-gung.svg
+photo_credit: Illustration
+photo_source: 
 sources:
   - https://dienmaycholon.com/mon-ngon/cach-lam-ga-rang-gung
 ---

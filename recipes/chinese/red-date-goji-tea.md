@@ -10,9 +10,9 @@ cook_minutes: 25
 servings: 3
 difficulty: easy
 wikipedia_en:
-photo:
-photo_credit:
-photo_source:
+photo: images/red-date-goji-tea.svg
+photo_credit: Illustration
+photo_source: 
 sources:
   - https://adashofsoy.com/blog-1/2020/10/17/red-date-tea-%e7%ba%a2%e6%9e%a3%e6%b0%b4/amp/
 ---

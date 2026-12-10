@@ -10,9 +10,9 @@ cook_minutes: 90
 servings: 4
 difficulty: easy
 wikipedia_en:
-photo:
-photo_credit:
-photo_source:
+photo: images/chao-mong-gio.svg
+photo_credit: Illustration
+photo_source: 
 sources:
   - https://fptshop.com.vn/tin-tuc/dien-may/chao-chan-gio-158109
   - https://www.dienmayxanh.com/vao-bep/2-cach-nau-chao-chan-gio-thom-ngon-bo-duong-cho-ca-nha-01162

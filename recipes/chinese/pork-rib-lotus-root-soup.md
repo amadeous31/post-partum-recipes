@@ -10,9 +10,9 @@ cook_minutes: 60
 servings: 3
 difficulty: medium
 wikipedia_en:
-photo:
-photo_credit:
-photo_source:
+photo: images/pork-rib-lotus-root-soup.svg
+photo_credit: Illustration
+photo_source: 
 sources:
   - docs/30-day-postpartum-meal-planner.pdf
 ---

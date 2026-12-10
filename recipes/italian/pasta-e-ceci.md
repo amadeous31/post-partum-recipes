@@ -9,10 +9,10 @@ prep_minutes: 10
 cook_minutes: 35
 servings: 3
 difficulty: easy
-wikipedia_en: Pasta e ceci
-photo:
-photo_credit:
-photo_source:
+wikipedia_en:
+photo: images/pasta-e-ceci.svg
+photo_credit: Illustration
+photo_source: 
 sources:
   - docs/30-day-postpartum-meal-planner.pdf
   - https://en.wikipedia.org/wiki/Pasta_e_ceci

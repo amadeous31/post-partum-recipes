@@ -10,9 +10,9 @@ cook_minutes: 55
 servings: 4
 difficulty: easy
 wikipedia_en:
-photo:
-photo_credit:
-photo_source:
+photo: images/che-dau-den.svg
+photo_credit: Illustration
+photo_source: 
 sources:
   - https://hoanghamobile.com/tin-tuc/cach-nau-che-dau-den/
   - https://fptshop.com.vn/tin-tuc/dien-may/cach-nau-che-dau-den-162884

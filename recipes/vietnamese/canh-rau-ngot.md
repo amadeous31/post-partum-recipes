@@ -10,9 +10,9 @@ cook_minutes: 15
 servings: 4
 difficulty: easy
 wikipedia_en:
-photo:
-photo_credit:
-photo_source:
+photo: images/canh-rau-ngot.svg
+photo_credit: Illustration
+photo_source: 
 sources:
   - https://www.dienmayxanh.com/vao-bep/cach-nau-canh-rau-ngot-thit-bam-thanh-mat-don-gian-cho-bua-10653
   - https://fptshop.com.vn/tin-tuc/dien-may/canh-thit-bam-169663

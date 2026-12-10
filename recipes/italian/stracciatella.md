@@ -10,9 +10,9 @@ cook_minutes: 10
 servings: 2
 difficulty: easy
 wikipedia_en: Stracciatella (soup)
-photo:
-photo_credit:
-photo_source:
+photo: images/stracciatella.jpg
+photo_credit: Mike.lifeguard, CC BY-SA 3.0, via Wikimedia Commons
+photo_source: https://commons.wikimedia.org/wiki/File:Straciatella_-_bowl.JPG
 sources:
   - docs/30-day-postpartum-meal-planner.pdf
   - https://en.wikipedia.org/wiki/Stracciatella_(soup)

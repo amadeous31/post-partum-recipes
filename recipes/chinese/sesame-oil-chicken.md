@@ -10,9 +10,9 @@ cook_minutes: 20
 servings: 3
 difficulty: easy
 wikipedia_en:
-photo:
-photo_credit:
-photo_source:
+photo: images/sesame-oil-chicken.svg
+photo_credit: Illustration
+photo_source: 
 sources:
   - https://noobcook.com/sesame-oil-chicken/print/
   - https://sg.theasianparent.com/sesame_oil_chicken_ma_you_ji_confinement

@@ -10,9 +10,9 @@ cook_minutes: 25
 servings: 6
 difficulty: easy
 wikipedia_en:
-photo:
-photo_credit:
-photo_source:
+photo: images/rizogalo.svg
+photo_credit: Illustration
+photo_source: 
 sources:
   - https://www.argiro.gr/en/recipe/rice-pudding/
   - https://www.iefimerida.gr/gastronomie/syntagi-gia-paradosiako-ryzogalo-klasiko

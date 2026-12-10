@@ -10,9 +10,9 @@ cook_minutes: 70
 servings: 4
 difficulty: medium
 wikipedia_en:
-photo:
-photo_credit:
-photo_source:
+photo: images/ga-ac-tan.svg
+photo_credit: Illustration
+photo_source: 
 sources:
   - https://vnexpress.net/ga-ac-ham-thuoc-bac-bo-duong-4622178.html
   - https://www.vinmec.com/vi/y-hoc-co-truyen/suc-khoe-thuong-thuc/cong-thuc-nau-chao-ga-ham-thuoc-bac-thom-ngon-bo-duong
