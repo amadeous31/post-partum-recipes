@@ -1,0 +1,134 @@
+---
+id: baked-fish-tomato-dill
+cuisine: greek
+native_name: Ψάρι φούρνου με ντοματίνια, ελιές και άνηθο
+title_en: Baked fish with cherry tomatoes, olives and dill
+title_fr: Poisson au four aux tomates cerises, olives et aneth
+tags: [main, fish, milk-supply, recovery]
+prep_minutes: 15
+cook_minutes: 18
+servings: 3
+difficulty: easy
+wikipedia_en:
+photo:
+photo_credit:
+photo_source:
+sources:
+  - docs/30-day-postpartum-meal-planner.pdf
+---
+
+## EN
+
+### Summary
+Fish fillets bake on a bed of halved cherry tomatoes and garlic, with a few rinsed olives and a little olive oil. Fresh dill is scattered over the fish at the end.
+
+### Why it helps after delivery
+Fish gives protein, omega-3 fats and vitamin D, which are useful after birth. Dill is a herb that has long been used in home cooking to help milk flow and to ease wind. Cooked tomatoes give lycopene, a natural antioxidant.
+
+### Ingredients
+- 3 fish fillets, about 130 g each (Asian sea bass, salmon or red snapper)
+- 250 g cherry tomatoes, halved
+- 2 garlic cloves, crushed
+- 6 Kalamata olives (about 30 g), pitted
+- 2 tablespoons fresh dill, chopped
+- 1 tablespoon extra-virgin olive oil (15 ml), measured
+- A small pinch of salt and black pepper
+
+### Equipment
+- Baking dish about 25 × 20 cm (glass or ceramic)
+- Oven
+- Chopping board and sharp knife
+- Sieve (for rinsing the olives)
+- Measuring spoons
+- Fish slice or spatula
+- Small bowl
+
+### Steps
+1. Preheat the oven to 190 °C.
+2. Rinse the olives under cold water in the sieve, drain them, and cut each one in half.
+3. Spread the halved cherry tomatoes and the crushed garlic in the baking dish.
+4. Lay the fish fillets on top of the tomatoes.
+5. Drizzle the olive oil over the fish, then add a small pinch of salt and some black pepper.
+6. Scatter the halved olives over the fish.
+7. Bake for 15 minutes, until the fish is opaque and flakes easily with a fork. Add 3 minutes if the fillets are thick.
+8. Take the dish out of the oven and scatter the chopped dill over the fish.
+9. Serve hot, spooning the tomato juices over each portion, with steamed rice.
+
+### Tips
+- Fish is cooked when it turns opaque. Overcooking makes it dry.
+- Rinsing the olives removes some of their salt. If they are very salty, skip extra salt.
+- Ask the fishmonger to cut fillets of about 130 g each.
+- Leftovers keep 1 day in the fridge. Reheat gently in a covered dish.
+
+### Where to buy
+**Bangkok**
+- Asian sea bass fillets (ปลากะพง, pla kapong): fish stalls at talat sot, or the fish counter at Gourmet Market or Tops. Substitutes: salmon fillet (ปลาแซลมอน, pla salmon) or red snapper (ปลากะพงแดง, pla kapong daeng).
+- Cherry tomatoes (มะเขือเทศเชอร์รี่, ma kheua thet cherry): Gourmet Market or Villa Market produce. Substitute: small ripe tomatoes from talat sot.
+- Kalamata olives (มะกอกคาลามาตา, ma kok Kalamata): olive shelf or deli counter at Villa Market or Gourmet Market. Substitute: any pitted black olives.
+- Fresh dill (ผักชีลาว, phak chi lao): herb stalls at talat sot or fresh herbs at Gourmet Market. Substitute: a little dried dill.
+- Extra-virgin olive oil (น้ำมันมะกอกเอ็กซ์ตร้าเวอร์จิ้น): oil shelf at Villa Market or Gourmet Market.
+
+**France (Dordogne)**
+- Filets de bar, de saumon ou de dorade royale : poissonnerie, ou rayon marée de Leclerc, Carrefour ou Intermarché. Substitut : cabillaud, si le bar ou la dorade ne sont pas disponibles.
+- Tomates cerises : rayon fruits et légumes. Substitut : petites tomates rondes coupées en deux.
+- Olives Kalamata : rayon épicerie (apéritifs). Substitut : olives noires dénoyautées.
+- Aneth frais : rayon fines herbes ou marché local. Substitut : aneth séché (rayon épices).
+- Huile d'olive vierge extra : rayon épicerie, huiles.
+
+## FR
+
+### Résumé
+Des filets de poisson cuisent au four sur un lit de tomates cerises coupées en deux et d'ail, avec quelques olives rincées et un peu d'huile d'olive. De l'aneth frais est saupoudré sur le poisson à la sortie du four.
+
+### Pourquoi c'est bon après l'accouchement
+Le poisson apporte des protéines, des oméga-3 et de la vitamine D, utiles après la naissance. L'aneth est une herbe utilisée depuis longtemps dans la cuisine familiale pour accompagner l'allaitement et calmer les gaz. Les tomates cuites apportent du lycopène, un antioxydant naturel.
+
+### Ingrédients
+- 3 filets de poisson d'environ 130 g chacun (bar, saumon ou dorade royale)
+- 250 g de tomates cerises, coupées en deux
+- 2 gousses d'ail, écrasées
+- 6 olives Kalamata (environ 30 g), dénoyautées
+- 2 cuillères à soupe d'aneth frais, haché
+- 1 cuillère à soupe d'huile d'olive vierge extra (15 ml), mesurée
+- Une petite pincée de sel et de poivre noir
+
+### Ustensiles
+- Plat à four d'environ 25 × 20 cm (verre ou terre cuite)
+- Four
+- Planche à découper et couteau bien aiguisé
+- Passoire (pour rincer les olives)
+- Cuillères doseuses
+- Spatule à poisson
+- Petit bol
+
+### Étapes
+1. Préchauffez le four à 190 °C.
+2. Rincez les olives à l'eau froide dans la passoire, égouttez-les, puis coupez chacune en deux.
+3. Étalez les tomates cerises coupées en deux et l'ail écrasé dans le plat à four.
+4. Posez les filets de poisson sur les tomates.
+5. Versez l'huile d'olive sur le poisson, puis ajoutez une petite pincée de sel et du poivre noir.
+6. Répartissez les moitiés d'olives sur le poisson.
+7. Enfournez pendant 15 minutes, jusqu'à ce que le poisson ne soit plus translucide et se défasse facilement à la fourchette. Ajoutez 3 minutes si les filets sont épais.
+8. Sortez le plat du four et saupoudrez le poisson d'aneth haché.
+9. Servez bien chaud, en arrosant chaque part du jus des tomates, avec du riz vapeur.
+
+### Astuces
+- Le poisson est cuit quand il devient opaque. Trop cuit, il devient sec.
+- Rincer les olives enlève une partie du sel. Si elles sont très salées, ne salez pas davantage.
+- Demandez au poissonnier de découper des filets d'environ 130 g.
+- Les restes se gardent 1 jour au réfrigérateur. Réchauffez doucement, couvert.
+
+### Où acheter
+**Bangkok**
+- Filets de bar asiatique (ปลากะพง, pla kapong) : étals de poisson du talat sot, ou rayon poissonnerie de Gourmet Market ou Tops. Substituts : filet de saumon (ปลาแซลมอน, pla salmon) ou vivaneau (ปลากะพงแดง, pla kapong daeng).
+- Tomates cerises (มะเขือเทศเชอร์รี่, ma kheua thet cherry) : Gourmet Market ou Villa Market. Substitut : petites tomates bien mûres du talat sot.
+- Olives Kalamata (มะกอกคาลามาตา, ma kok Kalamata) : rayon olives ou comptoir traiteur de Villa Market ou Gourmet Market. Substitut : n'importe quelles olives noires dénoyautées.
+- Aneth frais (ผักชีลาว, phak chi lao) : étals d'herbes du talat sot, ou herbes fraîches de Gourmet Market. Substitut : un peu d'aneth séché.
+- Huile d'olive vierge extra (น้ำมันมะกอกเอ็กซ์ตร้าเวอร์จิ้น) : rayon huiles de Villa Market ou Gourmet Market.
+
+**France (Dordogne)**
+- Filets de bar, de saumon ou de dorade royale : poissonnerie, ou rayon marée de Leclerc, Carrefour ou Intermarché. Substitut : cabillaud, si le bar ou la dorade ne sont pas disponibles.
+- Tomates cerises : rayon fruits et légumes. Substitut : petites tomates rondes coupées en deux.
+- Olives Kalamata : rayon épicerie (apéritifs). Substitut : olives noires dénoyautées.
+- Aneth frais : rayon fines herbes ou marché local. Substitut : aneth séché (rayon épices).
+- Huile d'olive vierge extra : rayon épicerie, huiles.
