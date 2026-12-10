@@ -4063,7 +4063,13 @@ window.RECIPES = [
   "en": {
    "summary": "<p>Round rice is cooked slowly in whole milk with sugar and vanilla until it becomes soft and creamy. It is served warm or cold, in small bowls.</p>",
    "summary_text": "Round rice is cooked slowly in whole milk with sugar and vanilla until it becomes soft and creamy. It is served warm or cold, in small bowls.",
-   "why": "<p>Milk gives protein and calcium, and the soft rice is gentle on the stomach. The pudding is warm, sweet and filling, so it gives quick comfort energy. It is easy to make ahead and eat in small amounts through the day.</p>",
+   "why": "<p>We found no French postpartum custom for riz au lait; it is a family dessert. Milk gives protein and calcium, and soft, well-cooked rice is gentle on the stomach. However, 100 g of sugar for six servings makes it a sweet treat rather than recovery food, so it fits the postpartum plan only in small portions and with less sugar, as described in the adaptation tip.</p>",
+   "equipment": [
+    "Heavy-bottomed saucepan (2 to 3 L), ideally cast iron or thick steel",
+    "Wooden spoon, for stirring the bottom",
+    "Small sharp knife, to split the vanilla pod",
+    "Ladle and small bowls for serving"
+   ],
    "ingredients": [
     "1 litre whole milk (lait entier)",
     "100 g round rice (riz rond)",
@@ -4088,13 +4094,44 @@ window.RECIPES = [
     "The pudding thickens as it cools. Take it off the heat while it still looks a little loose.",
     "For an oven version, cook at 150 °C for 3 hours without stirring, until golden on top.",
     "Keep covered in the fridge for up to 2 days.",
-    "Sprinkle with a little cinnamon before serving, if you like."
+    "Sprinkle with a little cinnamon before serving, if you like.",
+    "Postpartum adaptation: reduce the sugar to 40 g and serve each bowl with a spoonful of stewed apple or pear (no added sugar), which adds fibre for bowel regularity. Keep portions small, and eat it as a snack rather than a full meal."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Round rice (riz rond): Arborio risotto rice at Villa Market or Gourmet Market (ข้าวอาร์บอริโอ, arborio). Substitute: jasmine rice (ข้าวหอมมะลิ, khao hom mali), which gives a softer, looser pudding.",
+      "Whole milk (นมสด, nom sot): Tops, Lotus's or Villa Market. Choose full-fat milk.",
+      "Vanilla pod (วานิลลา, wa-ni-la): Villa Market or Gourmet Market baking aisle. Substitute: 1 teaspoon vanilla extract.",
+      "Sugar (น้ำตาลทราย, nam tan sai): any supermarket.",
+      "Cinnamon stick (อบเชยแท่ง, op choei thaeng): Tops spice aisle or Villa Market.",
+      "Apples or pears (for the adaptation): Tops or Gourmet Market (imported pears). Apples are easier to find at talat sot."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Riz rond ou riz à risotto (Arborio or Carnaroli): rayon épicerie (riz).",
+      "Lait entier: rayon frais or crémerie.",
+      "Gousse de vanille: rayon épices or épicerie fine. Substitute: extrait de vanille, found in the rayon pâtisserie.",
+      "Sucre: rayon épicerie.",
+      "Bâton de cannelle: rayon épices.",
+      "Pommes ou poires (for the adaptation): fruits et légumes, or the local market in autumn."
+     ]
+    }
    ]
   },
   "fr": {
    "summary": "<p>Du riz rond cuit doucement dans du lait entier avec du sucre et de la vanille, jusqu'à devenir tendre et crémeux. On le sert tiède ou froid, dans de petits bols.</p>",
    "summary_text": "Du riz rond cuit doucement dans du lait entier avec du sucre et de la vanille, jusqu'à devenir tendre et crémeux. On le sert tiède ou froid, dans de petits bols.",
-   "why": "<p>Le lait apporte des protéines et du calcium, et le riz bien cuit est doux pour l'estomac. Ce dessert chaud, sucré et nourrissant donne une énergie réconfortante. Il se prépare à l'avance et se mange par petites portions dans la journée.</p>",
+   "why": "<p>Nous n'avons trouvé aucune coutume française post-partum pour le riz au lait ; c'est un dessert familial. Le lait apporte des protéines et du calcium, et le riz bien cuit est doux pour l'estomac. Cependant, 100 g de sucre pour six portions en font une gourmandise plutôt qu'un aliment de récupération : il ne convient au programme post-partum qu'en petites portions et avec moins de sucre, comme indiqué dans l'astuce d'adaptation.</p>",
+   "equipment": [
+    "Casserole à fond épais (2 à 3 L), idéalement en fonte ou en inox épais",
+    "Cuillère en bois, pour remuer le fond",
+    "Petit couteau bien aiguisé, pour fendre la gousse de vanille",
+    "Louche et petits bols pour servir"
+   ],
    "ingredients": [
     "1 litre de lait entier",
     "100 g de riz rond",
@@ -4119,7 +4156,32 @@ window.RECIPES = [
     "Le riz au lait épaissit en refroidissant. Retirez-le du feu alors qu'il est encore un peu fluide.",
     "Pour une version au four, faites cuire à 150 °C pendant 3 heures sans remuer, jusqu'à ce que le dessus soit doré.",
     "Gardez-le couvert au réfrigérateur jusqu'à 2 jours.",
-    "Saupoudrez de cannelle avant de servir, si vous le souhaitez."
+    "Saupoudrez de cannelle avant de servir, si vous le souhaitez.",
+    "<strong>Adaptation post-partum</strong> : réduisez le sucre à 40 g et servez chaque bol avec une cuillère de compote de pommes ou de poires (sans sucre ajouté), qui apporte des fibres pour le transit. Gardez de petites portions, en goûter plutôt qu'en repas complet."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Riz rond : riz à risotto Arborio (ข้าวอาร์บอริโอ, arborio) à Villa Market ou Gourmet Market. Substitut : riz jasmin (ข้าวหอมมะลิ, khao hom mali), qui donne un dessert plus tendre et plus coulant.",
+      "Lait entier (นมสด, nom sot) : Tops, Lotus's ou Villa Market. Prenez du lait entier.",
+      "Gousse de vanille (วานิลลา, wa-ni-la) : rayon pâtisserie de Villa Market ou Gourmet Market. Substitut : 1 cuillère à café d'extrait de vanille.",
+      "Sucre (น้ำตาลทราย, nam tan sai) : tout supermarché.",
+      "Bâton de cannelle (อบเชยแท่ง, op choei thaeng) : rayon épices de Tops ou Villa Market.",
+      "Pommes ou poires (pour l'adaptation) : Tops ou Gourmet Market (poires importées). Les pommes se trouvent plus facilement au talat sot."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Riz rond ou riz à risotto (Arborio ou Carnaroli) : rayon épicerie (riz).",
+      "Lait entier : rayon frais ou crémerie.",
+      "Gousse de vanille : rayon épices ou épicerie fine. Substitut : extrait de vanille, au rayon pâtisserie.",
+      "Sucre : rayon épicerie.",
+      "Bâton de cannelle : rayon épices.",
+      "Pommes ou poires (pour l'adaptation) : fruits et légumes, ou marché local en automne."
+     ]
+    }
    ]
   }
  },
@@ -4326,7 +4388,14 @@ window.RECIPES = [
   "en": {
    "summary": "<p>Beef is browned, then braised slowly with pearl onions, red wine, vinegar, tomato and warm spices such as bay, allspice and nutmeg. The onions become sweet and soft, and the sauce turns rich and thick.</p>",
    "summary_text": "Beef is browned, then braised slowly with pearl onions, red wine, vinegar, tomato and warm spices such as bay, allspice and nutmeg. The onions become sweet and soft, and the sauce turns rich and thick.",
-   "why": "<p>Beef gives protein and iron. Slow cooking makes the meat very tender and easy to chew. The sweet onions and tomato add flavour without much salt, and the thick sauce is warm and filling. Serve it with rice or pasta for steady energy.</p>",
+   "why": "<p>We found no Greek postpartum custom for stifado; it is an everyday and festive family dish. Beef gives protein and iron, and the slow braise makes the meat very tender and easy to chew. The sweet onions and tomato add flavour without much salt, and the thick sauce is warm and filling. The main concern is the red wine: some alcohol stays in a braised sauce, so replace it with broth for a new mother, as described in the adaptation tip.</p>",
+   "equipment": [
+    "Large heavy casserole or Dutch oven (5 L) with lid",
+    "Frying pan, for browning the beef in batches",
+    "Slotted spoon, to lift out the meat",
+    "Chopping board and sharp knife",
+    "Small bowl, for the peeled onions"
+   ],
    "ingredients": [
     "1 kg beef stewing meat (shin or chuck), cut in large pieces",
     "1 kg pearl onions, peeled and left whole",
@@ -4358,13 +4427,51 @@ window.RECIPES = [
     "Traditional recipes use more onions. One kilo gives a sweet, rich stew without too much peeling.",
     "You can add a cinnamon stick in step 6 for a warmer, sweeter taste.",
     "Stifado is even better the next day. Reheat gently.",
-    "Keeps 3 days in the fridge or can be frozen."
+    "Keeps 3 days in the fridge or can be frozen.",
+    "Postpartum adaptation: replace the 180 ml of red wine with 180 ml of beef broth, and keep the vinegar at 1 tablespoon instead of 3. Serve with rice or potatoes, and add a handful of spinach or chard at the end for iron and fibre."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Beef stewing meat (เนื้อน่อง, nuea nong, or shin): Villa Market or Gourmet Market meat counter (imported beef, ask for shin or chuck), or a Western butcher in Sukhumvit or Silom. Substitute: beef shin from a talat sot butcher.",
+      "Pearl onions: frozen or jarred pearl onions at Villa Market or Gourmet Market. Substitute: small shallots (หอมแดง, hom daeng), peeled, which are sweeter and easier to find at talat sot.",
+      "Olive oil (น้ำมันมะกอก, nam man makok): Villa Market or Gourmet Market.",
+      "Red wine (ไวน์แดง, wine daeng): Villa Market or Gourmet Market wine shelf. For the postpartum version, use beef broth instead.",
+      "Red wine vinegar: Villa Market or Gourmet Market. Substitute: apple cider vinegar.",
+      "Tomatoes (มะเขือเทศ, ma khuea thet): any talat sot or Tops. Tinned chopped tomatoes are in the Tops or Lotus's tinned-food aisle.",
+      "Tomato paste (ทอมาโตเพสต์, tomato paste): Tops, Lotus's or Villa Market, tinned-food aisle.",
+      "Bay leaves (ใบเบย์, bay leaf) and allspice (ออลสไปซ์, allspice): Villa Market or Gourmet Market spice shelf. Substitute for allspice: a pinch of ground cinnamon plus a pinch of clove.",
+      "Nutmeg (ลูกจันทน์, luk chan): Tops or Villa Market spice shelf.",
+      "Pasta, rice or potatoes: any supermarket."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Bœuf à braiser (paleron, jumeau or gîte): boucherie of Leclerc, Carrefour or Intermarché, or a local butcher.",
+      "Petits oignons blancs: rayon surgelés (Picard or Leclerc frozen) or fruits et légumes in autumn. Substitute: échalotes, peeled.",
+      "Huile d'olive: rayon épicerie (huiles).",
+      "Vin rouge: rayon vins of Leclerc or Carrefour, or a caviste in Bergerac. For the postpartum version, use bouillon de bœuf instead.",
+      "Vinaigre de vin rouge: rayon épicerie (vinaigres).",
+      "Tomates bien mûres or tomates concassées en boîte: fruits et légumes or rayon épicerie.",
+      "Concentré de tomates: rayon épicerie (conserves).",
+      "Laurier, piment de la Jamaïque, muscade: rayon épices."
+     ]
+    }
    ]
   },
   "fr": {
    "summary": "<p>Le bœuf est saisi, puis braisé lentement avec des petits oignons, du vin rouge, du vinaigre, de la tomate et des épices douces comme le laurier, le piment de la Jamaïque et la muscade. Les oignons deviennent doux et fondants, et la sauce épaisse et riche.</p>",
    "summary_text": "Le bœuf est saisi, puis braisé lentement avec des petits oignons, du vin rouge, du vinaigre, de la tomate et des épices douces comme le laurier, le piment de la Jamaïque et la muscade. Les oignons deviennent doux et fondants, et la sauce épaisse et riche.",
-   "why": "<p>Le bœuf apporte des protéines et du fer. La cuisson lente rend la viande très tendre et facile à mâcher. Les oignons doux et la tomate donnent du goût sans beaucoup de sel, et la sauce épaisse est chaude et rassasiante. Servez-le avec du riz ou des pâtes pour une énergie régulière.</p>",
+   "why": "<p>Nous n'avons trouvé aucune coutume grecque post-partum pour le stifado ; c'est un plat familial, de tous les jours comme de fête. Le bœuf apporte des protéines et du fer, et la cuisson lente rend la viande très tendre et facile à mâcher. Les oignons doux et la tomate donnent du goût sans beaucoup de sel, et la sauce épaisse est chaude et rassasiante. Le point faible est le vin rouge : une part de l'alcool reste dans une sauce braisée. Pour une jeune mère, remplacez-le par du bouillon, comme indiqué dans l'astuce d'adaptation.</p>",
+   "equipment": [
+    "Grande cocotte en fonte ou faitout épais (5 L) avec couvercle",
+    "Poêle, pour saisir la viande en plusieurs fois",
+    "Écumoire, pour sortir la viande",
+    "Planche à découper et couteau bien aiguisé",
+    "Petit bol, pour les oignons épluchés"
+   ],
    "ingredients": [
     "1 kg de bœuf à braiser (paleron ou jumeau), coupé en gros morceaux",
     "1 kg de petits oignons blancs, pelés et laissés entiers",
@@ -4396,7 +4503,202 @@ window.RECIPES = [
     "Les recettes traditionnelles utilisent plus d'oignons. Un kilo suffit pour un ragoût doux et riche sans trop d'épluchage.",
     "Vous pouvez ajouter un bâton de cannelle à l'étape 6 pour un goût plus chaud et plus sucré.",
     "Le stifado est encore meilleur le lendemain. Réchauffez doucement.",
-    "Se garde 3 jours au réfrigérateur ou se congèle."
+    "Se garde 3 jours au réfrigérateur ou se congèle.",
+    "<strong>Adaptation post-partum</strong> : remplacez les 180 ml de vin rouge par 180 ml de bouillon de bœuf, et réduisez le vinaigre à 1 cuillère à soupe au lieu de 3. Servez avec du riz ou des pommes de terre, et ajoutez une poignée d'épinards ou de blettes à la fin pour le fer et les fibres."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Bœuf à braiser (เนื้อน่อง, nuea nong, ou shin) : rayon viande de Villa Market ou Gourmet Market (bœuf importé, demandez gîte ou paleron), ou boucher occidental de Sukhumvit ou Silom. Substitut : jarret de bœuf chez un boucher de talat sot.",
+      "Petits oignons blancs : surgelés ou en bocal à Villa Market ou Gourmet Market. Substitut : petites échalotes (หอมแดง, hom daeng), pelées, plus sucrées et faciles à trouver au talat sot.",
+      "Huile d'olive (น้ำมันมะกอก, nam man makok) : Villa Market ou Gourmet Market.",
+      "Vin rouge (ไวน์แดง, wine daeng) : rayon vins de Villa Market ou Gourmet Market. Pour la version post-partum, utilisez du bouillon de bœuf.",
+      "Vinaigre de vin rouge : Villa Market ou Gourmet Market. Substitut : vinaigre de cidre.",
+      "Tomates (มะเขือเทศ, ma khuea thet) : talat sot ou Tops. Tomates concassées en boîte : rayon conserves de Tops ou Lotus's.",
+      "Concentré de tomates (ทอมาโตเพสต์, tomato paste) : Tops, Lotus's ou Villa Market, rayon conserves.",
+      "Laurier (ใบเบย์, bay leaf) et piment de la Jamaïque (ออลสไปซ์, allspice) : rayon épices de Villa Market ou Gourmet Market. Substitut au piment de la Jamaïque : une pincée de cannelle et une pincée de clou de girofle.",
+      "Muscade (ลูกจันทน์, luk chan) : rayon épices de Tops ou Villa Market.",
+      "Pâtes, riz ou pommes de terre : tout supermarché."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Bœuf à braiser (paleron, jumeau ou gîte) : boucherie de Leclerc, Carrefour ou Intermarché, ou boucher local.",
+      "Petits oignons blancs : rayon surgelés (Picard ou Leclerc), ou fruits et légumes en automne. Substitut : échalotes pelées.",
+      "Huile d'olive : rayon épicerie (huiles).",
+      "Vin rouge : rayon vins de Leclerc ou Carrefour, ou caviste de Bergerac. Pour la version post-partum, utilisez du bouillon de bœuf.",
+      "Vinaigre de vin rouge : rayon épicerie (vinaigres).",
+      "Tomates mûres ou tomates concassées en boîte : fruits et légumes ou rayon épicerie.",
+      "Concentré de tomates : rayon épicerie (conserves).",
+      "Laurier, piment de la Jamaïque, muscade : rayon épices."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "fasolada",
+  "cuisine": "greek",
+  "native_name": "Φασολάδα",
+  "title_en": "Light Greek white bean and herb stew (fasolada)",
+  "title_fr": "Ragoût léger de haricots blancs aux herbes (fasolada)",
+  "tags": [
+   "stew",
+   "vegetarian",
+   "iron-rich",
+   "warming",
+   "recovery",
+   "digestion"
+  ],
+  "prep_minutes": 15,
+  "cook_minutes": 35,
+  "total_minutes": 50,
+  "time_category": "normal",
+  "servings": 3,
+  "difficulty": "easy",
+  "photo": "images/fasolada.jpg",
+  "photo_credit": "Miansari66, CC0, via Wikimedia Commons",
+  "photo_source": "https://commons.wikimedia.org/wiki/File:Fasolada.JPG",
+  "wikipedia_en": "Fasolada",
+  "sources": [
+   "https://en.protothema.gr/2015/10/12/fasolada-bean-soup/"
+  ],
+  "en": {
+   "summary": "<p>Cannellini beans simmer gently with onion, celery, carrot, tomato and thyme in light broth until creamy. Parsley and a measured spoon of olive oil finish this light, herby stew.</p>",
+   "summary_text": "Cannellini beans simmer gently with onion, celery, carrot, tomato and thyme in light broth until creamy. Parsley and a measured spoon of olive oil finish this light, herby stew.",
+   "why": "<p>Beans give plant protein, fibre and iron, so the stew is filling without heavy fat. Fibre helps keep bowel movements soft and regular. Thyme and parsley add flavour without much salt, and olive oil adds healthy fats for energy.</p>",
+   "ingredients": [
+    "1 can (400 g) cannellini or navy beans, drained (about 250 g cooked beans)",
+    "1 yellow onion, diced (about 120 g)",
+    "1 celery stalk, diced (about 60 g)",
+    "1 carrot, diced (about 80 g)",
+    "1 ripe plum tomato, diced (about 120 g)",
+    "1 teaspoon fresh thyme leaves (or ½ teaspoon dried)",
+    "1 bay leaf",
+    "600 ml light vegetable or chicken broth, hot",
+    "2 tablespoons flat-leaf parsley, chopped",
+    "1 tablespoon extra-virgin olive oil (15 ml), measured",
+    "A small pinch of salt and black pepper"
+   ],
+   "ingredients_text": "1 can (400 g) cannellini or navy beans, drained (about 250 g cooked beans) | 1 yellow onion, diced (about 120 g) | 1 celery stalk, diced (about 60 g) | 1 carrot, diced (about 80 g) | 1 ripe plum tomato, diced (about 120 g) | 1 teaspoon fresh thyme leaves (or ½ teaspoon dried) | 1 bay leaf | 600 ml light vegetable or chicken broth, hot | 2 tablespoons flat-leaf parsley, chopped | 1 tablespoon extra-virgin olive oil (15 ml), measured | A small pinch of salt and black pepper",
+   "equipment": [
+    "Medium pot with lid (3 litres)",
+    "Sieve",
+    "Chopping board and sharp knife",
+    "Potato masher",
+    "Wooden spoon and ladle",
+    "Measuring spoons"
+   ],
+   "steps": [
+    "Put the beans in the sieve and rinse them under cold water. Drain well.",
+    "Put the onion, celery, carrot and tomato in the pot with 100 ml of the broth.",
+    "Cover and cook over medium-low heat for 8 minutes, until the vegetables are soft.",
+    "Add the beans, thyme, bay leaf and the rest of the broth (500 ml).",
+    "Bring to a gentle simmer and cook uncovered for 15 minutes.",
+    "Take out the bay leaf.",
+    "Press about one third of the beans against the side of the pot with the potato masher, until the stew is creamy.",
+    "Add a pinch of salt and the black pepper, then simmer for 5 more minutes.",
+    "Turn off the heat, stir in the parsley, then pour into bowls. Drizzle the olive oil over the stew and serve hot."
+   ],
+   "tips": [
+    "To use dried beans instead, soak 200 g overnight, drain, then simmer in fresh water for 60 to 70 minutes until tender. Use about 250 g of cooked beans.",
+    "If the stew becomes too thick, add a little hot broth or water.",
+    "Leave out the salt if your broth is already salty.",
+    "Keeps 3 days in the fridge. Reheat gently with a splash of water."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Cannellini or navy beans, canned (ถั่วขาวกระป๋อง, thua khao kraphong): canned-goods aisle at Villa Market, Gourmet Market or Tops. Dried beans: dried-goods shelf at Tops. Substitute: any white beans.",
+      "Celery (ขึ้นฉ่าย, khuen chai): talat sot or Tops produce.",
+      "Ripe plum tomato (มะเขือเทศ, ma kheua thet): talat sot.",
+      "Fresh thyme (ไทม์, thaim): fresh herbs at Gourmet Market or Villa Market. Substitute: dried thyme.",
+      "Flat-leaf parsley (ผักชีฝรั่ง, phak chi farang): Gourmet Market or Villa Market. Substitute: a little fresh dill (ผักชีลาว, phak chi lao).",
+      "Bay leaves (ใบเบย์, bai bay): spice shelf at Gourmet Market."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Haricots blancs en conserve (cannellini ou lingots) : rayon épicerie, conserves de légumes (Leclerc, Carrefour, Intermarché). Haricots secs : rayon « légumes secs ».",
+      "Céleri branche : rayon fruits et légumes.",
+      "Tomate : rayon fruits et légumes, ou marché local.",
+      "Thym frais : étal d'aromates du marché, ou rayon fines herbes. Substitut : thym séché (rayon épices).",
+      "Persil plat : rayon fines herbes ou marché local. Substitut : aneth frais.",
+      "Feuille de laurier : rayon épices."
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "summary": "<p>Des haricots blancs mijotent doucement avec de l'oignon, du céleri, de la carotte, de la tomate et du thym dans un bouillon léger, jusqu'à devenir crémeux. Du persil et une cuillère d'huile d'olive mesurée complètent ce ragoût léger et parfumé aux herbes.</p>",
+   "summary_text": "Des haricots blancs mijotent doucement avec de l'oignon, du céleri, de la carotte, de la tomate et du thym dans un bouillon léger, jusqu'à devenir crémeux. Du persil et une cuillère d'huile d'olive mesurée complètent ce ragoût léger et parfumé aux herbes.",
+   "why": "<p>Les haricots apportent des protéines végétales, des fibres et du fer, et ils rendent le ragoût rassasiant sans beaucoup de graisse. Les fibres aident à garder des selles souples et régulières. Le thym et le persil donnent du goût sans beaucoup de sel, et l'huile d'olive apporte des bonnes graisses et de l'énergie.</p>",
+   "ingredients": [
+    "1 boîte (400 g) de haricots cannellini ou blancs, égouttés (environ 250 g de haricots cuits)",
+    "1 oignon jaune, coupé en petits dés (environ 120 g)",
+    "1 branche de céleri, coupée en petits dés (environ 60 g)",
+    "1 carotte, coupée en petits dés (environ 80 g)",
+    "1 tomate bien mûre, coupée en petits dés (environ 120 g)",
+    "1 cuillère à café de feuilles de thym frais (ou ½ cuillère à café de thym séché)",
+    "1 feuille de laurier",
+    "600 ml de bouillon léger de légumes ou de volaille, chaud",
+    "2 cuillères à soupe de persil plat haché",
+    "1 cuillère à soupe d'huile d'olive vierge extra (15 ml), mesurée",
+    "Une petite pincée de sel et de poivre noir"
+   ],
+   "ingredients_text": "1 boîte (400 g) de haricots cannellini ou blancs, égouttés (environ 250 g de haricots cuits) | 1 oignon jaune, coupé en petits dés (environ 120 g) | 1 branche de céleri, coupée en petits dés (environ 60 g) | 1 carotte, coupée en petits dés (environ 80 g) | 1 tomate bien mûre, coupée en petits dés (environ 120 g) | 1 cuillère à café de feuilles de thym frais (ou ½ cuillère à café de thym séché) | 1 feuille de laurier | 600 ml de bouillon léger de légumes ou de volaille, chaud | 2 cuillères à soupe de persil plat haché | 1 cuillère à soupe d'huile d'olive vierge extra (15 ml), mesurée | Une petite pincée de sel et de poivre noir",
+   "equipment": [
+    "Casserole moyenne avec couvercle (3 litres)",
+    "Passoire",
+    "Planche à découper et couteau bien aiguisé",
+    "Pilon à purée",
+    "Cuillère en bois et louche",
+    "Cuillères doseuses"
+   ],
+   "steps": [
+    "Mettez les haricots dans la passoire et rincez-les à l'eau froide. Égouttez-les bien.",
+    "Mettez l'oignon, le céleri, la carotte et la tomate dans la casserole avec 100 ml du bouillon.",
+    "Couvrez et laissez cuire à feu moyen doux pendant 8 minutes, jusqu'à ce que les légumes soient tendres.",
+    "Ajoutez les haricots, le thym, la feuille de laurier et le reste du bouillon (500 ml).",
+    "Portez à frémissement et laissez cuire sans couvercle pendant 15 minutes.",
+    "Retirez la feuille de laurier.",
+    "Écrasez environ un tiers des haricots contre les parois de la casserole avec le pilon, jusqu'à ce que le ragoût soit crémeux.",
+    "Ajoutez une pincée de sel et le poivre noir, puis laissez mijoter encore 5 minutes.",
+    "Éteignez le feu, ajoutez le persil, puis versez dans les bols. Arrosez de l'huile d'olive et servez bien chaud."
+   ],
+   "tips": [
+    "Pour utiliser des haricots secs, faites-les tremper 200 g une nuit, égouttez-les, puis faites-les cuire dans de l'eau fraîche pendant 60 à 70 minutes, jusqu'à ce qu'ils soient tendres. Utilisez environ 250 g de haricots cuits.",
+    "Si le ragoût devient trop épais, ajoutez un peu de bouillon ou d'eau chaude.",
+    "Ne salez pas si votre bouillon est déjà salé.",
+    "Se garde 3 jours au réfrigérateur. Réchauffez doucement avec un peu d'eau."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Haricots cannellini ou blancs en conserve (ถั่วขาวกระป๋อง, thua khao kraphong) : rayon conserves de Villa Market, Gourmet Market ou Tops. Haricots secs : rayon produits secs de Tops. Substitut : n'importe quels haricots blancs.",
+      "Céleri (ขึ้นฉ่าย, khuen chai) : talat sot ou rayon légumes de Tops.",
+      "Tomate (มะเขือเทศ, ma kheua thet) : talat sot.",
+      "Thym frais (ไทม์, thaim) : herbes fraîches de Gourmet Market ou Villa Market. Substitut : thym séché.",
+      "Persil plat (ผักชีฝรั่ง, phak chi farang) : Gourmet Market ou Villa Market. Substitut : un peu d'aneth frais (ผักชีลาว, phak chi lao).",
+      "Feuilles de laurier (ใบเบย์, bai bay) : rayon épices de Gourmet Market."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Haricots blancs en conserve (cannellini ou lingots) : rayon épicerie, conserves de légumes (Leclerc, Carrefour, Intermarché). Haricots secs : rayon « légumes secs ».",
+      "Céleri branche : rayon fruits et légumes.",
+      "Tomate : rayon fruits et légumes, ou marché local.",
+      "Thym frais : étal d'aromates du marché, ou rayon fines herbes. Substitut : thym séché (rayon épices).",
+      "Persil plat : rayon fines herbes ou marché local. Substitut : aneth frais.",
+      "Feuille de laurier : rayon épices."
+     ]
+    }
    ]
   }
  },
@@ -4429,7 +4731,14 @@ window.RECIPES = [
   "en": {
    "summary": "<p>Rice is first simmered in water until soft, then cooked in milk with sugar and a little cornflour until it is thick and creamy. It is sprinkled with cinnamon and served warm or cold.</p>",
    "summary_text": "Rice is first simmered in water until soft, then cooked in milk with sugar and a little cornflour until it is thick and creamy. It is sprinkled with cinnamon and served warm or cold.",
-   "why": "<p>Milk gives protein and calcium, and the soft rice is gentle on the stomach. The pudding is sweet, warm and filling, so it is good comfort food between feeds. It can be eaten warm or cold, whichever is more pleasant.</p>",
+   "why": "<p>We found no Greek postpartum custom for rizogalo. Milk gives protein and calcium, and the soft rice is gentle on the stomach, so it suits a mother who wants something light and warm. The weak point is the sugar: 100 g across six servings is high for a postpartum diet. Cut the sugar and serve it with stewed fruit, as described in the adaptation tip, to make it a better fit.</p>",
+   "equipment": [
+    "Heavy-bottomed saucepan (3 L)",
+    "Wooden spoon, for stirring near the bottom",
+    "Small cup, to mix the cornflour",
+    "Ladle and small bowls for serving",
+    "Grater or small mortar, if using mastic"
+   ],
    "ingredients": [
     "150 g short or risotto rice",
     "A pinch of salt",
@@ -4456,13 +4765,47 @@ window.RECIPES = [
     "Stir often, especially near the bottom, so the milk does not stick.",
     "Mastic is a resin sold in Greek shops. It is optional, but it gives a lovely flavour.",
     "Keeps 2 days in the fridge covered.",
-    "For a richer pudding, add a spoonful of honey, chopped nuts or raisins when serving."
+    "For a richer pudding, add a spoonful of honey, chopped nuts or raisins when serving.",
+    "Postpartum adaptation: cut the sugar to 50 g, or to 30 g if you add stewed pear or apple. Stew 2 pears with a cinnamon stick and a splash of water, mash them, and spoon them over the pudding instead of extra sugar. Eat it warm, in small portions."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Short or risotto rice: Arborio risotto rice (ข้าวอาร์บอริโอ, arborio) at Villa Market or Gourmet Market. Substitute: jasmine rice (ข้าวหอมมะลิ, khao hom mali), which is softer and gives a looser pudding.",
+      "Whole milk (นมสด, nom sot): any Tops, Lotus's or Villa Market. Choose full-fat milk.",
+      "Sugar (น้ำตาลทราย, nam tan sai): any supermarket.",
+      "Cornflour (แป้งข้าวโพด, paeng khao phot): Tops or Villa Market baking aisle.",
+      "Ground cinnamon (อบเชยป่น, op choei pon): Tops spice aisle or Villa Market.",
+      "Pears (ลูกแพร์, luk pear): Tops, Gourmet Market or Villa Market (imported). Substitute: apples, which are easy to find.",
+      "Mastic (มาสติก, mastic): hard to find. Order from an online Greek shop, or skip it."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Riz à risotto (Arborio or Carnaroli) or riz rond: rayon épicerie (riz).",
+      "Lait entier: rayon frais or crémerie.",
+      "Sucre: rayon épicerie.",
+      "Fécule de maïs (maïzena): rayon épicerie or pâtisserie.",
+      "Cannelle en poudre: rayon épices.",
+      "Poires ou pommes: fruits et légumes, or the local market in autumn.",
+      "Mastic: épicerie grecque (Périgueux or Bergerac if there is one) or online. Optional."
+     ]
+    }
    ]
   },
   "fr": {
    "summary": "<p>Le riz est d'abord cuit dans de l'eau jusqu'à devenir tendre, puis on le cuit dans du lait avec du sucre et un peu de fécule jusqu'à obtenir un dessert épais et crémeux. On le saupoudre de cannelle et on le sert tiède ou froid.</p>",
    "summary_text": "Le riz est d'abord cuit dans de l'eau jusqu'à devenir tendre, puis on le cuit dans du lait avec du sucre et un peu de fécule jusqu'à obtenir un dessert épais et crémeux. On le saupoudre de cannelle et on le sert tiède ou froid.",
-   "why": "<p>Le lait apporte des protéines et du calcium, et le riz bien cuit est doux pour l'estomac. Ce dessert est sucré, chaud et rassasiant, idéal comme petit réconfort entre les tétées. On le mange tiède ou froid, selon ce qui fait le plus de bien.</p>",
+   "why": "<p>Nous n'avons trouvé aucune coutume grecque post-partum pour le ryzogalo. Le lait apporte des protéines et du calcium, et le riz bien cuit est doux pour l'estomac, ce qui convient à une mère qui veut quelque chose de léger et de chaud. Le point faible est le sucre : 100 g pour six portions est beaucoup pour une alimentation post-partum. Réduisez le sucre et servez-le avec des fruits cuits, comme indiqué dans l'astuce d'adaptation.</p>",
+   "equipment": [
+    "Casserole à fond épais (3 L)",
+    "Cuillère en bois, pour remuer près du fond",
+    "Petite tasse, pour délayer la fécule",
+    "Louche et petits bols pour servir",
+    "Râpe ou petit mortier, si vous utilisez du mastic"
+   ],
    "ingredients": [
     "150 g de riz rond ou riz à risotto",
     "1 pincée de sel",
@@ -4489,7 +4832,34 @@ window.RECIPES = [
     "Remuez souvent, surtout au fond, pour que le lait n'attache pas.",
     "Le mastic est une résine vendue dans les épiceries grecques. Il est facultatif, mais il parfume très bien.",
     "Se garde 2 jours au réfrigérateur, couvert.",
-    "Pour un dessert plus riche, ajoutez une cuillère de miel, des noix hachées ou des raisins secs au moment de servir."
+    "Pour un dessert plus riche, ajoutez une cuillère de miel, des noix hachées ou des raisins secs au moment de servir.",
+    "<strong>Adaptation post-partum</strong> : réduisez le sucre à 50 g, ou à 30 g si vous ajoutez une compote de poires ou de pommes. Faites cuire 2 poires avec un bâton de cannelle et un peu d'eau, écrasez-les, et versez-les sur le dessert à la place du sucre ajouté. Mangez-le tiède, en petites portions."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Riz à risotto (ข้าวอาร์บอริโอ, arborio) : Villa Market ou Gourmet Market. Substitut : riz jasmin (ข้าวหอมมะลิ, khao hom mali), plus tendre, pour un dessert plus coulant.",
+      "Lait entier (นมสด, nom sot) : Tops, Lotus's ou Villa Market. Prenez du lait entier.",
+      "Sucre (น้ำตาลทราย, nam tan sai) : tout supermarché.",
+      "Fécule de maïs (แป้งข้าวโพด, paeng khao phot) : rayon pâtisserie de Tops ou Villa Market.",
+      "Cannelle en poudre (อบเชยป่น, op choei pon) : rayon épices de Tops ou Villa Market.",
+      "Poires (ลูกแพร์, luk pear) : Tops, Gourmet Market ou Villa Market (importées). Substitut : pommes, faciles à trouver.",
+      "Mastic (มาสติก, mastic) : difficile à trouver. Commandez dans une épicerie grecque en ligne, ou passez-le."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Riz à risotto (Arborio ou Carnaroli) ou riz rond : rayon épicerie (riz).",
+      "Lait entier : rayon frais ou crémerie.",
+      "Sucre : rayon épicerie.",
+      "Fécule de maïs (maïzena) : rayon épicerie ou pâtisserie.",
+      "Cannelle en poudre : rayon épices.",
+      "Poires ou pommes : fruits et légumes, ou marché local en automne.",
+      "Mastic : épicerie grecque (si elle existe à Périgueux ou Bergerac) ou en ligne. Facultatif."
+     ]
+    }
    ]
   }
  },
@@ -4522,7 +4892,15 @@ window.RECIPES = [
   "en": {
    "summary": "<p>A whole chicken simmers with carrot, onion and celery until the broth is clear and rich. Rice or small pasta is cooked in the broth, and then a silky sauce of eggs and lemon is stirred in to make a creamy, tangy soup.</p>",
    "summary_text": "A whole chicken simmers with carrot, onion and celery until the broth is clear and rich. Rice or small pasta is cooked in the broth, and then a silky sauce of eggs and lemon is stirred in to make a creamy, tangy soup.",
-   "why": "<p>The chicken broth is warm, light and easy to sip, which helps with fluids. Chicken gives protein for healing, and the eggs add more protein. Lemon adds vitamin C, and the rice or small pasta gives soft, gentle energy.</p>",
+   "why": "<p>We could not confirm a documented Greek custom of serving this soup to new mothers. One food blog says it is a postpartum dish, but no historical source supports that. Its strengths are practical: a warm, clear chicken broth that is easy to sip for hydration, lean protein from the chicken and eggs, and vitamin C from the lemon. The rice or small pasta gives soft, gentle energy, and the sauce is mild and not spicy, which suits a sensitive stomach.</p>",
+   "equipment": [
+    "Large, deep pot (5 L) with lid",
+    "Fine sieve, to strain the broth",
+    "Ladle",
+    "Two medium bowls and a whisk, for the egg-lemon sauce",
+    "Small cup, to mix the cornflour",
+    "Chopping board and sharp knife"
+   ],
    "ingredients": [
     "1 whole chicken (about 1.7 kg)",
     "1 carrot",
@@ -4552,13 +4930,50 @@ window.RECIPES = [
     "Never let the soup boil after the eggs go in, or the sauce will curdle.",
     "If it curdles a little, whisk hard off the heat, or blend briefly.",
     "Reheat gently. The soup thickens in the fridge, so add a splash of warm water when reheating.",
-    "Use the cooked chicken for other dishes, or add it back to the soup."
+    "Use the cooked chicken for other dishes, or add it back to the soup.",
+    "Postpartum adaptation: chill the broth and lift off the fat before adding the rice and the egg-lemon sauce. Stir a handful of spinach or chard into the broth for the last 3 minutes, for iron and fibre."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Whole chicken (ไก่ทั้งตัว, gai tang tua): wet market (talat sot) or the chilled poultry counter of Tops or Lotus's. Use a whole free-range chicken if you can find one.",
+      "Carrot (แครอท, kaeroht) and onion (หอมใหญ่, hom yai): any Tops, Lotus's or talat sot.",
+      "Celery (ขึ้นฉ่าย, khuen chai): talat sot, Tops or Lotus's.",
+      "Rice (ข้าวหอมมะลิ, khao hom mali): any supermarket. Use jasmine rice as the rice.",
+      "Orzo pasta: Villa Market or Gourmet Market pasta shelf. Substitute: ditalini or any small pasta.",
+      "Eggs (ไข่ไก่, khai kai): any supermarket.",
+      "Lemons: Villa Market or Gourmet Market (imported). Substitute: Thai lime (มะนาว, ma nao), which is more sour, so use a little less juice and taste.",
+      "Cornflour (แป้งข้าวโพด, paeng khao phot): Tops or Villa Market baking aisle.",
+      "Spinach or chard (for the adaptation): Villa Market or Gourmet Market produce. Substitute: Thai amaranth (ผักขม, phak khom) from talat sot."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Poulet entier fermier: boucherie or volaille counter of Leclerc, Carrefour or Intermarché, or the local market.",
+      "Carotte, oignon, céleri en branche: fruits et légumes.",
+      "Riz: rayon épicerie. Orzo: rayon pâtes (or any small pasta).",
+      "Œufs: rayon œufs.",
+      "Citrons: fruits et légumes.",
+      "Fécule de maïs (maïzena): rayon épicerie or pâtisserie.",
+      "Épinards ou blettes (for the adaptation): fruits et légumes."
+     ]
+    }
    ]
   },
   "fr": {
    "summary": "<p>Un poulet entier mijote avec une carotte, un oignon et du céleri jusqu'à obtenir un bouillon clair et riche. On y cuit du riz ou des petites pâtes, puis on ajoute une sauce onctueuse aux œufs et au citron pour une soupe crémeuse et acidulée.</p>",
    "summary_text": "Un poulet entier mijote avec une carotte, un oignon et du céleri jusqu'à obtenir un bouillon clair et riche. On y cuit du riz ou des petites pâtes, puis on ajoute une sauce onctueuse aux œufs et au citron pour une soupe crémeuse et acidulée.",
-   "why": "<p>Le bouillon de poulet est chaud, léger et facile à boire, ce qui aide à bien s'hydrater. Le poulet apporte des protéines pour la récupération, et les œufs en ajoutent encore. Le citron apporte de la vitamine C, et le riz ou les petites pâtes donnent une énergie douce.</p>",
+   "why": "<p>Nous n'avons pas pu confirmer de coutume grecque documentée qui servait cette soupe aux jeunes mères. Un blog culinaire affirme qu'il s'agit d'un plat post-partum, mais aucune source historique ne le confirme. Ses atouts sont pratiques : un bouillon de poulet chaud, clair et facile à boire pour bien s'hydrater, des protéines maigres du poulet et des œufs, et de la vitamine C grâce au citron. Le riz ou les petites pâtes donnent une énergie douce, et la sauce est légère et peu épicée, ce qui convient à un estomac sensible.</p>",
+   "equipment": [
+    "Grande marmite profonde (5 L) avec couvercle",
+    "Passoire fine, pour filtrer le bouillon",
+    "Louche",
+    "Deux bols moyens et un fouet, pour la sauce aux œufs et au citron",
+    "Petite tasse, pour délayer la fécule",
+    "Planche à découper et couteau bien aiguisé"
+   ],
    "ingredients": [
     "1 poulet entier (environ 1,7 kg)",
     "1 carotte",
@@ -4588,106 +5003,36 @@ window.RECIPES = [
     "Ne laissez jamais bouillir la soupe après avoir ajouté les œufs, sinon la sauce va cailler.",
     "Si la sauce caille un peu, fouettez vigoureusement hors du feu, ou mixez brièvement.",
     "Réchauffez doucement. La soupe épaissit au réfrigérateur : ajoutez un peu d'eau tiède en la réchauffant.",
-    "Le poulet cuit peut servir pour d'autres plats, ou être remis dans la soupe."
-   ]
-  }
- },
- {
-  "id": "fasolada",
-  "cuisine": "greek",
-  "native_name": "Φασολάδα",
-  "title_en": "Greek bean soup (fasolada)",
-  "title_fr": "Soupe grecque aux haricots blancs (fasolada)",
-  "tags": [
-   "soup",
-   "vegetarian",
-   "iron-rich",
-   "warming",
-   "recovery"
-  ],
-  "prep_minutes": 10,
-  "cook_minutes": 80,
-  "total_minutes": 90,
-  "time_category": "normal",
-  "servings": 6,
-  "difficulty": "easy",
-  "photo": "images/fasolada.jpg",
-  "photo_credit": "Miansari66, CC0, via Wikimedia Commons",
-  "photo_source": "https://commons.wikimedia.org/wiki/File:Fasolada.JPG",
-  "wikipedia_en": "Fasolada",
-  "sources": [
-   "https://en.protothema.gr/2015/10/12/fasolada-bean-soup/"
-  ],
-  "en": {
-   "summary": "<p>Dried white beans are parboiled, then simmered with onion, leek, carrot and celery until creamy. It is a classic Greek country soup, served hot with feta, bread and olives.</p>",
-   "summary_text": "Dried white beans are parboiled, then simmered with onion, leek, carrot and celery until creamy. It is a classic Greek country soup, served hot with feta, bread and olives.",
-   "why": "<p>Beans give plant protein, fibre and iron, and they make the soup thick and filling. Cooking them well makes them softer and easier to digest. Olive oil adds energy, and the vegetables add gentle vitamins.</p>",
-   "ingredients": [
-    "500 g dried white beans",
-    "1 large onion, chopped",
-    "1 leek, chopped",
-    "2 to 3 carrots, sliced into small rounds",
-    "1 to 2 tablespoons tomato paste (about 20 g)",
-    "50 g celery, chopped, plus extra for serving",
-    "½ red bell pepper, chopped",
-    "1 small red chili pepper (optional)",
-    "100 ml olive oil (about 1/2 cup), plus extra for serving",
-    "Salt and pepper",
-    "Feta, bread and olives, to serve"
+    "Le poulet cuit peut servir pour d'autres plats, ou être remis dans la soupe.",
+    "<strong>Adaptation post-partum</strong> : laissez refroidir le bouillon et retirez la graisse avant d'ajouter le riz et la sauce aux œufs et au citron. Ajoutez une poignée d'épinards ou de blettes dans le bouillon pendant les 3 dernières minutes, pour le fer et les fibres."
    ],
-   "ingredients_text": "500 g dried white beans | 1 large onion, chopped | 1 leek, chopped | 2 to 3 carrots, sliced into small rounds | 1 to 2 tablespoons tomato paste (about 20 g) | 50 g celery, chopped, plus extra for serving | ½ red bell pepper, chopped | 1 small red chili pepper (optional) | 100 ml olive oil (about 1/2 cup), plus extra for serving | Salt and pepper | Feta, bread and olives, to serve",
-   "steps": [
-    "Put the beans in a large pot and cover them with plenty of cold water.",
-    "Bring to a boil, then lower the heat and parboil for 30 to 35 minutes, until slightly tender.",
-    "Drain the beans and rinse them.",
-    "Return the beans to the pot with fresh water to cover them by about half. Add the onion and leek and simmer until soft.",
-    "Add the carrots and simmer for 10 minutes.",
-    "Add the tomato paste, celery, red pepper, chili, salt and pepper.",
-    "Cook for about 15 more minutes, until the soup is thick and creamy.",
-    "Stir in the olive oil at the end.",
-    "Serve hot, with a drizzle of olive oil, crumbled feta, bread and olives."
-   ],
-   "tips": [
-    "Soak the beans overnight to shorten the cooking time. Then start from step 2.",
-    "Leave out the chili for a very mild soup.",
-    "Add a little hot water if the soup gets too thick.",
-    "Keeps 3 days in the fridge and reheats well."
-   ]
-  },
-  "fr": {
-   "summary": "<p>Des haricots blancs secs sont d'abord pré-cuits, puis mijotés avec de l'oignon, du poireau, de la carotte et du céleri jusqu'à devenir crémeux. C'est une soupe paysanne grecque classique, servie chaude avec du feta, du pain et des olives.</p>",
-   "summary_text": "Des haricots blancs secs sont d'abord pré-cuits, puis mijotés avec de l'oignon, du poireau, de la carotte et du céleri jusqu'à devenir crémeux. C'est une soupe paysanne grecque classique, servie chaude avec du feta, du pain et des olives.",
-   "why": "<p>Les haricots apportent des protéines végétales, des fibres et du fer, et ils rendent la soupe épaisse et rassasiante. Bien cuits, ils sont plus tendres et plus faciles à digérer. L'huile d'olive apporte de l'énergie, et les légumes apportent des vitamines douces.</p>",
-   "ingredients": [
-    "500 g de haricots blancs secs",
-    "1 gros oignon, haché",
-    "1 poireau, haché",
-    "2 à 3 carottes, coupées en fines rondelles",
-    "1 à 2 cuillères à soupe de concentré de tomates (environ 20 g)",
-    "50 g de céleri, haché, plus un peu pour servir",
-    "½ poivron rouge, haché",
-    "1 petit piment rouge (facultatif)",
-    "100 ml d'huile d'olive, plus un peu pour servir",
-    "Sel et poivre",
-    "Feta, pain et olives, pour servir"
-   ],
-   "ingredients_text": "500 g de haricots blancs secs | 1 gros oignon, haché | 1 poireau, haché | 2 à 3 carottes, coupées en fines rondelles | 1 à 2 cuillères à soupe de concentré de tomates (environ 20 g) | 50 g de céleri, haché, plus un peu pour servir | ½ poivron rouge, haché | 1 petit piment rouge (facultatif) | 100 ml d'huile d'olive, plus un peu pour servir | Sel et poivre | Feta, pain et olives, pour servir",
-   "steps": [
-    "Mettez les haricots dans une grande casserole et couvrez-les largement d'eau froide.",
-    "Portez à ébullition, puis baissez le feu et faites pré-cuire pendant 30 à 35 minutes, jusqu'à ce qu'ils soient à peine tendres.",
-    "Égouttez les haricots et rincez-les.",
-    "Remettez les haricots dans la casserole avec de l'eau fraîche jusqu'à mi-hauteur. Ajoutez l'oignon et le poireau et laissez mijoter jusqu'à ce qu'ils ramollissent.",
-    "Ajoutez les carottes et laissez mijoter 10 minutes.",
-    "Ajoutez le concentré de tomates, le céleri, le poivron, le piment, le sel et le poivre.",
-    "Laissez cuire encore 15 minutes environ, jusqu'à ce que la soupe soit épaisse et crémeuse.",
-    "Ajoutez l'huile d'olive à la fin.",
-    "Servez bien chaud, avec un filet d'huile d'olive, de la feta émiettée, du pain et des olives."
-   ],
-   "tips": [
-    "Faites tremper les haricots une nuit pour raccourcir la cuisson, puis commencez à l'étape 2.",
-    "Omettez le piment pour une soupe très douce.",
-    "Ajoutez un peu d'eau chaude si la soupe devient trop épaisse.",
-    "Se garde 3 jours au réfrigérateur et se réchauffe bien."
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Poulet entier (ไก่ทั้งตัว, gai tang tua) : marché (talat sot) ou rayon volaille réfrigérée de Tops ou Lotus's. Prenez un poulet fermier entier si vous en trouvez.",
+      "Carotte (แครอท, kaeroht) et oignon (หอมใหญ่, hom yai) : tous les Tops, Lotus's ou talat sot.",
+      "Céleri (ขึ้นฉ่าย, khuen chai) : talat sot, Tops ou Lotus's.",
+      "Riz (ข้าวหอมมะลิ, khao hom mali) : tous les supermarchés. Le riz jasmin convient.",
+      "Orzo : rayon pâtes de Villa Market ou Gourmet Market. Substitut : ditalini ou toute petite pâte.",
+      "Œufs (ไข่ไก่, khai kai) : tous les supermarchés.",
+      "Citrons : Villa Market ou Gourmet Market (importés). Substitut : lime thaï (มะนาว, ma nao), plus acide ; utilisez un peu moins de jus et goûtez.",
+      "Fécule de maïs (แป้งข้าวโพด, paeng khao phot) : rayon pâtisserie de Tops ou Villa Market.",
+      "Épinards ou blettes (pour l'adaptation) : fruits et légumes de Villa Market ou Gourmet Market. Substitut : amarante thaï (ผักขม, phak khom) du talat sot."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Poulet entier fermier : boucherie ou rayon volaille de Leclerc, Carrefour ou Intermarché, ou marché local.",
+      "Carotte, oignon, céleri en branche : fruits et légumes.",
+      "Riz : rayon épicerie. Orzo : rayon pâtes (ou toute petite pâte).",
+      "Œufs : rayon œufs.",
+      "Citrons : fruits et légumes.",
+      "Fécule de maïs (maïzena) : rayon épicerie ou pâtisserie.",
+      "Épinards ou blettes (pour l'adaptation) : fruits et légumes."
+     ]
+    }
    ]
   }
  },

@@ -23,7 +23,13 @@ sources:
 Round rice is cooked slowly in whole milk with sugar and vanilla until it becomes soft and creamy. It is served warm or cold, in small bowls.
 
 ### Why it helps after delivery
-Milk gives protein and calcium, and the soft rice is gentle on the stomach. The pudding is warm, sweet and filling, so it gives quick comfort energy. It is easy to make ahead and eat in small amounts through the day.
+We found no French postpartum custom for riz au lait; it is a family dessert. Milk gives protein and calcium, and soft, well-cooked rice is gentle on the stomach. However, 100 g of sugar for six servings makes it a sweet treat rather than recovery food, so it fits the postpartum plan only in small portions and with less sugar, as described in the adaptation tip.
+
+### Equipment
+- Heavy-bottomed saucepan (2 to 3 L), ideally cast iron or thick steel
+- Wooden spoon, for stirring the bottom
+- Small sharp knife, to split the vanilla pod
+- Ladle and small bowls for serving
 
 ### Ingredients
 - 1 litre whole milk (lait entier)
@@ -49,6 +55,24 @@ Milk gives protein and calcium, and the soft rice is gentle on the stomach. The 
 - For an oven version, cook at 150 °C for 3 hours without stirring, until golden on top.
 - Keep covered in the fridge for up to 2 days.
 - Sprinkle with a little cinnamon before serving, if you like.
+- Postpartum adaptation: reduce the sugar to 40 g and serve each bowl with a spoonful of stewed apple or pear (no added sugar), which adds fibre for bowel regularity. Keep portions small, and eat it as a snack rather than a full meal.
+
+### Where to buy
+**Bangkok**
+- Round rice (riz rond): Arborio risotto rice at Villa Market or Gourmet Market (ข้าวอาร์บอริโอ, arborio). Substitute: jasmine rice (ข้าวหอมมะลิ, khao hom mali), which gives a softer, looser pudding.
+- Whole milk (นมสด, nom sot): Tops, Lotus's or Villa Market. Choose full-fat milk.
+- Vanilla pod (วานิลลา, wa-ni-la): Villa Market or Gourmet Market baking aisle. Substitute: 1 teaspoon vanilla extract.
+- Sugar (น้ำตาลทราย, nam tan sai): any supermarket.
+- Cinnamon stick (อบเชยแท่ง, op choei thaeng): Tops spice aisle or Villa Market.
+- Apples or pears (for the adaptation): Tops or Gourmet Market (imported pears). Apples are easier to find at talat sot.
+
+**France (Dordogne)**
+- Riz rond ou riz à risotto (Arborio or Carnaroli): rayon épicerie (riz).
+- Lait entier: rayon frais or crémerie.
+- Gousse de vanille: rayon épices or épicerie fine. Substitute: extrait de vanille, found in the rayon pâtisserie.
+- Sucre: rayon épicerie.
+- Bâton de cannelle: rayon épices.
+- Pommes ou poires (for the adaptation): fruits et légumes, or the local market in autumn.
 
 ## FR
 
@@ -56,7 +80,13 @@ Milk gives protein and calcium, and the soft rice is gentle on the stomach. The 
 Du riz rond cuit doucement dans du lait entier avec du sucre et de la vanille, jusqu'à devenir tendre et crémeux. On le sert tiède ou froid, dans de petits bols.
 
 ### Pourquoi c'est bon après l'accouchement
-Le lait apporte des protéines et du calcium, et le riz bien cuit est doux pour l'estomac. Ce dessert chaud, sucré et nourrissant donne une énergie réconfortante. Il se prépare à l'avance et se mange par petites portions dans la journée.
+Nous n'avons trouvé aucune coutume française post-partum pour le riz au lait ; c'est un dessert familial. Le lait apporte des protéines et du calcium, et le riz bien cuit est doux pour l'estomac. Cependant, 100 g de sucre pour six portions en font une gourmandise plutôt qu'un aliment de récupération : il ne convient au programme post-partum qu'en petites portions et avec moins de sucre, comme indiqué dans l'astuce d'adaptation.
+
+### Ustensiles
+- Casserole à fond épais (2 à 3 L), idéalement en fonte ou en inox épais
+- Cuillère en bois, pour remuer le fond
+- Petit couteau bien aiguisé, pour fendre la gousse de vanille
+- Louche et petits bols pour servir
 
 ### Ingrédients
 - 1 litre de lait entier
@@ -82,3 +112,21 @@ Le lait apporte des protéines et du calcium, et le riz bien cuit est doux pour 
 - Pour une version au four, faites cuire à 150 °C pendant 3 heures sans remuer, jusqu'à ce que le dessus soit doré.
 - Gardez-le couvert au réfrigérateur jusqu'à 2 jours.
 - Saupoudrez de cannelle avant de servir, si vous le souhaitez.
+- **Adaptation post-partum** : réduisez le sucre à 40 g et servez chaque bol avec une cuillère de compote de pommes ou de poires (sans sucre ajouté), qui apporte des fibres pour le transit. Gardez de petites portions, en goûter plutôt qu'en repas complet.
+
+### Où acheter
+**Bangkok**
+- Riz rond : riz à risotto Arborio (ข้าวอาร์บอริโอ, arborio) à Villa Market ou Gourmet Market. Substitut : riz jasmin (ข้าวหอมมะลิ, khao hom mali), qui donne un dessert plus tendre et plus coulant.
+- Lait entier (นมสด, nom sot) : Tops, Lotus's ou Villa Market. Prenez du lait entier.
+- Gousse de vanille (วานิลลา, wa-ni-la) : rayon pâtisserie de Villa Market ou Gourmet Market. Substitut : 1 cuillère à café d'extrait de vanille.
+- Sucre (น้ำตาลทราย, nam tan sai) : tout supermarché.
+- Bâton de cannelle (อบเชยแท่ง, op choei thaeng) : rayon épices de Tops ou Villa Market.
+- Pommes ou poires (pour l'adaptation) : Tops ou Gourmet Market (poires importées). Les pommes se trouvent plus facilement au talat sot.
+
+**France (Dordogne)**
+- Riz rond ou riz à risotto (Arborio ou Carnaroli) : rayon épicerie (riz).
+- Lait entier : rayon frais ou crémerie.
+- Gousse de vanille : rayon épices ou épicerie fine. Substitut : extrait de vanille, au rayon pâtisserie.
+- Sucre : rayon épicerie.
+- Bâton de cannelle : rayon épices.
+- Pommes ou poires (pour l'adaptation) : fruits et légumes, ou marché local en automne.
