@@ -22,6 +22,16 @@ window.I18N = {
       back: "← Retour aux recettes",
       prep: "Préparation", cook: "Cuisson", total: "Total", servings: "Portions", difficulty: "Difficulté",
       persons: "personnes",
+      equipment: "Ustensiles",
+      whereToBuy: "Où acheter",
+      difficultyTitle: "Difficulté",
+      timeTitle: "Temps",
+      inPlan: "Dans le plan : jours",
+      inPlanDay: "Dans le plan : jour",
+      planLink: "Plan 30 jours",
+      planBannerTitle: "Le plan de 30 jours",
+      planBannerText: "Trois repas par jour pendant un mois, jour après jour, à partir de la date de naissance.",
+      planBannerBtn: "Ouvrir le plan",
       why: "Pourquoi c'est bon après l'accouchement",
       ingredients: "Ingrédients",
       steps: "Étapes",
@@ -36,6 +46,7 @@ window.I18N = {
       photoBy: "Photo :",
       notFound: "Recette introuvable.",
       guideTitle: "Le mois d'or",
+      planTitle: "Plan de 30 jours",
       nativeName: "Nom d'origine",
       current: "À faire maintenant",
       footer: "Savoirs traditionnels, ne remplaçant pas l'avis d'un professionnel de santé."
@@ -61,6 +72,16 @@ window.I18N = {
       back: "← Back to recipes",
       prep: "Prep", cook: "Cooking", total: "Total", servings: "Servings", difficulty: "Difficulty",
       persons: "people",
+      equipment: "Equipment",
+      whereToBuy: "Where to buy",
+      difficultyTitle: "Difficulty",
+      timeTitle: "Time",
+      inPlan: "In the plan: days",
+      inPlanDay: "In the plan: day",
+      planLink: "30-day plan",
+      planBannerTitle: "The 30-day plan",
+      planBannerText: "Three meals a day for a month, day by day, starting from the birth date.",
+      planBannerBtn: "Open the plan",
       why: "Why it helps after delivery",
       ingredients: "Ingredients",
       steps: "Steps",
@@ -75,21 +96,23 @@ window.I18N = {
       photoBy: "Photo:",
       notFound: "Recipe not found.",
       guideTitle: "The Golden Month",
+      planTitle: "30-day plan",
       nativeName: "Original name",
       current: "Do this now",
       footer: "Traditional knowledge, not a substitute for professional medical advice."
     }
   },
   cuisines: {
-    fr: { chinese: "Chinois", vietnamese: "Vietnamien", french: "Français", greek: "Grec" },
-    en: { chinese: "Chinese", vietnamese: "Vietnamese", french: "French", greek: "Greek" }
+    fr: { chinese: "Chinois", vietnamese: "Vietnamien", french: "Français", greek: "Grec", italian: "Italien" },
+    en: { chinese: "Chinese", vietnamese: "Vietnamese", french: "French", greek: "Greek", italian: "Italian" }
   },
-  cuisineIcons: { chinese: "🥢", vietnamese: "🍜", french: "🥖", greek: "🫒" },
+  cuisineIcons: { chinese: "🥢", vietnamese: "🍜", french: "🥖", greek: "🫒", italian: "🍝" },
   cuisineColors: {
     chinese: { bg: "#f6d9d3", fg: "#7a1f1f" },
     vietnamese: { bg: "#dcebc8", fg: "#2f5217" },
     french: { bg: "#d9e3f3", fg: "#233d6b" },
-    greek: { bg: "#d2ebee", fg: "#145560" }
+    greek: { bg: "#d2ebee", fg: "#145560" },
+    italian: { bg: "#e6dff0", fg: "#4a2f6b" }
   },
   tagGroups: [
     { id: "type", fr: "Type de plat", en: "Type of dish",
@@ -97,26 +120,96 @@ window.I18N = {
     { id: "protein", fr: "Protéine", en: "Protein",
       tags: ["meat", "chicken", "pork", "beef", "lamb", "fish", "seafood", "egg", "vegetarian"] },
     { id: "benefit", fr: "Bienfaits", en: "Benefits",
-      tags: ["warming", "milk-supply", "iron-rich", "recovery", "digestion"] },
-    { id: "effort", fr: "Rapide", en: "Quick",
-      tags: ["quick"] }
+      tags: ["warming", "milk-supply", "iron-rich", "recovery", "digestion"] }
   ],
+  difficultyList: ["easy", "medium", "hard"],
+  timeList: ["quick", "normal", "long"],
+  timeLabels: {
+    fr: { quick: "Rapide", normal: "Normal", long: "Long" },
+    en: { quick: "Quick", normal: "Normal", long: "Long" }
+  },
+  timeRanges: {
+    fr: { quick: "≤ 30 min", normal: "30–90 min", long: "> 90 min" },
+    en: { quick: "≤ 30 min", normal: "30–90 min", long: "> 90 min" }
+  },
   tags: {
     fr: {
       soup: "Soupe", stew: "Mijoté", porridge: "Congee / bouillie", main: "Plat principal", carbs: "Riz, pâtes, pain", side: "Accompagnement", sweet: "Dessert", drink: "Boisson",
       meat: "Viande", chicken: "Poulet", pork: "Porc", beef: "Bœuf", lamb: "Agneau", fish: "Poisson", seafood: "Fruits de mer", egg: "Œuf", vegetarian: "Végétarien",
-      warming: "Réchauffant", "milk-supply": "Lactation", "iron-rich": "Riche en fer", recovery: "Récupération", digestion: "Digestion",
-      quick: "Rapide (30 min ou moins)"
+      warming: "Réchauffant", "milk-supply": "Lactation", "iron-rich": "Riche en fer", recovery: "Récupération", digestion: "Digestion"
     },
     en: {
       soup: "Soup", stew: "Stew", porridge: "Porridge / congee", main: "Main dish", carbs: "Rice, noodles, bread", side: "Side dish", sweet: "Sweet", drink: "Drink",
       meat: "Meat", chicken: "Chicken", pork: "Pork", beef: "Beef", lamb: "Lamb", fish: "Fish", seafood: "Seafood", egg: "Egg", vegetarian: "Vegetarian",
-      warming: "Warming", "milk-supply": "Milk supply", "iron-rich": "Iron-rich", recovery: "Recovery", digestion: "Digestion",
-      quick: "Quick (30 min or less)"
+      warming: "Warming", "milk-supply": "Milk supply", "iron-rich": "Iron-rich", recovery: "Recovery", digestion: "Digestion"
     }
   },
   difficulty: {
     fr: { easy: "Facile", medium: "Moyen", hard: "Difficile" },
     en: { easy: "Easy", medium: "Medium", hard: "Hard" }
+  },
+  plan: {
+    fr: {
+      intro: "Ce plan est celui de la maman : trois repas par jour pendant 30 jours. Ce n'est pas une obligation : on peut permuter les jours et les repas librement, selon l'appétit et la fatigue. Les soupes se servent avec du riz.",
+      birthLabel: "Date de naissance",
+      birthHelp: "Le jour 1 est le jour de la naissance. Si le bébé arrive plus tôt ou plus tard, changez la date : tout le plan se décale.",
+      reset: "Réinitialiser",
+      today: "Aujourd'hui",
+      goToday: "Aller à aujourd'hui",
+      countdown: "Naissance prévue dans {n} jours",
+      countdown1: "Naissance prévue demain",
+      countdown0: "Naissance prévue aujourd'hui",
+      ended: "Le plan de 30 jours est terminé. Bravo !",
+      week: "Semaine {n}",
+      days: "jours {a}–{b}",
+      day: "Jour",
+      b: "Petit-déjeuner", l: "Déjeuner", d: "Dîner",
+      shopping: "Liste de courses de la semaine",
+      shoppingHide: "Masquer la liste de courses",
+      shoppingTitle: "Recettes de la semaine",
+      shoppingHint: "Ouvrez chaque recette pour voir les ingrédients et où les acheter.",
+      beforeTitle: "Avant la naissance",
+      beforeDone: "{a} sur {b} faits",
+      printPlan: "Imprimer le plan",
+      noDate: "Date invalide",
+      checklist: [
+        "Essayer chaque recette au moins une fois.",
+        "Acheter les produits de garde-manger : dattes rouges, baies de goji, millet, haricots mungo décortiqués, lentilles, shiitake séchés, haricots noirs, graines de lotus, huile de sésame, huile d'olive.",
+        "Cuisiner en grande quantité et congeler en portions : bouillon de poulet et bouillon de côtes de porc.",
+        "Préparer une liste de courses pour chaque semaine.",
+        "Vérifier le matériel : cuit-vapeur, grandes casseroles, cocotte en terre, papier cuisson."
+      ]
+    },
+    en: {
+      intro: "This is the mother's plan: three meals a day for 30 days. It is not an obligation: swap days and meals freely, following appetite and tiredness. Serve soups with rice.",
+      birthLabel: "Birth date",
+      birthHelp: "Day 1 is the day of the birth. If the baby comes early or late, change the date: the whole plan shifts.",
+      reset: "Reset",
+      today: "Today",
+      goToday: "Go to today",
+      countdown: "Birth expected in {n} days",
+      countdown1: "Birth expected tomorrow",
+      countdown0: "Birth expected today",
+      ended: "The 30-day plan is finished. Well done!",
+      week: "Week {n}",
+      days: "days {a}–{b}",
+      day: "Day",
+      b: "Breakfast", l: "Lunch", d: "Dinner",
+      shopping: "This week's shopping",
+      shoppingHide: "Hide the shopping list",
+      shoppingTitle: "Recipes of the week",
+      shoppingHint: "Open each recipe to see the ingredients and where to buy them.",
+      beforeTitle: "Before the birth",
+      beforeDone: "{a} of {b} done",
+      printPlan: "Print the plan",
+      noDate: "Invalid date",
+      checklist: [
+        "Practise each recipe at least once.",
+        "Buy the pantry items: red dates, goji berries, millet, split mung beans, lentils, dried shiitake, black beans, lotus seeds, sesame oil, olive oil.",
+        "Batch-cook and freeze in portions: chicken broth and pork-rib broth.",
+        "Prepare a shopping list for each week.",
+        "Check the equipment: steamer, large pots, clay pot, parchment paper."
+      ]
+    }
   }
 };

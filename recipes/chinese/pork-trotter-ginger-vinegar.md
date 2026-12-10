@@ -10,9 +10,9 @@ cook_minutes: 150
 servings: 6
 difficulty: medium
 wikipedia_en: Pork knuckles and ginger stew
-photo:
-photo_credit:
-photo_source:
+photo: images/pork-trotter-ginger-vinegar.jpg
+photo_credit: Pokman817, CC BY-SA 3.0, via Wikimedia Commons
+photo_source: https://commons.wikimedia.org/wiki/File:Pig_feet_ginger.jpg
 sources:
   - https://thewoksoflife.com/cantonese-pork-knuckles-ginger-vinegar/
   - https://www.huangkitchen.com/black-sweet-vinegar-pork-trotter/

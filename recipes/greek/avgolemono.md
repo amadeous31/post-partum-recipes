@@ -9,10 +9,10 @@ prep_minutes: 5
 cook_minutes: 80
 servings: 6
 difficulty: medium
-wikipedia_en:
-photo:
-photo_credit:
-photo_source:
+wikipedia_en: Avgolemono
+photo: images/avgolemono.jpg
+photo_credit: robin.norwood, CC BY-SA 2.0, via Wikimedia Commons
+photo_source: https://commons.wikimedia.org/wiki/File:Avgolemono_soup.jpg
 sources:
   - https://www.argiro.gr/en/?p=55168
 ---

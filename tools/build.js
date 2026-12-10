@@ -14,20 +14,21 @@ const ROOT = path.resolve(__dirname, '..');
 const inputDir = path.resolve(process.argv[2] || path.join(ROOT, 'recipes'));
 const outFile = path.resolve(process.argv[3] || path.join(ROOT, 'assets', 'data', 'recipes.js'));
 
-const CUISINES = ['chinese', 'vietnamese', 'french', 'greek'];
+const CUISINES = ['chinese', 'vietnamese', 'french', 'greek', 'italian'];
 const TAGS = ['soup', 'stew', 'porridge', 'main', 'carbs', 'side', 'sweet', 'drink',
   'meat', 'chicken', 'pork', 'beef', 'lamb', 'fish', 'seafood', 'egg', 'vegetarian',
-  'warming', 'milk-supply', 'iron-rich', 'recovery', 'digestion', 'quick'];
+  'warming', 'milk-supply', 'iron-rich', 'recovery', 'digestion'];
 const DIFFICULTIES = ['easy', 'medium', 'hard'];
 const REQUIRED = ['id', 'cuisine', 'title_en', 'title_fr', 'tags', 'prep_minutes', 'cook_minutes', 'servings', 'difficulty'];
 const NUMERIC = ['prep_minutes', 'cook_minutes', 'servings'];
 
 // section name (normalised) -> key, per language
 const SECTION_KEYS = {
-  en: { 'summary': 'summary', 'why it helps after delivery': 'why', 'ingredients': 'ingredients', 'steps': 'steps', 'tips': 'tips' },
-  fr: { 'resume': 'summary', "pourquoi c'est bon apres l'accouchement": 'why', 'ingredients': 'ingredients', 'etapes': 'steps', 'astuces': 'tips' },
+  en: { 'summary': 'summary', 'why it helps after delivery': 'why', 'ingredients': 'ingredients', 'equipment': 'equipment', 'steps': 'steps', 'tips': 'tips', 'where to buy': 'where' },
+  fr: { 'resume': 'summary', "pourquoi c'est bon apres l'accouchement": 'why', 'ingredients': 'ingredients', 'ustensiles': 'equipment', 'etapes': 'steps', 'astuces': 'tips', 'ou acheter': 'where' },
 };
 const REQUIRED_SECTIONS = ['summary', 'why', 'ingredients', 'steps']; // tips optional
+const WARN_SECTIONS = ['equipment', 'where']; // optional for now: one-line warning if missing
 
 const warnings = [];
 function warn(file, msg) { warnings.push(file + ': ' + msg); }
@@ -142,6 +143,7 @@ function parseBody(body, file) {
     if (h3 && lang) { sec = { name: h3[1], lines: [] }; secs[lang].push(sec); return; }
     if (sec) sec.lines.push(line);
   });
+  const missing = [];
   ['en', 'fr'].forEach(l => {
     if (!secs[l]) { warn(file, 'missing "## ' + l.toUpperCase() + '" section'); return; }
     const out = {};
@@ -153,6 +155,17 @@ function parseBody(body, file) {
       if (key === 'summary' || key === 'why') {
         out[key] = paragraphsHtml(blocks);
         if (key === 'summary') out.summary_text = plain(blocks.map(b => b.items.join(' ')).join(' '));
+      } else if (key === 'where') {
+        // bold label paragraphs (e.g. **Bangkok**) followed by lists -> [{label, items}]
+        const groups = [];
+        let g = null;
+        blocks.forEach(b => {
+          const txt = b.items.join(' ').trim();
+          if (b.type === 'p' && /^\*\*[^*]+\*\*:?$/.test(txt)) { g = { label: plain(txt).replace(/:$/, ''), items: [] }; groups.push(g); return; }
+          if (!g) { g = { label: '', items: [] }; groups.push(g); }
+          b.items.forEach(i => g.items.push(inline(i)));
+        });
+        out.where = groups.filter(x => x.items.length);
       } else {
         out[key] = listItems(blocks).map(inline);
         if (key === 'ingredients') out.ingredients_text = listItems(blocks).map(plain).join(' | ');
@@ -161,8 +174,11 @@ function parseBody(body, file) {
     REQUIRED_SECTIONS.forEach(k => {
       if (!out[k] || (Array.isArray(out[k]) && !out[k].length)) warn(file, 'missing or empty ' + l.toUpperCase() + ' section: ' + k);
     });
+    const miss = WARN_SECTIONS.filter(k => !out[k] || !out[k].length);
+    miss.forEach(k => missing.push(l.toUpperCase() + ':' + k));
     result[l] = out;
   });
+  if (missing.length) warn(file, 'missing optional section(s): ' + missing.join(', '));
   return result;
 }
 
@@ -199,7 +215,7 @@ function main() {
       if (m.cuisine && !CUISINES.includes(m.cuisine)) warn(rel, 'unknown cuisine "' + m.cuisine + '"');
       if (m.cuisine && m.cuisine !== dir) warn(rel, 'cuisine "' + m.cuisine + '" does not match folder "' + dir + '"');
       if (m.difficulty && !DIFFICULTIES.includes(m.difficulty)) warn(rel, 'unknown difficulty "' + m.difficulty + '"');
-      const tags = Array.isArray(m.tags) ? m.tags : (m.tags ? [m.tags] : []);
+      const tags = (Array.isArray(m.tags) ? m.tags : (m.tags ? [m.tags] : [])).filter(t => t !== 'quick');
       tags.forEach(t => { if (!TAGS.includes(t)) warn(rel, 'unknown tag "' + t + '"'); });
       if (tags.length && (tags.length < 3 || tags.length > 7)) warn(rel, 'has ' + tags.length + ' tags (expected 3-7)');
       const nums = {};
@@ -209,8 +225,7 @@ function main() {
         nums[k] = isNaN(n) ? 0 : n;
       });
       const total = nums.prep_minutes + nums.cook_minutes;
-      if (tags.includes('quick') && total > 30) warn(rel, 'tagged quick but total time is ' + total + ' min');
-      if (total <= 30 && total > 0 && !tags.includes('quick')) warn(rel, 'total time ' + total + ' min but not tagged quick (note only)');
+      const time_category = total <= 30 ? 'quick' : total <= 90 ? 'normal' : 'long';
 
       let photo = m.photo || '';
       if (photo && !fs.existsSync(path.join(baseForPhotos, photo))) {
@@ -227,6 +242,7 @@ function main() {
         prep_minutes: nums.prep_minutes,
         cook_minutes: nums.cook_minutes,
         total_minutes: total,
+        time_category,
         servings: nums.servings,
         difficulty: m.difficulty || '',
         photo,

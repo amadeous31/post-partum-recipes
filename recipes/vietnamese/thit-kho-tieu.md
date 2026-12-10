@@ -9,10 +9,10 @@ prep_minutes: 20
 cook_minutes: 40
 servings: 4
 difficulty: easy
-wikipedia_en:
-photo:
-photo_credit:
-photo_source:
+wikipedia_en: Kho (cooking technique)
+photo: images/thit-kho-tieu.jpg
+photo_credit: Mkat, CC BY-SA 3.0, via Wikimedia Commons
+photo_source: https://commons.wikimedia.org/wiki/File:Thit-kho-tieu-1.jpg
 sources:
   - https://vnexpress.net/doi-song/cooking/mon-an/thit-kho-tieu-27184
 ---

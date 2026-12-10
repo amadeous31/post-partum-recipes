@@ -8,7 +8,7 @@ window.GUIDE = {
         h: "Qu'est-ce que le mois d'or ?",
         p: [
           "En Chine, on l'appelle <strong>zuò yuèzi</strong> (坐月子, « rester assise le mois »). Au Vietnam, c'est <strong>ở cữ</strong>. Pendant environ un mois, la jeune maman reste au chaud, se repose, et reçoit des plats préparés spécialement pour l'aider à reprendre des forces et à nourrir son bébé.",
-          "On retrouve des idées proches dans la cuisine de nos régions : bouillons de poule, soupes, plats mijotés, boissons chaudes. Ce site rassemble des recettes chinoises, vietnamiennes, françaises et grecques."
+          "On retrouve des idées proches dans la cuisine de nos régions : bouillons de poule, soupes, plats mijotés, boissons chaudes. Ce site rassemble des recettes chinoises, vietnamiennes, françaises, grecques et italiennes."
         ]
       },
       {
@@ -21,6 +21,31 @@ window.GUIDE = {
           "<strong>Petits repas, souvent</strong> : 5 ou 6 petites portions valent mieux que 3 gros repas.",
           "<strong>Bien boire</strong> : eau tiède, tisanes douces, soupes. Surtout si la maman allaite.",
           "<strong>Se reposer</strong> : c'est une partie du « traitement ». Les autres s'occupent de la maison et de la cuisine."
+        ]
+      },
+      {
+        h: "Les principes de la maman",
+        ul: [
+          "<strong>Bouillons clairs</strong>, légers et bien dégraissés.",
+          "<strong>Cuissons douces</strong> : mijoté, vapeur, papillote, four doux.",
+          "<strong>Pas de friture.</strong>",
+          "<strong>Peu de sucre.</strong>",
+          "<strong>Huile d'olive et huile de sésame mesurées</strong> : une cuillère, pas plus.",
+          "<strong>Protéines maigres</strong> : volaille, poisson, œufs, tofu, lentilles.",
+          "<strong>Fer + vitamine C</strong> : par exemple lentilles ou viande avec un légume ou un fruit frais (citron, poivron, agrumes).",
+          "<strong>Légumes verts toujours cuits.</strong>"
+        ]
+      },
+      {
+        h: "Le plan de 30 jours",
+        p: [
+          "La page <a href=\"#/plan\"><strong>Plan 30 jours</strong></a> propose trois repas par jour, avec un calendrier à partir de la date de naissance (modifiable) et une liste de préparatifs à faire avant la naissance. On peut permuter les repas librement selon l'appétit."
+        ]
+      },
+      {
+        h: "Où acheter : Bangkok et Dordogne",
+        p: [
+          "Chaque recette indique où trouver les ingrédients <strong>à Bangkok</strong> (marchés, Tops, Lotus's, quartier de Yaowarat) et <strong>en Dordogne</strong> (Leclerc, Intermarché, Carrefour, Super U, marchés, épiceries asiatiques de Périgueux et Bergerac, ou en ligne), avec un produit de remplacement quand c'est utile."
         ]
       },
       {
@@ -61,7 +86,7 @@ window.GUIDE = {
         h: "What is the golden month?",
         p: [
           "In China it is called <strong>zuò yuèzi</strong> (坐月子, \"sitting the month\"). In Vietnam it is <strong>ở cữ</strong>. For about a month the new mother stays warm, rests, and is given dishes prepared to help her regain strength and nourish her baby.",
-          "Similar ideas exist in our own kitchens: chicken broth, soups, slow-cooked dishes, warm drinks. This site collects Chinese, Vietnamese, French and Greek recipes."
+          "Similar ideas exist in our own kitchens: chicken broth, soups, slow-cooked dishes, warm drinks. This site collects Chinese, Vietnamese, French, Greek and Italian recipes."
         ]
       },
       {
@@ -74,6 +99,31 @@ window.GUIDE = {
           "<strong>Small meals, often</strong>: 5 or 6 small portions beat 3 big meals.",
           "<strong>Drink plenty</strong>: warm water, gentle herbal teas, soups. Especially if the mother is breastfeeding.",
           "<strong>Rest</strong>: it is part of the \"treatment\". Others take care of the house and the cooking."
+        ]
+      },
+      {
+        h: "The mother's principles",
+        ul: [
+          "<strong>Clear broths</strong>, light and well skimmed.",
+          "<strong>Gentle cooking</strong>: simmering, steaming, parcel cooking, a slow oven.",
+          "<strong>No deep-frying.</strong>",
+          "<strong>Little sugar.</strong>",
+          "<strong>Measured olive and sesame oil</strong>: one spoonful, no more.",
+          "<strong>Lean proteins</strong>: poultry, fish, eggs, tofu, lentils.",
+          "<strong>Iron + vitamin C</strong>: for example lentils or meat with a fresh vegetable or fruit (lemon, pepper, citrus).",
+          "<strong>Greens always cooked.</strong>"
+        ]
+      },
+      {
+        h: "The 30-day plan",
+        p: [
+          "The <a href=\"#/plan\"><strong>30-day plan</strong></a> page gives three meals a day, as a calendar starting from the birth date (which you can change), plus a checklist of things to prepare before the birth. Swap meals freely, following appetite."
+        ]
+      },
+      {
+        h: "Where to buy: Bangkok and Dordogne",
+        p: [
+          "Each recipe says where to find the ingredients <strong>in Bangkok</strong> (markets, Tops, Lotus's, Yaowarat) and <strong>in Dordogne</strong> (Leclerc, Intermarché, Carrefour, Super U, markets, Asian grocers in Périgueux and Bergerac, or online), with a substitute when useful."
         ]
       },
       {

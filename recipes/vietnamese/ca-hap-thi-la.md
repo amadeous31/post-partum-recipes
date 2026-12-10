@@ -1,0 +1,140 @@
+---
+id: ca-hap-thi-la
+cuisine: vietnamese
+native_name: Cá hấp thì là
+title_en: Steamed Fish with Dill and Scallions
+title_fr: Poisson vapeur à l'aneth et à l'oignon nouveau
+tags: [main, fish, recovery, digestion, warming]
+prep_minutes: 15
+cook_minutes: 12
+servings: 3
+difficulty: easy
+wikipedia_en:
+photo:
+photo_credit:
+photo_source:
+sources:
+  - docs/30-day-postpartum-meal-planner.pdf
+---
+
+## EN
+
+### Summary
+Fresh white fish steamed on a plate with ginger, scallion and dill. No frying and no heavy sauce, so the flavour comes from the fish and the herbs.
+
+### Why it helps after delivery
+Steaming is the gentlest way to cook fish, and it keeps the meat soft and moist. Fish gives protein and omega-3 fats with little saturated fat. Dill is traditionally used in Vietnamese homes to ease wind and bloating, and ginger is used to warm the body.
+
+### Ingredients
+- 600 g fresh white fish fillets or steaks, such as carp, snakehead or Asian sea bass (about 200 g per serving)
+- 20 g fresh ginger, cut into fine strips
+- 4 spring onions: white parts cut into 5 cm lengths, green parts finely sliced
+- 1 large handful fresh dill (about 30 g), roughly chopped
+- 1/2 tsp fine sea salt
+- A pinch of ground white pepper
+- 1 tsp mild fish sauce, mixed with 1 tsp water
+- 1 tsp cold-pressed sesame oil or extra-virgin olive oil
+
+### Equipment
+- Steamer: a bamboo steamer, or a large pot with a steaming rack and a lid
+- Heatproof plate that fits inside the steamer
+- Kitchen paper
+- Cutting board and sharp knife
+- Fork, for testing the fish
+- Small bowl
+
+### Steps
+1. Pat the fish dry with kitchen paper. Sprinkle it with the salt and white pepper.
+2. Spread half of the ginger strips and half of the white spring onion pieces on the plate.
+3. Lay the fish on top, skin side down.
+4. Scatter the rest of the ginger and white spring onion over the fish.
+5. Spoon the diluted fish sauce and the oil over the fish.
+6. Bring the water in the steamer to a rolling boil.
+7. Place the plate in the steamer, cover, and steam over high heat for 10 to 12 minutes. The fish is ready when the flesh is opaque and flakes easily with a fork.
+8. Lift the plate out carefully and tip it slightly to pour off any liquid.
+9. Scatter the dill and the green spring onion over the fish.
+10. Serve at once with steamed rice.
+
+### Tips
+- Steam only until the fish flakes. Overcooked fish becomes dry.
+- Thin fillets cook in about 8 minutes. Thick steaks may need 15.
+- Keep the water boiling steadily. Add more hot water to the steamer if needed.
+- Eat the same day. Leftover steamed fish does not reheat well.
+
+### Where to buy
+**Bangkok**
+- Snakehead (ปลาช่อน, pla chon) or Asian sea bass (ปลากะพง, pla kapong): fresh fish stalls at a talat sot, or the fresh seafood counter at Tops, Gourmet Market or Villa Market. Ask the fishmonger for fillets with the skin on.
+- Fresh dill (ผักชีลาว, phak chi lao): talat sot, or the fresh herbs at Villa Market or Gourmet Market.
+- Spring onions (ต้นหอม, ton hom): any market stall.
+- Fresh ginger (ขิงแก่, khing kae): talat sot, or Tops fresh produce.
+- Cold-pressed toasted sesame oil: Gourmet Market or Villa Market, or Yaowarat Chinese grocers.
+- Mild fish sauce (น้ำปลา, nam pla): sauces aisle at Tops or Lotus's.
+
+**France (Dordogne)**
+- Bar (European sea bass), dorade or cabillaud (cod) fillets: poissonnerie of Leclerc, Carrefour or Intermarché, or the fishmonger on the local market.
+- Aneth frais : rayon fruits et légumes, with the fresh herbs.
+- Ciboule (oignons nouveaux) : rayon fruits et légumes.
+- Gingembre frais : rayon fruits et légumes.
+- Huile de sésame pressée à froid : rayon produits du monde. Substitute: cold-pressed extra-virgin olive oil from the oil aisle.
+- Nuoc-mâm doux : rayon produits du monde or épicerie asiatique in Périgueux or Bergerac. Substitute: a little more salt.
+
+## FR
+
+### Résumé
+Du poisson blanc frais cuit à la vapeur sur une assiette, avec du gingembre, de l'oignon nouveau et de l'aneth. Pas de friture et pas de sauce lourde : le goût vient du poisson et des herbes.
+
+### Pourquoi c'est bon après l'accouchement
+La cuisson à la vapeur est la façon la plus douce de cuire le poisson, et elle garde la chair tendre et moelleuse. Le poisson apporte des protéines et des oméga-3 avec peu de graisses saturées. L'aneth est traditionnellement utilisé dans les familles vietnamiennes pour apaiser les ballonnements, et le gingembre pour réchauffer le corps.
+
+### Ingrédients
+- 600 g de filets ou de tronçons de poisson blanc frais, comme la carpe, le poisson-serpent ou le bar (environ 200 g par personne)
+- 20 g de gingembre frais, en fins bâtonnets
+- 4 oignons nouveaux : les parties blanches coupées en tronçons de 5 cm, les parties vertes finement émincées
+- 1 grosse poignée d'aneth frais (environ 30 g), grossièrement haché
+- 1/2 cuillère à café de sel fin
+- Une pincée de poivre blanc moulu
+- 1 cuillère à café de nuoc-mâm doux, mélangée à 1 cuillère à café d'eau
+- 1 cuillère à café d'huile de sésame pressée à froid ou d'huile d'olive vierge extra
+
+### Ustensiles
+- Cuiseur vapeur : un panier en bambou, ou une grande casserole avec une grille vapeur et un couvercle
+- Assiette allant au feu, qui tient dans le cuiseur
+- Papier absorbant
+- Planche à découper et couteau bien aiguisé
+- Fourchette, pour vérifier la cuisson
+- Petit bol
+
+### Étapes
+1. Éponger le poisson avec du papier absorbant. Le saupoudrer de sel et de poivre blanc.
+2. Étaler la moitié des bâtonnets de gingembre et la moitié des tronçons blancs d'oignon nouveau sur l'assiette.
+3. Poser le poisson par-dessus, côté peau vers le bas.
+4. Répartir le reste du gingembre et des oignons blancs sur le poisson.
+5. Verser le nuoc-mâm dilué et l'huile sur le poisson.
+6. Porter l'eau du cuiseur à gros bouillons.
+7. Poser l'assiette dans le cuiseur, couvrir et cuire à la vapeur à feu vif pendant 10 à 12 minutes. Le poisson est prêt quand la chair est devenue opaque et se défait à la fourchette.
+8. Sortir l'assiette avec précaution et l'incliner légèrement pour vider le liquide.
+9. Parsemer d'aneth et de la partie verte des oignons nouveaux.
+10. Servir aussitôt avec du riz cuit à la vapeur.
+
+### Astuces
+- Cuire seulement jusqu'à ce que le poisson se défasse. Trop cuit, il devient sec.
+- Les filets fins cuisent en 8 minutes environ. Les tronçons épais peuvent en demander 15.
+- Garder l'eau en ébullition régulière. Ajouter de l'eau chaude dans le cuiseur si nécessaire.
+- Manger le jour même : le poisson cuit à la vapeur se réchauffe mal.
+
+### Où acheter
+**Bangkok**
+- Poisson-serpent (ปลาช่อน, pla chon) ou bar asiatique (ปลากะพง, pla kapong) : stands de poisson frais d'un talat sot, ou le rayon de la marée de Tops, Gourmet Market ou Villa Market. Demander des filets avec la peau.
+- Aneth frais (ผักชีลาว, phak chi lao) : talat sot, ou les herbes fraîches de Villa Market ou Gourmet Market.
+- Oignons nouveaux (ต้นหอม, ton hom) : n'importe quel stand de marché.
+- Gingembre frais (ขิงแก่, khing kae) : talat sot, ou rayon fruits et légumes de Tops.
+- Huile de sésame grillé pressée à froid : Gourmet Market ou Villa Market, ou épiceries chinoises de Yaowarat.
+- Nuoc-mâm doux (น้ำปลา, nam pla) : rayon sauces de Tops ou Lotus's.
+
+**France (Dordogne)**
+- Filets de bar, de daurade ou de cabillaud : poissonnerie de Leclerc, Carrefour ou Intermarché, ou le poissonnier du marché local.
+- Aneth frais : rayon fruits et légumes, avec les herbes fraîches.
+- Ciboule (oignons nouveaux) : rayon fruits et légumes.
+- Gingembre frais : rayon fruits et légumes.
+- Huile de sésame pressée à froid : rayon produits du monde. Substitut : huile d'olive vierge extra, du rayon huiles.
+- Nuoc-mâm doux : rayon produits du monde ou épicerie asiatique à Périgueux ou Bergerac. Substitut : un peu plus de sel.

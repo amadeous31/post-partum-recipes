@@ -8,7 +8,7 @@ For each recipes/<cuisine>/<id>.md with a `wikipedia_en:` title (or a
   3. downloads a ~960px version to images/<id>.jpg,
   4. fills in `photo`, `photo_credit` and `photo_source` in the front matter.
 
-Usage:  python3 tools/fetch_photos.py [--force]
+Usage:  python3 tools/fetch_photos.py [--force] [cuisine ...]
 Then:   node tools/build.js
 """
 import html
@@ -24,6 +24,7 @@ ROOT = Path(__file__).resolve().parent.parent
 UA = "GoldenMonthRecipes/1.0 (static family recipe site; python-urllib)"
 API = "https://en.wikipedia.org/w/api.php"
 FORCE = "--force" in sys.argv
+ONLY = [a for a in sys.argv[1:] if not a.startswith("--")]  # optional cuisine folders
 
 
 def get(url, binary=False, tries=5):
@@ -96,6 +97,8 @@ def clean(s):
 def main():
     files = sorted(p for p in (ROOT / "recipes").glob("*/*.md"))
     for path in files:
+        if ONLY and path.parent.name not in ONLY:
+            continue
         text = path.read_text(encoding="utf-8")
         fm = front_matter(text)
         rid = fm.get("id") or path.stem

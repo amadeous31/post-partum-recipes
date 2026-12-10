@@ -10,9 +10,9 @@ cook_minutes: 80
 servings: 6
 difficulty: easy
 wikipedia_en: Fasolada
-photo:
-photo_credit:
-photo_source:
+photo: images/fasolada.jpg
+photo_credit: Miansari66, CC0, via Wikimedia Commons
+photo_source: https://commons.wikimedia.org/wiki/File:Fasolada.JPG
 sources:
   - https://en.protothema.gr/2015/10/12/fasolada-bean-soup/
 ---

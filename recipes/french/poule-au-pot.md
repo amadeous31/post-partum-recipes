@@ -9,12 +9,13 @@ prep_minutes: 30
 cook_minutes: 120
 servings: 4
 difficulty: medium
-wikipedia_en:
-photo:
-photo_credit:
-photo_source:
+wikipedia_en: Poule au pot
+photo: images/poule-au-pot.jpg
+photo_credit: Arnaud 25, CC BY-SA 4.0, via Wikimedia Commons
+photo_source: https://commons.wikimedia.org/wiki/File:Poule_au_pot_02.jpg
 sources:
   - https://www.jardiner-malin.fr/recettes/poule-au-pot-de-grand-mere.html
+  - https://www.darwin-nutrition.fr/?p=84655
 ---
 
 ## EN
@@ -23,7 +24,7 @@ sources:
 A whole hen simmers slowly with carrots, turnips, celery and leeks until the broth is golden and mild. The hen is served with the vegetables, plain rice and a smooth white sauce made from the broth.
 
 ### Why it helps after delivery
-Slow-cooked chicken gives protein, and the long simmer makes a warm, gentle broth that is easy to drink and digest. The vegetables add vitamins and soft fibre, and the rice gives calm, steady energy. Warm food with plenty of broth also helps the body stay hydrated.
+We found no documented French custom of serving this dish to new mothers. Its strengths are practical: a long, gentle simmer gives a clear, warm broth that is easy to sip for hydration, and the chicken gives lean protein. The carrots, turnips and leeks add vitamins and soft fibre, and plain rice gives calm, steady energy. A French postpartum dietitian recommends one bowl of hot broth a day in the first month after birth, which makes this dish a good fit for that period.
 
 ### Ingredients
 - 1 hen or large chicken (about 1.5 to 2 kg)
@@ -40,6 +41,15 @@ Slow-cooked chicken gives protein, and the long simmer makes a warm, gentle brot
 - 1 egg yolk
 - 30 g crème fraîche
 - Salt and pepper
+
+### Equipment
+- Large stockpot with lid (5 to 6 L), or a French cast-iron casserole (cocotte)
+- Ladle and slotted spoon
+- Skimmer or small sieve, for the foam
+- Small saucepan (1 L) with a whisk, for the white sauce
+- Kitchen string, for tying the leek greens
+- Chopping board and sharp knife
+- Large bowl, for the broth
 
 ### Steps
 1. Put the hen in a large pot, cover it with cold water, bring to a boil and skim off the foam.
@@ -60,13 +70,36 @@ Slow-cooked chicken gives protein, and the long simmer makes a warm, gentle brot
 - Leftover broth keeps 3 days in the fridge or can be frozen. Use it to cook rice or soup.
 - Reheat gently. Never boil the sauce once the egg yolk is in.
 
+### Where to buy
+**Bangkok**
+- Whole chicken (ไก่ทั้งตัว, gai tang tua): ask the butcher at a wet market (talat sot), or the chilled poultry counter at Tops or Lotus's. A hen is hard to find; use a whole free-range or large chicken.
+- Turnips: Thai white radish (หัวไชเท้า, hua chai tao, daikon) at talat sot. It is milder, so use it as a substitute for turnip.
+- Rutabaga: rarely sold in Bangkok. Skip it and use an extra carrot.
+- Leeks: Tops or Gourmet Market produce section (imported). Substitute: the green and white stems of spring onions (ต้นหอม, ton hom).
+- Celery (ขึ้นฉ่าย, khuen chai): talat sot, Tops or Lotus's.
+- Thyme, bay leaf and parsley: fresh parsley at Villa Market or Gourmet Market; dried thyme and bay leaves in the spice aisle.
+- Jasmine rice (ข้าวหอมมะลิ, khao hom mali): any supermarket. It is a long-grain rice, a good substitute for long-grain rice.
+- Butter (เนยสด, noi sot) and plain flour (แป้งสาลี, paeng sali): Tops or Lotus's dairy and baking aisles.
+- Crème fraîche: rarely sold. Substitute: sour cream from Villa Market or Gourmet Market.
+- Cloves (กานพลู, kan phlu): Tops spice aisle or talat sot dry goods.
+
+**France (Dordogne)**
+- Poule à bouillir or poulet fermier: boucherie or volaille counter of Leclerc, Carrefour or Intermarché. Order a day ahead, or ask the local butcher.
+- Carottes, navets, céleri en branche, poireaux, oignons: fruits et légumes, or the local market (marché).
+- Rutabaga: fruits et légumes in autumn and winter. Substitute: an extra carrot.
+- Riz long: rayon épicerie (riz).
+- Beurre, crème fraîche, œufs: crèmerie or rayon frais.
+- Farine: rayon épicerie (farines).
+- Thym, laurier, persil: herbes fraîches at fruits et légumes; laurier sec in the épices aisle.
+- Clous de girofle: rayon épices.
+
 ## FR
 
 ### Résumé
 Une poule entière mijote lentement avec des carottes, des navets, du céleri et des poireaux, jusqu'à obtenir un bouillon doré et doux. On la sert avec les légumes, du riz nature et une sauce blanche onctueuse préparée avec le bouillon.
 
 ### Pourquoi c'est bon après l'accouchement
-Le poulet mijoté apporte des protéines, et la longue cuisson donne un bouillon chaud et léger, facile à boire et à digérer. Les légumes apportent des vitamines et des fibres douces, et le riz donne une énergie calme et régulière. Un plat chaud avec beaucoup de bouillon aide aussi à bien s'hydrater.
+Nous n'avons trouvé aucune coutume française documentée qui servait ce plat aux jeunes mères. Ses atouts sont pratiques : une longue cuisson douce donne un bouillon clair et chaud, facile à boire pour bien s'hydrater, et le poulet apporte des protéines maigres. Les carottes, les navets et les poireaux apportent des vitamines et des fibres douces, et le riz nature donne une énergie calme et régulière. Une diététicienne française spécialisée dans le post-partum recommande un bol de bouillon chaud par jour pendant le premier mois après la naissance, ce qui rend ce plat bien adapté à cette période.
 
 ### Ingrédients
 - 1 poule ou gros poulet (environ 1,5 à 2 kg)
@@ -83,6 +116,15 @@ Le poulet mijoté apporte des protéines, et la longue cuisson donne un bouillon
 - 1 jaune d'œuf
 - 30 g de crème fraîche
 - Sel et poivre
+
+### Ustensiles
+- Grande cocotte ou faitout avec couvercle (5 à 6 L), ou une cocotte en fonte
+- Louche et écumoire
+- Petite passoire, pour l'écume
+- Petite casserole (1 L) avec un fouet, pour la sauce blanche
+- Ficelle de cuisine, pour attacher les verts de poireaux
+- Planche à découper et couteau bien aiguisé
+- Grand bol, pour le bouillon
 
 ### Étapes
 1. Mettez la poule dans une grande marmite, couvrez-la d'eau froide, portez à ébullition et écumez.
@@ -102,3 +144,26 @@ Le poulet mijoté apporte des protéines, et la longue cuisson donne un bouillon
 - Si vous préférez un repas plus léger, retirez la peau avant de manger.
 - Le bouillon restant se garde 3 jours au réfrigérateur ou se congèle. Utilisez-le pour cuire du riz ou une soupe.
 - Réchauffez doucement. Ne faites jamais bouillir la sauce une fois le jaune d'œuf ajouté.
+
+### Où acheter
+**Bangkok**
+- Poulet entier (ไก่ทั้งตัว, gai tang tua) : boucher d'un marché (talat sot), ou rayon volaille réfrigérée de Tops ou Lotus's. Une poule est difficile à trouver ; prenez un poulet entier fermier ou un gros poulet.
+- Navets : radis blanc thaï (หัวไชเท้า, hua chai tao, daikon) au talat sot. Il est moins sucré ; c'est le substitut des navets.
+- Rutabaga : rarement vendu à Bangkok. Ne le mettez pas, ajoutez une carotte de plus.
+- Poireaux : rayon fruits et légumes de Tops ou Gourmet Market (importés). Substitut : les tiges blanches et vertes des oignons nouveaux (ต้นหอม, ton hom).
+- Céleri (ขึ้นฉ่าย, khuen chai) : talat sot, Tops ou Lotus's.
+- Thym, laurier et persil : persil frais à Villa Market ou Gourmet Market ; thym séché et feuilles de laurier au rayon épices.
+- Riz jasmin (ข้าวหอมมะลิ, khao hom mali) : tous les supermarchés. C'est un riz long, bon substitut du riz long.
+- Beurre (เนยสด, noi sot) et farine (แป้งสาลี, paeng sali) : rayon produits laitiers et rayon pâtisserie de Tops ou Lotus's.
+- Crème fraîche : rarement vendue. Substitut : crème aigre (sour cream) de Villa Market ou Gourmet Market.
+- Clous de girofle (กานพลู, kan phlu) : rayon épices de Tops ou talat sot.
+
+**France (Dordogne)**
+- Poule à bouillir ou poulet fermier : boucherie ou rayon volaille de Leclerc, Carrefour ou Intermarché. Commandez la veille, ou demandez au boucher local.
+- Carottes, navets, céleri en branche, poireaux, oignons : fruits et légumes, ou le marché local.
+- Rutabaga : fruits et légumes en automne et en hiver. Substitut : une carotte de plus.
+- Riz long : rayon épicerie (riz).
+- Beurre, crème fraîche, œufs : crémerie ou rayon frais.
+- Farine : rayon épicerie (farines).
+- Thym, laurier, persil : herbes fraîches au rayon fruits et légumes ; laurier séché au rayon épices.
+- Clous de girofle : rayon épices.

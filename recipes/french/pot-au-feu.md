@@ -10,9 +10,9 @@ cook_minutes: 240
 servings: 8
 difficulty: easy
 wikipedia_en: Pot-au-feu
-photo:
-photo_credit:
-photo_source:
+photo: images/pot-au-feu.jpg
+photo_credit: Muesse, CC BY-SA 4.0, via Wikimedia Commons
+photo_source: https://commons.wikimedia.org/wiki/File:Pot-au-feu_SAM_2724.JPG
 sources:
   - https://meilleurduchef.com/fr/recette/pot-au-feu.html
 ---
@@ -23,7 +23,15 @@ sources:
 Mixed cuts of beef and marrow bones simmer for hours with carrots, leeks, turnips, celery and potatoes. The broth is served first, then the meat and vegetables, with coarse salt, cornichons and mustard.
 
 ### Why it helps after delivery
-Beef is a good source of protein and iron. The long, gentle simmer makes tender meat and a warm, flavourful broth that is easy to sip, which helps with fluids. The soft vegetables are gentle on digestion and the potatoes give slow, steady energy.
+We found no French custom of this dish for new mothers. Its broth is traditionally served first, as a warm drink, which suits a mother who needs fluids. Beef gives protein and iron, and the long, gentle simmer makes the meat tender and easy to chew. The soft vegetables are gentle on digestion, and the potatoes give slow, steady energy. The marrow bones and fattier cuts make it richer than ideal, so choose leaner cuts and skim the fat.
+
+### Equipment
+- Large pot or marmite (6 to 8 L) with lid
+- Ladle and skimmer (écumoire) for the foam
+- Slotted spoon, to lift out the meat and vegetables
+- Kitchen string, to tie the leeks
+- Chopping board and sharp knife
+- Warm serving dish and soup bowls
 
 ### Ingredients
 - 2.5 kg mixed beef: shin (gîte), chuck (paleron), short rib (plat de côtes) and shank (jarret)
@@ -56,6 +64,26 @@ Beef is a good source of protein and iron. The long, gentle simmer makes tender 
 - Keep the pot at a gentle simmer. Boiling hard makes the meat tough and the broth cloudy.
 - Skim off the fat from the surface of the broth before serving, if you wish.
 - Leftover broth and meat keep 3 days in the fridge, or can be frozen.
+- Postpartum adaptation: use leaner cuts (shin, topside, trimmed chuck) and leave out the short rib. Chill the broth and lift off the fat before reheating. Add a wedge of cabbage or a handful of green beans in the last 20 minutes for fibre and vitamin K. Eat only a small piece of marrow.
+
+### Where to buy
+**Bangkok**
+- Beef for pot-au-feu: Villa Market or Gourmet Market meat counter (imported beef, ask for shin or chuck). A Western butcher in Sukhumvit or Silom also cuts to order. Substitute: beef shin (เนื้อน่อง, nuea nong) or beef shank from a wet market (talat sot) butcher.
+- Beef tail (หางวัว, hang wua): wet market butcher or a Western butcher; optional.
+- Marrow bones (กระดูกวัว, kradook wua): ask a talat sot butcher for beef leg bones with marrow. Substitute: skip them, or use an extra piece of shin.
+- Turnips: Thai white radish (หัวไชเท้า, hua chai tao, daikon) at talat sot. It is milder, so it is a good substitute.
+- Leeks: Tops or Gourmet Market produce section. Substitute: spring onion (ต้นหอม, ton hom), white part only.
+- Celery (ขึ้นฉ่าย, khuen chai): talat sot, Tops or Lotus's.
+- Coarse salt: Villa Market or Gourmet Market. Substitute: fine sea salt, used in smaller amount.
+- Bouquet garni herbs: parsley at Villa Market; dried thyme and bay leaves at the spice aisle.
+- Cornichons and Dijon mustard: Villa Market or Gourmet Market (imported condiments).
+
+**France (Dordogne)**
+- Mixed beef (gîte, paleron, plat de côtes, jarret), beef tail and marrow bones: boucherie of Leclerc, Carrefour or Intermarché, or a local butcher. Ask for "os à moelle" a few days ahead.
+- Carottes, navets, poireaux, céleri en branche, pommes de terre, oignons: fruits et légumes or the local market.
+- Gros sel, poivre en grains: rayon épicerie.
+- Cornichons and moutarde de Dijon: rayon condiments.
+- Pain de campagne: boulangerie.
 
 ## FR
 
@@ -63,7 +91,15 @@ Beef is a good source of protein and iron. The long, gentle simmer makes tender 
 Des morceaux de bœuf variés et des os à moelle mijotent pendant plusieurs heures avec des carottes, des poireaux, des navets, du céleri et des pommes de terre. On sert d'abord le bouillon, puis la viande et les légumes, avec du gros sel, des cornichons et de la moutarde.
 
 ### Pourquoi c'est bon après l'accouchement
-Le bœuf apporte des protéines et du fer. La cuisson longue et douce rend la viande tendre et donne un bouillon chaud et savoureux, facile à boire, ce qui aide à bien s'hydrater. Les légumes cuits sont doux pour la digestion, et les pommes de terre donnent une énergie lente et régulière.
+Nous n'avons trouvé aucune coutume française de ce plat pour les jeunes mères. Son bouillon se sert traditionnellement en premier, chaud, ce qui convient à une mère qui a besoin de boire. Le bœuf apporte des protéines et du fer, et la longue cuisson douce rend la viande tendre et facile à mâcher. Les légumes cuits sont doux pour la digestion, et les pommes de terre donnent une énergie lente et régulière. Les os à moelle et les morceaux plus gras le rendent plus riche que nécessaire : choisissez des morceaux plus maigres et dégraissez.
+
+### Ustensiles
+- Grande marmite (6 à 8 L) avec couvercle
+- Louche et écumoire, pour l'écume
+- Écumoire ou fourchette à long manche, pour sortir la viande et les légumes
+- Ficelle de cuisine, pour attacher les poireaux
+- Planche à découper et couteau bien aiguisé
+- Plat chaud de service et assiettes creuses
 
 ### Ingrédients
 - 2,5 kg de bœuf mélangé : gîte, paleron, plat de côtes et jarret
@@ -96,3 +132,23 @@ Le bœuf apporte des protéines et du fer. La cuisson longue et douce rend la vi
 - Gardez la marmite à petit frémissement. Une ébullition forte rend la viande dure et le bouillon trouble.
 - Si vous le souhaitez, retirez la graisse à la surface du bouillon avant de servir.
 - Le bouillon et la viande restants se gardent 3 jours au réfrigérateur ou se congèlent.
+- **Adaptation post-partum** : utilisez des morceaux plus maigres (gîte, tende de tranche, paleron paré) et laissez de côté le plat de côtes. Laissez refroidir le bouillon et retirez la graisse avant de le réchauffer. Ajoutez un quart de chou ou quelques haricots verts dans les 20 dernières minutes pour les fibres et la vitamine K. Ne mangez qu'un petit morceau de moelle.
+
+### Où acheter
+**Bangkok**
+- Bœuf pour pot-au-feu : rayon viande de Villa Market ou Gourmet Market (bœuf importé ; demandez gîte ou paleron). Un boucher occidental de Sukhumvit ou Silom coupe aussi à la demande. Substitut : jarret de bœuf ou gîte (เนื้อน่อง, nuea nong) chez un boucher de talat sot.
+- Queue de bœuf (หางวัว, hang wua) : boucher de talat sot ou boucher occidental ; facultatif.
+- Os à moelle (กระดูกวัว, kradook wua) : demandez des os de patte de bœuf au boucher de talat sot. Substitut : ne pas en mettre, ou un morceau de gîte en plus.
+- Navets : radis blanc thaï (หัวไชเท้า, hua chai tao, daikon) au talat sot. Il est moins sucré, c'est un bon substitut.
+- Poireaux : rayon fruits et légumes de Tops ou Gourmet Market. Substitut : la partie blanche des oignons nouveaux (ต้นหอม, ton hom).
+- Céleri (ขึ้นฉ่าย, khuen chai) : talat sot, Tops ou Lotus's.
+- Gros sel : Villa Market ou Gourmet Market. Substitut : sel de mer fin, en quantité un peu moindre.
+- Herbes du bouquet garni : persil chez Villa Market ; thym et laurier séchés au rayon épices.
+- Cornichons et moutarde de Dijon : Villa Market ou Gourmet Market (condiments importés).
+
+**France (Dordogne)**
+- Bœuf mélangé (gîte, paleron, plat de côtes, jarret), queue de bœuf et os à moelle : boucherie de Leclerc, Carrefour ou Intermarché, ou boucher local. Commandez les os à moelle quelques jours à l'avance.
+- Carottes, navets, poireaux, céleri en branche, pommes de terre, oignons : fruits et légumes ou marché local.
+- Gros sel, poivre en grains : rayon épicerie.
+- Cornichons et moutarde : rayon condiments.
+- Pain de campagne : boulangerie.
