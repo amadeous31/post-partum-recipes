@@ -14,6 +14,7 @@ cuisine: vietnamese             # chinese | vietnamese | french | greek | italia
 native_name: Gà hầm gừng        # original-language name (Chinese characters for Chinese dishes); may be empty for French
 title_en: Ginger Braised Chicken
 title_fr: Poulet mijoté au gingembre
+title_vi: Gà hầm gừng
 tags: [stew, chicken, meat, warming, recovery]
 prep_minutes: 15
 cook_minutes: 60
@@ -45,7 +46,7 @@ from prep_minutes + cook_minutes, and shows `difficulty` as a filter too.
 
 `meat` goes with every chicken/pork/beef/lamb dish. `carbs` = rice, noodles, bread, pasta, potatoes.
 
-## Body (strict headings, English section first, then French)
+## Body (strict headings: English section first, then French, then Vietnamese)
 
 ```markdown
 ## EN
@@ -108,7 +109,39 @@ One or two plain sentences describing the dish.
 
 **France (Dordogne)**
 - ...
+
+## VI
+
+### Tóm tắt
+...
+
+### Vì sao tốt cho mẹ sau sinh
+...
+
+### Nguyên liệu
+- ...
+
+### Dụng cụ
+- ...
+
+### Cách làm
+1. ...
+
+### Mẹo
+- ...
+
+### Mua ở đâu
+**Bangkok**
+- ...
+
+**Pháp (Dordogne)**
+- ...
 ```
+
+The `## VI` section is a faithful Vietnamese translation of the EN/FR content, written in natural
+**Northern Vietnamese** (miền Bắc) wording: thịt lợn (not heo), thìa (not muỗng), lạc (not đậu phộng),
+vừng (not mè), ngô (not bắp), dứa (not thơm/khóm), bát (not chén), mì chính (not bột ngọt), etc.
+Keep the Thai names in the Bangkok list.
 
 "Equipment" / "Ustensiles" is required: every pot, pan, steamer, clay pot, blender, sieve, etc.
 the recipe needs, with size where useful and a common alternative for Asian-specific tools
