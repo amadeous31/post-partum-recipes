@@ -4,6 +4,7 @@ cuisine: greek
 native_name: Κοτόσουπα αυγολέμονο
 title_en: Chicken soup with egg-lemon sauce (avgolemono)
 title_fr: Soupe au poulet et sauce œuf-citron (avgolemono)
+title_vi: Súp gà sốt trứng chanh (avgolemono)
 tags: [soup, chicken, meat, warming, recovery]
 prep_minutes: 5
 cook_minutes: 80
@@ -152,3 +153,71 @@ Nous n'avons pas pu confirmer de coutume grecque documentée qui servait cette s
 - Citrons : fruits et légumes.
 - Fécule de maïs (maïzena) : rayon épicerie ou pâtisserie.
 - Épinards ou blettes (pour l'adaptation) : fruits et légumes.
+
+## VI
+
+### Tóm tắt
+Một con gà nguyên con được hầm cùng cà rốt, hành tây và cần tây cho đến khi nước dùng trong và đậm đà. Gạo hoặc nui nhỏ được nấu trong nước dùng, rồi khuấy vào một loại sốt mịn làm từ trứng và chanh, tạo thành món súp béo ngậy, chua thanh.
+
+### Vì sao tốt cho mẹ sau sinh
+Chúng tôi chưa tìm được tài liệu nào xác nhận phong tục Hy Lạp cho mẹ sau sinh ăn món súp này. Một blog ẩm thực nói đây là món dành cho mẹ sau sinh, nhưng không có nguồn lịch sử nào chứng minh. Điểm mạnh của món này rất thực tế: nước dùng gà nóng, trong, dễ uống để bù nước; đạm nạc từ gà và trứng; và vitamin C từ chanh. Gạo hoặc nui nhỏ cho năng lượng nhẹ nhàng, còn sốt thì dịu, không cay, hợp với dạ dày nhạy cảm.
+
+### Nguyên liệu
+- 1 con gà nguyên con (khoảng 1,7 kg)
+- 1 củ cà rốt
+- 1 củ hành tây
+- 1 cây cần tây
+- Khoảng 3 lít nước
+- 120 g gạo hoặc nui nhỏ (orzo)
+- 2 quả trứng
+- 2 quả chanh (chỉ lấy nước)
+- 1 thìa cà phê bột ngô (khoảng 3 g)
+- Muối và tiêu
+
+### Dụng cụ
+- Nồi sâu lòng, cỡ lớn (5 lít), có nắp
+- Rây lọc mịn, để lọc nước dùng
+- Môi (muôi múc canh)
+- Hai bát vừa và một cái phới đánh trứng, để làm sốt trứng chanh
+- Cốc nhỏ, để pha bột ngô
+- Thớt và dao sắc
+
+### Cách làm
+1. Cho gà, cà rốt, hành tây và cần tây vào nồi sâu lòng. Đổ khoảng 3 lít nước ngập gà.
+2. Đun sôi và vớt bọt trong vài phút đầu.
+3. Hạ lửa nhỏ, đậy nắp và hầm khoảng 1 giờ 15 phút, cho đến khi gà mềm.
+4. Vớt gà ra, giữ ấm và để riêng.
+5. Lọc nước dùng rồi đổ lại vào nồi. Bỏ rau củ.
+6. Cho gạo hoặc nui vào, đun sôi đến khi chín. Nêm muối và tiêu, rồi bắc nồi xuống khỏi bếp.
+7. Trong một cái bát, hòa bột ngô với nước cốt chanh. Đánh tan trứng rồi khuấy hỗn hợp chanh vào.
+8. Múc một môi nước dùng nóng, từ từ khuấy vào hỗn hợp trứng để làm ấm dần.
+9. Đổ hỗn hợp trứng trở lại nồi, vừa đổ vừa khuấy liên tục. Đun thật nhỏ lửa vài phút cho sốt hơi sánh. Không được đun sôi.
+10. Xé một ít thịt gà cho vào mỗi bát và chan súp lên trên.
+
+### Mẹo
+- Không để súp sôi sau khi cho trứng vào, nếu không sốt sẽ bị vón.
+- Nếu sốt hơi vón, hãy đánh mạnh khi đã tắt bếp, hoặc xay nhanh bằng máy xay.
+- Hâm nóng nhẹ nhàng. Súp sẽ đặc lại khi để trong tủ lạnh, nên khi hâm hãy thêm một chút nước ấm.
+- Dùng thịt gà đã luộc để làm món khác, hoặc cho lại vào súp.
+- Cách điều chỉnh cho mẹ sau sinh: để nguội nước dùng và vớt bỏ lớp mỡ trước khi cho gạo và sốt trứng chanh vào. Trong 3 phút cuối, thêm một nắm rau bina hoặc cải cầu vồng vào nước dùng, để bổ sung sắt và chất xơ.
+
+### Mua ở đâu
+**Bangkok**
+- Gà nguyên con (ไก่ทั้งตัว, gai tang tua): chợ tươi (talat sot), hoặc quầy gia cầm ướp lạnh của Tops hoặc Lotus's. Nếu tìm được thì dùng gà ta nguyên con.
+- Cà rốt (แครอท, kaeroht) và hành tây (หอมใหญ่, hom yai): Tops, Lotus's hoặc chợ tươi nào cũng có.
+- Cần tây (ขึ้นฉ่าย, khuen chai): chợ tươi, Tops hoặc Lotus's.
+- Gạo (ข้าวหอมมะลิ, khao hom mali): siêu thị nào cũng có. Dùng gạo thơm (jasmine) làm gạo.
+- Nui orzo: quầy nui của Villa Market hoặc Gourmet Market. Có thể thay bằng nui ditalini hoặc loại nui nhỏ bất kỳ.
+- Trứng (ไข่ไก่, khai kai): siêu thị nào cũng có.
+- Chanh vàng: Villa Market hoặc Gourmet Market (hàng nhập khẩu). Có thể thay bằng chanh ta (มะนาว, ma nao), chua hơn nên vắt ít nước và nếm thử.
+- Bột ngô (แป้งข้าวโพด, paeng khao phot): quầy bánh nướng của Tops hoặc Villa Market.
+- Rau bina hoặc cải cầu vồng (cho cách điều chỉnh): rau củ của Villa Market hoặc Gourmet Market. Có thể thay bằng rau dền Thái (ผักขม, phak khom) ở chợ tươi.
+
+**Pháp (Dordogne)**
+- Gà nguyên con nuôi thả: quầy thịt (boucherie) hoặc quầy gia cầm (volaille) của Leclerc, Carrefour hoặc Intermarché, hoặc chợ địa phương.
+- Cà rốt, hành tây, cần tây cây (céleri en branche): quầy rau củ quả (fruits et légumes).
+- Gạo: quầy thực phẩm khô (rayon épicerie). Orzo: quầy mì ống (rayon pâtes), hoặc nui nhỏ bất kỳ.
+- Trứng: quầy trứng (rayon œufs).
+- Chanh: quầy rau củ quả.
+- Bột ngô (fécule de maïs, maïzena): quầy thực phẩm khô (rayon épicerie) hoặc quầy bánh (pâtisserie).
+- Rau bina hoặc cải cầu vồng (cho cách điều chỉnh): quầy rau củ quả (épinards ou blettes).

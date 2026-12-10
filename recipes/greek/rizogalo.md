@@ -4,6 +4,7 @@ cuisine: greek
 native_name: Ρυζόγαλο
 title_en: Greek rice pudding with cinnamon (rizogalo)
 title_fr: Ryzogalo, riz au lait grec à la cannelle
+title_vi: Cơm sữa Hy Lạp với quế (rizogalo)
 tags: [sweet, porridge, digestion, recovery]
 prep_minutes: 5
 cook_minutes: 25
@@ -141,3 +142,65 @@ Nous n'avons trouvé aucune coutume grecque post-partum pour le ryzogalo. Le lai
 - Cannelle en poudre : rayon épices.
 - Poires ou pommes : fruits et légumes, ou marché local en automne.
 - Mastic : épicerie grecque (si elle existe à Périgueux ou Bergerac) ou en ligne. Facultatif.
+
+## VI
+
+### Tóm tắt
+Gạo được luộc sơ trong nước cho mềm, rồi nấu tiếp trong sữa với đường và một chút bột ngô cho đến khi đặc và béo. Rắc quế lên trên, ăn ấm hoặc lạnh đều được.
+
+### Vì sao tốt cho mẹ sau sinh
+Chúng tôi không tìm thấy phong tục Hy Lạp nào dành cho mẹ sau sinh liên quan đến món rizogalo. Sữa cung cấp đạm và canxi, còn gạo mềm dễ tiêu, nên hợp với mẹ muốn ăn gì đó nhẹ và ấm. Điểm yếu là đường: 100 g cho sáu phần là nhiều đối với chế độ ăn sau sinh. Hãy giảm đường và ăn kèm trái cây hầm, như mẹo điều chỉnh bên dưới, để món ăn phù hợp hơn.
+
+### Nguyên liệu
+- 150 g gạo hạt ngắn hoặc gạo risotto
+- Một chút muối
+- 500 ml nước
+- 1,2 lít sữa tươi nguyên kem
+- 100 g đường
+- 20 g bột ngô (tinh bột ngô)
+- 120 ml nước lạnh, để pha bột ngô
+- ¼ thìa cà phê nhựa mastic xay (không bắt buộc)
+- Quế bột, để rắc khi ăn
+
+### Dụng cụ
+- Nồi đáy dày (3 lít)
+- Thìa gỗ, để khuấy sát đáy nồi
+- Cốc nhỏ, để pha bột ngô
+- Môi và bát nhỏ để múc ra ăn
+- Dụng cụ nạo hoặc cối nhỏ, nếu dùng nhựa mastic
+
+### Cách làm
+1. Vo gạo rồi để ráo.
+2. Đun sôi 500 ml nước với chút muối trong nồi. Cho gạo vào.
+3. Nấu lửa rất nhỏ khoảng 12 phút, cho đến khi gạo mềm.
+4. Đổ sữa vào, thêm đường và nhựa mastic (nếu dùng).
+5. Trong cốc, pha bột ngô với nước lạnh cho đều.
+6. Đổ hỗn hợp bột ngô vào nồi và đun, vừa đun vừa khuấy, cho đến khi món ăn sánh lại.
+7. Múc ra bát và để nguội. Sau đó cho vào tủ lạnh.
+8. Rắc quế ngay trước khi ăn. Có thể ăn ấm hoặc lạnh.
+
+### Mẹo
+- Khuấy thường xuyên, nhất là ở đáy nồi, để sữa không bị cháy.
+- Nhựa mastic là loại nhựa cây bán ở cửa hàng đồ Hy Lạp. Không bắt buộc, nhưng cho mùi vị rất thơm.
+- Đậy kín và để được 2 ngày trong tủ lạnh.
+- Muốn món béo hơn, khi ăn thêm một thìa mật ong, hạt băm nhỏ hoặc nho khô.
+- Điều chỉnh cho mẹ sau sinh: giảm đường còn 50 g, hoặc 30 g nếu thêm lê hoặc táo hầm. Hầm 2 quả lê với một thanh quế và một chút nước, nghiền nhuyễn rồi múc lên món cơm sữa thay cho đường thêm. Ăn ấm, từng phần nhỏ.
+
+### Mua ở đâu
+**Bangkok**
+- Gạo hạt ngắn hoặc gạo risotto: gạo Arborio (ข้าวอาร์บอริโอ, arborio) ở Villa Market hoặc Gourmet Market. Có thể thay bằng gạo thơm (ข้าวหอมมะลิ, khao hom mali), gạo này mềm hơn và cho món loãng hơn.
+- Sữa tươi nguyên kem (นมสด, nom sot): Tops, Lotus's hoặc Villa Market. Chọn sữa nhiều béo.
+- Đường (น้ำตาลทราย, nam tan sai): siêu thị nào cũng có.
+- Bột ngô (แป้งข้าวโพด, paeng khao phot): quầy bánh nướng của Tops hoặc Villa Market.
+- Quế bột (อบเชยป่น, op choei pon): quầy gia vị của Tops hoặc Villa Market.
+- Lê (ลูกแพร์, luk pear): Tops, Gourmet Market hoặc Villa Market (hàng nhập khẩu). Có thể thay bằng táo, dễ mua.
+- Nhựa mastic (มาสติก, mastic): khó tìm. Đặt mua từ cửa hàng Hy Lạp trên mạng, hoặc bỏ qua.
+
+**Pháp (Dordogne)**
+- Gạo risotto (Arborio hoặc Carnaroli) hoặc gạo tròn: quầy gạo (rayon épicerie, riz).
+- Sữa tươi nguyên kem: quầy sữa tươi (rayon frais hoặc crémerie).
+- Đường: quầy thực phẩm khô (rayon épicerie).
+- Bột ngô (fécule de maïs, maïzena): quầy thực phẩm khô hoặc quầy bánh (pâtisserie).
+- Quế bột: quầy gia vị (rayon épices).
+- Lê hoặc táo: quầy rau củ quả, hoặc chợ địa phương vào mùa thu.
+- Nhựa mastic: cửa hàng đồ Hy Lạp (ở Périgueux hoặc Bergerac nếu có) hoặc mua trên mạng. Không bắt buộc.

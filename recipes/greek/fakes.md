@@ -4,6 +4,7 @@ cuisine: greek
 native_name: Φακές
 title_en: Greek lentil soup with lemon (fakes)
 title_fr: Soupe grecque aux lentilles et au citron (fakes)
+title_vi: Súp đậu lăng Hy Lạp với chanh (fakes)
 tags: [soup, vegetarian, iron-rich, recovery, digestion]
 prep_minutes: 15
 cook_minutes: 35
@@ -149,3 +150,69 @@ Les lentilles apportent du fer végétal, de l'acide folique et du zinc, qui aid
 - Citron : rayon fruits et légumes.
 - Huile d'olive vierge extra : rayon épicerie, huiles.
 - Feuilles de laurier : rayon épices.
+
+## VI
+
+### Tóm tắt
+Đậu lăng nâu hoặc xanh được hầm trong nước dùng rau củ cùng hành tây, cà rốt, tỏi, cà chua và lá nguyệt quế. Khi đã tắt bếp, khuấy vào một thìa canh dầu ô liu, nước cốt chanh tươi và oregano khô.
+
+### Vì sao tốt cho mẹ sau sinh
+Đậu lăng cung cấp sắt từ thực vật, axit folic và kẽm, giúp cơ thể phục hồi sức lực sau khi sinh. Nước cốt chanh cho vitamin C, giúp cơ thể hấp thu sắt từ thực vật tốt hơn. Món súp ấm, mềm và dễ tiêu.
+
+### Nguyên liệu
+- 200 g đậu lăng nâu hoặc xanh
+- 1 củ hành tây vàng, thái hạt lựu (khoảng 120 g)
+- 1 củ cà rốt, thái hạt lựu (khoảng 80 g)
+- 2 tép tỏi, băm nhỏ
+- 1 lá nguyệt quế
+- 200 g cà chua nghiền đóng hộp (khoảng nửa hộp 400 g)
+- 1,2 lít nước dùng rau củ, nóng
+- 1 thìa canh dầu ô liu nguyên chất vắt đầu (15 ml), đong đúng lượng
+- Nước của 1 quả chanh (khoảng 30 ml)
+- 1 thìa cà phê oregano khô
+- Muối và tiêu đen
+
+### Dụng cụ
+- Nồi vừa có nắp (3 lít)
+- Rây lọc mịn
+- Thớt và dao sắc
+- Thìa đong (1 thìa canh, 1 thìa cà phê)
+- Thìa gỗ
+- Dụng cụ vắt chanh
+- Môi và bát súp
+
+### Cách làm
+1. Cho đậu lăng vào rây và rửa dưới vòi nước lạnh. Để ráo kỹ.
+2. Cho đậu lăng, hành tây, cà rốt, tỏi, lá nguyệt quế và cà chua nghiền vào nồi.
+3. Đổ nước dùng rau củ nóng vào và khuấy một lần.
+4. Đun sôi trên lửa vừa, rồi hạ lửa.
+5. Đậy nắp và đun liu riu trong 30 đến 35 phút, cho đến khi đậu lăng mềm.
+6. Vớt lá nguyệt quế ra, rồi tắt bếp.
+7. Khuấy vào 1 thìa canh dầu ô liu, nước cốt chanh và oregano.
+8. Thêm muối và tiêu, rồi nếm thử và chỉnh lại gia vị.
+9. Để súp nghỉ 5 phút, rồi ăn nóng.
+
+### Mẹo
+- Muốn súp đặc hơn, để không đậy nắp trong 5 phút cuối khi nấu. Nếu súp quá đặc, thêm một chút nước nóng.
+- Cho dầu và chanh khi đã tắt bếp để giữ được vị tươi.
+- Đậu lăng xanh giữ hình dạng tốt hơn; đậu lăng nâu thì mềm nhừ hơn.
+- Để được 3 ngày trong tủ lạnh. Hâm nhẹ và thêm một chút nước.
+
+### Mua ở đâu
+**Bangkok**
+- Đậu lăng nâu hoặc xanh (ถั่วเลนทิล, thua lenthin): quầy thực phẩm khô của Tops hoặc Villa Market.
+- Cà chua nghiền đóng hộp (มะเขือเทศกระป๋อง, ma kheua thet kraphong): quầy đồ hộp của Tops, Lotus's hoặc Villa Market.
+- Viên hoặc bột bouillon rau củ (ผงซุปผัก, phong sup phak): quầy gia vị của Tops hoặc Lotus's.
+- Oregano khô (ออริกาโนแห้ง, or-ri-ga-no haeng): quầy gia vị của Villa Market hoặc Gourmet Market. Có thể thay bằng một ít húng tây khô (thyme).
+- Chanh vàng (เลมอน, lemon): Gourmet Market hoặc Villa Market. Có thể thay bằng chanh ta (มะนาว, ma nao), chỉ lấy nước.
+- Dầu ô liu nguyên chất (น้ำมันมะกอกเอ็กซ์ตร้าเวอร์จิ้น): quầy dầu của Villa Market hoặc Gourmet Market.
+- Lá nguyệt quế (ใบเบย์, bai bay): quầy gia vị của Gourmet Market. Có thể thay bằng cách bỏ qua.
+
+**Pháp (Dordogne)**
+- Đậu lăng nâu hoặc xanh: quầy rau khô (légumes secs) ở Leclerc, Carrefour, Intermarché hoặc Super U.
+- Cà chua nghiền đóng hộp: quầy thực phẩm khô, cùng khu cà chua hộp.
+- Bouillon rau củ (viên hoặc hữu cơ): quầy thực phẩm khô, gần khu súp.
+- Oregano khô: quầy gia vị. Có thể thay bằng húng tây khô (thym séché).
+- Chanh vàng: quầy rau củ quả.
+- Dầu ô liu nguyên chất: khu dầu của quầy thực phẩm khô.
+- Lá nguyệt quế: quầy gia vị.

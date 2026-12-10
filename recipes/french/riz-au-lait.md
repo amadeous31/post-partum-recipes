@@ -4,6 +4,7 @@ cuisine: french
 native_name: Riz au lait
 title_en: French rice pudding with vanilla
 title_fr: Riz au lait
+title_vi: Cơm sữa kiểu Pháp với vani (riz au lait)
 tags: [sweet, porridge, digestion, recovery]
 prep_minutes: 10
 cook_minutes: 60
@@ -130,3 +131,60 @@ Nous n'avons trouvé aucune coutume française post-partum pour le riz au lait ;
 - Sucre : rayon épicerie.
 - Bâton de cannelle : rayon épices.
 - Pommes ou poires (pour l'adaptation) : fruits et légumes, ou marché local en automne.
+
+## VI
+
+### Tóm tắt
+Gạo tròn được nấu nhỏ lửa trong sữa nguyên kem với đường và vani, cho đến khi mềm và sánh mịn. Ăn khi còn ấm hoặc để lạnh, trong những bát nhỏ.
+
+### Vì sao tốt cho mẹ sau sinh
+Chúng tôi không tìm thấy phong tục sau sinh nào của Pháp liên quan đến cơm sữa; đây là món tráng miệng gia đình. Sữa cung cấp đạm và canxi, còn cơm nấu kỹ, mềm thì dễ chịu với dạ dày. Tuy nhiên, 100 g đường cho 6 phần ăn khiến món này là món ngọt hơn là thực phẩm hồi phục. Vì vậy, món này chỉ phù hợp với giai đoạn sau sinh khi ăn ít và ít đường hơn, như mô tả trong mục điều chỉnh.
+
+### Nguyên liệu
+- 1 lít sữa nguyên kem (lait entier)
+- 100 g gạo tròn (riz rond)
+- 100 g đường
+- 1 quả vani
+- 1 chút muối
+- 1 thanh quế (không bắt buộc)
+
+### Dụng cụ
+- Nồi đáy dày (2 đến 3 lít), tốt nhất bằng gang hoặc inox dày
+- Thìa gỗ để khuấy đáy nồi
+- Dao nhỏ sắc, để chẻ quả vani
+- Muôi và bát nhỏ để dọn
+
+### Cách làm
+1. Tráng nồi đáy dày bằng nước lạnh rồi không lau khô. Cách này giúp sữa không bị dính đáy.
+2. Đổ sữa vào nồi, cho gạo, đường và một chút muối.
+3. Chẻ dọc quả vani làm đôi, dùng dao nạo lấy hạt vani cho vào sữa. Cho cả vỏ quả vani vào.
+4. Cho thanh quế vào nếu dùng.
+5. Đun lửa vừa cho đến khi sữa sôi.
+6. Vặn lửa nhỏ nhất.
+7. Khuấy vài phút một lần, cạo đáy nồi, trong khoảng 1 giờ, cho đến khi gạo mềm và cơm sữa sánh mịn.
+8. Lấy quả vani và thanh quế ra. Để nguội 10 phút.
+9. Múc ra bát, ăn khi còn ấm, hoặc để nguội rồi cho vào tủ lạnh.
+
+### Mẹo
+- Cơm sữa sẽ sệt lại khi nguội. Hãy tắt bếp khi nó còn hơi lỏng.
+- Nếu nướng trong lò: nướng 150 °C trong 3 giờ, không khuấy, cho đến khi mặt vàng.
+- Đậy kín và để trong tủ lạnh tối đa 2 ngày.
+- Rắc một chút quế trước khi ăn nếu thích.
+- Điều chỉnh sau sinh: giảm đường còn 40 g và ăn mỗi bát kèm một thìa compote táo hoặc lê (không thêm đường), giúp có chất xơ để đi đại tiện đều. Chỉ ăn phần nhỏ, như món ăn vặt chứ không phải một bữa ăn đầy đủ.
+
+### Mua ở đâu
+**Bangkok**
+- Gạo tròn: gạo risotto Arborio (ข้าวอาร์บอริโอ, arborio) ở Villa Market hoặc Gourmet Market. Thay thế: gạo jasmine (ข้าวหอมมะลิ, khao hom mali), cơm sẽ mềm và loãng hơn.
+- Sữa nguyên kem (นมสด, nom sot): Tops, Lotus's hoặc Villa Market. Chọn loại sữa nguyên kem.
+- Quả vani (วานิลลา, wa-ni-la): quầy làm bánh của Villa Market hoặc Gourmet Market. Thay thế: 1 thìa cà phê tinh chất vani.
+- Đường (น้ำตาลทราย, nam tan sai): siêu thị nào cũng có.
+- Thanh quế (อบเชยแท่ง, op choei thaeng): quầy gia vị của Tops hoặc Villa Market.
+- Táo hoặc lê (cho phần điều chỉnh): Tops hoặc Gourmet Market (lê nhập khẩu). Táo dễ tìm hơn ở talat sot.
+
+**Pháp (Dordogne)**
+- Gạo tròn hoặc gạo risotto (Arborio hoặc Carnaroli): quầy thực phẩm khô (rayon épicerie, riz).
+- Sữa nguyên kem: quầy hàng tươi hoặc quầy sữa (crémerie).
+- Quả vani: quầy gia vị hoặc cửa hàng thực phẩm cao cấp (épicerie fine). Thay thế: tinh chất vani (extrait de vanille), ở quầy làm bánh.
+- Đường: quầy thực phẩm khô.
+- Thanh quế: quầy gia vị (rayon épices).
+- Táo hoặc lê (cho phần điều chỉnh): quầy rau củ quả, hoặc chợ địa phương vào mùa thu.

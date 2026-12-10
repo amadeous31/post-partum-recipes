@@ -4,6 +4,7 @@ cuisine: french
 native_name: Velouté de potiron
 title_en: Creamy pumpkin soup with chestnuts and spiced bread croutons
 title_fr: Velouté de potiron
+title_vi: Súp bí đỏ kem với hạt dẻ và bánh mật gừng (velouté de potiron)
 tags: [soup, warming, digestion, recovery]
 prep_minutes: 15
 cook_minutes: 35
@@ -152,3 +153,71 @@ Nous n'avons trouvé aucune tradition post-partum pour ce velouté. Le potiron e
 - Brisures de châtaignes : rayon épicerie (bocal ou boîte). La châtaigne est une spécialité du Périgord.
 - Pain d'épices : rayon épicerie sucrée, ou boulangerie.
 - Curcuma et muscade en poudre : rayon épices.
+
+## VI
+
+### Tóm tắt
+Bí đỏ được hầm nhỏ lửa cùng hành khô và nước dùng, sau đó xay nhuyễn với sữa và kem. Phía trên rắc hạt dẻ giòn và những miếng bánh pain d'épices (bánh mật gừng) có gia vị.
+
+### Vì sao tốt cho mẹ sau sinh
+Chúng tôi không tìm thấy tập tục sau sinh nào cho món súp này. Bí đỏ mềm, vị nhẹ, dễ tiêu, và giàu beta-carotene (vitamin A). Súp nóng và rất loãng, giúp bổ sung nước. Sữa và kem cho một ít đạm và canxi, còn hạt dẻ cho một chút chất xơ; bơ và bánh mật gừng chủ yếu cho năng lượng.
+
+### Nguyên liệu
+- 1 quả bí đỏ nhỏ (khoảng 1 kg), gọt vỏ và cắt miếng
+- 3 củ hành khô, băm nhỏ
+- 1 viên nước dùng gà
+- 250 ml nước nóng (dùng 200 ml nước dùng)
+- 20 g bơ, cộng thêm 15 g để rắc lên trên
+- 2 thìa canh hạt dẻ vụn (brisures de châtaignes)
+- 2 lát bánh pain d'épices, cắt hạt lựu nhỏ
+- 150 ml kem tươi lỏng
+- 100 ml sữa tươi
+- 1 thìa cà phê bột nghệ
+- 1 thìa cà phê bột nhục đậu khấu
+- Muối
+
+### Dụng cụ
+- Nồi lớn (3 lít) có nắp
+- Chảo nhỏ, để làm phần rắc trên
+- Máy xay cầm tay, máy xay sinh tố hoặc máy xay thực phẩm
+- Muôi và bát nhỏ
+- Thớt và dao sắc
+
+### Cách làm
+1. Gọt vỏ bí đỏ và cắt miếng. Băm nhỏ hành khô.
+2. Hòa tan viên nước dùng trong nước nóng và giữ lại 200 ml nước dùng.
+3. Đun chảy 20 g bơ trong nồi, xào bí đỏ 5 phút và đảo đều.
+4. Cho hành khô và nước dùng vào. Nêm bột nghệ, bột nhục đậu khấu và một chút muối.
+5. Đậy nắp, hầm lửa vừa trong 20 phút, cho đến khi bí đỏ rất mềm.
+6. Đổ sữa và kem vào, hầm thêm 10 phút.
+7. Đun chảy 15 g bơ trong chảo nhỏ, cho hạt dẻ vụn và bánh đã cắt vào, chiên cho vàng. Giữ ấm.
+8. Xay súp cho thật mịn. Nếm thử và chỉnh muối.
+9. Dọn nóng, rắc hạt dẻ và bánh mật gừng lên trên.
+
+### Mẹo
+- Nếu súp quá đặc, thêm một ít sữa ấm.
+- Nếu không có bí đỏ, dùng bí butternut. Kết quả vẫn mịn như vậy.
+- Súp thừa để được 2 ngày trong tủ lạnh, hoặc cấp đông nhưng không có phần rắc.
+- Hạt dẻ đóng hộp hoặc đóng lọ. Cũng có thể cho vào súp để có vị đậm đà hơn.
+- Điều chỉnh sau sinh: dùng sữa và chỉ một nửa lượng kem (hoặc chỉ dùng sữa), và giữ bơ ở mức 10 g. Thay bánh pain d'épices (có mật ong hoặc đường) bằng bánh mì nướng thường cắt hạt lựu, hoặc thêm hạt dẻ, vì hạt dẻ không thêm đường.
+
+### Mua ở đâu
+**Bangkok**
+- Bí đỏ (ฟักทอง, fak thong): talat sot, Tops hoặc Gourmet Market. Bí kabocha gần nhất; dùng làm bí đỏ chính.
+- Hành khô (หอมแดง, hom daeng): talat sot hoặc siêu thị nào cũng có.
+- Viên nước dùng gà: Tops hoặc Lotus's, viên Knorr vị gà (ซุปก้อนไก่).
+- Bơ (เนยสด, noi sot): quầy sữa của Tops, Gourmet Market hoặc Villa Market.
+- Kem tươi lỏng: Villa Market hoặc Gourmet Market (kem nấu ăn). Thay thế: sữa tươi với một chút bơ.
+- Hạt dẻ vụn (เกาลัด, kao lat): hạt dẻ đóng hộp hoặc đóng lọ ở Villa Market hoặc Gourmet Market. Thay thế: vài hạt dẻ luộc từ một cửa hàng tạp hóa Trung Quốc ở Yaowarat.
+- Bánh pain d'épices: Gourmet Market hoặc Villa Market (bánh mật gừng nhập khẩu). Thay thế: bánh mì thường với một chút gừng và quế.
+- Bột nghệ (ขมิ้นป่น, khamin pon) và bột nhục đậu khấu (ลูกจันทน์, luk chan): quầy gia vị của Tops hoặc đồ khô ở talat sot.
+- Sữa tươi (นมสด, nom sot): siêu thị nào cũng có.
+
+**Pháp (Dordogne)**
+- Bí đỏ (potiron) hoặc bí butternut: quầy rau củ quả, hoặc chợ địa phương vào mùa thu.
+- Hành khô: quầy rau củ quả.
+- Viên nước dùng gà: quầy thực phẩm khô (rayon épicerie, bouillons).
+- Bơ, kem lỏng, sữa: quầy hàng tươi hoặc quầy sữa (crémerie).
+- Hạt dẻ vụn: quầy thực phẩm khô (đóng lọ hoặc hộp). Hạt dẻ là đặc sản của Périgord.
+- Bánh pain d'épices: quầy bánh ngọt (épicerie sucrée), hoặc tiệm bánh mì.
+- Bột nghệ và bột nhục đậu khấu: quầy gia vị (rayon épices).

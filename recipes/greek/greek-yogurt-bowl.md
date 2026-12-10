@@ -4,6 +4,7 @@ cuisine: greek
 native_name: Γιαούρτι με καρύδια, λιναρόσπορο και φρούτα
 title_en: Unsweetened Greek yogurt bowl with walnuts, flax and fruit
 title_fr: Bol de yaourt grec nature aux noix, au lin et aux fruits
+title_vi: Bát sữa chua Hy Lạp với óc chó, hạt lanh và lê
 tags: [sweet, vegetarian, digestion, recovery]
 prep_minutes: 10
 cook_minutes: 0
@@ -122,3 +123,56 @@ Le yaourt apporte du calcium et des protéines pour les os et la force. Un yaour
 - Graines de lin moulues : rayon bio ou diététique (Biocoop, Leclerc). Substitut : graines de chia.
 - Poire : rayon fruits et légumes, ou marché local. Substitut : pomme.
 - Cannelle moulue : rayon épices.
+
+## VI
+
+### Tóm tắt
+Sữa chua Hy Lạp nguyên chất, không đường được phủ óc chó giã nhỏ, hạt lanh xay, một chút quế và lát lê. Đây là bữa sáng nhanh hoặc món ăn vặt buổi chiều, không thêm đường.
+
+### Vì sao tốt cho mẹ sau sinh
+Sữa chua cung cấp canxi và đạm, giúp xương và cơ bắp khỏe. Sữa chua có men sống giúp đường ruột khỏe mạnh. Óc chó và hạt lanh cho axit béo omega-3 từ thực vật, còn trái cây cho vị ngọt tự nhiên và chất xơ.
+
+### Nguyên liệu
+- 450 g sữa chua Hy Lạp nguyên chất, không đường (khoảng 150 g mỗi bát)
+- 30 g quả óc chó, giã nhỏ
+- 2 thìa canh hạt lanh xay (khoảng 15 g)
+- 1 quả lê chín (khoảng 250 g), hoặc 150 g quả mọng hoặc đu đủ
+- Một chút quế bột
+
+### Dụng cụ
+- 3 bát ăn
+- Thớt và dao sắc
+- Thìa cà phê và thìa canh nhỏ
+- Bát nhỏ (để đựng óc chó giã)
+- Máy xay nhỏ hoặc máy xay cà phê (chỉ cần khi dùng hạt lanh nguyên hạt)
+
+### Cách làm
+1. Giã óc chó bằng dao hoặc bằng tay thành miếng nhỏ.
+2. Nếu có hạt lanh nguyên hạt, xay 2 thìa canh trong máy xay nhỏ.
+3. Rửa lê, cắt làm bốn, bỏ lõi rồi thái lát mỏng.
+4. Chia đều sữa chua vào 3 bát.
+5. Rải óc chó lên sữa chua trong mỗi bát.
+6. Rắc hạt lanh xay lên mỗi bát.
+7. Xếp lát lê lên trên.
+8. Rắc một chút quế vào mỗi bát và ăn ngay.
+
+### Mẹo
+- Đọc kỹ nhãn: chọn sữa chua không thêm đường, chỉ có sữa và men trong thành phần.
+- Hạt lanh xay nhanh bị ôi. Giữ trong tủ lạnh, đựng trong hũ kín.
+- Hạt chia có thể thay hạt lanh và không cần xay.
+- Có thể làm bát này từ tối hôm trước và đậy kín để trong tủ lạnh, nhưng hãy cho trái cây vào buổi sáng để giữ được độ tươi.
+
+### Mua ở đâu
+**Bangkok**
+- Sữa chua Hy Lạp nguyên chất không đường (โยเกิร์ตกรีกไม่ใส่น้ำตาล, yoghurt krik mai sai nam tan): quầy sữa lạnh của Gourmet Market, Villa Market hoặc Tops.
+- Quả óc chó (วอลนัท, walnut): quầy hạt của Gourmet Market hoặc Villa Market. Có thể thay bằng hồ đào (pecan) hoặc hạnh nhân.
+- Hạt lanh xay (เมล็ดแฟลกซ์บด, met flax bot): quầy thực phẩm tốt cho sức khỏe của Gourmet Market hoặc Villa Market. Có thể thay bằng hạt chia xay (เมล็ดเชียบด, met chia bot).
+- Lê (ลูกแพร์, luk pae): rau củ quả của Tops hoặc Gourmet Market. Có thể thay bằng đu đủ chín (มะละกอ, ma la-o) hoặc quả mọng.
+- Quế bột (อบเชยผง, op choei phong): quầy gia vị của Villa Market hoặc Gourmet Market.
+
+**Pháp (Dordogne)**
+- Sữa chua Hy Lạp nguyên chất không đường: khu sữa (crèmerie) của Leclerc, Carrefour hoặc Intermarché. Có thể thay bằng sữa chua nguyên chất hoặc fromage blanc nguyên chất.
+- Quả óc chó: óc chó Périgord (noix du Périgord, AOP) bán ở quầy trái cây khô và chợ địa phương. Có thể dùng óc chó bất kỳ.
+- Hạt lanh xay: quầy hữu cơ hoặc thực phẩm tốt cho sức khỏe (Biocoop, Leclerc). Có thể thay bằng hạt chia.
+- Lê: quầy rau củ quả, hoặc chợ địa phương. Có thể thay bằng táo.
+- Quế bột: quầy gia vị.

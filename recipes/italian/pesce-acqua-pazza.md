@@ -4,6 +4,7 @@ cuisine: italian
 native_name: Pesce all'acqua pazza
 title_en: Sea Bass Poached in Crazy Water with Cherry Tomatoes
 title_fr: Poisson à l'acqua pazza, tomates cerises, ail et persil
+title_vi: Cá nấu kiểu acqua pazza với cà chua bi và mùi tây (pesce all'acqua pazza)
 tags: [main, fish, warming, recovery, digestion]
 prep_minutes: 10
 cook_minutes: 15
@@ -139,3 +140,63 @@ Le poisson apporte des protéines maigres de bonne qualité et des oméga-3, bon
 - Tomates cerises : rayon fruits et légumes, en barquette.
 - Persil plat : rayon fruits et légumes. Substitut : persil frisé.
 - Huile d'olive vierge extra pressée à froid : rayon épicerie.
+
+## VI
+
+### Tóm tắt
+Phi lê cá được hầm nhẹ trong nước dùng loãng với cà chua bi, tỏi và mùi tây, gần như không dùng dầu. Tên món có nghĩa là "nước điên" vì cá chín trong rất ít nước. Món nấu khoảng 25 phút.
+
+### Vì sao tốt cho mẹ sau sinh
+Cá cung cấp đạm nạc chất lượng cao và axit béo omega-3, tốt cho tim và não. Cá biển còn có i-ốt, giúp tuyến giáp hoạt động bình thường. Cà chua cho vitamin C, còn tỏi và mùi tây tạo hương vị và chất chống oxy hóa, mà không có nhiều chất béo hay muối.
+
+### Nguyên liệu
+- 2 phi lê cá, mỗi miếng khoảng 150 g: cá vược (sea bass), cá hồi hoặc cá tuyết, đã bỏ da
+- 200 g cà chua bi, bổ đôi
+- 2 tép tỏi, thái lát mỏng
+- 15 g mùi tây lá phẳng, thái nhỏ (khoảng 2 thìa canh)
+- 120 ml nước
+- 5 ml dầu ô liu ép lạnh nguyên chất (1 thìa cà phê)
+- Một nhúm muối mịn nhỏ
+- Một nhúm tiêu đen nhỏ
+
+### Dụng cụ
+- Chảo sâu rộng có nắp (28 cm)
+- Thớt và dao sắc
+- Giấy thấm dầu
+- Thìa gỗ
+- Xẻng lật cá (fish turner)
+- Thìa đong và ca đong
+- Hai đĩa ấm
+
+### Cách làm
+1. Lau khô phi lê cá bằng giấy thấm dầu.
+2. Đun dầu ô liu trong chảo trên lửa vừa nhỏ trong 1 phút.
+3. Cho tỏi vào, đảo 1 phút cho thơm. Không để vàng.
+4. Cho cà chua bi vào, nấu 3 phút cho cà chua mềm.
+5. Đổ nước vào và đun sôi liu riu.
+6. Xếp phi lê cá cách nhau trong chảo, nằm trong nước đang liu riu.
+7. Rắc mùi tây thái nhỏ và một nhúm muối lên cá.
+8. Đậy nắp và nấu lửa nhỏ 8 đến 10 phút, cho đến khi cá đục và tách dễ bằng nĩa.
+9. Múc một ít nước cà chua rưới lên cá.
+10. Nếm nước sốt, thêm chút tiêu, và chỉ thêm muối nếu cần.
+11. Dùng xẻng vớt từng miếng cá ra đĩa ấm, múc cà chua và nước sốt xung quanh.
+
+### Mẹo
+- Giữ nước ở mức liu riu. Sôi mạnh sẽ làm nát cá.
+- Nếu chảo bị khô, thêm 1 thìa canh nước.
+- Ăn với cơm gạo thơm (jasmine) hoặc cơm gạo lứt hấp, hoặc một lát bánh mì để chấm nước sốt.
+- Cá thừa để được 1 ngày trong tủ lạnh. Hâm nhẹ trong nước sốt, đậy nắp, khoảng 2 phút.
+- Cá tuyết và cá hồi nấu theo cách tương tự. Phi lê dày có thể cần thêm 2 phút.
+
+### Mua ở đâu
+**Bangkok**
+- Cá vược (ปลากะพง, pla kapong): quầy hải sản tươi ở chợ tươi, hoặc quầy cá của Tops, Gourmet Market hay Villa Market. Có thể thay bằng phi lê cá hồi của Villa Market hoặc Gourmet Market, hoặc cá hồng (ปลากะพงแดง, pla kaphong daeng).
+- Cà chua bi (มะเขือเทศเชอร์รี่): Gourmet Market, Villa Market hoặc Tops. Có thể thay bằng 2 quả cà chua chín nhỏ, bổ đôi.
+- Mùi tây lá phẳng: rau thơm tươi ở Gourmet Market hoặc Villa Market. Có thể thay bằng một ít rau mùi (ผักชี, phak chi) ở chợ tươi.
+- Dầu ô liu ép lạnh nguyên chất: Villa Market hoặc Gourmet Market.
+
+**Pháp (Dordogne)**
+- Cá vược (loup de mer) phi lê: quầy cá (poissonnerie) hoặc quầy cá tươi của Leclerc, Carrefour hoặc Intermarché. Có thể thay bằng miếng cá hồi hoặc cá tuyết (cabillaud).
+- Cà chua bi: quầy rau củ quả, đóng khay.
+- Mùi tây lá phẳng: quầy rau củ quả. Có thể thay bằng mùi tây xoăn (persil frisé).
+- Dầu ô liu ép lạnh nguyên chất: quầy thực phẩm khô.
