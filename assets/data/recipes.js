@@ -670,7 +670,7 @@ window.RECIPES = [
   "native_name": "麻油猪肝",
   "title_en": "Sesame Oil Pork Liver with Ginger",
   "title_fr": "Foie de porc sauté au gingembre et à l'huile de sésame",
-  "title_vi": "Gan lợn xào dầu mè gừng",
+  "title_vi": "Gan lợn xào dầu vừng gừng",
   "tags": [
    "main",
    "pork",
@@ -833,9 +833,9 @@ window.RECIPES = [
    ]
   },
   "vi": {
-   "summary": "<p>Những lát gan lợn mỏng được xào nhanh với gừng trong dầu mè và một chút rượu gạo. Đây là món truyền thống giàu sắt cho những tuần sau sinh, chỉ mất khoảng mười phút để nấu.</p>",
-   "summary_text": "Những lát gan lợn mỏng được xào nhanh với gừng trong dầu mè và một chút rượu gạo. Đây là món truyền thống giàu sắt cho những tuần sau sinh, chỉ mất khoảng mười phút để nấu.",
-   "why": "<p>Gan là nguồn sắt dồi dào, và sắt rất quan trọng sau khi mất máu lúc sinh. Theo truyền thống, người ta ăn gan cùng gừng và dầu mè, đều là thức ăn có tính ấm. Gừng cũng được dùng trong nhiều món ăn ở cữ để giúp dạ dày dễ chịu. Gan có nhiều cholesterol nên không nên ăn mỗi ngày.</p>",
+   "summary": "<p>Những lát gan lợn mỏng được xào nhanh với gừng trong dầu vừng và một chút rượu gạo. Đây là món truyền thống giàu sắt cho những tuần sau sinh, chỉ mất khoảng mười phút để nấu.</p>",
+   "summary_text": "Những lát gan lợn mỏng được xào nhanh với gừng trong dầu vừng và một chút rượu gạo. Đây là món truyền thống giàu sắt cho những tuần sau sinh, chỉ mất khoảng mười phút để nấu.",
+   "why": "<p>Gan là nguồn sắt dồi dào, và sắt rất quan trọng sau khi mất máu lúc sinh. Theo truyền thống, người ta ăn gan cùng gừng và dầu vừng, đều là thức ăn có tính ấm. Gừng cũng được dùng trong nhiều món ăn ở cữ để giúp dạ dày dễ chịu. Gan có nhiều cholesterol nên không nên ăn mỗi ngày.</p>",
    "ingredients": [
     "225 g gan lợn",
     "3 thìa cà phê rượu gạo Thiệu Hưng (Shaoxing), chia làm 2 phần (2 thìa cà phê để ướp, 1 thìa cà phê cho chảo)",
@@ -844,11 +844,11 @@ window.RECIPES = [
     "1/4 thìa cà phê tiêu trắng",
     "2 thìa cà phê bột năng (bột ngô)",
     "30 g gừng tươi, thái sợi mỏng",
-    "2 thìa canh dầu mè",
+    "2 thìa canh dầu vừng",
     "1 thìa canh dầu ăn không mùi",
     "2 cọng hành lá, cắt khúc ngắn"
    ],
-   "ingredients_text": "225 g gan lợn | 3 thìa cà phê rượu gạo Thiệu Hưng (Shaoxing), chia làm 2 phần (2 thìa cà phê để ướp, 1 thìa cà phê cho chảo) | 1 thìa cà phê xì dầu nhạt | 1/4 thìa cà phê muối, cộng thêm một chút muối để nếm | 1/4 thìa cà phê tiêu trắng | 2 thìa cà phê bột năng (bột ngô) | 30 g gừng tươi, thái sợi mỏng | 2 thìa canh dầu mè | 1 thìa canh dầu ăn không mùi | 2 cọng hành lá, cắt khúc ngắn",
+   "ingredients_text": "225 g gan lợn | 3 thìa cà phê rượu gạo Thiệu Hưng (Shaoxing), chia làm 2 phần (2 thìa cà phê để ướp, 1 thìa cà phê cho chảo) | 1 thìa cà phê xì dầu nhạt | 1/4 thìa cà phê muối, cộng thêm một chút muối để nếm | 1/4 thìa cà phê tiêu trắng | 2 thìa cà phê bột năng (bột ngô) | 30 g gừng tươi, thái sợi mỏng | 2 thìa canh dầu vừng | 1 thìa canh dầu ăn không mùi | 2 cọng hành lá, cắt khúc ngắn",
    "equipment": [
     "Chảo (wok) hoặc chảo rán to",
     "Nồi nước vừa, để chần gan",
@@ -861,7 +861,7 @@ window.RECIPES = [
     "Vớt gan, đổ bỏ nước, rồi thái gan thành lát dày khoảng 4 mm.",
     "Trộn gan với 2 thìa cà phê rượu, xì dầu, 1/4 thìa cà phê muối, tiêu trắng và bột năng, để yên 10 phút.",
     "Đun sôi nhẹ một nồi nước, thả gan vào trong 30 giây, rồi vớt ra và rửa dưới nước lạnh.",
-    "Đun dầu mè và dầu ăn trong chảo trên lửa vừa nhỏ. Cho gừng vào xào khoảng 1 phút, đến khi thơm.",
+    "Đun dầu vừng và dầu ăn trong chảo trên lửa vừa nhỏ. Cho gừng vào xào khoảng 1 phút, đến khi thơm.",
     "Vặn lửa vừa to, cho gan vào xào khoảng 1 phút, đến khi vừa chín tới.",
     "Đổ 1 thìa cà phê rượu còn lại vào, đảo một lần, rồi cho hành lá vào.",
     "Nêm thêm một chút muối nếu cần, rồi ăn nóng ngay."
@@ -870,9 +870,9 @@ window.RECIPES = [
     "Chỉ nấu gan đến khi giữa miếng không còn hồng. Gan chín quá sẽ dai.",
     "Ăn kèm rau xanh như cải thìa hoặc rau bina (cải bó xôi). Vitamin C trong rau giúp cơ thể hấp thu sắt từ gan.",
     "Hàm lượng sắt thay đổi tùy công thức. Một ước tính trên mạng cho một món canh gan tương tự là khoảng 18 mg mỗi khẩu phần.",
-    "Đừng để dầu mè bốc khói. Giữ lửa vừa phải.",
+    "Đừng để dầu vừng bốc khói. Giữ lửa vừa phải.",
     "Nếu mẹ bị cholesterol cao hoặc thiếu máu, hãy hỏi ý kiến bác sĩ trước khi ăn món này thường xuyên.",
-    "Phiên bản nhẹ hơn: dùng 1 thìa canh dầu mè thay vì 2, và bỏ dầu ăn. Chảo chống dính nóng sẽ giúp nấu với rất ít mỡ.",
+    "Phiên bản nhẹ hơn: dùng 1 thìa canh dầu vừng thay vì 2, và bỏ dầu ăn. Chảo chống dính nóng sẽ giúp nấu với rất ít mỡ.",
     "Nếu không có gan lợn, có thể thay bằng gan gà. Xào ngắn hơn, khoảng 30 giây mỗi mặt.",
     "Ở Pháp, nếu khó tìm rượu Thiệu Hưng, dùng rượu xérès khô thay thế."
    ],
@@ -1134,7 +1134,7 @@ window.RECIPES = [
   "native_name": "麻油鸡",
   "title_en": "Sesame Oil Chicken",
   "title_fr": "Poulet sauté à l'huile de sésame et au gingembre",
-  "title_vi": "Gà om dầu mè gừng",
+  "title_vi": "Gà om dầu vừng gừng",
   "tags": [
    "stew",
    "chicken",
@@ -1282,12 +1282,12 @@ window.RECIPES = [
    ]
   },
   "vi": {
-   "summary": "<p>Món gà thơm kiểu Đài Loan, om với gừng trong dầu mè và xì dầu. Đây là một trong những món nổi tiếng nhất cho những tuần đầu sau sinh.</p>",
-   "summary_text": "Món gà thơm kiểu Đài Loan, om với gừng trong dầu mè và xì dầu. Đây là một trong những món nổi tiếng nhất cho những tuần đầu sau sinh.",
-   "why": "<p>Dầu mè và gừng theo truyền thống được coi là thức ăn có tính ấm, và món này được dùng để giúp mẹ thấy ấm áp và có sức. Thịt gà cung cấp đạm dễ tiêu, còn dầu mè cho chất béo để tạo năng lượng. Rượu gạo trong công thức truyền thống là tùy chọn ở đây.</p>",
+   "summary": "<p>Món gà thơm kiểu Đài Loan, om với gừng trong dầu vừng và xì dầu. Đây là một trong những món nổi tiếng nhất cho những tuần đầu sau sinh.</p>",
+   "summary_text": "Món gà thơm kiểu Đài Loan, om với gừng trong dầu vừng và xì dầu. Đây là một trong những món nổi tiếng nhất cho những tuần đầu sau sinh.",
+   "why": "<p>Dầu mè và gừng theo truyền thống được coi là thức ăn có tính ấm, và món này được dùng để giúp mẹ thấy ấm áp và có sức. Thịt gà cung cấp đạm dễ tiêu, còn dầu vừng cho chất béo để tạo năng lượng. Rượu gạo trong công thức truyền thống là tùy chọn ở đây.</p>",
    "ingredients": [
     "500 g thịt gà, chặt miếng nhỏ (nửa con gà, hoặc đùi và cẳng gà)",
-    "2 thìa canh dầu mè",
+    "2 thìa canh dầu vừng",
     "1 thìa canh dầu ăn không mùi",
     "5 lát gừng tươi (khoảng 40 g), thái sợi mỏng",
     "50 ml nước",
@@ -1297,7 +1297,7 @@ window.RECIPES = [
     "Rau mùi, để trang trí",
     "Cơm trắng, để ăn kèm"
    ],
-   "ingredients_text": "500 g thịt gà, chặt miếng nhỏ (nửa con gà, hoặc đùi và cẳng gà) | 2 thìa canh dầu mè | 1 thìa canh dầu ăn không mùi | 5 lát gừng tươi (khoảng 40 g), thái sợi mỏng | 50 ml nước | 1 thìa cà phê xì dầu đen | 1/2 thìa cà phê xì dầu nhạt | 2 thìa canh rượu gạo Thiệu Hưng (Shaoxing) (tùy chọn) | Rau mùi, để trang trí | Cơm trắng, để ăn kèm",
+   "ingredients_text": "500 g thịt gà, chặt miếng nhỏ (nửa con gà, hoặc đùi và cẳng gà) | 2 thìa canh dầu vừng | 1 thìa canh dầu ăn không mùi | 5 lát gừng tươi (khoảng 40 g), thái sợi mỏng | 50 ml nước | 1 thìa cà phê xì dầu đen | 1/2 thìa cà phê xì dầu nhạt | 2 thìa canh rượu gạo Thiệu Hưng (Shaoxing) (tùy chọn) | Rau mùi, để trang trí | Cơm trắng, để ăn kèm",
    "equipment": [
     "Chảo sâu lòng có nắp, hoặc chảo rán to có nắp (khoảng 28 cm)",
     "Xẻng chảo hoặc thìa gỗ",
@@ -1306,7 +1306,7 @@ window.RECIPES = [
     "Đĩa để bày món"
    ],
    "steps": [
-    "Đun dầu mè và dầu ăn trong chảo trên lửa vừa.",
+    "Đun dầu vừng và dầu ăn trong chảo trên lửa vừa.",
     "Cho gừng thái sợi vào xào khoảng 2 phút, đến khi thơm.",
     "Cho gà vào xào 3 đến 4 phút, đến khi mặt thịt chuyển sang màu trắng.",
     "Đổ nước và cả hai loại xì dầu vào, đảo đều để thịt thấm đều.",
@@ -1317,9 +1317,9 @@ window.RECIPES = [
    ],
    "tips": [
     "Nếu bỏ rượu, cho thêm một thìa giấm đen Trấn Giang vào cuối nồi để có vị chua tương tự.",
-    "Đừng để dầu mè bốc khói. Giữ lửa vừa phải.",
+    "Đừng để dầu vừng bốc khói. Giữ lửa vừa phải.",
     "Thức ăn thừa giữ được 2 ngày trong tủ lạnh. Khi hâm lại, đun nhỏ lửa và thêm một chút nước.",
-    "Phiên bản nhẹ hơn: chỉ dùng 1 thìa canh dầu mè và bỏ dầu ăn. Bỏ da gà trước khi nấu, và nếu chảo khô thì thêm một chút nước thay vì dầu.",
+    "Phiên bản nhẹ hơn: chỉ dùng 1 thìa canh dầu vừng và bỏ dầu ăn. Bỏ da gà trước khi nấu, và nếu chảo khô thì thêm một chút nước thay vì dầu.",
     "Ở Pháp, nếu khó tìm rượu Thiệu Hưng, dùng rượu xérès khô thay thế."
    ],
    "where": [
@@ -1327,7 +1327,7 @@ window.RECIPES = [
      "label": "Bangkok",
      "items": [
       "Gà ta (ไก่บ้าน, kai ban): quầy hàng ở chợ tươi, hoặc đùi và cẳng gà của Tops hoặc Lotus's.",
-      "Dầu mè (น้ำมันงา, nam man nga): Tops, Lotus's hoặc Villa Market. Chọn loại dầu mè nguyên chất.",
+      "Dầu mè (น้ำมันงา, nam man nga): Tops, Lotus's hoặc Villa Market. Chọn loại dầu vừng nguyên chất.",
       "Gừng già (ขิงแก่, khing kae): bất kỳ chợ tươi nào.",
       "Xì dầu đen (ซีอิ๊วดำ, si-iu dam) và xì dầu nhạt (ซีอิ๊วขาว, si-iu khao): bất kỳ siêu thị nào hoặc cửa hàng tạp hóa ở Yaowarat.",
       "Rượu gạo Thiệu Hưng (Shaoxing): Tops, Villa Market hoặc cửa hàng tạp hóa ở Yaowarat."
@@ -3188,8 +3188,8 @@ window.RECIPES = [
    ]
   },
   "vi": {
-   "summary": "<p>Đậu phụ non mềm phủ thịt gà băm, hấp khoảng 12 phút, sau đó rưới dầu mè nóng, hành lá và gừng. Món này nhanh, nhẹ và chỉ cần một xửng hấp.</p>",
-   "summary_text": "Đậu phụ non mềm phủ thịt gà băm, hấp khoảng 12 phút, sau đó rưới dầu mè nóng, hành lá và gừng. Món này nhanh, nhẹ và chỉ cần một xửng hấp.",
+   "summary": "<p>Đậu phụ non mềm phủ thịt gà băm, hấp khoảng 12 phút, sau đó rưới dầu vừng nóng, hành lá và gừng. Món này nhanh, nhẹ và chỉ cần một xửng hấp.</p>",
+   "summary_text": "Đậu phụ non mềm phủ thịt gà băm, hấp khoảng 12 phút, sau đó rưới dầu vừng nóng, hành lá và gừng. Món này nhanh, nhẹ và chỉ cần một xửng hấp.",
    "why": "<p>Đậu phụ non mềm và dễ tiêu, cung cấp canxi và đạm thực vật. Thịt gà băm cho đạm hoàn chỉnh mà không có nhiều mỡ. Gừng và hành lá theo truyền thống dùng để làm ấm cơ thể và làm đậm vị mà không cần nhiều muối.</p>",
    "ingredients": [
     "300 g đậu phụ non (1 hộp), để ráo nước",
@@ -3200,10 +3200,10 @@ window.RECIPES = [
     "Một chút tiêu trắng xay",
     "2 cọng hành lá: phần trắng băm nhỏ, phần xanh thái mỏng",
     "15 g gừng tươi, thái sợi nhỏ",
-    "1 thìa canh dầu mè ép lạnh, đã rang",
+    "1 thìa canh dầu vừng ép lạnh, đã rang",
     "1 thìa cà phê xì dầu ít natri"
    ],
-   "ingredients_text": "300 g đậu phụ non (1 hộp), để ráo nước | 150 g thịt ức gà hoặc đùi gà không xương, băm nhuyễn | 1 thìa cà phê gừng tươi, bào nhỏ | 1/2 thìa cà phê bột năng (tinh bột ngô) | Một chút muối mịn | Một chút tiêu trắng xay | 2 cọng hành lá: phần trắng băm nhỏ, phần xanh thái mỏng | 15 g gừng tươi, thái sợi nhỏ | 1 thìa canh dầu mè ép lạnh, đã rang | 1 thìa cà phê xì dầu ít natri",
+   "ingredients_text": "300 g đậu phụ non (1 hộp), để ráo nước | 150 g thịt ức gà hoặc đùi gà không xương, băm nhuyễn | 1 thìa cà phê gừng tươi, bào nhỏ | 1/2 thìa cà phê bột năng (tinh bột ngô) | Một chút muối mịn | Một chút tiêu trắng xay | 2 cọng hành lá: phần trắng băm nhỏ, phần xanh thái mỏng | 15 g gừng tươi, thái sợi nhỏ | 1 thìa canh dầu vừng ép lạnh, đã rang | 1 thìa cà phê xì dầu ít natri",
    "equipment": [
     "Xửng hấp: xửng tre, hoặc chảo hay nồi có giá hấp và nắp",
     "Đĩa nông chịu nhiệt (khoảng 20 cm), vừa để trong xửng hấp",
@@ -3219,7 +3219,7 @@ window.RECIPES = [
     "Đun sôi nước trong xửng hấp.",
     "Đặt đĩa vào xửng, đậy nắp và hấp lửa to 10 đến 12 phút, đến khi thịt gà hết hồng.",
     "Trong lúc đó, cho phần trắng của hành lá và sợi gừng vào bát chịu nhiệt.",
-    "Đun dầu mè trong nồi nhỏ trên lửa nhỏ, đến khi dầu ấm và bắt đầu óng ánh. Không để dầu bốc khói.",
+    "Đun dầu vừng trong nồi nhỏ trên lửa nhỏ, đến khi dầu ấm và bắt đầu óng ánh. Không để dầu bốc khói.",
     "Rót dầu ấm lên hành và gừng trong bát. Để yên trong lúc đậu phụ hấp xong.",
     "Nhấc đĩa ra khỏi xửng. Nghiêng nhẹ đĩa và đổ bỏ nước thừa.",
     "Rắc phần xanh của hành lá lên đậu phụ và thịt gà.",
@@ -5765,22 +5765,22 @@ window.RECIPES = [
    ]
   },
   "vi": {
-   "summary": "<p>Canh móng giò và đu đủ xanh, trong và hơi ngọt, thơm mùi hành lá và ngò gai. Đây là món canh đơn giản mà nhiều gia đình nấu cho mẹ sau khi sinh.</p>",
-   "summary_text": "Canh móng giò và đu đủ xanh, trong và hơi ngọt, thơm mùi hành lá và ngò gai. Đây là món canh đơn giản mà nhiều gia đình nấu cho mẹ sau khi sinh.",
+   "summary": "<p>Canh móng giò và đu đủ xanh, trong và hơi ngọt, thơm mùi hành lá và mùi tàu. Đây là món canh đơn giản mà nhiều gia đình nấu cho mẹ sau khi sinh.</p>",
+   "summary_text": "Canh móng giò và đu đủ xanh, trong và hơi ngọt, thơm mùi hành lá và mùi tàu. Đây là món canh đơn giản mà nhiều gia đình nấu cho mẹ sau khi sinh.",
    "why": "<p>Móng giò cho nước dùng đậm và ấm, hầm lâu nên thịt mềm và dễ ăn. Theo truyền thống, trong những tuần đầu sau sinh, người ta thường cho sản phụ ăn canh nóng, nấu chín thay vì đồ lạnh. Thịt lợn cung cấp protein và sắt, còn đu đủ xanh cung cấp chất xơ và vitamin C. Nhiều gia đình cũng nấu món này vì được cho là giúp lợi sữa. Điều này chưa có bằng chứng khoa học rõ ràng, nên hãy coi đây là một bữa ăn bổ dưỡng, không phải thuốc chữa.</p>",
    "ingredients": [
     "500 g móng giò, chặt thành miếng",
     "1 quả đu đủ xanh cỡ vừa (khoảng 600 g)",
     "2 củ hành khô, băm nhỏ",
     "2 cây hành lá, băm nhỏ",
-    "1 bó nhỏ ngò gai (mùi tàu), băm nhỏ",
+    "1 bó nhỏ mùi tàu (ngò gai), băm nhỏ",
     "1 thìa canh dầu ăn",
     "1 thìa canh nước mắm",
     "1 thìa cà phê muối",
     "1 thìa cà phê hạt nêm (hoặc mì chính)",
     "2 lít nước"
    ],
-   "ingredients_text": "500 g móng giò, chặt thành miếng | 1 quả đu đủ xanh cỡ vừa (khoảng 600 g) | 2 củ hành khô, băm nhỏ | 2 cây hành lá, băm nhỏ | 1 bó nhỏ ngò gai (mùi tàu), băm nhỏ | 1 thìa canh dầu ăn | 1 thìa canh nước mắm | 1 thìa cà phê muối | 1 thìa cà phê hạt nêm (hoặc mì chính) | 2 lít nước",
+   "ingredients_text": "500 g móng giò, chặt thành miếng | 1 quả đu đủ xanh cỡ vừa (khoảng 600 g) | 2 củ hành khô, băm nhỏ | 2 cây hành lá, băm nhỏ | 1 bó nhỏ mùi tàu (ngò gai), băm nhỏ | 1 thìa canh dầu ăn | 1 thìa canh nước mắm | 1 thìa cà phê muối | 1 thìa cà phê hạt nêm (hoặc mì chính) | 2 lít nước",
    "equipment": [
     "Nồi lớn có nắp (khoảng 3 lít), để nấu móng giò và nước dùng",
     "Chảo nhỏ, để phi hành khô",
@@ -5800,15 +5800,15 @@ window.RECIPES = [
     "Đun sôi, hạ lửa và vớt bọt.",
     "Đun liu riu khoảng 1 giờ, đến khi móng giò mềm.",
     "Cho đu đủ vào nấu khoảng 10 phút, đến khi đu đủ mềm.",
-    "Cho hành lá và ngò gai vào, đun sôi 1 phút rồi tắt bếp."
+    "Cho hành lá và mùi tàu vào, đun sôi 1 phút rồi tắt bếp."
    ],
    "tips": [
     "Nếm nước canh trước khi ăn, thêm chút muối hoặc nước mắm nếu cần.",
     "Đu đủ xanh có nhựa, có thể làm rát miệng. Ngâm trước sẽ giảm nhựa.",
-    "Ở ngoài Việt Nam, dùng rau mùi thông thường hoặc mùi tây nếu khó tìm ngò gai.",
+    "Ở ngoài Việt Nam, dùng rau mùi thông thường hoặc mùi tây nếu khó tìm mùi tàu.",
     "Có thể để canh trong tủ lạnh tối đa 3 ngày. Đun sôi lại trước khi ăn.",
     "Lượng sữa phụ thuộc chủ yếu vào việc cho con bú thường xuyên, nghỉ ngơi, uống đủ nước và ăn uống đầy đủ. Nếu lo lắng về sữa, hãy hỏi bác sĩ hoặc nữ hộ sinh.",
-    "Phiên bản nhẹ hơn: để canh qua đêm trong tủ lạnh, rồi vớt lớp mỡ đã đông trên mặt trước khi hâm nóng. Giảm hạt nêm và nước mắm, và dùng hành lá và ngò gai để tạo hương vị.",
+    "Phiên bản nhẹ hơn: để canh qua đêm trong tủ lạnh, rồi vớt lớp mỡ đã đông trên mặt trước khi hâm nóng. Giảm hạt nêm và nước mắm, và dùng hành lá và mùi tàu để tạo hương vị.",
     "Ở Dordogne, nếu khó tìm đu đủ xanh, dùng su su (christophine), nấu cùng thời gian.",
     "Nếu khó tìm hạt nêm, dùng một chút muối và một chút bột nêm gà thay thế. Nếm dần khi nấu."
    ],
@@ -6244,10 +6244,10 @@ window.RECIPES = [
     "1 thìa cà phê nước mắm",
     "Muối, nêm theo khẩu vị",
     "1 cây hành lá, thái nhỏ",
-    "Một ít ngò gai (mùi tàu), thái nhỏ",
+    "Một ít mùi tàu (ngò gai), thái nhỏ",
     "Tiêu đen xay, nêm theo khẩu vị"
    ],
-   "ingredients_text": "450 g bí đỏ (kabocha hoặc butternut), gọt vỏ và bỏ hạt | 250 g thịt lợn băm (ba chỉ hoặc vai) | 4 củ hành khô, băm nhỏ | 1 lít nước | 2 thìa canh dầu ăn | 1 thìa cà phê hạt nêm, dùng để ướp bí | 1/2 thìa cà phê mì chính (tùy chọn) | 1 thìa cà phê nước mắm | Muối, nêm theo khẩu vị | 1 cây hành lá, thái nhỏ | Một ít ngò gai (mùi tàu), thái nhỏ | Tiêu đen xay, nêm theo khẩu vị",
+   "ingredients_text": "450 g bí đỏ (kabocha hoặc butternut), gọt vỏ và bỏ hạt | 250 g thịt lợn băm (ba chỉ hoặc vai) | 4 củ hành khô, băm nhỏ | 1 lít nước | 2 thìa canh dầu ăn | 1 thìa cà phê hạt nêm, dùng để ướp bí | 1/2 thìa cà phê mì chính (tùy chọn) | 1 thìa cà phê nước mắm | Muối, nêm theo khẩu vị | 1 cây hành lá, thái nhỏ | Một ít mùi tàu (ngò gai), thái nhỏ | Tiêu đen xay, nêm theo khẩu vị",
    "equipment": [
     "Nồi vừa có nắp (khoảng 3 lít)",
     "Chảo, để phi hành khô và xào thịt",
@@ -6267,7 +6267,7 @@ window.RECIPES = [
     "Đổ nước vào, đun sôi khoảng 10 phút đến khi bí mềm.",
     "Cho thịt đã xào trở lại nồi, đun liu riu 5 đến 7 phút.",
     "Nêm muối, hạt nêm và nước mắm, rồi nếm thử.",
-    "Rắc hành lá, ngò gai và tiêu đen, rồi tắt bếp."
+    "Rắc hành lá, mùi tàu và tiêu đen, rồi tắt bếp."
    ],
    "tips": [
     "Đừng đun bí quá lâu, nếu không bí sẽ nát.",
@@ -7335,7 +7335,7 @@ window.RECIPES = [
   "vi": {
    "summary": "<p>Đậu lăng xanh được nấu cùng cà rốt, hành tây và bó gia vị, sau đó thêm thịt ba chỉ muối và xúc xích Morteau. Đây là món ăn một nồi, no bụng, giống bữa tối ở trang trại kiểu Pháp.</p>",
    "summary_text": "Đậu lăng xanh được nấu cùng cà rốt, hành tây và bó gia vị, sau đó thêm thịt ba chỉ muối và xúc xích Morteau. Đây là món ăn một nồi, no bụng, giống bữa tối ở trang trại kiểu Pháp.",
-   "why": "<p>Chúng tôi không tìm thấy tục lệ sau sinh nào dành cho món này. Đậu lăng cung cấp sắt từ thực vật và chất xơ, còn cà rốt cung cấp vitamin. Tuy nhiên, thịt ba chỉ muối và xúc xích Morteau rất béo và mặn, trái với nguyên tắc sau sinh là ăn đạm nạc và ít muối. Bằng chứng riêng về đậu lăng còn hạn chế, nên hãy xem đây là nguồn sắt chung, không phải thuốc chữa thiếu sắt. Món ăn sẽ ngon và tốt hơn khi dùng thịt heo nạc, như đã nêu trong mục mẹo điều chỉnh.</p>",
+   "why": "<p>Chúng tôi không tìm thấy tục lệ sau sinh nào dành cho món này. Đậu lăng cung cấp sắt từ thực vật và chất xơ, còn cà rốt cung cấp vitamin. Tuy nhiên, thịt ba chỉ muối và xúc xích Morteau rất béo và mặn, trái với nguyên tắc sau sinh là ăn đạm nạc và ít muối. Bằng chứng riêng về đậu lăng còn hạn chế, nên hãy xem đây là nguồn sắt chung, không phải thuốc chữa thiếu sắt. Món ăn sẽ ngon và tốt hơn khi dùng thịt lợn nạc, như đã nêu trong mục mẹo điều chỉnh.</p>",
    "ingredients": [
     "400 g đậu lăng xanh (đậu lăng xanh Puy hoặc loại tương tự)",
     "400 g thịt ba chỉ muối nhạt (poitrine demi-sel)",
@@ -7372,7 +7372,7 @@ window.RECIPES = [
     "Nhờ người bán thịt chuẩn bị sẵn thịt ba chỉ đã muối để đỡ mất thời gian.",
     "Thức ăn thừa để được 2 ngày trong tủ lạnh, hâm lại rất ngon với chút nước.",
     "Ăn kèm rau xanh hoặc vài giọt giấm. Chất chua giúp cơ thể hấp thu sắt từ thực vật tốt hơn.",
-    "Điều chỉnh sau sinh: thay thịt ba chỉ và xúc xích Morteau bằng khoảng 300 g thịt heo nạc (vai, hoặc giò heo nạc xông khói), vớt bỏ mỡ trong nồi, và không thêm muối. Cuối cùng cho một nắm lớn rau bó xôi (épinards) hoặc cải cầu vồng (blettes) vào, rồi vắt chút nước chanh hoặc giấm."
+    "Điều chỉnh sau sinh: thay thịt ba chỉ và xúc xích Morteau bằng khoảng 300 g thịt lợn nạc (vai, hoặc giò heo nạc xông khói), vớt bỏ mỡ trong nồi, và không thêm muối. Cuối cùng cho một nắm lớn rau bó xôi (épinards) hoặc cải cầu vồng (blettes) vào, rồi vắt chút nước chanh hoặc giấm."
    ],
    "where": [
     {
@@ -8581,7 +8581,7 @@ window.RECIPES = [
     "Cho cà chua, hỗn hợp thảo mộc Provence, một chút muối và tiêu vào, rồi đảo đều.",
     "Đậy nắp, hầm nhỏ lửa trong 20 phút, thỉnh thoảng đảo, cho đến khi rau củ rất mềm.",
     "Dùng mặt sau của thìa, ấn 3 chỗ lõm nhỏ vào rau củ.",
-    "Đập một quả trứng vào chén nhỏ, rồi trượt vào một chỗ lõm. Làm tương tự với 2 quả còn lại.",
+    "Đập một quả trứng vào bát nhỏ, rồi trượt vào một chỗ lõm. Làm tương tự với 2 quả còn lại.",
     "Đậy nắp, nấu 5 đến 6 phút, cho đến khi lòng trắng đông lại nhưng lòng đỏ vẫn mềm, hoặc nấu lâu hơn nếu thích.",
     "Mỗi phần ăn kèm một quả trứng đặt lên rau củ, và một lát bánh mì."
    ],
@@ -9959,7 +9959,7 @@ window.RECIPES = [
      "label": "Bangkok",
      "items": [
       "Thịt bò hầm (เนื้อน่อง, nuea nong, hoặc bắp bò): quầy thịt của Villa Market hoặc Gourmet Market (thịt bò nhập khẩu, hỏi mua bắp hoặc thịt vai), hoặc hàng thịt bò kiểu phương Tây ở Sukhumvit hay Silom. Có thể thay bằng bắp bò mua ở hàng thịt chợ tươi.",
-      "Hành tây nhỏ: loại đông lạnh hoặc ngâm chua ở Villa Market hoặc Gourmet Market. Có thể thay bằng hành tím nhỏ (หอมแดง, hom daeng), đã bóc vỏ; hành tím ngọt hơn và dễ mua ở chợ tươi.",
+      "Hành tây nhỏ: loại đông lạnh hoặc ngâm chua ở Villa Market hoặc Gourmet Market. Có thể thay bằng hành khô nhỏ (หอมแดง, hom daeng), đã bóc vỏ; hành khô ngọt hơn và dễ mua ở chợ tươi.",
       "Dầu ô liu (น้ำมันมะกอก, nam man makok): Villa Market hoặc Gourmet Market.",
       "Rượu vang đỏ (ไวน์แดง, wine daeng): quầy rượu của Villa Market hoặc Gourmet Market. Với bản dành cho mẹ sau sinh, dùng nước dùng bò thay thế.",
       "Giấm rượu vang đỏ: Villa Market hoặc Gourmet Market. Có thể thay bằng giấm táo.",
@@ -9974,7 +9974,7 @@ window.RECIPES = [
      "label": "Pháp (Dordogne)",
      "items": [
       "Thịt bò để hầm (paleron, jumeau hoặc gîte): quầy thịt (boucherie) của Leclerc, Carrefour hoặc Intermarché, hoặc hàng thịt địa phương.",
-      "Hành tây nhỏ trắng: quầy đông lạnh (rayon surgelés, Picard hoặc Leclerc), hoặc quầy rau củ quả vào mùa thu. Có thể thay bằng hành tím đã bóc vỏ (échalotes).",
+      "Hành tây nhỏ trắng: quầy đông lạnh (rayon surgelés, Picard hoặc Leclerc), hoặc quầy rau củ quả vào mùa thu. Có thể thay bằng hành khô đã bóc vỏ (échalotes).",
       "Dầu ô liu: khu dầu (rayon épicerie, huiles).",
       "Rượu vang đỏ: khu rượu vang (rayon vins) của Leclerc hoặc Carrefour, hoặc cửa hàng rượu (caviste) ở Bergerac. Với bản cho mẹ sau sinh, dùng nước dùng bò (bouillon de bœuf) thay thế.",
       "Giấm rượu vang đỏ: khu giấm (rayon épicerie, vinaigres).",

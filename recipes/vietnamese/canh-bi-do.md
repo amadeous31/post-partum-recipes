@@ -176,7 +176,7 @@ Bí đỏ mềm, có vị ngọt tự nhiên và dễ tiêu, phù hợp với c�
 - 1 thìa cà phê nước mắm
 - Muối, nêm theo khẩu vị
 - 1 cây hành lá, thái nhỏ
-- Một ít ngò gai (mùi tàu), thái nhỏ
+- Một ít mùi tàu (ngò gai), thái nhỏ
 - Tiêu đen xay, nêm theo khẩu vị
 
 ### Dụng cụ
@@ -198,7 +198,7 @@ Bí đỏ mềm, có vị ngọt tự nhiên và dễ tiêu, phù hợp với c�
 8. Đổ nước vào, đun sôi khoảng 10 phút đến khi bí mềm.
 9. Cho thịt đã xào trở lại nồi, đun liu riu 5 đến 7 phút.
 10. Nêm muối, hạt nêm và nước mắm, rồi nếm thử.
-11. Rắc hành lá, ngò gai và tiêu đen, rồi tắt bếp.
+11. Rắc hành lá, mùi tàu và tiêu đen, rồi tắt bếp.
 
 ### Mẹo
 - Đừng đun bí quá lâu, nếu không bí sẽ nát.

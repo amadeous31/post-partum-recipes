@@ -4,7 +4,7 @@ cuisine: chinese
 native_name: 麻油猪肝
 title_en: Sesame Oil Pork Liver with Ginger
 title_fr: Foie de porc sauté au gingembre et à l'huile de sésame
-title_vi: Gan lợn xào dầu mè gừng
+title_vi: Gan lợn xào dầu vừng gừng
 tags: [main, pork, meat, iron-rich, warming]
 prep_minutes: 20
 cook_minutes: 10
@@ -152,10 +152,10 @@ Le foie est une bonne source de fer, et le fer est important après les pertes d
 ## VI
 
 ### Tóm tắt
-Những lát gan lợn mỏng được xào nhanh với gừng trong dầu mè và một chút rượu gạo. Đây là món truyền thống giàu sắt cho những tuần sau sinh, chỉ mất khoảng mười phút để nấu.
+Những lát gan lợn mỏng được xào nhanh với gừng trong dầu vừng và một chút rượu gạo. Đây là món truyền thống giàu sắt cho những tuần sau sinh, chỉ mất khoảng mười phút để nấu.
 
 ### Vì sao tốt cho mẹ sau sinh
-Gan là nguồn sắt dồi dào, và sắt rất quan trọng sau khi mất máu lúc sinh. Theo truyền thống, người ta ăn gan cùng gừng và dầu mè, đều là thức ăn có tính ấm. Gừng cũng được dùng trong nhiều món ăn ở cữ để giúp dạ dày dễ chịu. Gan có nhiều cholesterol nên không nên ăn mỗi ngày.
+Gan là nguồn sắt dồi dào, và sắt rất quan trọng sau khi mất máu lúc sinh. Theo truyền thống, người ta ăn gan cùng gừng và dầu vừng, đều là thức ăn có tính ấm. Gừng cũng được dùng trong nhiều món ăn ở cữ để giúp dạ dày dễ chịu. Gan có nhiều cholesterol nên không nên ăn mỗi ngày.
 
 ### Nguyên liệu
 - 225 g gan lợn
@@ -165,7 +165,7 @@ Gan là nguồn sắt dồi dào, và sắt rất quan trọng sau khi mất má
 - 1/4 thìa cà phê tiêu trắng
 - 2 thìa cà phê bột năng (bột ngô)
 - 30 g gừng tươi, thái sợi mỏng
-- 2 thìa canh dầu mè
+- 2 thìa canh dầu vừng
 - 1 thìa canh dầu ăn không mùi
 - 2 cọng hành lá, cắt khúc ngắn
 
@@ -181,7 +181,7 @@ Gan là nguồn sắt dồi dào, và sắt rất quan trọng sau khi mất má
 2. Vớt gan, đổ bỏ nước, rồi thái gan thành lát dày khoảng 4 mm.
 3. Trộn gan với 2 thìa cà phê rượu, xì dầu, 1/4 thìa cà phê muối, tiêu trắng và bột năng, để yên 10 phút.
 4. Đun sôi nhẹ một nồi nước, thả gan vào trong 30 giây, rồi vớt ra và rửa dưới nước lạnh.
-5. Đun dầu mè và dầu ăn trong chảo trên lửa vừa nhỏ. Cho gừng vào xào khoảng 1 phút, đến khi thơm.
+5. Đun dầu vừng và dầu ăn trong chảo trên lửa vừa nhỏ. Cho gừng vào xào khoảng 1 phút, đến khi thơm.
 6. Vặn lửa vừa to, cho gan vào xào khoảng 1 phút, đến khi vừa chín tới.
 7. Đổ 1 thìa cà phê rượu còn lại vào, đảo một lần, rồi cho hành lá vào.
 8. Nêm thêm một chút muối nếu cần, rồi ăn nóng ngay.
@@ -190,9 +190,9 @@ Gan là nguồn sắt dồi dào, và sắt rất quan trọng sau khi mất má
 - Chỉ nấu gan đến khi giữa miếng không còn hồng. Gan chín quá sẽ dai.
 - Ăn kèm rau xanh như cải thìa hoặc rau bina (cải bó xôi). Vitamin C trong rau giúp cơ thể hấp thu sắt từ gan.
 - Hàm lượng sắt thay đổi tùy công thức. Một ước tính trên mạng cho một món canh gan tương tự là khoảng 18 mg mỗi khẩu phần.
-- Đừng để dầu mè bốc khói. Giữ lửa vừa phải.
+- Đừng để dầu vừng bốc khói. Giữ lửa vừa phải.
 - Nếu mẹ bị cholesterol cao hoặc thiếu máu, hãy hỏi ý kiến bác sĩ trước khi ăn món này thường xuyên.
-- Phiên bản nhẹ hơn: dùng 1 thìa canh dầu mè thay vì 2, và bỏ dầu ăn. Chảo chống dính nóng sẽ giúp nấu với rất ít mỡ.
+- Phiên bản nhẹ hơn: dùng 1 thìa canh dầu vừng thay vì 2, và bỏ dầu ăn. Chảo chống dính nóng sẽ giúp nấu với rất ít mỡ.
 - Nếu không có gan lợn, có thể thay bằng gan gà. Xào ngắn hơn, khoảng 30 giây mỗi mặt.
 - Ở Pháp, nếu khó tìm rượu Thiệu Hưng, dùng rượu xérès khô thay thế.
 

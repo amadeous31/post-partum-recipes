@@ -155,7 +155,7 @@ Le tofu soyeux est tendre et facile à digérer ; il apporte du calcium et des p
 ## VI
 
 ### Tóm tắt
-Đậu phụ non mềm phủ thịt gà băm, hấp khoảng 12 phút, sau đó rưới dầu mè nóng, hành lá và gừng. Món này nhanh, nhẹ và chỉ cần một xửng hấp.
+Đậu phụ non mềm phủ thịt gà băm, hấp khoảng 12 phút, sau đó rưới dầu vừng nóng, hành lá và gừng. Món này nhanh, nhẹ và chỉ cần một xửng hấp.
 
 ### Vì sao tốt cho mẹ sau sinh
 Đậu phụ non mềm và dễ tiêu, cung cấp canxi và đạm thực vật. Thịt gà băm cho đạm hoàn chỉnh mà không có nhiều mỡ. Gừng và hành lá theo truyền thống dùng để làm ấm cơ thể và làm đậm vị mà không cần nhiều muối.
@@ -169,7 +169,7 @@ Le tofu soyeux est tendre et facile à digérer ; il apporte du calcium et des p
 - Một chút tiêu trắng xay
 - 2 cọng hành lá: phần trắng băm nhỏ, phần xanh thái mỏng
 - 15 g gừng tươi, thái sợi nhỏ
-- 1 thìa canh dầu mè ép lạnh, đã rang
+- 1 thìa canh dầu vừng ép lạnh, đã rang
 - 1 thìa cà phê xì dầu ít natri
 
 ### Dụng cụ
@@ -187,7 +187,7 @@ Le tofu soyeux est tendre et facile à digérer ; il apporte du calcium et des p
 4. Đun sôi nước trong xửng hấp.
 5. Đặt đĩa vào xửng, đậy nắp và hấp lửa to 10 đến 12 phút, đến khi thịt gà hết hồng.
 6. Trong lúc đó, cho phần trắng của hành lá và sợi gừng vào bát chịu nhiệt.
-7. Đun dầu mè trong nồi nhỏ trên lửa nhỏ, đến khi dầu ấm và bắt đầu óng ánh. Không để dầu bốc khói.
+7. Đun dầu vừng trong nồi nhỏ trên lửa nhỏ, đến khi dầu ấm và bắt đầu óng ánh. Không để dầu bốc khói.
 8. Rót dầu ấm lên hành và gừng trong bát. Để yên trong lúc đậu phụ hấp xong.
 9. Nhấc đĩa ra khỏi xửng. Nghiêng nhẹ đĩa và đổ bỏ nước thừa.
 10. Rắc phần xanh của hành lá lên đậu phụ và thịt gà.

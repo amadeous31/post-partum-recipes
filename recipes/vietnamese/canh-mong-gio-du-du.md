@@ -153,7 +153,7 @@ Le pied de porc donne un bouillon riche et chaud, et la longue cuisson rend la v
 ## VI
 
 ### Tóm tắt
-Canh móng giò và đu đủ xanh, trong và hơi ngọt, thơm mùi hành lá và ngò gai. Đây là món canh đơn giản mà nhiều gia đình nấu cho mẹ sau khi sinh.
+Canh móng giò và đu đủ xanh, trong và hơi ngọt, thơm mùi hành lá và mùi tàu. Đây là món canh đơn giản mà nhiều gia đình nấu cho mẹ sau khi sinh.
 
 ### Vì sao tốt cho mẹ sau sinh
 Móng giò cho nước dùng đậm và ấm, hầm lâu nên thịt mềm và dễ ăn. Theo truyền thống, trong những tuần đầu sau sinh, người ta thường cho sản phụ ăn canh nóng, nấu chín thay vì đồ lạnh. Thịt lợn cung cấp protein và sắt, còn đu đủ xanh cung cấp chất xơ và vitamin C. Nhiều gia đình cũng nấu món này vì được cho là giúp lợi sữa. Điều này chưa có bằng chứng khoa học rõ ràng, nên hãy coi đây là một bữa ăn bổ dưỡng, không phải thuốc chữa.
@@ -163,7 +163,7 @@ Móng giò cho nước dùng đậm và ấm, hầm lâu nên thịt mềm và d
 - 1 quả đu đủ xanh cỡ vừa (khoảng 600 g)
 - 2 củ hành khô, băm nhỏ
 - 2 cây hành lá, băm nhỏ
-- 1 bó nhỏ ngò gai (mùi tàu), băm nhỏ
+- 1 bó nhỏ mùi tàu (ngò gai), băm nhỏ
 - 1 thìa canh dầu ăn
 - 1 thìa canh nước mắm
 - 1 thìa cà phê muối
@@ -189,15 +189,15 @@ Móng giò cho nước dùng đậm và ấm, hầm lâu nên thịt mềm và d
 8. Đun sôi, hạ lửa và vớt bọt.
 9. Đun liu riu khoảng 1 giờ, đến khi móng giò mềm.
 10. Cho đu đủ vào nấu khoảng 10 phút, đến khi đu đủ mềm.
-11. Cho hành lá và ngò gai vào, đun sôi 1 phút rồi tắt bếp.
+11. Cho hành lá và mùi tàu vào, đun sôi 1 phút rồi tắt bếp.
 
 ### Mẹo
 - Nếm nước canh trước khi ăn, thêm chút muối hoặc nước mắm nếu cần.
 - Đu đủ xanh có nhựa, có thể làm rát miệng. Ngâm trước sẽ giảm nhựa.
-- Ở ngoài Việt Nam, dùng rau mùi thông thường hoặc mùi tây nếu khó tìm ngò gai.
+- Ở ngoài Việt Nam, dùng rau mùi thông thường hoặc mùi tây nếu khó tìm mùi tàu.
 - Có thể để canh trong tủ lạnh tối đa 3 ngày. Đun sôi lại trước khi ăn.
 - Lượng sữa phụ thuộc chủ yếu vào việc cho con bú thường xuyên, nghỉ ngơi, uống đủ nước và ăn uống đầy đủ. Nếu lo lắng về sữa, hãy hỏi bác sĩ hoặc nữ hộ sinh.
-- Phiên bản nhẹ hơn: để canh qua đêm trong tủ lạnh, rồi vớt lớp mỡ đã đông trên mặt trước khi hâm nóng. Giảm hạt nêm và nước mắm, và dùng hành lá và ngò gai để tạo hương vị.
+- Phiên bản nhẹ hơn: để canh qua đêm trong tủ lạnh, rồi vớt lớp mỡ đã đông trên mặt trước khi hâm nóng. Giảm hạt nêm và nước mắm, và dùng hành lá và mùi tàu để tạo hương vị.
 - Ở Dordogne, nếu khó tìm đu đủ xanh, dùng su su (christophine), nấu cùng thời gian.
 - Nếu khó tìm hạt nêm, dùng một chút muối và một chút bột nêm gà thay thế. Nếm dần khi nấu.
 

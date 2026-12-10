@@ -212,7 +212,7 @@ Chúng tôi không tìm thấy phong tục Hy Lạp nào dành cho mẹ sau sinh
 ### Mua ở đâu
 **Bangkok**
 - Thịt bò hầm (เนื้อน่อง, nuea nong, hoặc bắp bò): quầy thịt của Villa Market hoặc Gourmet Market (thịt bò nhập khẩu, hỏi mua bắp hoặc thịt vai), hoặc hàng thịt bò kiểu phương Tây ở Sukhumvit hay Silom. Có thể thay bằng bắp bò mua ở hàng thịt chợ tươi.
-- Hành tây nhỏ: loại đông lạnh hoặc ngâm chua ở Villa Market hoặc Gourmet Market. Có thể thay bằng hành tím nhỏ (หอมแดง, hom daeng), đã bóc vỏ; hành tím ngọt hơn và dễ mua ở chợ tươi.
+- Hành tây nhỏ: loại đông lạnh hoặc ngâm chua ở Villa Market hoặc Gourmet Market. Có thể thay bằng hành khô nhỏ (หอมแดง, hom daeng), đã bóc vỏ; hành khô ngọt hơn và dễ mua ở chợ tươi.
 - Dầu ô liu (น้ำมันมะกอก, nam man makok): Villa Market hoặc Gourmet Market.
 - Rượu vang đỏ (ไวน์แดง, wine daeng): quầy rượu của Villa Market hoặc Gourmet Market. Với bản dành cho mẹ sau sinh, dùng nước dùng bò thay thế.
 - Giấm rượu vang đỏ: Villa Market hoặc Gourmet Market. Có thể thay bằng giấm táo.
@@ -224,7 +224,7 @@ Chúng tôi không tìm thấy phong tục Hy Lạp nào dành cho mẹ sau sinh
 
 **Pháp (Dordogne)**
 - Thịt bò để hầm (paleron, jumeau hoặc gîte): quầy thịt (boucherie) của Leclerc, Carrefour hoặc Intermarché, hoặc hàng thịt địa phương.
-- Hành tây nhỏ trắng: quầy đông lạnh (rayon surgelés, Picard hoặc Leclerc), hoặc quầy rau củ quả vào mùa thu. Có thể thay bằng hành tím đã bóc vỏ (échalotes).
+- Hành tây nhỏ trắng: quầy đông lạnh (rayon surgelés, Picard hoặc Leclerc), hoặc quầy rau củ quả vào mùa thu. Có thể thay bằng hành khô đã bóc vỏ (échalotes).
 - Dầu ô liu: khu dầu (rayon épicerie, huiles).
 - Rượu vang đỏ: khu rượu vang (rayon vins) của Leclerc hoặc Carrefour, hoặc cửa hàng rượu (caviste) ở Bergerac. Với bản cho mẹ sau sinh, dùng nước dùng bò (bouillon de bœuf) thay thế.
 - Giấm rượu vang đỏ: khu giấm (rayon épicerie, vinaigres).

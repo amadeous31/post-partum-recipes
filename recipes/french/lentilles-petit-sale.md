@@ -154,7 +154,7 @@ Nous n'avons trouvé aucune tradition post-partum pour ce plat. Les lentilles ap
 Đậu lăng xanh được nấu cùng cà rốt, hành tây và bó gia vị, sau đó thêm thịt ba chỉ muối và xúc xích Morteau. Đây là món ăn một nồi, no bụng, giống bữa tối ở trang trại kiểu Pháp.
 
 ### Vì sao tốt cho mẹ sau sinh
-Chúng tôi không tìm thấy tục lệ sau sinh nào dành cho món này. Đậu lăng cung cấp sắt từ thực vật và chất xơ, còn cà rốt cung cấp vitamin. Tuy nhiên, thịt ba chỉ muối và xúc xích Morteau rất béo và mặn, trái với nguyên tắc sau sinh là ăn đạm nạc và ít muối. Bằng chứng riêng về đậu lăng còn hạn chế, nên hãy xem đây là nguồn sắt chung, không phải thuốc chữa thiếu sắt. Món ăn sẽ ngon và tốt hơn khi dùng thịt heo nạc, như đã nêu trong mục mẹo điều chỉnh.
+Chúng tôi không tìm thấy tục lệ sau sinh nào dành cho món này. Đậu lăng cung cấp sắt từ thực vật và chất xơ, còn cà rốt cung cấp vitamin. Tuy nhiên, thịt ba chỉ muối và xúc xích Morteau rất béo và mặn, trái với nguyên tắc sau sinh là ăn đạm nạc và ít muối. Bằng chứng riêng về đậu lăng còn hạn chế, nên hãy xem đây là nguồn sắt chung, không phải thuốc chữa thiếu sắt. Món ăn sẽ ngon và tốt hơn khi dùng thịt lợn nạc, như đã nêu trong mục mẹo điều chỉnh.
 
 ### Nguyên liệu
 - 400 g đậu lăng xanh (đậu lăng xanh Puy hoặc loại tương tự)
@@ -191,7 +191,7 @@ Chúng tôi không tìm thấy tục lệ sau sinh nào dành cho món này. Đ�
 - Nhờ người bán thịt chuẩn bị sẵn thịt ba chỉ đã muối để đỡ mất thời gian.
 - Thức ăn thừa để được 2 ngày trong tủ lạnh, hâm lại rất ngon với chút nước.
 - Ăn kèm rau xanh hoặc vài giọt giấm. Chất chua giúp cơ thể hấp thu sắt từ thực vật tốt hơn.
-- Điều chỉnh sau sinh: thay thịt ba chỉ và xúc xích Morteau bằng khoảng 300 g thịt heo nạc (vai, hoặc giò heo nạc xông khói), vớt bỏ mỡ trong nồi, và không thêm muối. Cuối cùng cho một nắm lớn rau bó xôi (épinards) hoặc cải cầu vồng (blettes) vào, rồi vắt chút nước chanh hoặc giấm.
+- Điều chỉnh sau sinh: thay thịt ba chỉ và xúc xích Morteau bằng khoảng 300 g thịt lợn nạc (vai, hoặc giò heo nạc xông khói), vớt bỏ mỡ trong nồi, và không thêm muối. Cuối cùng cho một nắm lớn rau bó xôi (épinards) hoặc cải cầu vồng (blettes) vào, rồi vắt chút nước chanh hoặc giấm.
 
 ### Mua ở đâu
 **Bangkok**

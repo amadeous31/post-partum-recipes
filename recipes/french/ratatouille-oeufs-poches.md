@@ -178,7 +178,7 @@ Trứng cung cấp choline, vitamin D và biotin, tốt cho não, dây thần ki
 5. Cho cà chua, hỗn hợp thảo mộc Provence, một chút muối và tiêu vào, rồi đảo đều.
 6. Đậy nắp, hầm nhỏ lửa trong 20 phút, thỉnh thoảng đảo, cho đến khi rau củ rất mềm.
 7. Dùng mặt sau của thìa, ấn 3 chỗ lõm nhỏ vào rau củ.
-8. Đập một quả trứng vào chén nhỏ, rồi trượt vào một chỗ lõm. Làm tương tự với 2 quả còn lại.
+8. Đập một quả trứng vào bát nhỏ, rồi trượt vào một chỗ lõm. Làm tương tự với 2 quả còn lại.
 9. Đậy nắp, nấu 5 đến 6 phút, cho đến khi lòng trắng đông lại nhưng lòng đỏ vẫn mềm, hoặc nấu lâu hơn nếu thích.
 10. Mỗi phần ăn kèm một quả trứng đặt lên rau củ, và một lát bánh mì.
 
