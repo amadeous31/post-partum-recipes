@@ -4,6 +4,7 @@ cuisine: vietnamese
 native_name: Canh bí đỏ nấu tôm tươi
 title_en: Kabocha Pumpkin and Fresh Shrimp Soup
 title_fr: Soupe de potimarron et crevettes fraîches
+title_vi: Canh bí đỏ nấu tôm tươi
 tags: [soup, seafood, recovery, digestion]
 prep_minutes: 15
 cook_minutes: 15
@@ -134,3 +135,62 @@ Le potimarron est riche en bêta-carotène, que le corps transforme en vitamine 
 - Bouillon de volaille ou de légumes sans sel ajouté : rayon épicerie.
 - Ciboule (oignons nouveaux) : rayon fruits et légumes.
 - Nuoc-mâm doux : rayon produits du monde ou épicerie asiatique à Périgueux ou Bergerac. Substitut : un peu plus de sel.
+
+## VI
+
+### Tóm tắt
+Canh bí đỏ và tôm tươi, vị ngọt tự nhiên trong nước dùng thanh. Bí đỏ tạo ra toàn bộ vị ngọt nên không cần đường.
+
+### Vì sao tốt cho mẹ sau sinh
+Bí đỏ (kabocha) giàu beta-carotene, cơ thể chuyển hóa thành vitamin A, và bí mềm, dễ tiêu. Tôm cung cấp protein nạc, khoáng chất như selen, và vị nhẹ. Bí đỏ còn là loại rau giàu chất xơ, nhiều gia đình cho ăn để giúp tiêu hóa đều đặn.
+
+### Nguyên liệu
+- 250 g bí đỏ, gọt vỏ, bỏ hạt và cắt khối vuông 3 cm
+- 200 g tôm tươi sống, bóc vỏ và bỏ chỉ đen trên lưng
+- 2 củ hành khô, đập dập nhẹ
+- 1 lít nước dùng gà hoặc rau củ nhẹ (không mặn hoặc ít mặn)
+- 1 thìa cà phê nước mắm nhạt, pha với 1 thìa cà phê nước
+- 1/2 thìa cà phê muối biển mịn
+- 2 cây hành lá, thái nhỏ
+- Một chút tiêu trắng xay
+
+### Dụng cụ
+- Nồi vừa có nắp (2 đến 3 lít)
+- Thớt và dao sắc
+- Dao gọt vỏ
+- Thìa gỗ, để dằn bí
+- Môi múc canh
+- Bát nhỏ
+
+### Cách làm
+1. Bóc vỏ tôm, bỏ vỏ và chỉ đen dọc lưng, rồi rửa sạch và để ráo.
+2. Cho hành khô và nước dùng vào nồi, đun sôi lửa vừa đến to.
+3. Thả bí đỏ vào, hạ lửa và đun liu riu 10 đến 12 phút, đến khi xiên dĩa xuyên qua bí dễ dàng.
+4. Dùng thìa ấn vài miếng bí vào thành nồi để nước dùng hơi sánh.
+5. Cho nước mắm đã pha loãng và muối vào, khuấy đều. Nếm thử.
+6. Thả tôm vào, nấu 2 phút đến khi tôm đỏ hồng và cong lại.
+7. Tắt bếp.
+8. Múc canh ra bát, rắc hành lá và một chút tiêu trắng.
+
+### Mẹo
+- Để nước dùng đậm hơn, luộc vỏ tôm trong nước 10 phút, lọc lấy nước, dùng thay cho nước dùng mua sẵn.
+- Vỏ bí đỏ ăn được khi nấu chín, nhưng gọt vỏ sẽ làm canh mịn hơn.
+- Đừng nấu tôm quá lâu, nếu không tôm sẽ dai.
+- Có thể để trong tủ lạnh tối đa 1 ngày. Hâm nóng nhẹ lửa và không để canh sôi.
+
+### Mua ở đâu
+**Bangkok**
+- Bí đỏ (ฟักทอง, fak thong): chợ tươi ở talat sot, hoặc quầy rau củ ở Tops hoặc Gourmet Market.
+- Tôm tươi (กุ้งสด, kung sot): quầy hải sản ở talat sot, hoặc quầy hải sản tươi ở Tops hoặc Villa Market.
+- Hành khô (หอมแดง, hom daeng): talat sot.
+- Hành lá (ต้นหอม, ton hom): quầy rau bất kỳ ở chợ.
+- Nước dùng nhạt: tự nấu, hoặc bột nêm không muối ở quầy gia vị của Tops hoặc Villa Market.
+- Nước mắm nhạt (น้ำปลา, nam pla): quầy nước chấm ở Tops hoặc Lotus's.
+
+**Pháp (Dordogne)**
+- Potimarron (bí đỏ loại nhỏ, thay cho kabocha): quầy rau củ (rayon fruits et légumes), vào mùa thu. Chọn quả nhỏ, thịt màu cam đậm.
+- Tôm sống đã bóc vỏ, tươi hoặc đông lạnh (crevettes crues décortiquées, fraîches ou surgelées): quầy hải sản (poissonnerie) hoặc quầy đông lạnh (rayon surgelés) của Leclerc, Carrefour hoặc Intermarché.
+- Hành khô (échalotes): quầy rau củ (rayon fruits et légumes).
+- Nước dùng gia cầm hoặc rau củ không thêm muối (bouillon de volaille ou de légumes, sans sel ajouté): quầy đồ khô (rayon épicerie).
+- Hành lá (ciboule, oignons nouveaux): quầy rau củ (rayon fruits et légumes).
+- Nước mắm nhạt (nuoc-mâm doux): quầy đồ thế giới (rayon produits du monde) hoặc cửa hàng châu Á. Thay thế: thêm một chút muối.

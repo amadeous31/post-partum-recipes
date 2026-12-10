@@ -4,6 +4,7 @@ cuisine: vietnamese
 native_name: Canh móng giò đu đủ xanh
 title_en: Pork Trotter and Green Papaya Soup
 title_fr: Soupe de pied de porc et papaye verte
+title_vi: Canh móng giò đu đủ xanh
 tags: [soup, pork, meat, digestion, recovery]
 prep_minutes: 20
 cook_minutes: 75
@@ -148,3 +149,69 @@ Le pied de porc donne un bouillon riche et chaud, et la longue cuisson rend la v
 - Échalotes et oignon nouveau : rayon fruits et légumes.
 - Coriandre dentelée : rare en France. Substitut : coriandre ou persil plat.
 - Hạt nêm : épicerie asiatique. Substitut : sel et bouillon en poudre.
+
+## VI
+
+### Tóm tắt
+Canh móng giò và đu đủ xanh, trong và hơi ngọt, thơm mùi hành lá và ngò gai. Đây là món canh đơn giản mà nhiều gia đình nấu cho mẹ sau khi sinh.
+
+### Vì sao tốt cho mẹ sau sinh
+Móng giò cho nước dùng đậm và ấm, hầm lâu nên thịt mềm và dễ ăn. Theo truyền thống, trong những tuần đầu sau sinh, người ta thường cho sản phụ ăn canh nóng, nấu chín thay vì đồ lạnh. Thịt lợn cung cấp protein và sắt, còn đu đủ xanh cung cấp chất xơ và vitamin C. Nhiều gia đình cũng nấu món này vì được cho là giúp lợi sữa. Điều này chưa có bằng chứng khoa học rõ ràng, nên hãy coi đây là một bữa ăn bổ dưỡng, không phải thuốc chữa.
+
+### Nguyên liệu
+- 500 g móng giò, chặt thành miếng
+- 1 quả đu đủ xanh cỡ vừa (khoảng 600 g)
+- 2 củ hành khô, băm nhỏ
+- 2 cây hành lá, băm nhỏ
+- 1 bó nhỏ ngò gai (mùi tàu), băm nhỏ
+- 1 thìa canh dầu ăn
+- 1 thìa canh nước mắm
+- 1 thìa cà phê muối
+- 1 thìa cà phê hạt nêm (hoặc mì chính)
+- 2 lít nước
+
+### Dụng cụ
+- Nồi lớn có nắp (khoảng 3 lít), để nấu móng giò và nước dùng
+- Chảo nhỏ, để phi hành khô
+- Thìa lớn hoặc thìa vớt bọt, để vớt bọt
+- Rổ hoặc rây, để ráo móng giò và đu đủ
+- Môi múc canh, để múc canh
+- Thớt, dao sắc, và thìa để nạo hạt đu đủ
+
+### Cách làm
+1. Rửa móng giò và chặt thành miếng.
+2. Chần móng giò trong nước sôi khoảng 2 phút, rồi vớt ra và rửa sạch.
+3. Gọt vỏ đu đủ xanh, bỏ hạt và cắt thành miếng vừa ăn.
+4. Ngâm đu đủ trong nước sạch 10 phút để giảm nhựa dính, rồi để ráo.
+5. Đun nóng dầu, phi thơm hành khô.
+6. Cho móng giò vào xào 2 phút.
+7. Nêm nước mắm, muối và hạt nêm, rồi đổ 2 lít nước vào.
+8. Đun sôi, hạ lửa và vớt bọt.
+9. Đun liu riu khoảng 1 giờ, đến khi móng giò mềm.
+10. Cho đu đủ vào nấu khoảng 10 phút, đến khi đu đủ mềm.
+11. Cho hành lá và ngò gai vào, đun sôi 1 phút rồi tắt bếp.
+
+### Mẹo
+- Nếm nước canh trước khi ăn, thêm chút muối hoặc nước mắm nếu cần.
+- Đu đủ xanh có nhựa, có thể làm rát miệng. Ngâm trước sẽ giảm nhựa.
+- Ở ngoài Việt Nam, dùng rau mùi thông thường hoặc mùi tây nếu khó tìm ngò gai.
+- Có thể để canh trong tủ lạnh tối đa 3 ngày. Đun sôi lại trước khi ăn.
+- Lượng sữa phụ thuộc chủ yếu vào việc cho con bú thường xuyên, nghỉ ngơi, uống đủ nước và ăn uống đầy đủ. Nếu lo lắng về sữa, hãy hỏi bác sĩ hoặc nữ hộ sinh.
+- Phiên bản nhẹ hơn: để canh qua đêm trong tủ lạnh, rồi vớt lớp mỡ đã đông trên mặt trước khi hâm nóng. Giảm hạt nêm và nước mắm, và dùng hành lá và ngò gai để tạo hương vị.
+- Ở Dordogne, nếu khó tìm đu đủ xanh, dùng su su (christophine), nấu cùng thời gian.
+- Nếu khó tìm hạt nêm, dùng một chút muối và một chút bột nêm gà thay thế. Nếm dần khi nấu.
+
+### Mua ở đâu
+**Bangkok**
+- Móng giò (ขาหมู, kha mu): quầy thịt của Tops hoặc Lotus's, hoặc người bán thịt ở chợ tươi. Nhờ họ chặt thành miếng.
+- Đu đủ xanh (มะละกอดิบ, ma la ko dip): chợ tươi. Chọn quả cứng, xanh hoàn toàn.
+- Hành khô (หอมแดง, hom daeng) và hành lá (ต้นหอม, ton hom): chợ tươi.
+- Ngò gai (mùi tàu): nhờ người bán tìm culantro (ผักชีฝรั่ง). Thay thế: rau mùi thông thường (ผักชี).
+- Hạt nêm: quầy đồ châu Á ở Villa Market, hoặc cửa hàng Việt Nam. Thay thế: bột gia vị Thái (ผงปรุงรส).
+
+**Pháp (Dordogne)**
+- Móng giò lợn (pieds de porc): quầy thịt (boucherie). Nhờ người bán chặt thành miếng.
+- Đu đủ xanh: cửa hàng châu Á ở Périgueux hoặc Bergerac. Thay thế: su su (christophine) ở chợ hoặc cửa hàng châu Á.
+- Hành khô và hành lá: quầy rau củ (rayon fruits et légumes).
+- Ngò gai: hiếm ở Pháp. Thay thế: rau mùi thông thường hoặc mùi tây lá phẳng.
+- Hạt nêm: cửa hàng châu Á. Thay thế: muối và bột nêm gà.

@@ -4,6 +4,7 @@ cuisine: vietnamese
 native_name: Cá lóc kho tộ
 title_en: Clay-Pot Caramelised Snakehead Fish
 title_fr: Poisson serpent caramélisé en terrine
+title_vi: Cá quả kho tộ
 tags: [main, fish, warming, recovery, digestion]
 prep_minutes: 30
 cook_minutes: 45
@@ -160,3 +161,75 @@ Dans la tradition vietnamienne, le poisson est une protéine douce et facile à 
 - Hạt nêm : épicerie asiatique. Substitut : sel et bouillon en poudre.
 - Nuoc-mâm : rayon produits du monde ou épicerie asiatique.
 - Échalotes, ail, piments, oignon nouveau : rayon fruits et légumes.
+
+## VI
+
+### Tóm tắt
+Cá quả (cá lóc) kho chậm trong nước dừa, nước mắm và nước màu cho đến khi nước kho sánh và bóng. Người miền Nam thường kho cá trong nồi đất, và tên món ăn cũng từ đó mà ra.
+
+### Vì sao tốt cho mẹ sau sinh
+Trong truyền thống Việt Nam, cá là món đạm nhẹ, dễ tiêu, và cá quả thường được cho người đang hồi phục sức khỏe ăn. Hạt tiêu đen làm ấm cơ thể. Kho lâu làm cá mềm, dễ ăn khi mẹ còn mệt. Cá cung cấp protein và một ít chất béo tốt.
+
+### Nguyên liệu
+- 800 g cá quả (cá lóc), đã làm sạch
+- 1 quả dừa tươi, lấy nước (khoảng 500 ml)
+- 1 củ tỏi, bóc vỏ
+- 4 củ hành khô, bóc vỏ
+- 4 quả ớt
+- 2 cây hành lá, cắt khúc
+- 3 thìa canh nước mắm
+- 1 thìa canh đường
+- 1 thìa canh nước màu (caramel)
+- 1 thìa cà phê muối
+- 1 thìa cà phê tiêu đen
+- 1 thìa cà phê hạt nêm
+- 2 thìa canh dầu ăn
+- Một quả chanh, để rửa cá
+
+### Dụng cụ
+- Nồi đất (nồi kho tộ) có nắp, lựa chọn truyền thống. Thay thế: nồi gang tráng men nhỏ hoặc xoong dày có nắp
+- Chảo, để phi tỏi và hành khô
+- Cối và chày, hoặc bát dày và sống dao, để giã tỏi và hành khô
+- Môi hoặc thìa gỗ, để múc nước kho rưới lên cá
+- Thìa vớt bọt
+- Dao sắc và thớt, để thái ớt và hành lá
+
+### Cách làm
+1. Bỏ đầu, vảy và ruột cá, rồi rửa sạch.
+2. Ngâm cá trong nước muối loãng pha nước cốt chanh trong 10 phút, sau đó rửa lại và để ráo.
+3. Giã nhuyễn một nửa tỏi và hành khô, và băm nhỏ một nửa số ớt.
+4. Trộn nước mắm, đường, nước màu, muối, tiêu đen và hạt nêm.
+5. Trộn đều cá với hỗn hợp nước mắm, tỏi và hành đã giã cùng ớt băm, rồi ướp 30 phút.
+6. Phi thơm phần tỏi và hành khô còn lại (giữ nguyên củ) trong dầu.
+7. Đổ nước dừa vào và đun sôi lớn.
+8. Cho cá và phần ớt còn lại vào, rồi kho lửa nhỏ, vớt bọt thường xuyên.
+9. Thường xuyên múc nước kho rưới lên cá trong khoảng 15 phút, cho đến khi nước cạn bớt khoảng một phần ba.
+10. Thêm nước dừa sôi vào và tiếp tục kho đến khi cá mềm và nước kho sánh.
+11. Rắc tiêu đen và hành lá trước khi ăn.
+
+### Mẹo
+- Khi thêm nước vào nồi, luôn dùng nước dừa hoặc nước sôi, không dùng nước lạnh.
+- Cá có mùi tanh nặng có thể ngâm trong nước vo gạo trước khi nấu.
+- Ở ngoài Việt Nam, dùng cá rô phi hoặc cá trê, loại thịt chắc và giữ dạng tốt. Cá quả hiếm khi được bán ở đó.
+- Nước màu có bán ở cửa hàng tạp hóa châu Á. Nếu không có, vài giọt nước tương đậm màu cũng cho màu tương tự.
+- Có thể để trong tủ lạnh tối đa 2 ngày và hâm nóng nhẹ lửa.
+- Phiên bản nhẹ hơn: giảm một nửa đường hoặc bỏ đường, bỏ nước màu. Dùng vài giọt nước tương đậm để tạo màu. Pha loãng nước mắm với 3 thìa canh nước trước, và vớt bớt dầu trên mặt.
+- Nếu khó tìm hạt nêm, dùng một chút muối và một chút bột nêm gà thay thế. Nếm dần khi nấu.
+
+### Mua ở đâu
+**Bangkok**
+- Cá quả (ปลาช่อน, pla chon): chợ tươi. Nhờ người bán cá làm sạch và bỏ vảy.
+- Dừa xanh (มะพร้าวอ่อน, ma phrao on): chợ tươi, để lấy nước dừa.
+- Hành khô (หอมแดง, hom daeng) và tỏi (กระเทียม, kratiam): chợ bất kỳ.
+- Ớt hiểm (พริกขี้หนู, phrik khi nu): chợ bất kỳ.
+- Nước mắm (น้ำปลา, nam pla): siêu thị nào cũng có. Chọn loại nhạt.
+- Nước màu (caramel, nước màu) của Việt Nam: cửa hàng tạp hóa Việt Nam hoặc châu Á. Thay thế: nước tương đậm.
+- Hạt nêm: quầy đồ châu Á ở Villa Market hoặc Tops, hoặc cửa hàng Việt Nam. Thay thế: bột gia vị Thái (ผงปรุงรส, phong prung rot).
+
+**Pháp (Dordogne)**
+- Cá quả (cá lóc): hiếm ở Pháp. Thay thế: cá rô phi (tilapia), hoặc cá trê (silure) của người bán cá.
+- Dừa tươi: đôi khi có ở Carrefour hoặc Leclerc, hoặc cửa hàng châu Á. Thay thế: nước dừa đóng hộp giấy (eau de coco en brique), ở quầy đồ uống (rayon boissons).
+- Nước màu (caramel): cửa hàng châu Á. Thay thế: nước tương đậm.
+- Hạt nêm: cửa hàng châu Á. Thay thế: muối và bột nêm gà.
+- Nước mắm (nuoc-mâm): quầy đồ thế giới (rayon produits du monde) hoặc cửa hàng châu Á.
+- Hành khô, tỏi, ớt, hành lá: quầy rau củ (rayon fruits et légumes).

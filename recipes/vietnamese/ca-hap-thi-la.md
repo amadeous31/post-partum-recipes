@@ -4,6 +4,7 @@ cuisine: vietnamese
 native_name: Cá hấp thì là
 title_en: Steamed Fish with Dill and Scallions
 title_fr: Poisson vapeur à l'aneth et à l'oignon nouveau
+title_vi: Cá hấp thì là
 tags: [main, fish, recovery, digestion, warming]
 prep_minutes: 15
 cook_minutes: 12
@@ -138,3 +139,64 @@ La cuisson à la vapeur est la façon la plus douce de cuire le poisson, et elle
 - Gingembre frais : rayon fruits et légumes.
 - Huile de sésame pressée à froid : rayon produits du monde. Substitut : huile d'olive vierge extra, du rayon huiles.
 - Nuoc-mâm doux : rayon produits du monde ou épicerie asiatique à Périgueux ou Bergerac. Substitut : un peu plus de sel.
+
+## VI
+
+### Tóm tắt
+Cá trắng tươi hấp trên đĩa cùng gừng, hành lá và thì là. Không rán, không nước sốt nặng, vị ngon đến từ cá và rau thơm.
+
+### Vì sao tốt cho mẹ sau sinh
+Hấp là cách nấu cá nhẹ nhàng nhất, giữ cho thịt cá mềm và mọng nước. Cá cung cấp protein và chất béo omega-3 mà ít chất béo bão hòa. Trong gia đình Việt Nam, thì là từ lâu đã được dùng để giảm đầy hơi, chướng bụng, còn gừng dùng để làm ấm cơ thể.
+
+### Nguyên liệu
+- 600 g cá trắng tươi dạng phi lê hoặc khúc, như cá chép, cá quả hoặc cá chẽm (khoảng 200 g mỗi người)
+- 20 g gừng tươi, thái sợi nhỏ
+- 4 cây hành lá: phần trắng cắt khúc 5 cm, phần xanh thái nhỏ
+- 1 nắm to thì là tươi (khoảng 30 g), băm thô
+- 1/2 thìa cà phê muối biển mịn
+- Một chút tiêu trắng xay
+- 1 thìa cà phê nước mắm nhạt, pha với 1 thìa cà phê nước
+- 1 thìa cà phê dầu vừng ép lạnh hoặc dầu ô liu nguyên chất
+
+### Dụng cụ
+- Xửng hấp: xửng tre, hoặc nồi lớn có vỉ hấp và nắp đậy
+- Đĩa chịu nhiệt vừa để trong xửng hấp
+- Giấy thấm dầu
+- Thớt và dao sắc
+- Dĩa, để thử độ chín của cá
+- Bát nhỏ
+
+### Cách làm
+1. Thấm khô cá bằng giấy thấm dầu. Rắc muối và tiêu trắng lên cá.
+2. Trải một nửa sợi gừng và một nửa khúc hành lá phần trắng lên đĩa.
+3. Đặt cá lên trên, da úp xuống dưới.
+4. Rắc phần gừng và hành trắng còn lại lên cá.
+5. Rưới nước mắm đã pha loãng và dầu lên cá.
+6. Đun nước trong nồi hấp đến khi sôi sùng sục.
+7. Đặt đĩa vào xửng hấp, đậy nắp, hấp lửa to trong 10 đến 12 phút. Cá chín khi thịt chuyển đục và tách ra dễ dàng khi chọc dĩa.
+8. Nhấc đĩa ra cẩn thận, nghiêng nhẹ để đổ bớt nước.
+9. Rắc thì là và phần hành lá xanh lên cá.
+10. Ăn ngay khi còn nóng với cơm trắng.
+
+### Mẹo
+- Chỉ hấp đến khi cá tách thớt. Cá chín quá sẽ khô.
+- Phi lê mỏng chín trong khoảng 8 phút. Khúc dày có thể cần 15 phút.
+- Giữ nước sôi đều. Nếu cần, thêm nước sôi vào nồi hấp.
+- Ăn trong ngày. Cá hấp để lại không hâm nóng được ngon.
+
+### Mua ở đâu
+**Bangkok**
+- Cá quả (ปลาช่อน, pla chon) hoặc cá chẽm (ปลากะพง, pla kapong): quầy cá tươi ở talat sot, hoặc quầy hải sản tươi ở Tops, Gourmet Market hoặc Villa Market. Nhờ người bán lấy phi lê còn da.
+- Thì là tươi (ผักชีลาว, phak chi lao): talat sot, hoặc rau thơm tươi ở Villa Market hay Gourmet Market.
+- Hành lá (ต้นหอม, ton hom): quầy rau bất kỳ ở chợ.
+- Gừng tươi (ขิงแก่, khing kae): talat sot, hoặc quầy rau củ tươi ở Tops.
+- Dầu vừng ép lạnh đã rang: Gourmet Market hoặc Villa Market, hoặc cửa hàng tạp hóa Trung Quốc ở Yaowarat.
+- Nước mắm nhạt (น้ำปลา, nam pla): quầy nước chấm ở Tops hoặc Lotus's.
+
+**Pháp (Dordogne)**
+- Cá vược (bar), cá tráp (dorade) hoặc phi lê cá tuyết (cabillaud): quầy cá (poissonnerie) của Leclerc, Carrefour hoặc Intermarché, hoặc người bán cá ở chợ địa phương.
+- Thì là tươi (aneth frais): quầy rau củ (rayon fruits et légumes), cùng các loại rau thơm tươi.
+- Hành lá (ciboule, oignons nouveaux): quầy rau củ (rayon fruits et légumes).
+- Gừng tươi: quầy rau củ (rayon fruits et légumes).
+- Dầu vừng ép lạnh (huile de sésame pressée à froid): quầy đồ thế giới (rayon produits du monde). Thay thế: dầu ô liu nguyên chất ép lạnh ở quầy dầu ăn.
+- Nước mắm nhạt (nuoc-mâm doux): quầy đồ thế giới (rayon produits du monde) hoặc cửa hàng châu Á ở Périgueux hoặc Bergerac. Thay thế: thêm một chút muối.
