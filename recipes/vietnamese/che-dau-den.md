@@ -34,6 +34,14 @@ Vietnamese families serve warm sweet soups to restore energy, and the golden mon
 - Optional: 200 ml coconut milk, mixed with a pinch of salt, to pour on top
 - Optional: 1 tsp cornstarch (bột năng) dissolved in a little water, to thicken the soup
 
+### Equipment
+- Medium pot with lid (about 3 L)
+- Large bowl, for soaking the beans overnight
+- Sieve or colander, to drain the beans
+- Ladle and skimmer, for the foam
+- Small cup, to dissolve the cornstarch in a little water (optional)
+- Small bowls for serving
+
 ### Steps
 1. Rinse the black beans and remove any floating, damaged or spoiled beans.
 2. Soak the beans in cold water for 6 to 8 hours, or overnight.
@@ -52,6 +60,19 @@ Vietnamese families serve warm sweet soups to restore energy, and the golden mon
 - Dried black beans are sold in Asian and Latin American shops. Rinsed canned black beans work too: cook them with the sugar for about 15 minutes.
 - Cut the sugar if the family prefers a lighter taste.
 - Keep for 2 days in the fridge. Reheat gently.
+- Lighter version: cut the sugar to about 80 g, since the recipe uses 150 to 200 g. Leave out the coconut cream. For natural sweetness, add 4 dried red dates to the pot instead, as the meal planner suggests.
+
+### Where to buy
+**Bangkok**
+- Dried black beans (ถั่วดำ, thua dam): dried-goods stalls at the wet market, in Yaowarat, or at Tops. Canned black beans also work.
+- Coconut cream (กะทิ, ka thi): fresh markets, or the canned section of Tops or Lotus's.
+- Tapioca starch (แป้งมันสำปะหลัง, paeng man sampalang): Tops, Lotus's or the wet market. This is the bột năng.
+- White sugar (น้ำตาลทราย, nam tan sai): any shop.
+
+**France (Dordogne)**
+- Dried black beans (haricots noirs secs): dried-legumes aisle of Carrefour or Leclerc, Asian grocer in Périgueux or Bergerac, or organic shop. Substitute: rinsed tinned black beans.
+- Coconut milk (lait de coco): tinned, in the grocery or produits du monde aisle.
+- Tapioca starch (fécule de manioc, bột năng): Asian grocer or organic shop. Substitute: cornflour (fécule de maïs, Maïzena).
 
 ## FR
 
@@ -68,6 +89,14 @@ Les familles vietnamiennes servent des soupes sucrées et chaudes pour redonner 
 - 1/2 cuillère à café de sel
 - Facultatif : 200 ml de lait de coco, mélangé à une pincée de sel, à verser dessus
 - Facultatif : 1 cuillère à café de fécule de manioc (bột năng) diluée dans un peu d'eau, pour épaissir
+
+### Ustensiles
+- Casserole moyenne avec couvercle (environ 3 L)
+- Grand saladier, pour faire tremper les haricots toute la nuit
+- Passoire, pour égoutter les haricots
+- Louche et écumoire, pour l'écume
+- Petit bol, pour délayer la fécule dans un peu d'eau (facultatif)
+- Petits bols pour servir
 
 ### Étapes
 1. Rincer les haricots noirs et retirer ceux qui flottent, sont abîmés ou gâtés.
@@ -87,3 +116,16 @@ Les familles vietnamiennes servent des soupes sucrées et chaudes pour redonner 
 - Les haricots noirs secs se trouvent dans les épiceries asiatiques et latino-américaines. Les haricots noirs en conserve, rincés, conviennent aussi : les cuire avec le sucre pendant environ 15 minutes.
 - Réduire le sucre si la famille préfère un goût plus léger.
 - Se conserve 2 jours au réfrigérateur. Réchauffer doucement.
+- Version plus légère : réduisez le sucre à environ 80 g, car la recette en prévoit 150 à 200 g. Omettez la crème de coco. Pour une douceur naturelle, ajoutez plutôt 4 jujubes séchés dans la casserole, comme le suggère le planificateur de repas.
+
+### Où acheter
+**Bangkok**
+- Haricots noirs secs (ถั่วดำ, thua dam) : étals de produits secs des marchés frais, Yaowarat, ou Tops. Les haricots noirs en conserve conviennent aussi.
+- Lait de coco (กะทิ, ka thi) : marchés frais, ou rayon conserves de Tops ou Lotus's.
+- Fécule de manioc (แป้งมันสำปะหลัง, paeng man sampalang) : Tops, Lotus's ou marché frais. C'est le bột năng.
+- Sucre blanc (น้ำตาลทราย, nam tan sai) : toutes les boutiques.
+
+**France (Dordogne)**
+- Haricots noirs secs : rayon légumes secs de Carrefour ou Leclerc, épicerie asiatique à Périgueux ou Bergerac, ou magasin bio. Substitut : haricots noirs en conserve, rincés.
+- Lait de coco : en conserve, rayon épicerie ou produits du monde.
+- Fécule de manioc (bột năng) : épicerie asiatique ou magasin bio. Substitut : fécule de maïs (Maïzena).

@@ -69,11 +69,11 @@ Fish gives protein, omega-3 fats and vitamin D, which are useful after birth. Di
 - Extra-virgin olive oil (น้ำมันมะกอกเอ็กซ์ตร้าเวอร์จิ้น): oil shelf at Villa Market or Gourmet Market.
 
 **France (Dordogne)**
-- Filets de bar, de saumon ou de dorade royale : poissonnerie, ou rayon marée de Leclerc, Carrefour ou Intermarché. Substitut : cabillaud, si le bar ou la dorade ne sont pas disponibles.
-- Tomates cerises : rayon fruits et légumes. Substitut : petites tomates rondes coupées en deux.
-- Olives Kalamata : rayon épicerie (apéritifs). Substitut : olives noires dénoyautées.
-- Aneth frais : rayon fines herbes ou marché local. Substitut : aneth séché (rayon épices).
-- Huile d'olive vierge extra : rayon épicerie, huiles.
+- Sea bass, salmon or sea bream fillets: the fishmonger, or the fresh fish counter (rayon marée) at Leclerc, Carrefour or Intermarché. Substitute: cod, if sea bass or sea bream are not available.
+- Cherry tomatoes: fruit and vegetable aisle. Substitute: small round tomatoes, halved.
+- Kalamata olives: grocery aisle, in the aperitif section. Substitute: pitted black olives.
+- Fresh dill: fresh herbs section or the local market. Substitute: dried dill (spice aisle).
+- Extra-virgin olive oil: oil section of the grocery aisle.
 
 ## FR
 

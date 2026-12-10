@@ -37,6 +37,13 @@ Porridge is the classic first food for a mother after birth. It is soft, warm an
 - A small handful of coriander, chopped
 - Ground black pepper, to serve
 
+### Equipment
+- Large heavy pot with lid (about 4 L), with a thick base so the rice does not stick. A slow cooker on low is a good alternative
+- Fine sieve, to clear the broth
+- Ladle and wooden spoon, for stirring
+- Large spoon or skimmer, for the foam
+- Bowls for serving
+
 ### Steps
 1. Rinse the pork trotter and blanch it in boiling water for 2 minutes, then drain and rinse.
 2. Put the trotter in a pot with the 2 litres of water and bring to a boil.
@@ -55,6 +62,21 @@ Porridge is the classic first food for a mother after birth. It is soft, warm an
 - Porridge can be frozen in small portions for later meals.
 - Outside Vietnam, use pork shank or chicken drumsticks if pork trotter is hard to find.
 - For a softer result, cook the rice a little longer, or use a slow cooker on low.
+- Lighter version: skim the fat from the broth before adding the rice, and leave the skin off when you pull the trotter. Use less salt, seasoning powder and fish sauce, and taste before adding more.
+- In Dordogne, use round-grain rice (riz rond) for a creamier porridge. Long-grain rice also works, cooked a little longer.
+
+### Where to buy
+**Bangkok**
+- Pork trotter (ขาหมู, kha mu): wet market butcher, or the meat counter at Tops or Lotus's.
+- Regular long-grain white rice (ข้าวเจ้า, khao chao): any supermarket or market. Jasmine rice also works.
+- Coriander (ผักชี, phak chi) and spring onion (ต้นหอม, ton hom): any market.
+- Seasoning powder (hạt nêm): Asian aisle at Villa Market, or Vietnamese grocers. Substitute: Thai seasoning powder (ผงปรุงรส).
+
+**France (Dordogne)**
+- Pork trotters: butcher (boucherie). Ask for pieds de porc.
+- Round-grain rice (riz rond): rice aisle of any supermarket. Substitute: long-grain rice (riz long).
+- Coriander and spring onion: fruits et légumes aisle.
+- Seasoning powder (hạt nêm): Asian grocer. Substitute: salt and bouillon powder.
 
 ## FR
 
@@ -75,6 +97,13 @@ La bouillie est l'aliment classique de la mère après l'accouchement. Elle est 
 - Une petite poignée de coriandre, hachée
 - Poivre noir moulu, pour servir
 
+### Ustensiles
+- Grande casserole épaisse avec couvercle (environ 4 L), à fond épais pour éviter que le riz n'accroche. Une mijoteuse à feu doux est une bonne alternative
+- Passoire fine, pour filtrer le bouillon
+- Louche et cuillère en bois, pour remuer
+- Grande cuillère ou écumoire, pour l'écume
+- Bols pour servir
+
 ### Étapes
 1. Rincer le pied de porc et le plonger dans l'eau bouillante pendant 2 minutes, puis égoutter et rincer.
 2. Mettre le pied dans une casserole avec les 2 litres d'eau et porter à ébullition.
@@ -93,3 +122,19 @@ La bouillie est l'aliment classique de la mère après l'accouchement. Elle est 
 - La bouillie se congèle en petites portions pour les repas suivants.
 - Hors du Vietnam, utiliser du jarret de porc ou des pilons de poulet si le pied de porc est difficile à trouver.
 - Pour un résultat plus onctueux, prolonger la cuisson du riz, ou utiliser une mijoteuse à feu doux.
+- Version plus légère : retirez la graisse du bouillon avant d'ajouter le riz, et enlevez la couenne en effeuillant le pied. Réduisez le sel, le hạt nêm et le nuoc-mâm, et goûtez avant d'en rajouter.
+- En Dordogne, utilisez du riz rond pour une bouillie plus crémeuse. Le riz long convient aussi, en prolongeant un peu la cuisson.
+- Si le hạt nêm est introuvable, utilisez un peu de sel et une pincée de bouillon de volaille en poudre. Goûtez au fur et à mesure.
+
+### Où acheter
+**Bangkok**
+- Pied de porc (ขาหมู, kha mu) : boucher des marchés frais, ou rayon boucherie de Tops ou Lotus's.
+- Riz blanc ordinaire (ข้าวเจ้า, khao chao) : tous les supermarchés et marchés. Le riz jasmin convient aussi.
+- Coriandre (ผักชี, phak chi) et oignon nouveau (ต้นหอม, ton hom) : tous les marchés.
+- Hạt nêm : rayon asiatique de Villa Market ou épiceries vietnamiennes. Substitut : ผงปรุงรส (phong prung rot).
+
+**France (Dordogne)**
+- Pieds de porc : boucherie. Demandez des pieds de porc.
+- Riz rond : rayon riz de tous les supermarchés. Substitut : riz long.
+- Coriandre et oignon nouveau : rayon fruits et légumes.
+- Hạt nêm : épicerie asiatique. Substitut : sel et bouillon en poudre.

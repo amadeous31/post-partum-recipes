@@ -40,6 +40,13 @@ Ginger is the best-known warming ingredient in Vietnamese cooking. Families use 
 - 120 ml water (1/2 cup)
 - Black pepper and sliced green onion, to finish
 
+### Equipment
+- Wok or large frying pan with lid (about 28 cm). A traditional clay pot also works for the final braise
+- Bowl, to marinate the chicken
+- Sharp knife and chopping board
+- Wooden spatula or wok shovel
+- Fine grater (optional), for the ginger
+
 ### Steps
 1. Rub the chicken with the coarse salt and 1 tbsp rice liquor, then rinse well and drain.
 2. Cut the chicken into pieces about 3 to 4 cm wide.
@@ -57,6 +64,25 @@ Ginger is the best-known warming ingredient in Vietnamese cooking. Families use 
 - Do not overcook the chicken, or the meat becomes dry and soft.
 - If kaffir lime leaves are hard to find, add a little finely grated lime zest at the end.
 - Keep for up to 3 days in the fridge. Reheat with a spoon of water.
+- Lighter version: remove the skin before marinating. Use 1 tsp oil instead of 1 tbsp, halve the fish sauce and dilute it with a splash of water, and leave out the MSG.
+- In Dordogne, if rice liquor is hard to find, use dry sherry or Shaoxing wine.
+- If hạt nêm is hard to find, use a little salt and a pinch of chicken stock powder instead. Taste as you go.
+
+### Where to buy
+**Bangkok**
+- Free-range chicken (ไก่บ้าน, kai ban): wet market poultry stalls. A free-range hen is the traditional choice.
+- Old ginger (ขิงแก่, khing kae), about 100 g: any fresh market.
+- Kaffir lime leaves (ใบมะกรูด, bai ma kroot): fresh markets or Tops. Substitute: a little finely grated lime zest.
+- Rice liquor (rượu gạo): Vietnamese grocers. Substitute: Shaoxing rice wine from Tops or Villa Market.
+- Fish sauce (น้ำปลา, nam pla): any supermarket.
+- Seasoning powder (hạt nêm): Asian aisle or Vietnamese grocers. Substitute: Thai seasoning powder (ผงปรุงรส).
+
+**France (Dordogne)**
+- Free-range chicken (poulet fermier): thighs and drumsticks (cuisses et pilons) from the butcher or the poultry counter.
+- Fresh ginger, about 100 g: fruits et légumes aisle.
+- Kaffir lime leaves (feuilles de combava): Asian grocer or market. Substitute: lime zest (zeste de citron vert).
+- Rice liquor: Asian grocer. Substitute: dry sherry.
+- Fish sauce and seasoning powder: produits du monde aisle or Asian grocer.
 
 ## FR
 
@@ -81,6 +107,13 @@ Le gingembre est l'ingrédient réchauffant le plus connu de la cuisine vietnami
 - 120 ml d'eau (1/2 tasse)
 - Poivre noir et oignon nouveau émincé, pour finir
 
+### Ustensiles
+- Wok ou grande poêle avec couvercle (environ 28 cm). Une terrine en terre cuite convient aussi pour la dernière cuisson
+- Saladier, pour mariner le poulet
+- Couteau bien affûté et planche à découper
+- Spatule en bois ou spatule de wok
+- Râpe fine (facultatif), pour le gingembre
+
 ### Étapes
 1. Frotter le poulet avec le gros sel et 1 cuillère à soupe d'alcool de riz, puis rincer et égoutter.
 2. Couper le poulet en morceaux d'environ 3 à 4 cm.
@@ -98,3 +131,22 @@ Le gingembre est l'ingrédient réchauffant le plus connu de la cuisine vietnami
 - Ne pas trop cuire le poulet, sinon la viande devient sèche et farineuse.
 - Si les feuilles de combava sont introuvables, ajouter à la fin un peu de zeste de citron vert finement râpé.
 - Se conserve 3 jours au réfrigérateur. Réchauffer avec une cuillère d'eau.
+- Version plus légère : retirez la peau avant de mariner. Utilisez 1 c. à café d'huile au lieu d'une cuillère à soupe, réduisez de moitié le nuoc-mâm en le diluant avec un peu d'eau, et omettez le glutamate.
+- En Dordogne, si l'alcool de riz est introuvable, utilisez du xérès sec ou du vin de riz Shaoxing.
+- Si le hạt nêm est introuvable, utilisez un peu de sel et une pincée de bouillon de volaille en poudre. Goûtez au fur et à mesure.
+
+### Où acheter
+**Bangkok**
+- Poulet fermier (ไก่บ้าน, kai ban) : étals de volaille des marchés frais. Une poule fermière est le choix traditionnel.
+- Gingembre frais, environ 100 g (ขิงแก่, khing kae) : marchés frais.
+- Feuilles de combava (ใบมะกรูด, bai ma kroot) : marchés frais ou Tops. Substitut : zeste de citron vert finement râpé.
+- Alcool de riz (rượu gạo) : épiceries vietnamiennes. Substitut : vin de riz Shaoxing, de Tops ou Villa Market.
+- Nuoc-mâm (น้ำปลา, nam pla) : tous les supermarchés.
+- Hạt nêm : rayon asiatique de Villa Market ou épiceries vietnamiennes. Substitut : ผงปรุงรส (phong prung rot).
+
+**France (Dordogne)**
+- Poulet fermier : cuisses et pilons chez le boucher ou au rayon volaille.
+- Gingembre frais, environ 100 g : rayon fruits et légumes.
+- Feuilles de combava : épicerie asiatique ou marché. Substitut : zeste de citron vert.
+- Alcool de riz : épicerie asiatique. Substitut : xérès sec.
+- Nuoc-mâm et hạt nêm : rayon produits du monde ou épicerie asiatique.

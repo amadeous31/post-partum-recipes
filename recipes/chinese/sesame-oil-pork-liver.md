@@ -38,6 +38,13 @@ Liver is a rich source of iron, and iron is important after blood loss at birth.
 - 1 tbsp neutral oil
 - 2 spring onions, cut into short pieces
 
+### Equipment
+- Wok or large frying pan
+- Medium pot of water, to blanch the liver
+- Slotted spoon or small strainer, to lift the liver out of the water
+- Sharp knife and chopping board, to slice the liver thinly
+- Two bowls: one for soaking, one for the marinade
+
 ### Steps
 1. Rinse the liver, cover it with cold water, and soak it for 15 minutes to draw out blood.
 2. Drain the liver, discard the water, and slice the liver about 4 mm thick.
@@ -54,6 +61,27 @@ Liver is a rich source of iron, and iron is important after blood loss at birth.
 - Iron content varies by recipe. One online estimate for a similar liver soup gives about 18 mg per serving.
 - Do not let the sesame oil smoke. Keep the heat moderate.
 - Ask a doctor if the mother has high cholesterol or anaemia, before serving this dish often.
+- Lighter version: use 1 tbsp sesame oil instead of 2, and leave out the neutral oil. A hot non-stick pan lets you cook with very little fat.
+- If pork liver is not available, chicken liver can replace it. Cook it for even less time, about 30 seconds on each side.
+- If Shaoxing wine is hard to find in France, use dry sherry instead.
+
+### Where to buy
+**Bangkok**
+- Pork liver (ตับหมู, tap mu): meat stalls at the wet market (talat sot), or the fresh meat counter at Tops or Lotus's. Buy it fresh on the day.
+- Old ginger (ขิงแก่, khing kae): any fresh market.
+- Sesame oil (น้ำมันงา, nam man nga): Tops or Lotus's.
+- Shaoxing rice wine: Tops, Villa Market, or Yaowarat grocers.
+- Light soy sauce (ซีอิ๊วขาว, si-iu khao): any supermarket.
+- Baby bok choy (pak choi, ผักกวางตุ้ง): fresh markets and Tops.
+- White pepper (พริกไทยขาว, phrik thai khao): any supermarket.
+
+**France (Dordogne)**
+- Pork liver: butcher (boucherie), or the fresh meat counter of a supermarket. Ask for fresh pork liver (foie de porc), not foie gras. Substitute: chicken liver.
+- Sesame oil: produits du monde aisle.
+- Cornflour (fécule de maïs, Maïzena): baking aisle.
+- White pepper (poivre blanc): spice aisle. Substitute: black pepper, which is stronger.
+- Shaoxing rice wine: Asian grocer. Substitute: dry sherry.
+- Pak choi: fruits et légumes aisle of Leclerc or Carrefour, often in the Asian section. Substitute: spinach (épinards).
 
 ## FR
 
@@ -75,6 +103,13 @@ Le foie est une bonne source de fer, et le fer est important après les pertes d
 - 1 c. à soupe d'huile neutre
 - 2 oignons nouveaux, coupés en petits morceaux
 
+### Ustensiles
+- Wok ou grande poêle
+- Casserole moyenne d'eau, pour blanchir le foie
+- Écumoire, pour sortir le foie de l'eau
+- Couteau bien affûté et planche à découper, pour trancher le foie finement
+- Deux saladiers : un pour faire tremper, un pour la marinade
+
 ### Étapes
 1. Rincez le foie, couvrez-le d'eau froide et laissez-le tremper 15 minutes pour faire sortir le sang.
 2. Égouttez le foie, jetez l'eau et coupez le foie en tranches d'environ 4 mm.
@@ -91,3 +126,24 @@ Le foie est une bonne source de fer, et le fer est important après les pertes d
 - La teneur en fer varie selon les recettes. Une estimation en ligne pour une soupe de foie similaire donne environ 18 mg par portion.
 - Ne laissez pas l'huile de sésame fumer : gardez un feu modéré.
 - Si la mère a un taux de cholestérol élevé ou une anémie, demandez l'avis d'un médecin avant de servir ce plat souvent.
+- Version plus légère : utilisez 1 c. à soupe d'huile de sésame au lieu de 2, et omettez l'huile neutre. Une poêle antiadhésive bien chaude permet de cuire avec très peu de matière grasse.
+- Si le foie de porc est introuvable, le foie de poulet peut le remplacer ; cuisez-le environ 30 secondes de chaque côté.
+- En Dordogne, si le vin de riz Shaoxing est introuvable, utilisez du xérès sec.
+
+### Où acheter
+**Bangkok**
+- Foie de porc (ตับหมู, tap mu) : étals de viande des marchés frais, ou rayon boucherie fraîche de Tops ou Lotus's. Achetez-le frais le jour même.
+- Gingembre frais (ขิงแก่, khing kae) : marchés frais.
+- Huile de sésame (น้ำมันงา, nam man nga) : Tops, Lotus's.
+- Vin de riz Shaoxing : Tops, Villa Market, épiceries de Yaowarat.
+- Sauce soja claire (ซีอิ๊วขาว, si-iu khao) : tous les supermarchés.
+- Pak choï (ผักกวางตุ้ง) : marchés frais et Tops.
+- Poivre blanc (พริกไทยขาว, phrik thai khao) : tous les supermarchés.
+
+**France (Dordogne)**
+- Foie de porc : boucherie, ou rayon boucherie d'un supermarché. Demandez du foie de porc frais, et non du foie gras. Substitut : foie de poulet.
+- Huile de sésame : rayon produits du monde.
+- Fécule de maïs (Maïzena) : rayon pâtisserie.
+- Poivre blanc : rayon épices. Substitut : poivre noir, plus fort.
+- Vin de riz Shaoxing : épicerie asiatique. Substitut : xérès sec.
+- Pak choï : rayon fruits et légumes de Leclerc ou Carrefour, souvent dans la section asiatique. Substitut : épinards.

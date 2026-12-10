@@ -4,7 +4,7 @@ cuisine: chinese
 native_name: 红枣枸杞茶
 title_en: Red Date and Goji Tea
 title_fr: Thé aux jujubes rouges et aux baies de goji
-tags: [drink, warming, recovery, quick]
+tags: [drink, warming, recovery]
 prep_minutes: 5
 cook_minutes: 25
 servings: 3
@@ -31,6 +31,13 @@ Red dates are traditionally seen as sweet, nourishing foods that support blood a
 - 3 thin slices fresh ginger, lightly crushed
 - 1 tbsp dried goji berries (about 10 g)
 
+### Equipment
+- Small saucepan with lid (about 1 L)
+- Small sieve, to strain the tea
+- Cups or small glasses for serving
+- Thermos flask (optional), for the second, milder cup
+- A Chinese clay teapot (sandpot) is traditional, but a small saucepan works just as well
+
 ### Steps
 1. Rinse the red dates, cut each one in half, and remove the pits.
 2. Lightly crush the ginger slices with the flat of a knife.
@@ -45,6 +52,18 @@ Red dates are traditionally seen as sweet, nourishing foods that support blood a
 - Add a little water if the tea reduces too much during simmering.
 - A small spoon of brown sugar or rock sugar makes it sweeter, if you like.
 - Keep leftover tea in the fridge for up to 2 days and reheat gently.
+- In Dordogne, if red dates are hard to find, use dried dates or dried figs.
+
+### Where to buy
+**Bangkok**
+- Dried red dates (พุทราจีนแห้ง, phutsa chin haeng): Yaowarat herb shops, or the dried-goods shelf at Tops.
+- Goji berries (เก๋ากี้, kao kao): Yaowarat herb shops, or the health shelf at Tops.
+- Old ginger (ขิงแก่, khing kae): any fresh market.
+
+**France (Dordogne)**
+- Dried red dates (jujubes rouges): Asian grocer in Périgueux or Bergerac, or online. Substitute: dried dates or figs.
+- Goji berries: organic or dried-fruit shelf of Leclerc, Carrefour or Intermarché.
+- Fresh ginger: fruits et légumes aisle of any supermarket.
 
 ## FR
 
@@ -60,6 +79,13 @@ Selon la tradition, les jujubes rouges sont des aliments sucrés et nourrissants
 - 3 fines tranches de gingembre frais, légèrement écrasées
 - 1 c. à soupe de baies de goji séchées (environ 10 g)
 
+### Ustensiles
+- Petite casserole avec couvercle (environ 1 L)
+- Petite passoire, pour filtrer la tisane
+- Tasses ou petits verres pour servir
+- Bouteille isotherme (facultatif), pour la seconde tasse plus légère
+- Une théière en terre cuite chinoise est traditionnelle, mais une petite casserole convient très bien
+
 ### Étapes
 1. Rincez les jujubes, coupez-les en deux et retirez les noyaux.
 2. Écrasez légèrement les tranches de gingembre avec le plat d'un couteau.
@@ -74,3 +100,15 @@ Selon la tradition, les jujubes rouges sont des aliments sucrés et nourrissants
 - Ajoutez un peu d'eau si la tisane réduit trop pendant la cuisson.
 - Une petite cuillère de sucre roux ou de sucre de roche la rend plus sucrée, si vous le souhaitez.
 - Gardez les restes jusqu'à 2 jours au réfrigérateur et réchauffez doucement.
+- En Dordogne, si les jujubes sont introuvables, utilisez des dattes séchées ou des figues sèches.
+
+### Où acheter
+**Bangkok**
+- Jujubes rouges séchés (พุทราจีนแห้ง, phutsa chin haeng) : magasins de plantes chinoises de Yaowarat, ou rayon produits secs de Tops.
+- Baies de goji (เก๋ากี้, kao kao) : Yaowarat, ou rayon santé de Tops.
+- Gingembre frais (ขิงแก่, khing kae) : marchés frais.
+
+**France (Dordogne)**
+- Jujubes rouges séchés : épicerie asiatique à Périgueux ou Bergerac, ou en ligne. Substitut : dattes séchées ou figues.
+- Baies de goji : rayon bio ou fruits secs de Leclerc, Carrefour ou Intermarché.
+- Gingembre frais : rayon fruits et légumes de tous les supermarchés.

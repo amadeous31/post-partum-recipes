@@ -37,6 +37,14 @@ Pork trotter makes a rich, warm broth, and the long simmer makes the meat soft a
 - 1 tsp seasoning powder (hạt nêm or MSG)
 - 2 litres water
 
+### Equipment
+- Large pot with lid (about 3 L), for the trotter and broth
+- Small frying pan, to fry the shallots
+- Large spoon or skimmer, for the foam
+- Colander or sieve, to drain the trotter and papaya
+- Ladle, for serving
+- Chopping board, sharp knife, and a spoon to scoop out the papaya seeds
+
 ### Steps
 1. Rinse the pork trotter and cut it into pieces.
 2. Blanch the trotter in boiling water for about 2 minutes, then drain and rinse.
@@ -56,6 +64,24 @@ Pork trotter makes a rich, warm broth, and the long simmer makes the meat soft a
 - Outside Vietnam, use ordinary coriander or parsley if Vietnamese coriander is hard to find.
 - Keep the soup in the fridge for up to 3 days. Bring it back to a full boil before serving.
 - Milk supply depends mainly on frequent breastfeeding, rest, fluids and good meals. Talk to a doctor or midwife if you are worried about milk.
+- Lighter version: chill the soup overnight, then lift off the hardened fat before reheating. Use less hạt nêm and fish sauce, and rely on the spring onion and coriander for flavour.
+- In Dordogne, if green papaya is hard to find, use chayote (christophine), cooked for the same time.
+- If hạt nêm is hard to find, use a little salt and a pinch of chicken stock powder instead. Taste as you go.
+
+### Where to buy
+**Bangkok**
+- Pork trotter (ขาหมู, kha mu): the meat counter at Tops or Lotus's, or any wet market butcher. Ask them to cut it into pieces.
+- Green papaya (มะละกอดิบ, ma la ko dip): fresh markets. Choose a hard, fully green fruit.
+- Shallots (หอมแดง, hom daeng) and spring onion (ต้นหอม, ton hom): fresh markets.
+- Sawtooth coriander (mùi tàu): ask a vendor for culantro (ผักชีฝรั่ง). Substitute: ordinary coriander (ผักชี).
+- Seasoning powder (hạt nêm): Asian aisle at Villa Market, or Vietnamese grocers. Substitute: Thai seasoning powder (ผงปรุงรส).
+
+**France (Dordogne)**
+- Pork trotters: butcher (boucherie). Ask the butcher to cut them in pieces.
+- Green papaya: Asian grocer in Périgueux or Bergerac. Substitute: chayote (christophine), from a market or Asian grocer.
+- Shallots and spring onion: fruits et légumes aisle.
+- Sawtooth coriander: rare in France. Substitute: ordinary coriander or flat-leaf parsley.
+- Seasoning powder (hạt nêm): Asian grocer. Substitute: salt and bouillon powder.
 
 ## FR
 
@@ -77,6 +103,14 @@ Le pied de porc donne un bouillon riche et chaud, et la longue cuisson rend la v
 - 1 cuillère à café de hạt nêm (ou de glutamate)
 - 2 litres d'eau
 
+### Ustensiles
+- Grande casserole avec couvercle (environ 3 L), pour le pied et le bouillon
+- Petite poêle, pour faire revenir les échalotes
+- Grande cuillère ou écumoire, pour l'écume
+- Passoire, pour égoutter le pied et la papaye
+- Louche, pour servir
+- Planche à découper, couteau bien affûté et cuillère pour épépiner la papaye
+
 ### Étapes
 1. Rincer le pied de porc et le couper en morceaux.
 2. Plonger les morceaux dans l'eau bouillante pendant environ 2 minutes, puis égoutter et rincer.
@@ -96,3 +130,21 @@ Le pied de porc donne un bouillon riche et chaud, et la longue cuisson rend la v
 - En dehors du Vietnam, utiliser de la coriandre ordinaire ou du persil si la coriandre vietnamienne est introuvable.
 - Se conserve 3 jours au réfrigérateur. Refaire bouillir avant de servir.
 - La production de lait dépend surtout de tétées fréquentes, du repos, de l'hydratation et de bons repas. En cas d'inquiétude, parler à un médecin ou à une sage-femme.
+- Version plus légère : mettez la soupe au réfrigérateur pour la nuit, puis enlevez la graisse figée en surface avant de réchauffer. Réduisez le hạt nêm et le nuoc-mâm, et comptez sur la ciboule et la coriandre pour le goût.
+- En Dordogne, si la papaye verte est introuvable, utilisez de la christophine (chayote), en suivant le même temps de cuisson.
+- Si le hạt nêm est introuvable, utilisez un peu de sel et une pincée de bouillon de volaille en poudre. Goûtez au fur et à mesure.
+
+### Où acheter
+**Bangkok**
+- Pied de porc (ขาหมู, kha mu) : rayon boucherie de Tops ou Lotus's, ou boucher des marchés frais. Demandez-lui de le couper en morceaux.
+- Papaye verte (มะละกอดิบ, ma la ko dip) : marchés frais. Choisissez un fruit dur et entièrement vert.
+- Échalotes (หอมแดง, hom daeng) et oignon nouveau (ต้นหอม, ton hom) : marchés frais.
+- Coriandre dentelée (mùi tàu) : demandez à un vendeur du culantro (ผักชีฝรั่ง). Substitut : coriandre ordinaire (ผักชี).
+- Hạt nêm : rayon asiatique de Villa Market, ou épiceries vietnamiennes. Substitut : ผงปรุงรส (phong prung rot).
+
+**France (Dordogne)**
+- Pieds de porc : boucherie. Demandez au boucher de les couper en morceaux.
+- Papaye verte : épicerie asiatique à Périgueux ou Bergerac. Substitut : christophine (chayote) du marché ou d'une épicerie asiatique.
+- Échalotes et oignon nouveau : rayon fruits et légumes.
+- Coriandre dentelée : rare en France. Substitut : coriandre ou persil plat.
+- Hạt nêm : épicerie asiatique. Substitut : sel et bouillon en poudre.

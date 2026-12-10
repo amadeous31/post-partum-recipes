@@ -37,6 +37,13 @@ Pork trotter is rich in collagen, which turns into soft, gelatinous broth after 
 - Salt, to taste
 - 1 spring onion, finely chopped
 
+### Equipment
+- Large pot with lid (about 4 L), for the trotter and broth. A clay pot is a traditional alternative
+- Large spoon or skimmer, for the foam
+- Tongs or a slotted spoon, to lift the trotter out
+- Large bowl, to rinse and drain the trotter pieces
+- Pressure cooker (optional) shortens the cooking time a lot. A slow cooker is also a good option (see Tips)
+
 ### Steps
 1. Ask the butcher to cut the trotter into large pieces, then rinse off any bone or blood bits.
 2. Put the pieces in a pot, cover with water, bring to a boil, and boil for 2 minutes.
@@ -51,6 +58,22 @@ Pork trotter is rich in collagen, which turns into soft, gelatinous broth after 
 - Skim off any foam during the first 10 minutes of cooking.
 - Use a green papaya for a less sweet soup. A ripe papaya makes it sweeter.
 - Freeze leftovers in airtight containers for up to about 3 months.
+- Lighter version: chill the soup in the fridge, then lift off the layer of fat before reheating. Eat less of the skin. Use green papaya and do not add sugar, as the recipe does not need it.
+- In Dordogne, if green papaya is hard to find, use chayote (christophine).
+
+### Where to buy
+**Bangkok**
+- Pork trotter (ขาหมู, kha mu): the butcher at any wet market, or the meat counter at Tops or Lotus's. Ask them to cut it into large pieces.
+- Raw peanuts with skins (ถั่วลิสงดิบ, thua lisong dip): fresh market dried-goods stalls, or Tops.
+- Red dates (พุทราจีนแห้ง, phutsa chin haeng) and goji (เก๋ากี้, kao kao): Yaowarat herb shops.
+- Green papaya (มะละกอดิบ, ma la ko dip): fresh markets.
+- Old ginger (ขิงแก่, khing kae): any fresh market.
+
+**France (Dordogne)**
+- Pork trotters (pieds de porc): butcher (boucherie) or the meat counter of Leclerc or Carrefour. Ask the butcher to cut them.
+- Raw peanuts with skins (cacahuètes crues avec la peau): dry-goods or organic aisle.
+- Green papaya: Asian grocer. Substitute: chayote (christophine).
+- Dried red dates and goji: see the substitutes in the Tips above.
 
 ## FR
 
@@ -71,6 +94,13 @@ Les pieds de porc sont riches en collagène, qui devient un bouillon souple et g
 - Sel, selon le goût
 - 1 oignon nouveau, finement haché
 
+### Ustensiles
+- Grande cocotte avec couvercle (environ 4 L), pour le pied et le bouillon. Une marmite en terre cuite est une alternative traditionnelle
+- Grande écumoire ou grande cuillère, pour retirer l'écume
+- Pince ou cuillère à trou, pour sortir le pied
+- Grand saladier, pour rincer et égoutter les morceaux de pied
+- Autocuiseur (facultatif) : il raccourcit beaucoup la cuisson. La mijoteuse convient aussi (voir les Astuces)
+
 ### Étapes
 1. Demandez au boucher de couper le pied en gros morceaux, puis rincez les petits restes d'os ou de sang.
 2. Mettez les morceaux dans une casserole, couvrez d'eau, portez à ébullition et laissez bouillir 2 minutes.
@@ -85,3 +115,19 @@ Les pieds de porc sont riches en collagène, qui devient un bouillon souple et g
 - Écumez la surface pendant les 10 premières minutes de cuisson.
 - Une papaye verte donne une soupe peu sucrée ; une papaye mûre la rend plus douce.
 - Congelez les restes dans des récipients hermétiques, jusqu'à environ 3 mois.
+- Version plus légère : mettez la soupe au réfrigérateur, puis retirez la couche de graisse figée avant de réchauffer. Mangez moins de couenne. Gardez la papaye verte, qui donne une douceur légère, sans sucre ajouté.
+- En Dordogne, si la papaye verte est introuvable, utilisez de la christophine (chayote).
+
+### Où acheter
+**Bangkok**
+- Pied de porc (ขาหมู, kha mu) : boucher des marchés frais, ou rayon boucherie de Tops ou Lotus's. Demandez-lui de le couper en gros morceaux.
+- Cacahuètes crues avec la peau (ถั่วลิสงดิบ, thua lisong dip) : étals de produits secs des marchés frais, ou Tops.
+- Jujubes rouges (พุทราจีนแห้ง, phutsa chin haeng) et goji (เก๋ากี้, kao kao) : Yaowarat.
+- Papaye verte (มะละกอดิบ, ma la ko dip) : marchés frais.
+- Gingembre frais (ขิงแก่, khing kae) : marchés frais.
+
+**France (Dordogne)**
+- Pieds de porc : boucherie, ou rayon boucherie de Leclerc ou Carrefour. Demandez au boucher de les couper.
+- Cacahuètes crues avec la peau : rayon épicerie sèche ou bio.
+- Papaye verte : épicerie asiatique. Substitut : christophine (chayote).
+- Jujubes rouges et goji : voir les substituts dans les Astuces ci-dessus.

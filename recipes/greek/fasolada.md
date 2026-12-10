@@ -74,12 +74,12 @@ Beans give plant protein, fibre and iron, so the stew is filling without heavy f
 - Bay leaves (ใบเบย์, bai bay): spice shelf at Gourmet Market.
 
 **France (Dordogne)**
-- Haricots blancs en conserve (cannellini ou lingots) : rayon épicerie, conserves de légumes (Leclerc, Carrefour, Intermarché). Haricots secs : rayon « légumes secs ».
-- Céleri branche : rayon fruits et légumes.
-- Tomate : rayon fruits et légumes, ou marché local.
-- Thym frais : étal d'aromates du marché, ou rayon fines herbes. Substitut : thym séché (rayon épices).
-- Persil plat : rayon fines herbes ou marché local. Substitut : aneth frais.
-- Feuille de laurier : rayon épices.
+- Canned white beans (cannellini or lingots): tinned-vegetables section at Leclerc, Carrefour or Intermarché. Dried beans: the dried-vegetables aisle (légumes secs).
+- Celery stalks: fruit and vegetable aisle.
+- Tomato: fruit and vegetable aisle, or the local market.
+- Fresh thyme: the herb stall at the market, or the fresh herbs section. Substitute: dried thyme (spice aisle).
+- Flat-leaf parsley: fresh herbs section or the local market. Substitute: fresh dill.
+- Bay leaf: spice aisle.
 
 ## FR
 

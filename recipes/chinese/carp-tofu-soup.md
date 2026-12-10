@@ -41,6 +41,13 @@ Families traditionally serve this soup to help the mother regain strength and en
 - 2 spring onions, finely chopped
 - 1 tbsp chopped coriander
 
+### Equipment
+- Wok with lid, or a large heavy frying pan with lid (about 28 cm)
+- Fish slice (fish turner), to turn the whole fish without breaking it
+- Ladle, to pour the broth
+- Kitchen scissors, to trim the fins
+- Small bowls for serving
+
 ### Steps
 1. Scrape off any remaining scales, cut off the fins with kitchen scissors, and remove the dark membrane inside the belly.
 2. Pat the fish dry, rub 1/4 tsp salt on each side, and let it rest for 30 minutes.
@@ -57,6 +64,25 @@ Families traditionally serve this soup to help the mother regain strength and en
 - Firm tofu also works and holds its shape better.
 - Stir gently so the fish stays whole.
 - Keep leftovers in the fridge for up to 2 days and reheat them gently.
+- Lighter version: for a clearer, less oily soup, steam the fish with ginger instead of frying it, then simmer it with the tofu. The broth will be clearer but less milky.
+- If crucian carp is hard to find, tilapia or sea bream can replace it. Both have fewer fine bones than carp.
+- If Shaoxing wine is hard to find in France, use dry sherry instead.
+
+### Where to buy
+**Bangkok**
+- Crucian carp: not common in Bangkok. Ask a fish stall at the fresh market for a small fresh carp (ปลาไน, pla nai). Snakehead (ปลาช่อน, pla chon) or tilapia (ปลานิล, pla nin) are good alternatives.
+- Soft or firm tofu (เต้าหู้อ่อน, tao hu on / เต้าหู้แข็ง, tao hu khaeng): any fresh market or Tops.
+- Dried red dates (พุทราจีนแห้ง, phutsa chin haeng) and goji berries (เก๋ากี้, kao kao): Yaowarat herb shops, or the health shelf at Tops.
+- Chinese cooking wine (Shaoxing rice wine): Tops or Villa Market (Asian aisle), or Yaowarat grocers.
+- Sesame oil (น้ำมันงา, nam man nga): any supermarket.
+
+**France (Dordogne)**
+- Crucian carp (carassin): rare. Ask a fishmonger or the fish counter at Leclerc or Carrefour for a small fresh carp (carpe). Substitute: sea bream (daurade) or tilapia.
+- Soft or firm tofu: fresh or organic (bio) section at Carrefour, Leclerc or Intermarché.
+- Dried red dates: Asian grocer in Périgueux or Bergerac, or online. Substitute: dried dates or dried figs.
+- Goji berries: organic or dried-fruit shelf.
+- Shaoxing rice wine: Asian grocer or online. Substitute: dry sherry.
+- Sesame oil: produits du monde aisle of supermarkets.
 
 ## FR
 
@@ -82,6 +108,13 @@ Selon la tradition, cette soupe aide la mère à reprendre des forces et favoris
 - 2 oignons nouveaux, finement hachés
 - 1 c. à soupe de coriandre hachée
 
+### Ustensiles
+- Wok avec couvercle, ou grande poêle épaisse avec couvercle (environ 28 cm)
+- Spatule à poisson, pour retourner le poisson entier sans le casser
+- Louche, pour verser le bouillon
+- Ciseaux de cuisine, pour couper les nageoires
+- Petits bols pour servir
+
 ### Étapes
 1. Grattez les dernières écailles, coupez les nageoires avec des ciseaux de cuisine et retirez la membrane sombre à l'intérieur du ventre.
 2. Séchez le poisson, frottez 1/4 de c. à café de sel de chaque côté et laissez-le reposer 30 minutes.
@@ -98,3 +131,22 @@ Selon la tradition, cette soupe aide la mère à reprendre des forces et favoris
 - Le tofu ferme fonctionne aussi et tient mieux à la cuisson.
 - Remuez doucement pour garder le poisson entier.
 - Gardez les restes au réfrigérateur jusqu'à 2 jours et réchauffez-les doucement.
+- Version plus légère : pour un bouillon plus clair et moins gras, cuisez le poisson à la vapeur avec le gingembre au lieu de le frire, puis mijotez-le avec le tofu. Le bouillon sera moins laiteux.
+- Si le carassin est introuvable, la daurade ou le tilapia peuvent le remplacer. Ces poissons ont moins de petites arêtes que la carpe.
+- En Dordogne, si le vin de riz Shaoxing est introuvable, utilisez du xérès sec.
+
+### Où acheter
+**Bangkok**
+- Carassin : rare. Demandez une petite carpe fraîche au poissonnier du marché (ปลาไน, pla nai), ou prenez du ปลาช่อน (pla chon, poisson serpent) ou du tilapia (ปลานิล, pla nin).
+- Tofu mou ou ferme (เต้าหู้อ่อน / เต้าหู้แข็ง) : marchés frais, Tops.
+- Jujubes rouges et goji (พุทราจีนแห้ง, เก๋ากี้) : Yaowarat, rayon santé de Tops.
+- Vin de riz Shaoxing : Tops, Villa Market (rayon asiatique), épiceries de Yaowarat.
+- Huile de sésame (น้ำมันงา, nam man nga) : tous les supermarchés.
+
+**France (Dordogne)**
+- Carassin : rare. Demandez une petite carpe fraîche au poissonnier, ou au rayon poissonnerie de Leclerc ou Carrefour. Substitut : daurade ou tilapia.
+- Tofu mou ou ferme : rayon frais ou bio de Carrefour, Leclerc ou Intermarché.
+- Jujubes rouges : épicerie asiatique à Périgueux ou Bergerac, ou en ligne. Substitut : dattes séchées ou figues sèches.
+- Baies de goji : rayon bio ou fruits secs.
+- Vin de riz Shaoxing : épicerie asiatique ou en ligne. Substitut : xérès sec.
+- Huile de sésame : rayon produits du monde des supermarchés.

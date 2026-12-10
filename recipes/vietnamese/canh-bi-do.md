@@ -40,6 +40,14 @@ Pumpkin is soft, naturally sweet and easy to digest, so it suits a body that is 
 - A small amount of sawtooth coriander (mùi tàu), chopped
 - Ground black pepper, to taste
 
+### Equipment
+- Medium pot with lid (about 3 L)
+- Frying pan, for the shallots and pork
+- Wooden spoon
+- Skimmer, to remove the foam
+- Chopping board and sharp knife
+- Ladle, for serving
+
 ### Steps
 1. Cut the pumpkin into bite-sized pieces.
 2. Rub the pumpkin pieces with 1 tsp seasoning powder.
@@ -59,6 +67,25 @@ Pumpkin is soft, naturally sweet and easy to digest, so it suits a body that is 
 - Any orange-fleshed pumpkin works. In Europe, butternut or kabocha are good choices.
 - Serve hot with plain rice.
 - Keep for 2 days in the fridge and reheat gently.
+- Lighter version: use lean minced pork (pork tenderloin or lean shoulder) and halve the seasoning powder and MSG. Use the fish sauce sparingly. Kabocha is naturally sweet, so no sugar is needed.
+- If hạt nêm is hard to find, use a little salt and a pinch of chicken stock powder instead. Taste as you go.
+
+### Where to buy
+**Bangkok**
+- Kabocha pumpkin (ฟักทอง, fak thong): fresh markets. Substitute: butternut pumpkin, from Tops or Gourmet Market.
+- Minced pork (หมูสับ, mu sap): wet market meat stalls, Tops or Lotus's.
+- Shallots (หอมแดง, hom daeng) and spring onion (ต้นหอม, ton hom): any market.
+- Sawtooth coriander (mùi tàu): ask a vendor for culantro (ผักชีฝรั่ง, phak chi farang). Substitute: ordinary coriander (ผักชี, phak chi).
+- Seasoning powder (hạt nêm): Asian aisle at Villa Market, or Vietnamese grocers. Substitute: Thai seasoning powder (ผงปรุงรส).
+- MSG (ผงชูรส, phong chu rot): any supermarket. Optional.
+
+**France (Dordogne)**
+- Kabocha (potiron orange, courge kabocha): fruits et légumes aisle, or the market in autumn. Substitute: butternut (courge butternut).
+- Minced pork: butcher (boucherie) or the fresh meat counter.
+- Shallots and spring onion: fruits et légumes aisle.
+- Sawtooth coriander (mùi tàu): rare in France. Substitute: ordinary coriander or flat-leaf parsley.
+- Hạt nêm: Asian grocer. Substitute: salt and bouillon powder.
+- MSG (glutamate): Asian grocer. Optional.
 
 ## FR
 
@@ -82,6 +109,14 @@ Le potiron est tendre, naturellement sucré et facile à digérer, ce qui convie
 - Une petite quantité de coriandre vietnamienne dentelée (mùi tàu), hachée
 - Poivre noir moulu, au goût
 
+### Ustensiles
+- Casserole moyenne avec couvercle (environ 3 L)
+- Poêle, pour les échalotes et le porc
+- Cuillère en bois
+- Écumoire, pour retirer l'écume
+- Planche à découper et couteau bien affûté
+- Louche, pour servir
+
 ### Étapes
 1. Couper le potiron en morceaux de bouchée.
 2. Frotter les morceaux de potiron avec 1 cuillère à café de hạt nêm.
@@ -101,3 +136,22 @@ Le potiron est tendre, naturellement sucré et facile à digérer, ce qui convie
 - Tout potiron à chair orange convient. En Europe, le butternut ou le kabocha sont de bons choix.
 - Servir chaud avec du riz nature.
 - Se conserve 2 jours au réfrigérateur. Réchauffer doucement.
+- Version plus légère : utilisez du porc haché maigre (filet ou épaule maigre) et réduisez de moitié le hạt nêm et le glutamate. Limitez le nuoc-mâm. Le potiron est naturellement sucré : aucun sucre n'est nécessaire.
+- Si le hạt nêm est introuvable, utilisez un peu de sel et une pincée de bouillon de volaille en poudre. Goûtez au fur et à mesure.
+
+### Où acheter
+**Bangkok**
+- Potiron kabocha (ฟักทอง, fak thong) : marchés frais. Substitut : potiron butternut, de Tops ou Gourmet Market.
+- Porc haché (หมูสับ, mu sap) : étals de viande des marchés frais, Tops ou Lotus's.
+- Échalotes (หอมแดง, hom daeng) et oignon nouveau (ต้นหอม, ton hom) : tous les marchés.
+- Coriandre vietnamienne dentelée (mùi tàu) : demandez à un vendeur du culantro (ผักชีฝรั่ง, phak chi farang). Substitut : coriandre ordinaire (ผักชี, phak chi).
+- Hạt nêm : rayon asiatique de Villa Market, ou épiceries vietnamiennes. Substitut : ผงปรุงรส (phong prung rot).
+- Glutamate (ผงชูรส, phong chu rot) : tous les supermarchés. Facultatif.
+
+**France (Dordogne)**
+- Kabocha (potiron orange) : rayon fruits et légumes, ou marché en automne. Substitut : courge butternut.
+- Porc haché : boucherie ou rayon viande fraîche.
+- Échalotes et oignon nouveau : rayon fruits et légumes.
+- Mùi tàu (coriandre dentelée) : rare en France. Substitut : coriandre ou persil plat.
+- Hạt nêm : épicerie asiatique. Substitut : sel et bouillon en poudre.
+- Glutamate : épicerie asiatique. Facultatif.

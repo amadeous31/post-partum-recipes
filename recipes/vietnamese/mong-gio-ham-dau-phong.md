@@ -35,6 +35,14 @@ Long-braised trotter gives a soft, nourishing meat that is easy to chew and dige
 - 2 spring onions, cut into pieces
 - Ground black pepper, to taste
 
+### Equipment
+- Large pot with lid (about 3 L) with a thick base, for a long, gentle braise
+- Large bowl, to soak the peanuts
+- Skimmer, for the foam
+- Sieve or colander, to drain the peanuts and trotter
+- Ladle, for serving
+- Small pot, to boil the peanuts before rubbing off their skins
+
 ### Steps
 1. Soak the peanuts in water for 4 to 6 hours, or overnight.
 2. Drain the peanuts, boil them for 10 minutes, then rub off the skins.
@@ -52,6 +60,21 @@ Long-braised trotter gives a soft, nourishing meat that is easy to chew and dige
 - Peanuts are a common allergen. Do not serve this dish to anyone with a peanut allergy, and check with a doctor before giving it to a breastfed baby if there is any allergy in the family.
 - Outside Vietnam, cashews are a good substitute for peanuts, but they cook faster, so add them later.
 - Keep for 3 days in the fridge. Reheat gently with a little water.
+- Lighter version: chill the braise, then lift off the fat before reheating. Use 1 tsp salt instead of 2, and only a little seasoning powder.
+- If hạt nêm is hard to find, use a little salt and a pinch of chicken stock powder instead. Taste as you go.
+
+### Where to buy
+**Bangkok**
+- Pork trotter (ขาหมู, kha mu): wet market butcher, or the meat counter at Tops or Lotus's.
+- Raw peanuts (ถั่วลิสงดิบ, thua lisong dip): fresh market dried-goods stalls, or Tops.
+- Shallots (หอมแดง, hom daeng) and spring onion (ต้นหอม, ton hom): any market.
+- Seasoning powder (hạt nêm): Asian aisle or Vietnamese grocers. Substitute: Thai seasoning powder (ผงปรุงรส).
+
+**France (Dordogne)**
+- Pork trotters: butcher (boucherie).
+- Raw peanuts (cacahuètes crues): dry-goods or organic aisle. Substitute for the flavour: cashews, added later in the cooking, as the tips note.
+- Shallots and spring onion: fruits et légumes aisle.
+- Seasoning powder (hạt nêm): Asian grocer. Substitute: salt and bouillon powder.
 
 ## FR
 
@@ -71,6 +94,14 @@ Le pied de porc longuement braisé donne une viande tendre et nourrissante, faci
 - 2 oignons nouveaux, coupés en morceaux
 - Poivre noir moulu, au goût
 
+### Ustensiles
+- Grande cocotte avec couvercle (environ 3 L), à fond épais pour un braisage long et doux
+- Grand saladier, pour faire tremper les cacahuètes
+- Écumoire, pour l'écume
+- Passoire, pour égoutter les cacahuètes et le pied
+- Louche, pour servir
+- Petite casserole, pour faire bouillir les cacahuètes avant de les peler
+
 ### Étapes
 1. Faire tremper les cacahuètes dans de l'eau pendant 4 à 6 heures, ou toute une nuit.
 2. Égoutter les cacahuètes, les faire bouillir 10 minutes, puis frotter pour enlever les peaux.
@@ -88,3 +119,18 @@ Le pied de porc longuement braisé donne une viande tendre et nourrissante, faci
 - Les cacahuètes sont un allergène courant. Ne pas servir ce plat à une personne allergique aux cacahuètes, et demander l'avis d'un médecin avant de le donner à un bébé allaité s'il y a une allergie dans la famille.
 - Hors du Vietnam, les noix de cajou sont une bonne alternative aux cacahuètes, mais elles cuisent plus vite : les ajouter plus tard.
 - Se conserve 3 jours au réfrigérateur. Réchauffer doucement avec un peu d'eau.
+- Version plus légère : mettez le plat au réfrigérateur, puis enlevez la graisse figée avant de réchauffer. Utilisez 1 c. à café de sel au lieu de 2, et très peu de hạt nêm.
+- Si le hạt nêm est introuvable, utilisez un peu de sel et une pincée de bouillon de volaille en poudre. Goûtez au fur et à mesure.
+
+### Où acheter
+**Bangkok**
+- Pied de porc (ขาหมู, kha mu) : boucher des marchés frais, ou rayon boucherie de Tops ou Lotus's.
+- Cacahuètes crues (ถั่วลิสงดิบ, thua lisong dip) : étals de produits secs des marchés frais, ou Tops.
+- Échalotes (หอมแดง, hom daeng) et oignon nouveau (ต้นหอม, ton hom) : tous les marchés.
+- Hạt nêm : rayon asiatique de Villa Market ou épiceries vietnamiennes. Substitut : ผงปรุงรส (phong prung rot).
+
+**France (Dordogne)**
+- Pieds de porc : boucherie.
+- Cacahuètes crues : rayon épicerie sèche ou bio. Substitut : noix de cajou, à ajouter plus tard dans la cuisson.
+- Échalotes et oignon nouveau : rayon fruits et légumes.
+- Hạt nêm : épicerie asiatique. Substitut : sel et bouillon en poudre.

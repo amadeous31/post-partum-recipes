@@ -4,7 +4,7 @@ cuisine: vietnamese
 native_name: Canh rau ngót thịt băm
 title_en: Katuk Leaf Soup with Minced Pork
 title_fr: Soupe de feuilles de katuk au porc haché
-tags: [soup, pork, meat, milk-supply, quick]
+tags: [soup, pork, meat, milk-supply]
 prep_minutes: 15
 cook_minutes: 15
 servings: 4
@@ -37,6 +37,12 @@ Many Vietnamese families serve katuk soup to new mothers because they believe it
 - 1 spring onion, finely chopped
 - Ground black pepper, to taste
 
+### Equipment
+- Medium pot with lid (about 2 L)
+- Ladle, and a skimmer for the foam
+- Chopping board and sharp knife
+- Small bowl, to mix the pork with the seasoning
+
 ### Steps
 1. Pick the leaves off the stems, discard the tough stems, then rinse and drain the leaves.
 2. Mix the minced pork with half of the shallots, 1 tsp fish sauce and a pinch of seasoning powder.
@@ -55,6 +61,21 @@ Many Vietnamese families serve katuk soup to new mothers because they believe it
 - Outside Vietnam, use spinach or Swiss chard. The taste is milder, so add a little more seasoning.
 - Serve it with warm dishes, such as ginger chicken, because katuk is traditionally seen as a cooling leaf.
 - Keep for 1 day in the fridge. Add fresh leaves when reheating.
+- In Bangkok, if phak wan ban is not available, use sweet potato leaves (ใบมันเทศ, bai man thet) or amaranth greens (ผักขม, phak khom), as the meal planner suggests.
+- If hạt nêm is hard to find, use a little salt and a pinch of chicken stock powder instead. Taste as you go.
+
+### Where to buy
+**Bangkok**
+- Katuk leaves (ผักหวานบ้าน, phak wan ban): fresh markets (talat sot). Substitutes: sweet potato leaves (ใบมันเทศ, bai man thet), or amaranth greens (ผักขม, phak khom).
+- Minced pork (หมูสับ, mu sap): wet market meat stalls, Tops or Lotus's.
+- Shallots (หอมแดง, hom daeng) and spring onion (ต้นหอม, ton hom): any market.
+- Seasoning powder (hạt nêm): Asian aisle or Vietnamese grocers. Substitute: Thai seasoning powder (ผงปรุงรส).
+
+**France (Dordogne)**
+- Katuk leaves (rau ngót): very rare in France. Substitute: spinach (épinards) or Swiss chard (blettes), from the fruits et légumes aisle.
+- Minced pork: butcher (boucherie) or the fresh meat counter.
+- Shallots and spring onion: fruits et légumes aisle.
+- Seasoning powder (hạt nêm): Asian grocer. Substitute: salt and bouillon powder.
 
 ## FR
 
@@ -75,6 +96,12 @@ Beaucoup de familles vietnamiennes servent cette soupe aux jeunes mères, car on
 - 1 oignon nouveau, finement haché
 - Poivre noir moulu, au goût
 
+### Ustensiles
+- Casserole moyenne avec couvercle (environ 2 L)
+- Louche et écumoire, pour l'écume
+- Planche à découper et couteau bien affûté
+- Petit bol, pour mélanger le porc et l'assaisonnement
+
 ### Étapes
 1. Détacher les feuilles des tiges, jeter les tiges dures, puis rincer et égoutter les feuilles.
 2. Mélanger le porc haché avec la moitié des échalotes, 1 cuillère à café de nuoc-mâm et une pincée de hạt nêm.
@@ -93,3 +120,18 @@ Beaucoup de familles vietnamiennes servent cette soupe aux jeunes mères, car on
 - Hors du Vietnam, utiliser des épinards ou des blettes. Le goût est plus discret, il faut donc un peu plus d'assaisonnement.
 - Servir avec des plats chauds, comme le poulet au gingembre, car le katuk est traditionnellement considéré comme une feuille rafraîchissante.
 - Se conserve 1 jour au réfrigérateur. Ajouter des feuilles fraîches en réchauffant.
+- À Bangkok, si le phak wan ban est introuvable, utilisez des feuilles de patate douce (bai man thet) ou des épinards amarante (phak khom), comme le suggère le planificateur de repas.
+- Si le hạt nêm est introuvable, utilisez un peu de sel et une pincée de bouillon de volaille en poudre. Goûtez au fur et à mesure.
+
+### Où acheter
+**Bangkok**
+- Feuilles de katuk (ผักหวานบ้าน, phak wan ban) : marchés frais (talat sot). Substituts : feuilles de patate douce (ใบมันเทศ, bai man thet), ou amarante (ผักขม, phak khom).
+- Porc haché (หมูสับ, mu sap) : étals de viande des marchés frais, Tops ou Lotus's.
+- Échalotes (หอมแดง, hom daeng) et oignon nouveau (ต้นหอม, ton hom) : tous les marchés.
+- Hạt nêm : rayon asiatique de Villa Market ou épiceries vietnamiennes. Substitut : ผงปรุงรส (phong prung rot).
+
+**France (Dordogne)**
+- Feuilles de katuk (rau ngót) : très rares en France. Substitut : épinards ou blettes, du rayon fruits et légumes.
+- Porc haché : boucherie ou rayon viande fraîche.
+- Échalotes et oignon nouveau : rayon fruits et légumes.
+- Hạt nêm : épicerie asiatique. Substitut : sel et bouillon en poudre.

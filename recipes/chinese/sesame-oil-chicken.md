@@ -4,7 +4,7 @@ cuisine: chinese
 native_name: 麻油鸡
 title_en: Sesame Oil Chicken
 title_fr: Poulet sauté à l'huile de sésame et au gingembre
-tags: [stew, chicken, meat, warming, quick]
+tags: [stew, chicken, meat, warming]
 prep_minutes: 10
 cook_minutes: 20
 servings: 3
@@ -38,6 +38,13 @@ Sesame oil and ginger are traditionally considered warming foods, and this dish 
 - Coriander, to garnish
 - Steamed rice, to serve
 
+### Equipment
+- Wok with lid, or a large frying pan with lid (about 28 cm)
+- Wok spatula or wooden spatula
+- Tongs, to turn the chicken pieces
+- Rice cooker, or a pot with a tight lid, for the steamed rice
+- Serving dish
+
 ### Steps
 1. Heat the sesame oil and the neutral oil in a wok over medium heat.
 2. Add the ginger strips and stir-fry for about 2 minutes, until fragrant.
@@ -52,6 +59,22 @@ Sesame oil and ginger are traditionally considered warming foods, and this dish 
 - If you leave out the wine, add one spoon of Chinkiang black vinegar at the end for a similar sharp flavour.
 - Do not let the sesame oil smoke. Keep the heat moderate.
 - Leftovers keep for 2 days in the fridge. Reheat them gently with a splash of water.
+- Lighter version: use only 1 tbsp sesame oil and leave out the neutral oil. Remove the chicken skin before cooking, and add a splash of water instead of extra oil if the pan is dry.
+- In Dordogne, if Shaoxing wine is hard to find, use dry sherry instead.
+
+### Where to buy
+**Bangkok**
+- Chicken: free-range chicken (ไก่บ้าน, kai ban) from a wet market stall, or thighs and drumsticks from Tops or Lotus's.
+- Sesame oil (น้ำมันงา, nam man nga): Tops, Lotus's or Villa Market. Choose pure sesame oil.
+- Old ginger (ขิงแก่, khing kae): any fresh market.
+- Dark soy sauce (ซีอิ๊วดำ, si-iu dam) and light soy sauce (ซีอิ๊วขาว, si-iu khao): any supermarket or Yaowarat grocer.
+- Shaoxing rice wine: Tops, Villa Market, or Yaowarat grocers.
+
+**France (Dordogne)**
+- Chicken thighs and drumsticks (cuisses et pilons): butcher or meat counter. Substitute: poulet fermier.
+- Sesame oil (huile de sésame): produits du monde aisle of supermarkets.
+- Dark and light soy sauce: produits du monde aisle or Asian grocer.
+- Shaoxing rice wine: Asian grocer or online. Substitute: dry sherry.
 
 ## FR
 
@@ -73,6 +96,13 @@ Selon la tradition chinoise, l'huile de sésame et le gingembre sont des aliment
 - Coriandre, pour la décoration
 - Riz cuit à la vapeur, pour servir
 
+### Ustensiles
+- Wok avec couvercle, ou grande poêle avec couvercle (environ 28 cm)
+- Spatule en bois ou spatule de wok
+- Pinces, pour retourner les morceaux de poulet
+- Cuiseur à riz, ou casserole à couvercle bien fermé, pour le riz cuit à la vapeur
+- Plat de service
+
 ### Étapes
 1. Faites chauffer l'huile de sésame et l'huile neutre dans un wok à feu moyen.
 2. Ajoutez les lamelles de gingembre et faites-les revenir environ 2 minutes, jusqu'à ce qu'elles parfument l'huile.
@@ -87,3 +117,19 @@ Selon la tradition chinoise, l'huile de sésame et le gingembre sont des aliment
 - Sans vin, ajoutez à la fin une cuillère de vinaigre noir chinois (Chinkiang) pour un goût légèrement acidulé.
 - Ne laissez pas l'huile de sésame fumer : gardez un feu modéré.
 - Les restes se gardent 2 jours au réfrigérateur. Réchauffez-les doucement avec un peu d'eau.
+- Version plus légère : utilisez seulement 1 c. à soupe d'huile de sésame, sans huile neutre. Retirez la peau du poulet avant la cuisson, et ajoutez un peu d'eau au lieu d'huile si la poêle est sèche.
+- En Dordogne, si le vin de riz Shaoxing est introuvable, utilisez du xérès sec.
+
+### Où acheter
+**Bangkok**
+- Poulet : poulet fermier (ไก่บ้าน, kai ban) des marchés frais, ou cuisses et pilons de Tops ou Lotus's.
+- Huile de sésame (น้ำมันงา, nam man nga) : Tops, Lotus's, Villa Market. Choisissez une huile de sésame pure.
+- Gingembre frais (ขิงแก่, khing kae) : marchés frais.
+- Sauce soja foncée (ซีอิ๊วดำ, si-iu dam) et claire (ซีอิ๊วขาว, si-iu khao) : tous les supermarchés, ou épiceries de Yaowarat.
+- Vin de riz Shaoxing : Tops, Villa Market, épiceries de Yaowarat.
+
+**France (Dordogne)**
+- Cuisses et pilons de poulet : boucherie ou rayon volaille. Substitut : poulet fermier.
+- Huile de sésame : rayon produits du monde des supermarchés.
+- Sauce soja foncée et claire : rayon produits du monde ou épicerie asiatique.
+- Vin de riz Shaoxing : épicerie asiatique ou en ligne. Substitut : xérès sec.

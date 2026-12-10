@@ -76,13 +76,13 @@ Lentils give plant iron, folate and zinc, which help the body rebuild its streng
 - Bay leaves (ใบเบย์, bai bay): spice shelf at Gourmet Market. Substitute: leave out.
 
 **France (Dordogne)**
-- Lentilles brunes ou vertes : rayon épicerie « légumes secs » (Leclerc, Carrefour, Intermarché, Super U).
-- Tomates concassées en boîte : rayon épicerie, avec les conserves de tomates.
-- Bouillon de légumes (cube ou bio) : rayon épicerie, près des potages.
-- Origan séché : rayon épices. Substitut : thym séché.
-- Citron : rayon fruits et légumes.
-- Huile d'olive vierge extra : rayon épicerie, huiles.
-- Feuille de laurier : rayon épices.
+- Brown or green lentils: the dried-vegetables aisle (légumes secs) at Leclerc, Carrefour, Intermarché or Super U.
+- Canned crushed tomatoes: grocery aisle, with the tinned tomatoes.
+- Vegetable stock (cube or organic): grocery aisle, near the soups.
+- Dried oregano: spice aisle. Substitute: dried thyme.
+- Lemon: fruit and vegetable aisle.
+- Extra-virgin olive oil: oil section of the grocery aisle.
+- Bay leaves: spice aisle.
 
 ## FR
 

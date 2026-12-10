@@ -37,6 +37,14 @@ Black-bone chicken is considered in Vietnamese and Chinese medicine to be a rich
 - 1 tsp fish sauce
 - Salt, to taste
 
+### Equipment
+- Large pot or casserole with lid (about 4 L). A clay pot is a traditional alternative
+- Medium saucepan, to boil the eggs
+- Large bowl and a sieve, to rinse the chicken and herbs
+- Skimmer or slotted spoon, to lift out the chicken and mugwort
+- Ladle, for serving the broth
+- Small knife, to cut the eggs in half
+
 ### Steps
 1. Rinse the chicken in lightly salted water and drain.
 2. Rinse the herb packet and drain it.
@@ -55,6 +63,23 @@ Black-bone chicken is considered in Vietnamese and Chinese medicine to be a rich
 - If black-bone chicken is not available, use a free-range chicken, about 1.2 kg, and stew it for 1 hour 15 minutes.
 - If mugwort is not available, leave it out rather than using another herb.
 - Serve with plain bread or rice, as is common in Vietnamese homes.
+- Lighter version: remove the skin from the chicken before stewing, and skim the fat from the broth before serving. Add only a little salt, and taste first.
+- If hạt nêm is hard to find, use a little salt and a pinch of chicken stock powder instead. Taste as you go.
+
+### Where to buy
+**Bangkok**
+- Black-bone chicken: ask for ไก่ดำ (kai dam) at a wet market or Yaowarat poultry stall. Substitute: free-range chicken (ไก่บ้าน, kai ban) of about 1.2 kg.
+- Chinese herb mix for chicken stew: Yaowarat Chinese herb shops (ร้านยาจีน). Ask for a ready-made packet for chicken soup.
+- Mugwort (ngải cứu, Thai จิงจูฉ่าย, jing ju chai): Bangkok fresh markets and Chinese herb stalls, as the meal planner notes. If you cannot find it, leave it out.
+- Young coconut (มะพร้าวอ่อน, ma phrao on): fresh markets, for the water.
+- Seasoning powder (hạt nêm): Asian aisle or Vietnamese grocers. Substitute: Thai seasoning powder (ผงปรุงรส).
+
+**France (Dordogne)**
+- Black-bone chicken (gà ác): rare. Ask a farmer (éleveur) for poulet noir. Substitute: poulet fermier of about 1.2 kg.
+- Chinese herb packet (thuốc bắc): herbalist shop or Asian grocer in Périgueux or Bergerac, or online. Substitute: leave it out.
+- Mugwort (ngải cứu, armoise): herb gardens or herbalist shops. Substitute: leave it out rather than replace it with another herb.
+- Fresh coconut: Asian grocer, sometimes Carrefour. Substitute: coconut water in a carton (eau de coco en brique), from the drinks aisle.
+- Seasoning powder (hạt nêm): Asian grocer. Substitute: salt and bouillon powder.
 
 ## FR
 
@@ -75,6 +100,14 @@ Le poulet noir est considéré, dans la médecine vietnamienne et chinoise, comm
 - 1 cuillère à café de nuoc-mâm
 - Sel, au goût
 
+### Ustensiles
+- Grande marmite ou cocotte avec couvercle (environ 4 L). Une marmite en terre cuite est une alternative traditionnelle
+- Casserole moyenne, pour cuire les œufs
+- Grand saladier et passoire, pour rincer le poulet et les herbes
+- Écumoire ou cuillère à trou, pour sortir le poulet et l'armoise
+- Louche, pour servir le bouillon
+- Petit couteau, pour couper les œufs en deux
+
 ### Étapes
 1. Rincer le poulet à l'eau légèrement salée et égoutter.
 2. Rincer le sachet d'herbes et l'égoutter.
@@ -93,3 +126,20 @@ Le poulet noir est considéré, dans la médecine vietnamienne et chinoise, comm
 - Si le poulet noir est introuvable, utiliser un poulet fermier d'environ 1,2 kg et prolonger la cuisson à 1 heure 15.
 - Si l'armoise manque, la retirer plutôt que de la remplacer par une autre herbe.
 - Servir avec du pain ou du riz nature, comme dans les foyers vietnamiens.
+- Version plus légère : retirez la peau du poulet avant la cuisson, et écumez la graisse du bouillon avant de servir. Ajoutez peu de sel et goûtez d'abord.
+- Si le hạt nêm est introuvable, utilisez un peu de sel et une pincée de bouillon de volaille en poudre. Goûtez au fur et à mesure.
+
+### Où acheter
+**Bangkok**
+- Poulet noir (gà ác) : demandez du ไก่ดำ (kai dam) aux marchés frais ou aux étals de volaille de Yaowarat. Substitut : poulet fermier (ไก่บ้าน, kai ban) d'environ 1,2 kg.
+- Mélange d'herbes chinoises pour poulet mijoté : magasins de plantes chinoises (ร้านยาจีน) à Yaowarat. Demandez un sachet tout prêt pour la soupe de poulet.
+- Armoise (ngải cứu, จิงจูฉ่าย, jing ju chai) : marchés frais de Bangkok et étals de plantes chinoises, comme le signale le planificateur de repas. Si vous ne la trouvez pas, omettez-la.
+- Noix de coco fraîche (มะพร้าวอ่อน, ma phrao on) : marchés frais, pour son eau.
+- Hạt nêm : rayon asiatique de Villa Market ou épiceries vietnamiennes. Substitut : ผงปรุงรส (phong prung rot).
+
+**France (Dordogne)**
+- Poulet noir (gà ác) : rare. Demandez à un éleveur du poulet noir. Substitut : poulet fermier d'environ 1,2 kg.
+- Sachet d'herbes chinoises (thuốc bắc) : herboristerie ou épicerie asiatique à Périgueux ou Bergerac, ou en ligne. Substitut : omettre.
+- Armoise (ngải cứu) : jardins d'herbes aromatiques ou herboristerie. Substitut : omettre plutôt que de la remplacer par une autre herbe.
+- Noix de coco fraîche : épicerie asiatique, parfois Carrefour. Substitut : eau de coco en brique, rayon boissons.
+- Hạt nêm : épicerie asiatique. Substitut : sel et bouillon en poudre.

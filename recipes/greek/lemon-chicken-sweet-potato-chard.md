@@ -76,12 +76,12 @@ Chicken breast gives lean protein for healing and steady energy while breastfeed
 - Extra-virgin olive oil (น้ำมันมะกอกเอ็กซ์ตร้าเวอร์จิ้น): oil shelf at Villa Market or Gourmet Market.
 
 **France (Dordogne)**
-- Blancs de poulet sans peau : rayon boucherie-volaille (Leclerc, Carrefour, Intermarché), or your local butcher. Substitut : cuisses de poulet désossées sans peau.
-- Patate douce : rayon fruits et légumes. Substitut : pommes de terre à chair ferme.
-- Blettes : rayon fruits et légumes, ou marché local. Substitut : épinards en branches.
-- Citron : rayon fruits et légumes.
-- Origan séché : rayon épices. Substitut : thym séché.
-- Huile d'olive vierge extra : rayon épicerie, huiles.
+- Skinless chicken breasts: poultry or butcher counter at Leclerc, Carrefour or Intermarché, or your local butcher. Substitute: boneless skinless chicken thighs.
+- Sweet potato: fruit and vegetable aisle. Substitute: firm-fleshed potatoes.
+- Swiss chard (blettes): fruit and vegetable aisle, or the local market. Substitute: spinach stalks (épinards en branches).
+- Lemon: fruit and vegetable aisle.
+- Dried oregano: spice aisle. Substitute: dried thyme.
+- Extra-virgin olive oil: oil section of the grocery aisle.
 
 ## FR
 

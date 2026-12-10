@@ -182,6 +182,13 @@ window.RECIPES = [
     "30 g brown sugar, to taste (optional)"
    ],
    "ingredients_text": "50 g millet (about 1/4 cup) | 50 g black rice or black glutinous rice | 50 g raw peanuts with skins on | 50 g red adzuki beans | 1.5 to 2 L water (6 to 8 cups) | 12 red dates (jujubes) | 20 g dried longan (optional) | 2 slices fresh ginger | 15 g dried goji berries | 30 g brown sugar, to taste (optional)",
+   "equipment": [
+    "Heavy pot with lid (about 4 L) with a thick base, so the porridge does not stick. A Chinese clay pot (sandpot) is traditional; a slow cooker on low also works",
+    "Fine sieve, to rinse the grains",
+    "Large bowl, for soaking",
+    "Wooden spoon or ladle",
+    "Small bowls for serving"
+   ],
    "steps": [
     "Rinse the millet, black rice, peanuts and red beans, then put them in a heavy pot with 1.5 to 2 L water.",
     "Soak them for 1 to 2 hours, or overnight.",
@@ -196,7 +203,33 @@ window.RECIPES = [
     "Add more water for a thinner porridge, and less for a thicker one.",
     "Soaking overnight shortens the cooking time.",
     "If anyone in the family has diabetes, reduce or leave out the brown sugar and dates.",
-    "Keep leftovers for up to 2 days in the fridge, and add a splash of water when reheating."
+    "Keep leftovers for up to 2 days in the fridge, and add a splash of water when reheating.",
+    "Lighter version: halve the brown sugar (15 g) or leave it out. The dates and longan are already sweet.",
+    "If black rice or adzuki beans are hard to find, use brown rice and dried red kidney beans. The porridge will be less dark but still good."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Yellow millet (ข้าวฟ่าง, khao fang): Tops, Gourmet Market, or the dried-goods stalls at the fresh market.",
+      "Black glutinous rice (ข้าวเหนียวดำ, khao niao dam): Tops, Villa Market, or Yaowarat grocers.",
+      "Raw peanuts with skins (ถั่วลิสงดิบ, thua lisong dip): fresh market dried-goods stalls, or Tops.",
+      "Red adzuki beans (ถั่วแดง, thua daeng): Yaowarat dried-goods shops, or Tops.",
+      "Red dates (พุทราจีนแห้ง, phutsa chin haeng) and goji (เก๋ากี้, kao kao): Yaowarat herb shops.",
+      "Dried longan (ลำไยแห้ง, lam yai haeng): Yaowarat or Chinese herb shops."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Millet: organic or cereal aisle of Carrefour or Leclerc. Substitute: rolled oats (flocons d'avoine), as the meal planner suggests.",
+      "Black rice: Asian grocer or organic shop. Substitute: brown rice (riz complet).",
+      "Raw peanuts with skins (cacahuètes crues): dry-goods or organic aisle.",
+      "Red adzuki beans (haricots azuki): Asian grocer or organic shop. Substitute: dried red kidney beans.",
+      "Dried longan: Asian grocer. Optional, so you can leave it out.",
+      "Red dates and goji: see the substitutes in the Tips above."
+     ]
+    }
    ]
   },
   "fr": {
@@ -216,6 +249,13 @@ window.RECIPES = [
     "30 g de sucre roux, selon le goût (facultatif)"
    ],
    "ingredients_text": "50 g de millet (environ 1/4 de tasse) | 50 g de riz noir ou de riz gluant noir | 50 g de cacahuètes crues avec la peau | 50 g de haricots rouges azuki | 1,5 à 2 L d'eau (6 à 8 tasses) | 12 jujubes rouges séchés | 20 g de longanes séchés (facultatif) | 2 tranches de gingembre frais | 15 g de baies de goji séchées | 30 g de sucre roux, selon le goût (facultatif)",
+   "equipment": [
+    "Grosse casserole épaisse avec couvercle (environ 4 L), à fond épais pour éviter que la bouillie n'accroche. Une marmite en terre cuite chinoise est traditionnelle ; une mijoteuse à feu doux convient aussi",
+    "Passoire fine, pour rincer les grains",
+    "Grand saladier, pour faire tremper",
+    "Cuillère en bois ou louche",
+    "Petits bols pour servir"
+   ],
    "steps": [
     "Rincez le millet, le riz noir, les cacahuètes et les haricots, puis mettez-les dans une grosse casserole épaisse avec 1,5 à 2 L d'eau.",
     "Laissez tremper 1 à 2 heures, ou toute la nuit.",
@@ -230,7 +270,33 @@ window.RECIPES = [
     "Ajoutez de l'eau pour une bouillie plus liquide, et moins pour une bouillie plus épaisse.",
     "Une trempe pendant la nuit raccourcit la cuisson.",
     "Si quelqu'un dans la famille est diabétique, réduisez ou supprimez le sucre roux et les jujubes.",
-    "Gardez les restes jusqu'à 2 jours au réfrigérateur et ajoutez un peu d'eau pour réchauffer."
+    "Gardez les restes jusqu'à 2 jours au réfrigérateur et ajoutez un peu d'eau pour réchauffer.",
+    "Version plus légère : réduisez le sucre roux de moitié (15 g) ou omettez-le. Les jujubes et les longanes sont déjà sucrés.",
+    "Si le riz noir ou les haricots azuki sont introuvables, utilisez du riz complet et des haricots rouges secs. La bouillie sera moins foncée, mais toujours bonne."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Millet jaune (ข้าวฟ่าง, khao fang) : Tops, Gourmet Market, ou les étals de produits secs du marché frais.",
+      "Riz gluant noir (ข้าวเหนียวดำ, khao niao dam) : Tops, Villa Market, ou épiceries de Yaowarat.",
+      "Cacahuètes crues avec la peau (ถั่วลิสงดิบ, thua lisong dip) : étals de produits secs des marchés frais, ou Tops.",
+      "Haricots azuki (ถั่วแดง, thua daeng) : épiceries de produits secs de Yaowarat, ou Tops.",
+      "Jujubes rouges (พุทราจีนแห้ง, phutsa chin haeng) et goji (เก๋ากี้, kao kao) : Yaowarat.",
+      "Longanes séchés (ลำไยแห้ง, lam yai haeng) : Yaowarat ou herboristeries chinoises."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Millet : rayon bio ou céréales de Carrefour ou Leclerc. Substitut : flocons d'avoine, comme le suggère le planificateur de repas.",
+      "Riz noir : épicerie asiatique ou magasin bio. Substitut : riz complet.",
+      "Cacahuètes crues avec la peau : rayon épicerie sèche ou bio.",
+      "Haricots azuki : épicerie asiatique ou magasin bio. Substitut : haricots rouges secs.",
+      "Longanes séchés : épicerie asiatique. Facultatif, vous pouvez les omettre.",
+      "Jujubes et goji : voir les substituts dans les Astuces ci-dessus."
+     ]
+    }
    ]
   }
  },
@@ -444,6 +510,13 @@ window.RECIPES = [
     "2 spring onions, cut into short pieces"
    ],
    "ingredients_text": "225 g pork liver | 3 tsp Shaoxing rice wine, divided (2 tsp for the marinade, 1 tsp for the pan) | 1 tsp light soy sauce | 1/4 tsp salt, plus a pinch to taste | 1/4 tsp white pepper | 2 tsp cornstarch | 30 g fresh ginger, cut into thin strips | 2 tbsp sesame oil | 1 tbsp neutral oil | 2 spring onions, cut into short pieces",
+   "equipment": [
+    "Wok or large frying pan",
+    "Medium pot of water, to blanch the liver",
+    "Slotted spoon or small strainer, to lift the liver out of the water",
+    "Sharp knife and chopping board, to slice the liver thinly",
+    "Two bowls: one for soaking, one for the marinade"
+   ],
    "steps": [
     "Rinse the liver, cover it with cold water, and soak it for 15 minutes to draw out blood.",
     "Drain the liver, discard the water, and slice the liver about 4 mm thick.",
@@ -459,7 +532,35 @@ window.RECIPES = [
     "Serve with a green vegetable such as spinach or bok choy. Vitamin C in vegetables helps the body absorb the iron in liver.",
     "Iron content varies by recipe. One online estimate for a similar liver soup gives about 18 mg per serving.",
     "Do not let the sesame oil smoke. Keep the heat moderate.",
-    "Ask a doctor if the mother has high cholesterol or anaemia, before serving this dish often."
+    "Ask a doctor if the mother has high cholesterol or anaemia, before serving this dish often.",
+    "Lighter version: use 1 tbsp sesame oil instead of 2, and leave out the neutral oil. A hot non-stick pan lets you cook with very little fat.",
+    "If pork liver is not available, chicken liver can replace it. Cook it for even less time, about 30 seconds on each side.",
+    "If Shaoxing wine is hard to find in France, use dry sherry instead."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Pork liver (ตับหมู, tap mu): meat stalls at the wet market (talat sot), or the fresh meat counter at Tops or Lotus's. Buy it fresh on the day.",
+      "Old ginger (ขิงแก่, khing kae): any fresh market.",
+      "Sesame oil (น้ำมันงา, nam man nga): Tops or Lotus's.",
+      "Shaoxing rice wine: Tops, Villa Market, or Yaowarat grocers.",
+      "Light soy sauce (ซีอิ๊วขาว, si-iu khao): any supermarket.",
+      "Baby bok choy (pak choi, ผักกวางตุ้ง): fresh markets and Tops.",
+      "White pepper (พริกไทยขาว, phrik thai khao): any supermarket."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Pork liver: butcher (boucherie), or the fresh meat counter of a supermarket. Ask for fresh pork liver (foie de porc), not foie gras. Substitute: chicken liver.",
+      "Sesame oil: produits du monde aisle.",
+      "Cornflour (fécule de maïs, Maïzena): baking aisle.",
+      "White pepper (poivre blanc): spice aisle. Substitute: black pepper, which is stronger.",
+      "Shaoxing rice wine: Asian grocer. Substitute: dry sherry.",
+      "Pak choi: fruits et légumes aisle of Leclerc or Carrefour, often in the Asian section. Substitute: spinach (épinards)."
+     ]
+    }
    ]
   },
   "fr": {
@@ -479,6 +580,13 @@ window.RECIPES = [
     "2 oignons nouveaux, coupés en petits morceaux"
    ],
    "ingredients_text": "225 g de foie de porc | 3 c. à café de vin de riz Shaoxing, divisées (2 pour la marinade, 1 pour la poêle) | 1 c. à café de sauce soja claire | 1/4 c. à café de sel, plus une pincée selon le goût | 1/4 c. à café de poivre blanc | 2 c. à café de fécule de maïs | 30 g de gingembre frais, coupé en fines lamelles | 2 c. à soupe d'huile de sésame | 1 c. à soupe d'huile neutre | 2 oignons nouveaux, coupés en petits morceaux",
+   "equipment": [
+    "Wok ou grande poêle",
+    "Casserole moyenne d'eau, pour blanchir le foie",
+    "Écumoire, pour sortir le foie de l'eau",
+    "Couteau bien affûté et planche à découper, pour trancher le foie finement",
+    "Deux saladiers : un pour faire tremper, un pour la marinade"
+   ],
    "steps": [
     "Rincez le foie, couvrez-le d'eau froide et laissez-le tremper 15 minutes pour faire sortir le sang.",
     "Égouttez le foie, jetez l'eau et coupez le foie en tranches d'environ 4 mm.",
@@ -494,7 +602,35 @@ window.RECIPES = [
     "Servez avec un légume vert comme les épinards ou le pak choï. La vitamine C des légumes aide le corps à absorber le fer du foie.",
     "La teneur en fer varie selon les recettes. Une estimation en ligne pour une soupe de foie similaire donne environ 18 mg par portion.",
     "Ne laissez pas l'huile de sésame fumer : gardez un feu modéré.",
-    "Si la mère a un taux de cholestérol élevé ou une anémie, demandez l'avis d'un médecin avant de servir ce plat souvent."
+    "Si la mère a un taux de cholestérol élevé ou une anémie, demandez l'avis d'un médecin avant de servir ce plat souvent.",
+    "Version plus légère : utilisez 1 c. à soupe d'huile de sésame au lieu de 2, et omettez l'huile neutre. Une poêle antiadhésive bien chaude permet de cuire avec très peu de matière grasse.",
+    "Si le foie de porc est introuvable, le foie de poulet peut le remplacer ; cuisez-le environ 30 secondes de chaque côté.",
+    "En Dordogne, si le vin de riz Shaoxing est introuvable, utilisez du xérès sec."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Foie de porc (ตับหมู, tap mu) : étals de viande des marchés frais, ou rayon boucherie fraîche de Tops ou Lotus's. Achetez-le frais le jour même.",
+      "Gingembre frais (ขิงแก่, khing kae) : marchés frais.",
+      "Huile de sésame (น้ำมันงา, nam man nga) : Tops, Lotus's.",
+      "Vin de riz Shaoxing : Tops, Villa Market, épiceries de Yaowarat.",
+      "Sauce soja claire (ซีอิ๊วขาว, si-iu khao) : tous les supermarchés.",
+      "Pak choï (ผักกวางตุ้ง) : marchés frais et Tops.",
+      "Poivre blanc (พริกไทยขาว, phrik thai khao) : tous les supermarchés."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Foie de porc : boucherie, ou rayon boucherie d'un supermarché. Demandez du foie de porc frais, et non du foie gras. Substitut : foie de poulet.",
+      "Huile de sésame : rayon produits du monde.",
+      "Fécule de maïs (Maïzena) : rayon pâtisserie.",
+      "Poivre blanc : rayon épices. Substitut : poivre noir, plus fort.",
+      "Vin de riz Shaoxing : épicerie asiatique. Substitut : xérès sec.",
+      "Pak choï : rayon fruits et légumes de Leclerc ou Carrefour, souvent dans la section asiatique. Substitut : épinards."
+     ]
+    }
    ]
   }
  },
@@ -540,6 +676,14 @@ window.RECIPES = [
     "Salt, to taste"
    ],
    "ingredients_text": "450 g fresh ginger | 1.2 L Chinese sweet black vinegar (about 5 cups) | 120 ml Chinese black vinegar, such as Chinkiang (1/2 cup) | 1 pork trotter with the shin (about 1 kg), cut into pieces | 2 tbsp Shaoxing rice wine (optional) | 6 eggs | Salt, to taste",
+   "equipment": [
+    "Clay pot, enamel or stainless steel pot, about 5 L, with lid. Avoid aluminium, cast iron and copper, which react with vinegar",
+    "Wok, to dry-fry the ginger (or a large dry frying pan)",
+    "Spatula or wok shovel, to stir the ginger",
+    "Medium saucepan, to boil the eggs",
+    "Slotted spoon, to lift out the pork and eggs",
+    "Large bowl of ice water, to cool the eggs"
+   ],
    "steps": [
     "Scrape the skin off the ginger with the back of a spoon, then rinse and dry the pieces.",
     "Lightly smash each piece of ginger with the flat of a knife, keeping the pieces large.",
@@ -558,7 +702,29 @@ window.RECIPES = [
     "For a milder taste, add a little palm sugar or brown sugar.",
     "The finished dish keeps about one week in the fridge. Reheat only the portion you need.",
     "The wine is optional, so you can leave it out.",
-    "If the mother has a health condition, ask a doctor about her diet first."
+    "If the mother has a health condition, ask a doctor about her diet first.",
+    "Lighter version: do not add the palm or brown sugar, and use the plain Chinkiang vinegar for part of the liquid to cut the sugar. Chill the finished dish overnight, lift off the hardened fat before reheating, and eat smaller portions of the skin.",
+    "If Shaoxing wine is hard to find in France, use dry sherry instead. The wine is optional anyway."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Pork trotter with shin (ขาหมู, kha mu): the butcher at any wet market, or the meat counter at Tops or Lotus's.",
+      "Fresh old ginger, about 450 g (ขิงแก่, khing kae): any fresh market.",
+      "Chinese black vinegar (น้ำส้มสายชูดำ, nam som sa chu dam): Yaowarat grocers and Chinese shops. Look for Chinkiang black vinegar, and a sweet black vinegar if you can find one.",
+      "Shaoxing rice wine: Tops or Villa Market (Asian aisle), or Yaowarat grocers."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Pork trotter with shin (pied de porc avec jarret): boucherie. Ask the butcher to cut it into pieces.",
+      "Fresh ginger, about 450 g: fruits et légumes aisle of any supermarket.",
+      "Chinese black vinegar (Chinkiang) and sweet black vinegar: Asian grocer in Périgueux or Bergerac, or online. Substitute: balsamic vinegar with 1 tbsp brown sugar, which is milder and sweeter.",
+      "Shaoxing rice wine: Asian grocer or online. Substitute: dry sherry."
+     ]
+    }
    ]
   },
   "fr": {
@@ -575,6 +741,14 @@ window.RECIPES = [
     "Sel, selon le goût"
    ],
    "ingredients_text": "450 g de gingembre frais | 1,2 L de vinaigre noir chinois sucré (environ 5 tasses) | 120 ml de vinaigre noir chinois, type Chinkiang (1/2 tasse) | 1 pied de porc avec le jarret (environ 1 kg), coupé en morceaux | 2 c. à soupe de vin de riz Shaoxing (facultatif) | 6 œufs | Sel, selon le goût",
+   "equipment": [
+    "Casserole en terre cuite, en émail ou en inox, d'environ 5 L, avec couvercle. Évitez l'aluminium, la fonte et le cuivre, qui réagissent avec le vinaigre",
+    "Wok, pour faire sécher le gingembre à sec (ou une grande poêle sèche)",
+    "Spatule ou pelle à wok, pour remuer le gingembre",
+    "Casserole moyenne, pour cuire les œufs",
+    "Écumoire, pour sortir le porc et les œufs",
+    "Saladier d'eau glacée, pour refroidir les œufs"
+   ],
    "steps": [
     "Grattez la peau du gingembre avec le dos d'une cuillère, puis rincez et séchez les morceaux.",
     "Écrasez légèrement chaque morceau à plat avec le côté d'un couteau, en gardant les morceaux gros.",
@@ -593,7 +767,29 @@ window.RECIPES = [
     "Pour un goût plus doux, ajoutez un peu de sucre de palme ou de cassonade.",
     "Le plat se conserve environ une semaine au réfrigérateur. Ne réchauffez que la portion nécessaire.",
     "Le vin de riz est facultatif : vous pouvez le omettre.",
-    "Si la mère a un problème de santé, demandez d'abord l'avis d'un médecin pour son alimentation."
+    "Si la mère a un problème de santé, demandez d'abord l'avis d'un médecin pour son alimentation.",
+    "Version plus légère : n'ajoutez ni sucre de palme ni cassonade, et utilisez une part de vinaigre noir non sucré pour réduire le sucre. Mettez le plat au réfrigérateur pour la nuit, puis enlevez la graisse figée en surface avant de réchauffer. Mangez de petites portions de couenne.",
+    "En Dordogne, si le vin de riz Shaoxing est introuvable, utilisez du xérès sec. Le vin est de toute façon facultatif."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Pied de porc avec jarret (ขาหมู, kha mu) : boucher des marchés frais, ou rayon boucherie de Tops ou Lotus's.",
+      "Gingembre frais, environ 450 g (ขิงแก่, khing kae) : marchés frais.",
+      "Vinaigre noir chinois (น้ำส้มสายชูดำ, nam som sa chu dam) : épiceries et magasins chinois de Yaowarat. Cherchez le vinaigre noir Chinkiang, et un vinaigre noir sucré si vous en trouvez un.",
+      "Vin de riz Shaoxing : Tops, Villa Market (rayon asiatique), épiceries de Yaowarat."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Pied de porc avec jarret : boucherie. Demandez au boucher de le couper en morceaux.",
+      "Gingembre frais, environ 450 g : rayon fruits et légumes de tous les supermarchés.",
+      "Vinaigre noir chinois (Chinkiang) et vinaigre noir sucré : épicerie asiatique à Périgueux ou Bergerac, ou en ligne. Substitut : vinaigre balsamique avec 1 c. à soupe de cassonade, plus doux et plus sucré.",
+      "Vin de riz Shaoxing : épicerie asiatique ou en ligne. Substitut : xérès sec."
+     ]
+    }
    ]
   }
  },
@@ -640,6 +836,13 @@ window.RECIPES = [
     "Steamed rice, to serve"
    ],
    "ingredients_text": "500 g chicken pieces (half a chicken, or thighs and drumsticks), cut into small pieces | 2 tbsp sesame oil | 1 tbsp neutral cooking oil | 5 slices fresh ginger (about 40 g), cut into thin strips | 50 ml water | 1 tsp dark soy sauce | 1/2 tsp light soy sauce | 2 tbsp Shaoxing rice wine (optional) | Coriander, to garnish | Steamed rice, to serve",
+   "equipment": [
+    "Wok with lid, or a large frying pan with lid (about 28 cm)",
+    "Wok spatula or wooden spatula",
+    "Tongs, to turn the chicken pieces",
+    "Rice cooker, or a pot with a tight lid, for the steamed rice",
+    "Serving dish"
+   ],
    "steps": [
     "Heat the sesame oil and the neutral oil in a wok over medium heat.",
     "Add the ginger strips and stir-fry for about 2 minutes, until fragrant.",
@@ -653,7 +856,30 @@ window.RECIPES = [
    "tips": [
     "If you leave out the wine, add one spoon of Chinkiang black vinegar at the end for a similar sharp flavour.",
     "Do not let the sesame oil smoke. Keep the heat moderate.",
-    "Leftovers keep for 2 days in the fridge. Reheat them gently with a splash of water."
+    "Leftovers keep for 2 days in the fridge. Reheat them gently with a splash of water.",
+    "Lighter version: use only 1 tbsp sesame oil and leave out the neutral oil. Remove the chicken skin before cooking, and add a splash of water instead of extra oil if the pan is dry.",
+    "In Dordogne, if Shaoxing wine is hard to find, use dry sherry instead."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Chicken: free-range chicken (ไก่บ้าน, kai ban) from a wet market stall, or thighs and drumsticks from Tops or Lotus's.",
+      "Sesame oil (น้ำมันงา, nam man nga): Tops, Lotus's or Villa Market. Choose pure sesame oil.",
+      "Old ginger (ขิงแก่, khing kae): any fresh market.",
+      "Dark soy sauce (ซีอิ๊วดำ, si-iu dam) and light soy sauce (ซีอิ๊วขาว, si-iu khao): any supermarket or Yaowarat grocer.",
+      "Shaoxing rice wine: Tops, Villa Market, or Yaowarat grocers."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Chicken thighs and drumsticks (cuisses et pilons): butcher or meat counter. Substitute: poulet fermier.",
+      "Sesame oil (huile de sésame): produits du monde aisle of supermarkets.",
+      "Dark and light soy sauce: produits du monde aisle or Asian grocer.",
+      "Shaoxing rice wine: Asian grocer or online. Substitute: dry sherry."
+     ]
+    }
    ]
   },
   "fr": {
@@ -673,6 +899,13 @@ window.RECIPES = [
     "Riz cuit à la vapeur, pour servir"
    ],
    "ingredients_text": "500 g de morceaux de poulet (demi-poulet, ou cuisses et pilons), coupés en petits morceaux | 2 c. à soupe d'huile de sésame | 1 c. à soupe d'huile neutre | 5 tranches de gingembre frais (environ 40 g), coupées en fines lamelles | 50 ml d'eau | 1 c. à café de sauce soja foncée | 1/2 c. à café de sauce soja claire | 2 c. à soupe de vin de riz Shaoxing (facultatif) | Coriandre, pour la décoration | Riz cuit à la vapeur, pour servir",
+   "equipment": [
+    "Wok avec couvercle, ou grande poêle avec couvercle (environ 28 cm)",
+    "Spatule en bois ou spatule de wok",
+    "Pinces, pour retourner les morceaux de poulet",
+    "Cuiseur à riz, ou casserole à couvercle bien fermé, pour le riz cuit à la vapeur",
+    "Plat de service"
+   ],
    "steps": [
     "Faites chauffer l'huile de sésame et l'huile neutre dans un wok à feu moyen.",
     "Ajoutez les lamelles de gingembre et faites-les revenir environ 2 minutes, jusqu'à ce qu'elles parfument l'huile.",
@@ -686,7 +919,30 @@ window.RECIPES = [
    "tips": [
     "Sans vin, ajoutez à la fin une cuillère de vinaigre noir chinois (Chinkiang) pour un goût légèrement acidulé.",
     "Ne laissez pas l'huile de sésame fumer : gardez un feu modéré.",
-    "Les restes se gardent 2 jours au réfrigérateur. Réchauffez-les doucement avec un peu d'eau."
+    "Les restes se gardent 2 jours au réfrigérateur. Réchauffez-les doucement avec un peu d'eau.",
+    "Version plus légère : utilisez seulement 1 c. à soupe d'huile de sésame, sans huile neutre. Retirez la peau du poulet avant la cuisson, et ajoutez un peu d'eau au lieu d'huile si la poêle est sèche.",
+    "En Dordogne, si le vin de riz Shaoxing est introuvable, utilisez du xérès sec."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Poulet : poulet fermier (ไก่บ้าน, kai ban) des marchés frais, ou cuisses et pilons de Tops ou Lotus's.",
+      "Huile de sésame (น้ำมันงา, nam man nga) : Tops, Lotus's, Villa Market. Choisissez une huile de sésame pure.",
+      "Gingembre frais (ขิงแก่, khing kae) : marchés frais.",
+      "Sauce soja foncée (ซีอิ๊วดำ, si-iu dam) et claire (ซีอิ๊วขาว, si-iu khao) : tous les supermarchés, ou épiceries de Yaowarat.",
+      "Vin de riz Shaoxing : Tops, Villa Market, épiceries de Yaowarat."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Cuisses et pilons de poulet : boucherie ou rayon volaille. Substitut : poulet fermier.",
+      "Huile de sésame : rayon produits du monde des supermarchés.",
+      "Sauce soja foncée et claire : rayon produits du monde ou épicerie asiatique.",
+      "Vin de riz Shaoxing : épicerie asiatique ou en ligne. Substitut : xérès sec."
+     ]
+    }
    ]
   }
  },
@@ -727,6 +983,12 @@ window.RECIPES = [
     "500 ml water"
    ],
    "ingredients_text": "2 eggs | 40 g fresh ginger, thinly sliced | 2 tbsp light brown sugar (about 30 g) | 500 ml water",
+   "equipment": [
+    "Small saucepan with lid (about 1 L)",
+    "Small bowl and a fork or chopsticks, to beat the eggs",
+    "Small ladle or spoon, to stir the broth in one direction",
+    "Two small bowls for serving"
+   ],
    "steps": [
     "Slice the ginger thinly and beat the eggs in a small bowl.",
     "Put the ginger and water in a small pot and bring to a boil over high heat.",
@@ -740,7 +1002,24 @@ window.RECIPES = [
     "Many traditional versions add a little fermented sweet rice (jiuniang). It is left out here to keep the dish simple.",
     "Dark brown sugar gives a stronger, more caramel taste.",
     "Serve hot and eat soon after cooking.",
-    "Do not confuse this with the ginger and black vinegar egg stew. That is a different, stronger dish, and HealthHub advises that vinegar-based postnatal dishes are not suitable for mothers with a fever after labour."
+    "Do not confuse this with the ginger and black vinegar egg stew. That is a different, stronger dish, and HealthHub advises that vinegar-based postnatal dishes are not suitable for mothers with a fever after labour.",
+    "Lighter version: use 1 tbsp brown sugar instead of 2, or add 2 dried red dates to the water for natural sweetness, as the meal planner suggests."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Fresh old ginger (ขิงแก่, khing kae): any fresh market or supermarket fruit and vegetable section.",
+      "Brown sugar (น้ำตาลทรายแดง, nam tan sai daeng): Tops, Lotus's or Villa Market."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Fresh ginger: fruits et légumes aisle of any supermarket.",
+      "Light brown sugar (cassonade blonde): baking aisle (rayon pâtisserie) of Carrefour, Leclerc or Intermarché."
+     ]
+    }
    ]
   },
   "fr": {
@@ -754,6 +1033,12 @@ window.RECIPES = [
     "500 ml d'eau"
    ],
    "ingredients_text": "2 œufs | 40 g de gingembre frais, en fines tranches | 2 c. à soupe de cassonade blonde (environ 30 g) | 500 ml d'eau",
+   "equipment": [
+    "Petite casserole avec couvercle (environ 1 L)",
+    "Petit bol et fourchette ou baguettes, pour battre les œufs",
+    "Petite louche ou cuillère, pour remuer le bouillon dans un seul sens",
+    "Deux petits bols pour servir"
+   ],
    "steps": [
     "Coupez le gingembre en fines tranches et battez les œufs dans un petit bol.",
     "Mettez le gingembre et l'eau dans une petite casserole et portez à ébullition à feu vif.",
@@ -767,7 +1052,24 @@ window.RECIPES = [
     "De nombreuses versions traditionnelles ajoutent un peu de riz sucré fermenté (jiuniang). Il est omis ici pour simplifier.",
     "La cassonade brune donne un goût plus fort et plus caramélisé.",
     "Servez chaud et mangez peu après la cuisson.",
-    "Ne confondez pas avec le ragoût d'œufs au gingembre et au vinaigre noir, un plat différent et plus corsé. HealthHub indique que les plats postnataux à base de vinaigre ne conviennent pas aux mères qui ont de la fièvre après l'accouchement."
+    "Ne confondez pas avec le ragoût d'œufs au gingembre et au vinaigre noir, un plat différent et plus corsé. HealthHub indique que les plats postnataux à base de vinaigre ne conviennent pas aux mères qui ont de la fièvre après l'accouchement.",
+    "Version plus légère : utilisez 1 c. à soupe de cassonade au lieu de 2, ou ajoutez 2 jujubes séchés dans l'eau pour une douceur naturelle, comme le suggère le planificateur de repas."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Gingembre frais (ขิงแก่, khing kae) : marchés frais ou rayon fruits et légumes des supermarchés.",
+      "Sucre roux (น้ำตาลทรายแดง, nam tan sai daeng) : Tops, Lotus's, Villa Market."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Gingembre frais : rayon fruits et légumes de tous les supermarchés.",
+      "Cassonade blonde : rayon pâtisserie de Carrefour, Leclerc ou Intermarché."
+     ]
+    }
    ]
   }
  },
@@ -814,6 +1116,13 @@ window.RECIPES = [
     "1 spring onion, finely chopped"
    ],
    "ingredients_text": "1 pork trotter (about 1 kg), cut into large pieces | 100 g raw peanuts with skins on, rinsed | 8 slices fresh ginger | 10 dried red dates (jujubes) | 2.5 L water | 300 g unripe green papaya, peeled and cut into large chunks (optional) | 1 tbsp dried goji berries (optional) | Salt, to taste | 1 spring onion, finely chopped",
+   "equipment": [
+    "Large pot with lid (about 4 L), for the trotter and broth. A clay pot is a traditional alternative",
+    "Large spoon or skimmer, for the foam",
+    "Tongs or a slotted spoon, to lift the trotter out",
+    "Large bowl, to rinse and drain the trotter pieces",
+    "Pressure cooker (optional) shortens the cooking time a lot. A slow cooker is also a good option (see Tips)"
+   ],
    "steps": [
     "Ask the butcher to cut the trotter into large pieces, then rinse off any bone or blood bits.",
     "Put the pieces in a pot, cover with water, bring to a boil, and boil for 2 minutes.",
@@ -827,7 +1136,30 @@ window.RECIPES = [
     "A slow cooker works well. Cook on high for 6 hours or more, until the trotter is tender.",
     "Skim off any foam during the first 10 minutes of cooking.",
     "Use a green papaya for a less sweet soup. A ripe papaya makes it sweeter.",
-    "Freeze leftovers in airtight containers for up to about 3 months."
+    "Freeze leftovers in airtight containers for up to about 3 months.",
+    "Lighter version: chill the soup in the fridge, then lift off the layer of fat before reheating. Eat less of the skin. Use green papaya and do not add sugar, as the recipe does not need it.",
+    "In Dordogne, if green papaya is hard to find, use chayote (christophine)."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Pork trotter (ขาหมู, kha mu): the butcher at any wet market, or the meat counter at Tops or Lotus's. Ask them to cut it into large pieces.",
+      "Raw peanuts with skins (ถั่วลิสงดิบ, thua lisong dip): fresh market dried-goods stalls, or Tops.",
+      "Red dates (พุทราจีนแห้ง, phutsa chin haeng) and goji (เก๋ากี้, kao kao): Yaowarat herb shops.",
+      "Green papaya (มะละกอดิบ, ma la ko dip): fresh markets.",
+      "Old ginger (ขิงแก่, khing kae): any fresh market."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Pork trotters (pieds de porc): butcher (boucherie) or the meat counter of Leclerc or Carrefour. Ask the butcher to cut them.",
+      "Raw peanuts with skins (cacahuètes crues avec la peau): dry-goods or organic aisle.",
+      "Green papaya: Asian grocer. Substitute: chayote (christophine).",
+      "Dried red dates and goji: see the substitutes in the Tips above."
+     ]
+    }
    ]
   },
   "fr": {
@@ -846,6 +1178,13 @@ window.RECIPES = [
     "1 oignon nouveau, finement haché"
    ],
    "ingredients_text": "1 pied de porc (environ 1 kg), coupé en gros morceaux | 100 g de cacahuètes crues avec la peau, rincées | 8 tranches de gingembre frais | 10 jujubes rouges séchés | 2,5 L d'eau | 300 g de papaye verte (non mûre), pelée et coupée en gros morceaux (facultatif) | 1 c. à soupe de baies de goji séchées (facultatif) | Sel, selon le goût | 1 oignon nouveau, finement haché",
+   "equipment": [
+    "Grande cocotte avec couvercle (environ 4 L), pour le pied et le bouillon. Une marmite en terre cuite est une alternative traditionnelle",
+    "Grande écumoire ou grande cuillère, pour retirer l'écume",
+    "Pince ou cuillère à trou, pour sortir le pied",
+    "Grand saladier, pour rincer et égoutter les morceaux de pied",
+    "Autocuiseur (facultatif) : il raccourcit beaucoup la cuisson. La mijoteuse convient aussi (voir les Astuces)"
+   ],
    "steps": [
     "Demandez au boucher de couper le pied en gros morceaux, puis rincez les petits restes d'os ou de sang.",
     "Mettez les morceaux dans une casserole, couvrez d'eau, portez à ébullition et laissez bouillir 2 minutes.",
@@ -859,7 +1198,30 @@ window.RECIPES = [
     "La mijoteuse convient très bien. Faites cuire 6 heures ou plus à feu vif, jusqu'à ce que le pied soit tendre.",
     "Écumez la surface pendant les 10 premières minutes de cuisson.",
     "Une papaye verte donne une soupe peu sucrée ; une papaye mûre la rend plus douce.",
-    "Congelez les restes dans des récipients hermétiques, jusqu'à environ 3 mois."
+    "Congelez les restes dans des récipients hermétiques, jusqu'à environ 3 mois.",
+    "Version plus légère : mettez la soupe au réfrigérateur, puis retirez la couche de graisse figée avant de réchauffer. Mangez moins de couenne. Gardez la papaye verte, qui donne une douceur légère, sans sucre ajouté.",
+    "En Dordogne, si la papaye verte est introuvable, utilisez de la christophine (chayote)."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Pied de porc (ขาหมู, kha mu) : boucher des marchés frais, ou rayon boucherie de Tops ou Lotus's. Demandez-lui de le couper en gros morceaux.",
+      "Cacahuètes crues avec la peau (ถั่วลิสงดิบ, thua lisong dip) : étals de produits secs des marchés frais, ou Tops.",
+      "Jujubes rouges (พุทราจีนแห้ง, phutsa chin haeng) et goji (เก๋ากี้, kao kao) : Yaowarat.",
+      "Papaye verte (มะละกอดิบ, ma la ko dip) : marchés frais.",
+      "Gingembre frais (ขิงแก่, khing kae) : marchés frais."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Pieds de porc : boucherie, ou rayon boucherie de Leclerc ou Carrefour. Demandez au boucher de les couper.",
+      "Cacahuètes crues avec la peau : rayon épicerie sèche ou bio.",
+      "Papaye verte : épicerie asiatique. Substitut : christophine (chayote).",
+      "Jujubes rouges et goji : voir les substituts dans les Astuces ci-dessus."
+     ]
+    }
    ]
   }
  },
@@ -909,6 +1271,13 @@ window.RECIPES = [
     "1 tbsp chopped coriander"
    ],
    "ingredients_text": "500 g whole crucian carp, scaled and cleaned (about 1 fish) | 1/2 tsp salt, divided | 3 tbsp neutral oil | 4 slices fresh ginger | 1.6 L boiling water (about 7 cups) | 2 tbsp Shaoxing rice wine (or dry sherry) | 1/2 tsp sugar | 3 dried red dates, pitted and halved | 1 tbsp dried goji berries | 450 g soft tofu, cut into slices about 1.2 cm thick | 1/2 tsp white pepper | 1/4 tsp sesame oil (optional) | 2 spring onions, finely chopped | 1 tbsp chopped coriander",
+   "equipment": [
+    "Wok with lid, or a large heavy frying pan with lid (about 28 cm)",
+    "Fish slice (fish turner), to turn the whole fish without breaking it",
+    "Ladle, to pour the broth",
+    "Kitchen scissors, to trim the fins",
+    "Small bowls for serving"
+   ],
    "steps": [
     "Scrape off any remaining scales, cut off the fins with kitchen scissors, and remove the dark membrane inside the belly.",
     "Pat the fish dry, rub 1/4 tsp salt on each side, and let it rest for 30 minutes.",
@@ -924,7 +1293,33 @@ window.RECIPES = [
     "Crucian carp has many fine bones. Check the meat carefully and remove every bone before serving to children or to anyone who is elderly.",
     "Firm tofu also works and holds its shape better.",
     "Stir gently so the fish stays whole.",
-    "Keep leftovers in the fridge for up to 2 days and reheat them gently."
+    "Keep leftovers in the fridge for up to 2 days and reheat them gently.",
+    "Lighter version: for a clearer, less oily soup, steam the fish with ginger instead of frying it, then simmer it with the tofu. The broth will be clearer but less milky.",
+    "If crucian carp is hard to find, tilapia or sea bream can replace it. Both have fewer fine bones than carp.",
+    "If Shaoxing wine is hard to find in France, use dry sherry instead."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Crucian carp: not common in Bangkok. Ask a fish stall at the fresh market for a small fresh carp (ปลาไน, pla nai). Snakehead (ปลาช่อน, pla chon) or tilapia (ปลานิล, pla nin) are good alternatives.",
+      "Soft or firm tofu (เต้าหู้อ่อน, tao hu on / เต้าหู้แข็ง, tao hu khaeng): any fresh market or Tops.",
+      "Dried red dates (พุทราจีนแห้ง, phutsa chin haeng) and goji berries (เก๋ากี้, kao kao): Yaowarat herb shops, or the health shelf at Tops.",
+      "Chinese cooking wine (Shaoxing rice wine): Tops or Villa Market (Asian aisle), or Yaowarat grocers.",
+      "Sesame oil (น้ำมันงา, nam man nga): any supermarket."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Crucian carp (carassin): rare. Ask a fishmonger or the fish counter at Leclerc or Carrefour for a small fresh carp (carpe). Substitute: sea bream (daurade) or tilapia.",
+      "Soft or firm tofu: fresh or organic (bio) section at Carrefour, Leclerc or Intermarché.",
+      "Dried red dates: Asian grocer in Périgueux or Bergerac, or online. Substitute: dried dates or dried figs.",
+      "Goji berries: organic or dried-fruit shelf.",
+      "Shaoxing rice wine: Asian grocer or online. Substitute: dry sherry.",
+      "Sesame oil: produits du monde aisle of supermarkets."
+     ]
+    }
    ]
   },
   "fr": {
@@ -948,6 +1343,13 @@ window.RECIPES = [
     "1 c. à soupe de coriandre hachée"
    ],
    "ingredients_text": "500 g de carassin entier, écaillé et vidé (environ 1 poisson) | 1/2 c. à café de sel, divisé | 3 c. à soupe d'huile neutre | 4 tranches de gingembre frais | 1,6 L d'eau bouillante (environ 7 tasses) | 2 c. à soupe de vin de riz Shaoxing (ou de xérès sec) | 1/2 c. à café de sucre | 3 jujubes rouges séchés, dénoyautés et coupés en deux | 1 c. à soupe de baies de goji séchées | 450 g de tofu mou, coupé en tranches d'environ 1,2 cm d'épaisseur | 1/2 c. à café de poivre blanc | 1/4 c. à café d'huile de sésame (facultatif) | 2 oignons nouveaux, finement hachés | 1 c. à soupe de coriandre hachée",
+   "equipment": [
+    "Wok avec couvercle, ou grande poêle épaisse avec couvercle (environ 28 cm)",
+    "Spatule à poisson, pour retourner le poisson entier sans le casser",
+    "Louche, pour verser le bouillon",
+    "Ciseaux de cuisine, pour couper les nageoires",
+    "Petits bols pour servir"
+   ],
    "steps": [
     "Grattez les dernières écailles, coupez les nageoires avec des ciseaux de cuisine et retirez la membrane sombre à l'intérieur du ventre.",
     "Séchez le poisson, frottez 1/4 de c. à café de sel de chaque côté et laissez-le reposer 30 minutes.",
@@ -963,7 +1365,33 @@ window.RECIPES = [
     "Le carassin a beaucoup de petites arêtes. Vérifiez la chair avec soin et retirez toutes les arêtes avant de servir aux enfants ou aux personnes âgées.",
     "Le tofu ferme fonctionne aussi et tient mieux à la cuisson.",
     "Remuez doucement pour garder le poisson entier.",
-    "Gardez les restes au réfrigérateur jusqu'à 2 jours et réchauffez-les doucement."
+    "Gardez les restes au réfrigérateur jusqu'à 2 jours et réchauffez-les doucement.",
+    "Version plus légère : pour un bouillon plus clair et moins gras, cuisez le poisson à la vapeur avec le gingembre au lieu de le frire, puis mijotez-le avec le tofu. Le bouillon sera moins laiteux.",
+    "Si le carassin est introuvable, la daurade ou le tilapia peuvent le remplacer. Ces poissons ont moins de petites arêtes que la carpe.",
+    "En Dordogne, si le vin de riz Shaoxing est introuvable, utilisez du xérès sec."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Carassin : rare. Demandez une petite carpe fraîche au poissonnier du marché (ปลาไน, pla nai), ou prenez du ปลาช่อน (pla chon, poisson serpent) ou du tilapia (ปลานิล, pla nin).",
+      "Tofu mou ou ferme (เต้าหู้อ่อน / เต้าหู้แข็ง) : marchés frais, Tops.",
+      "Jujubes rouges et goji (พุทราจีนแห้ง, เก๋ากี้) : Yaowarat, rayon santé de Tops.",
+      "Vin de riz Shaoxing : Tops, Villa Market (rayon asiatique), épiceries de Yaowarat.",
+      "Huile de sésame (น้ำมันงา, nam man nga) : tous les supermarchés."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Carassin : rare. Demandez une petite carpe fraîche au poissonnier, ou au rayon poissonnerie de Leclerc ou Carrefour. Substitut : daurade ou tilapia.",
+      "Tofu mou ou ferme : rayon frais ou bio de Carrefour, Leclerc ou Intermarché.",
+      "Jujubes rouges : épicerie asiatique à Périgueux ou Bergerac, ou en ligne. Substitut : dattes séchées ou figues sèches.",
+      "Baies de goji : rayon bio ou fruits secs.",
+      "Vin de riz Shaoxing : épicerie asiatique ou en ligne. Substitut : xérès sec.",
+      "Huile de sésame : rayon produits du monde des supermarchés."
+     ]
+    }
    ]
   }
  },
@@ -1008,6 +1436,14 @@ window.RECIPES = [
     "Salt, to taste"
    ],
    "ingredients_text": "1 large fish head (about 500 g), such as carp or sea bream, cleaned | 300 g unripe green papaya | 8 dried red dates (jujubes), pitted | 15 g dried goji berries (about 20 berries) | 3 slices fresh ginger, lightly crushed | 1.5 L water | 2 tbsp neutral oil | Salt, to taste",
+   "equipment": [
+    "Large heavy pot with lid (about 4 L), for the fish head, papaya and broth. A clay pot for slow simmering is also traditional",
+    "Large frying pan, to brown the fish head (or use the same pot)",
+    "Fine sieve, or a colander lined with muslin, to strain the broth",
+    "Sharp knife and chopping board, for the papaya",
+    "Large spoon or skimmer, for the foam",
+    "Ladle, for serving"
+   ],
    "steps": [
     "Peel the green papaya and cut it into large pieces.",
     "Heat the oil in a large pot over medium-high heat.",
@@ -1023,7 +1459,28 @@ window.RECIPES = [
     "Unripe papaya gives a less sweet soup. A ripe papaya makes it much sweeter.",
     "Some cooks simmer longer for a richer broth. Check that the papaya is soft before serving.",
     "Keep leftovers covered in the fridge for up to 2 days, and reheat gently.",
-    "If breastfeeding is difficult, see a lactation consultant or a doctor."
+    "If breastfeeding is difficult, see a lactation consultant or a doctor.",
+    "Lighter version: use 1 tsp oil instead of 2 tbsp, or brown the fish head in a dry non-stick pan. Skim the fat from the surface before straining.",
+    "In Dordogne, if green papaya is not available, use chayote (christophine). It keeps the soup mild and light."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Fish head: ask the fishmonger for a snakehead (ปลาช่อน, pla chon) or red tilapia (ปลาทับทิม, pla thap thim) head. Substitute: fish steaks.",
+      "Green papaya (มะละกอดิบ, ma la ko dip): fresh markets. Choose a hard, fully green fruit.",
+      "Red dates (พุทราจีนแห้ง, phutsa chin haeng) and goji (เก๋ากี้, kao kao): Yaowarat herb shops, or Tops.",
+      "Old ginger (ขิงแก่, khing kae): any fresh market."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Fish head: ask a fishmonger for a carp (carpe) or sea bream (daurade) head. Substitute: 500 g of carp or sea bream steaks.",
+      "Green papaya: Asian grocer in Périgueux or Bergerac, or some markets. Substitute: chayote (christophine) from a market or Asian grocer.",
+      "Dried red dates and goji: see the substitutes in the Tips above."
+     ]
+    }
    ]
   },
   "fr": {
@@ -1041,6 +1498,14 @@ window.RECIPES = [
     "Sel, selon le goût"
    ],
    "ingredients_text": "1 grosse tête de poisson (environ 500 g), comme la carpe ou la daurade, nettoyée | 300 g de papaye verte (non mûre) | 8 jujubes rouges séchés (dattes rouges chinoises), dénoyautés | 15 g de baies de goji séchées (environ 20 baies) | 3 tranches de gingembre frais, légèrement écrasées | 1,5 L d'eau | 2 c. à soupe d'huile neutre | Sel, selon le goût",
+   "equipment": [
+    "Grande cocotte épaisse avec couvercle (environ 4 L), pour la tête de poisson, la papaye et le bouillon. Une marmite en terre cuite pour une longue cuisson douce est aussi traditionnelle",
+    "Grande poêle, pour faire dorer la tête de poisson (ou utilisez la même cocotte)",
+    "Passoire fine, ou une passoire garnie de mousseline, pour filtrer le bouillon",
+    "Couteau bien affûté et planche à découper, pour la papaye",
+    "Grande cuillère ou écumoire, pour l'écume",
+    "Louche, pour servir"
+   ],
    "steps": [
     "Épluchez la papaye verte et coupez-la en gros morceaux.",
     "Faites chauffer l'huile dans une grande casserole à feu moyen-vif.",
@@ -1056,7 +1521,28 @@ window.RECIPES = [
     "Une papaye verte donne une soupe peu sucrée ; une papaye mûre la rend beaucoup plus douce.",
     "Certaines personnes font mijoter plus longtemps pour un bouillon plus riche. Vérifiez que la papaye est tendre avant de servir.",
     "Gardez les restes couverts au réfrigérateur jusqu'à 2 jours, et réchauffez-les doucement.",
-    "Si l'allaitement est difficile, consultez une consultante en lactation ou un médecin."
+    "Si l'allaitement est difficile, consultez une consultante en lactation ou un médecin.",
+    "Version plus légère : utilisez 1 c. à café d'huile au lieu de 2 c. à soupe, ou faites dorer la tête dans une poêle antiadhésive sans matière grasse. Retirez la graisse en surface avant de filtrer.",
+    "En Dordogne, si la papaye verte est introuvable, utilisez de la christophine (chayote). Elle garde la soupe douce et légère."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Tête de poisson : demandez au poissonnier une tête de ปลาช่อน (pla chon, poisson serpent) ou de ปลาทับทิม (pla thap thim, tilapia rouge). Substitut : tronçons de poisson.",
+      "Papaye verte (มะละกอดิบ, ma la ko dip) : marchés frais. Choisissez un fruit dur et entièrement vert.",
+      "Jujubes rouges (พุทราจีนแห้ง, phutsa chin haeng) et goji (เก๋ากี้, kao kao) : Yaowarat, ou Tops.",
+      "Gingembre frais (ขิงแก่, khing kae) : marchés frais."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Tête de poisson : demandez à un poissonnier une tête de carpe ou de daurade. Substitut : 500 g de tronçons de carpe ou de daurade.",
+      "Papaye verte : épicerie asiatique à Périgueux ou Bergerac, ou certains marchés. Substitut : christophine (chayote) du marché ou d'une épicerie asiatique.",
+      "Jujubes rouges et goji : voir les substituts dans les Astuces ci-dessus."
+     ]
+    }
    ]
   }
  },
@@ -1247,6 +1733,12 @@ window.RECIPES = [
     "Salt, to taste"
    ],
    "ingredients_text": "1 whole black silkie chicken (about 1.1 kg), cleaned thoroughly, or a regular chicken | 40 g dried Chinese yam (huai shan) | 20 g dried codonopsis (dang shen) | 15 g dried goji berries | 10 g dried astragalus (huang qi) | 10 g dried Polygonatum root (yu zhu) | 3 thick slices fresh ginger | 3 L water (about 13 cups) | Salt, to taste",
+   "equipment": [
+    "Heavy soup pot with lid (about 5 L), big enough for the whole chicken. A clay pot (sandpot) is a traditional, gentle alternative",
+    "Large spoon or skimmer, to remove the scum on top",
+    "Ladle, for serving the broth",
+    "Small bowls for serving"
+   ],
    "steps": [
     "Put the chicken in a heavy soup pot, feet side down.",
     "Add the dried herbs, the ginger and the water.",
@@ -1260,7 +1752,29 @@ window.RECIPES = [
     "Dang gui (angelica root) is often added to these soups, but it is left out here because it can increase bleeding. Check with a doctor before adding any Chinese herb.",
     "Dried herbs are sold in Chinese herb shops and Asian supermarkets.",
     "For a smaller batch, halve the chicken, the water and the herbs, and simmer for about 90 minutes.",
-    "Keep leftover broth in the fridge for up to 3 days and reheat it gently."
+    "Keep leftover broth in the fridge for up to 3 days and reheat it gently.",
+    "Lighter version: remove the skin from the chicken before simmering. After chilling the broth, lift off the hardened fat before reheating.",
+    "In Dordogne the Chinese herbs are hard to find. If you cannot get them, leave them out. The soup is still good with the chicken, goji and ginger."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Black silkie chicken (ไก่ดำ, kai dam): poultry stalls at the wet market (talat sot), or ask in Yaowarat. Substitute: free-range chicken (ไก่บ้าน, kai ban).",
+      "Dried Chinese herbs (Chinese yam 山药, codonopsis 党参, astragalus 黄芪, Polygonatum 玉竹): Chinese herb shops (ร้านยาจีน) in Yaowarat. Show the Chinese characters to the shopkeeper.",
+      "Goji berries (เก๋ากี้, kao kao): Yaowarat herb shops, or the health and dried-fruit shelf at Tops or Villa Market.",
+      "Old ginger (ขิงแก่, khing kae): any fresh market."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Black chicken: rare. Ask a free-range farmer at a market, or order online. Substitute: poulet fermier of about 1.2 kg.",
+      "Dried Chinese herbs: herbalist shops, Asian grocers in Périgueux or Bergerac, or online. Substitute: leave them out.",
+      "Goji berries: dried-fruit or organic (bio) aisle at Leclerc, Carrefour or Intermarché, or an organic shop.",
+      "Fresh ginger: fruits et légumes aisle of any supermarket."
+     ]
+    }
    ]
   },
   "fr": {
@@ -1279,6 +1793,12 @@ window.RECIPES = [
     "Sel, selon le goût"
    ],
    "ingredients_text": "1 poulet noir entier (environ 1,1 kg), bien nettoyé, ou un poulet ordinaire | 40 g d'igname chinoise séchée (huai shan) | 20 g de codonopsis séché (dang shen) | 15 g de baies de goji séchées | 10 g d'astragale séché (huang qi) | 10 g de racine de polygonatum séchée (yu zhu) | 3 tranches épaisses de gingembre frais | 3 L d'eau (environ 13 tasses) | Sel, selon le goût",
+   "equipment": [
+    "Grande cocotte épaisse avec couvercle (5 L), assez grande pour le poulet entier. Une marmite en terre cuite est une alternative traditionnelle et douce",
+    "Grande cuillère ou écumoire, pour retirer l'écume",
+    "Louche, pour servir le bouillon",
+    "Petits bols pour servir"
+   ],
    "steps": [
     "Placez le poulet dans une grande marmite épaisse, les pattes vers le fond.",
     "Ajoutez les plantes séchées, le gingembre et l'eau.",
@@ -1292,7 +1812,29 @@ window.RECIPES = [
     "Le dang gui (angélique) est souvent ajouté à ces soupes, mais il est omis ici car il peut augmenter les saignements. Demandez l'avis d'un médecin avant d'ajouter une plante chinoise.",
     "Les plantes séchées se trouvent dans les herboristeries chinoises et les épiceries asiatiques.",
     "Pour une petite quantité, divisez par deux le poulet, l'eau et les plantes, et laissez mijoter environ 90 minutes.",
-    "Le bouillon se conserve jusqu'à 3 jours au réfrigérateur ; réchauffez-le doucement."
+    "Le bouillon se conserve jusqu'à 3 jours au réfrigérateur ; réchauffez-le doucement.",
+    "Version plus légère : retirez la peau du poulet avant la cuisson. Après refroidissement du bouillon, enlevez la graisse figée en surface avant de réchauffer.",
+    "En Dordogne, les plantes chinoises sont difficiles à trouver. Si vous n'en trouvez pas, omettez-les : la soupe reste bonne avec le poulet, le goji et le gingembre."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Poulet noir (ไก่ดำ, kai dam) : étals de volaille des marchés frais (talat sot) ou de Yaowarat. Substitut : poulet fermier (ไก่บ้าน, kai ban).",
+      "Plantes chinoises séchées (igname 山药, codonopsis 党参, astragale 黄芪, polygonatum 玉竹) : magasins de plantes chinoises (ร้านยาจีน) à Yaowarat. Montrez les caractères chinois au vendeur.",
+      "Baies de goji (เก๋ากี้, kao kao) : Yaowarat, ou rayon santé de Tops et Villa Market.",
+      "Gingembre frais (ขิงแก่, khing kae) : marchés frais."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Poulet noir : rare. Demandez à un éleveur de volailles fermières, ou commandez en ligne. Substitut : poulet fermier d'environ 1,2 kg.",
+      "Plantes chinoises séchées : herboristerie, épicerie asiatique à Périgueux ou Bergerac, ou en ligne. Substitut : les omettre.",
+      "Baies de goji : rayon fruits secs ou bio de Leclerc, Carrefour ou Intermarché, ou magasin bio.",
+      "Gingembre frais : rayon fruits et légumes de tous les supermarchés."
+     ]
+    }
    ]
   }
  },
@@ -1488,6 +2030,13 @@ window.RECIPES = [
     "1 tbsp dried goji berries (about 10 g)"
    ],
    "ingredients_text": "6 dried red dates (jujubes) | 700 ml water (about 3 cups) | 3 thin slices fresh ginger, lightly crushed | 1 tbsp dried goji berries (about 10 g)",
+   "equipment": [
+    "Small saucepan with lid (about 1 L)",
+    "Small sieve, to strain the tea",
+    "Cups or small glasses for serving",
+    "Thermos flask (optional), for the second, milder cup",
+    "A Chinese clay teapot (sandpot) is traditional, but a small saucepan works just as well"
+   ],
    "steps": [
     "Rinse the red dates, cut each one in half, and remove the pits.",
     "Lightly crush the ginger slices with the flat of a knife.",
@@ -1501,7 +2050,26 @@ window.RECIPES = [
     "For a second, milder cup, add 700 ml of fresh hot water to the same dates and steep for about 2 hours in a thermos.",
     "Add a little water if the tea reduces too much during simmering.",
     "A small spoon of brown sugar or rock sugar makes it sweeter, if you like.",
-    "Keep leftover tea in the fridge for up to 2 days and reheat gently."
+    "Keep leftover tea in the fridge for up to 2 days and reheat gently.",
+    "In Dordogne, if red dates are hard to find, use dried dates or dried figs."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Dried red dates (พุทราจีนแห้ง, phutsa chin haeng): Yaowarat herb shops, or the dried-goods shelf at Tops.",
+      "Goji berries (เก๋ากี้, kao kao): Yaowarat herb shops, or the health shelf at Tops.",
+      "Old ginger (ขิงแก่, khing kae): any fresh market."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Dried red dates (jujubes rouges): Asian grocer in Périgueux or Bergerac, or online. Substitute: dried dates or figs.",
+      "Goji berries: organic or dried-fruit shelf of Leclerc, Carrefour or Intermarché.",
+      "Fresh ginger: fruits et légumes aisle of any supermarket."
+     ]
+    }
    ]
   },
   "fr": {
@@ -1515,6 +2083,13 @@ window.RECIPES = [
     "1 c. à soupe de baies de goji séchées (environ 10 g)"
    ],
    "ingredients_text": "6 jujubes rouges séchés | 700 ml d'eau (environ 3 tasses) | 3 fines tranches de gingembre frais, légèrement écrasées | 1 c. à soupe de baies de goji séchées (environ 10 g)",
+   "equipment": [
+    "Petite casserole avec couvercle (environ 1 L)",
+    "Petite passoire, pour filtrer la tisane",
+    "Tasses ou petits verres pour servir",
+    "Bouteille isotherme (facultatif), pour la seconde tasse plus légère",
+    "Une théière en terre cuite chinoise est traditionnelle, mais une petite casserole convient très bien"
+   ],
    "steps": [
     "Rincez les jujubes, coupez-les en deux et retirez les noyaux.",
     "Écrasez légèrement les tranches de gingembre avec le plat d'un couteau.",
@@ -1528,7 +2103,26 @@ window.RECIPES = [
     "Pour une deuxième tasse plus légère, versez 700 ml d'eau chaude fraîche sur les mêmes jujubes et laissez infuser environ 2 heures dans une bouteille isotherme.",
     "Ajoutez un peu d'eau si la tisane réduit trop pendant la cuisson.",
     "Une petite cuillère de sucre roux ou de sucre de roche la rend plus sucrée, si vous le souhaitez.",
-    "Gardez les restes jusqu'à 2 jours au réfrigérateur et réchauffez doucement."
+    "Gardez les restes jusqu'à 2 jours au réfrigérateur et réchauffez doucement.",
+    "En Dordogne, si les jujubes sont introuvables, utilisez des dattes séchées ou des figues sèches."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Jujubes rouges séchés (พุทราจีนแห้ง, phutsa chin haeng) : magasins de plantes chinoises de Yaowarat, ou rayon produits secs de Tops.",
+      "Baies de goji (เก๋ากี้, kao kao) : Yaowarat, ou rayon santé de Tops.",
+      "Gingembre frais (ขิงแก่, khing kae) : marchés frais."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Jujubes rouges séchés : épicerie asiatique à Périgueux ou Bergerac, ou en ligne. Substitut : dattes séchées ou figues.",
+      "Baies de goji : rayon bio ou fruits secs de Leclerc, Carrefour ou Intermarché.",
+      "Gingembre frais : rayon fruits et légumes de tous les supermarchés."
+     ]
+    }
    ]
   }
  },
@@ -1744,6 +2338,13 @@ window.RECIPES = [
     "Ground black pepper, to serve"
    ],
    "ingredients_text": "500 g pork trotter (chân giò), cut into 3 or 4 pieces | 1 cup (about 150 g) regular white rice (gạo tẻ), washed | 2 litres water | 1 tsp salt | 1 tsp seasoning powder (hạt nêm) | 1 tsp fish sauce | 2 spring onions, finely chopped | A small handful of coriander, chopped | Ground black pepper, to serve",
+   "equipment": [
+    "Large heavy pot with lid (about 4 L), with a thick base so the rice does not stick. A slow cooker on low is a good alternative",
+    "Fine sieve, to clear the broth",
+    "Ladle and wooden spoon, for stirring",
+    "Large spoon or skimmer, for the foam",
+    "Bowls for serving"
+   ],
    "steps": [
     "Rinse the pork trotter and blanch it in boiling water for 2 minutes, then drain and rinse.",
     "Put the trotter in a pot with the 2 litres of water and bring to a boil.",
@@ -1761,7 +2362,29 @@ window.RECIPES = [
     "If the porridge becomes too thick, add hot water a little at a time.",
     "Porridge can be frozen in small portions for later meals.",
     "Outside Vietnam, use pork shank or chicken drumsticks if pork trotter is hard to find.",
-    "For a softer result, cook the rice a little longer, or use a slow cooker on low."
+    "For a softer result, cook the rice a little longer, or use a slow cooker on low.",
+    "Lighter version: skim the fat from the broth before adding the rice, and leave the skin off when you pull the trotter. Use less salt, seasoning powder and fish sauce, and taste before adding more.",
+    "In Dordogne, use round-grain rice (riz rond) for a creamier porridge. Long-grain rice also works, cooked a little longer."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Pork trotter (ขาหมู, kha mu): wet market butcher, or the meat counter at Tops or Lotus's.",
+      "Regular long-grain white rice (ข้าวเจ้า, khao chao): any supermarket or market. Jasmine rice also works.",
+      "Coriander (ผักชี, phak chi) and spring onion (ต้นหอม, ton hom): any market.",
+      "Seasoning powder (hạt nêm): Asian aisle at Villa Market, or Vietnamese grocers. Substitute: Thai seasoning powder (ผงปรุงรส)."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Pork trotters: butcher (boucherie). Ask for pieds de porc.",
+      "Round-grain rice (riz rond): rice aisle of any supermarket. Substitute: long-grain rice (riz long).",
+      "Coriander and spring onion: fruits et légumes aisle.",
+      "Seasoning powder (hạt nêm): Asian grocer. Substitute: salt and bouillon powder."
+     ]
+    }
    ]
   },
   "fr": {
@@ -1780,6 +2403,13 @@ window.RECIPES = [
     "Poivre noir moulu, pour servir"
    ],
    "ingredients_text": "500 g de pied de porc (chân giò), coupé en 3 ou 4 morceaux | 1 tasse (environ 150 g) de riz blanc ordinaire (gạo tẻ), lavé | 2 litres d'eau | 1 cuillère à café de sel | 1 cuillère à café de hạt nêm | 1 cuillère à café de nuoc-mâm | 2 oignons nouveaux, finement hachés | Une petite poignée de coriandre, hachée | Poivre noir moulu, pour servir",
+   "equipment": [
+    "Grande casserole épaisse avec couvercle (environ 4 L), à fond épais pour éviter que le riz n'accroche. Une mijoteuse à feu doux est une bonne alternative",
+    "Passoire fine, pour filtrer le bouillon",
+    "Louche et cuillère en bois, pour remuer",
+    "Grande cuillère ou écumoire, pour l'écume",
+    "Bols pour servir"
+   ],
    "steps": [
     "Rincer le pied de porc et le plonger dans l'eau bouillante pendant 2 minutes, puis égoutter et rincer.",
     "Mettre le pied dans une casserole avec les 2 litres d'eau et porter à ébullition.",
@@ -1797,7 +2427,30 @@ window.RECIPES = [
     "Si la bouillie devient trop épaisse, ajouter de l'eau chaude petit à petit.",
     "La bouillie se congèle en petites portions pour les repas suivants.",
     "Hors du Vietnam, utiliser du jarret de porc ou des pilons de poulet si le pied de porc est difficile à trouver.",
-    "Pour un résultat plus onctueux, prolonger la cuisson du riz, ou utiliser une mijoteuse à feu doux."
+    "Pour un résultat plus onctueux, prolonger la cuisson du riz, ou utiliser une mijoteuse à feu doux.",
+    "Version plus légère : retirez la graisse du bouillon avant d'ajouter le riz, et enlevez la couenne en effeuillant le pied. Réduisez le sel, le hạt nêm et le nuoc-mâm, et goûtez avant d'en rajouter.",
+    "En Dordogne, utilisez du riz rond pour une bouillie plus crémeuse. Le riz long convient aussi, en prolongeant un peu la cuisson.",
+    "Si le hạt nêm est introuvable, utilisez un peu de sel et une pincée de bouillon de volaille en poudre. Goûtez au fur et à mesure."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Pied de porc (ขาหมู, kha mu) : boucher des marchés frais, ou rayon boucherie de Tops ou Lotus's.",
+      "Riz blanc ordinaire (ข้าวเจ้า, khao chao) : tous les supermarchés et marchés. Le riz jasmin convient aussi.",
+      "Coriandre (ผักชี, phak chi) et oignon nouveau (ต้นหอม, ton hom) : tous les marchés.",
+      "Hạt nêm : rayon asiatique de Villa Market ou épiceries vietnamiennes. Substitut : ผงปรุงรส (phong prung rot)."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Pieds de porc : boucherie. Demandez des pieds de porc.",
+      "Riz rond : rayon riz de tous les supermarchés. Substitut : riz long.",
+      "Coriandre et oignon nouveau : rayon fruits et légumes.",
+      "Hạt nêm : épicerie asiatique. Substitut : sel et bouillon en poudre."
+     ]
+    }
    ]
   }
  },
@@ -2005,6 +2658,14 @@ window.RECIPES = [
     "Ground black pepper, to taste"
    ],
    "ingredients_text": "500 g pork trotter (chân giò), cut into pieces | 100 g raw peanuts, soaked | 2 shallots, peeled and halved (optional) | 1.5 litres water | 2 tsp salt | 1 tbsp seasoning powder (hạt nêm or MSG) | 2 spring onions, cut into pieces | Ground black pepper, to taste",
+   "equipment": [
+    "Large pot with lid (about 3 L) with a thick base, for a long, gentle braise",
+    "Large bowl, to soak the peanuts",
+    "Skimmer, for the foam",
+    "Sieve or colander, to drain the peanuts and trotter",
+    "Ladle, for serving",
+    "Small pot, to boil the peanuts before rubbing off their skins"
+   ],
    "steps": [
     "Soak the peanuts in water for 4 to 6 hours, or overnight.",
     "Drain the peanuts, boil them for 10 minutes, then rub off the skins.",
@@ -2021,7 +2682,29 @@ window.RECIPES = [
     "Keep the heat low for the whole braise, so the meat becomes soft and not tough.",
     "Peanuts are a common allergen. Do not serve this dish to anyone with a peanut allergy, and check with a doctor before giving it to a breastfed baby if there is any allergy in the family.",
     "Outside Vietnam, cashews are a good substitute for peanuts, but they cook faster, so add them later.",
-    "Keep for 3 days in the fridge. Reheat gently with a little water."
+    "Keep for 3 days in the fridge. Reheat gently with a little water.",
+    "Lighter version: chill the braise, then lift off the fat before reheating. Use 1 tsp salt instead of 2, and only a little seasoning powder.",
+    "If hạt nêm is hard to find, use a little salt and a pinch of chicken stock powder instead. Taste as you go."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Pork trotter (ขาหมู, kha mu): wet market butcher, or the meat counter at Tops or Lotus's.",
+      "Raw peanuts (ถั่วลิสงดิบ, thua lisong dip): fresh market dried-goods stalls, or Tops.",
+      "Shallots (หอมแดง, hom daeng) and spring onion (ต้นหอม, ton hom): any market.",
+      "Seasoning powder (hạt nêm): Asian aisle or Vietnamese grocers. Substitute: Thai seasoning powder (ผงปรุงรส)."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Pork trotters: butcher (boucherie).",
+      "Raw peanuts (cacahuètes crues): dry-goods or organic aisle. Substitute for the flavour: cashews, added later in the cooking, as the tips note.",
+      "Shallots and spring onion: fruits et légumes aisle.",
+      "Seasoning powder (hạt nêm): Asian grocer. Substitute: salt and bouillon powder."
+     ]
+    }
    ]
   },
   "fr": {
@@ -2039,6 +2722,14 @@ window.RECIPES = [
     "Poivre noir moulu, au goût"
    ],
    "ingredients_text": "500 g de pied de porc (chân giò), coupé en morceaux | 100 g de cacahuètes crues, trempées | 2 échalotes, épluchées et coupées en deux (facultatif) | 1,5 litre d'eau | 2 cuillères à café de sel | 1 cuillère à soupe de hạt nêm (ou de glutamate) | 2 oignons nouveaux, coupés en morceaux | Poivre noir moulu, au goût",
+   "equipment": [
+    "Grande cocotte avec couvercle (environ 3 L), à fond épais pour un braisage long et doux",
+    "Grand saladier, pour faire tremper les cacahuètes",
+    "Écumoire, pour l'écume",
+    "Passoire, pour égoutter les cacahuètes et le pied",
+    "Louche, pour servir",
+    "Petite casserole, pour faire bouillir les cacahuètes avant de les peler"
+   ],
    "steps": [
     "Faire tremper les cacahuètes dans de l'eau pendant 4 à 6 heures, ou toute une nuit.",
     "Égoutter les cacahuètes, les faire bouillir 10 minutes, puis frotter pour enlever les peaux.",
@@ -2055,7 +2746,29 @@ window.RECIPES = [
     "Garder un feu doux pendant toute la cuisson, pour que la viande reste tendre et non dure.",
     "Les cacahuètes sont un allergène courant. Ne pas servir ce plat à une personne allergique aux cacahuètes, et demander l'avis d'un médecin avant de le donner à un bébé allaité s'il y a une allergie dans la famille.",
     "Hors du Vietnam, les noix de cajou sont une bonne alternative aux cacahuètes, mais elles cuisent plus vite : les ajouter plus tard.",
-    "Se conserve 3 jours au réfrigérateur. Réchauffer doucement avec un peu d'eau."
+    "Se conserve 3 jours au réfrigérateur. Réchauffer doucement avec un peu d'eau.",
+    "Version plus légère : mettez le plat au réfrigérateur, puis enlevez la graisse figée avant de réchauffer. Utilisez 1 c. à café de sel au lieu de 2, et très peu de hạt nêm.",
+    "Si le hạt nêm est introuvable, utilisez un peu de sel et une pincée de bouillon de volaille en poudre. Goûtez au fur et à mesure."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Pied de porc (ขาหมู, kha mu) : boucher des marchés frais, ou rayon boucherie de Tops ou Lotus's.",
+      "Cacahuètes crues (ถั่วลิสงดิบ, thua lisong dip) : étals de produits secs des marchés frais, ou Tops.",
+      "Échalotes (หอมแดง, hom daeng) et oignon nouveau (ต้นหอม, ton hom) : tous les marchés.",
+      "Hạt nêm : rayon asiatique de Villa Market ou épiceries vietnamiennes. Substitut : ผงปรุงรส (phong prung rot)."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Pieds de porc : boucherie.",
+      "Cacahuètes crues : rayon épicerie sèche ou bio. Substitut : noix de cajou, à ajouter plus tard dans la cuisson.",
+      "Échalotes et oignon nouveau : rayon fruits et légumes.",
+      "Hạt nêm : épicerie asiatique. Substitut : sel et bouillon en poudre."
+     ]
+    }
    ]
   }
  },
@@ -2106,6 +2819,14 @@ window.RECIPES = [
     "Lime, for washing the fish"
    ],
    "ingredients_text": "800 g snakehead fish (cá lóc), cleaned weight | 1 fresh coconut, for its water (about 500 ml) | 1 garlic bulb, peeled | 4 shallots, peeled | 4 chillies | 2 spring onions, cut into pieces | 3 tbsp fish sauce | 1 tbsp sugar | 1 tbsp caramel colouring (nước màu) | 1 tsp salt | 1 tsp black pepper | 1 tsp seasoning powder (hạt nêm) | 2 tbsp cooking oil | Lime, for washing the fish",
+   "equipment": [
+    "Clay pot (kho to) with lid, the traditional choice. Substitute: a small enamelled cast-iron casserole or a heavy saucepan with lid",
+    "Wok or frying pan, to fry the garlic and shallots",
+    "Mortar and pestle, or a heavy bowl and the back of a knife, to pound the garlic and shallots",
+    "Ladle or wooden spoon, to spoon the sauce over the fish",
+    "Skimmer, to remove the foam",
+    "Sharp knife and chopping board, for the chillies and spring onion"
+   ],
    "steps": [
     "Remove the head, scales and guts of the fish, then wash it.",
     "Soak the fish in lightly salted water with lime juice for 10 minutes, then rinse and drain.",
@@ -2124,7 +2845,34 @@ window.RECIPES = [
     "Fish with a strong smell can be soaked in rice-washing water before cooking.",
     "Outside Vietnam, use tilapia or catfish, which are firm and hold their shape well. Snakehead is rarely sold there.",
     "Caramel colouring is sold in Asian grocery shops. Otherwise, a few drops of dark soy sauce give a similar colour.",
-    "Keep for up to 2 days in the fridge and reheat gently."
+    "Keep for up to 2 days in the fridge and reheat gently.",
+    "Lighter version: halve the sugar or leave it out, and skip the caramel colouring. Use a few drops of dark soy sauce for colour instead. Mix the fish sauce with 3 tbsp water first to dilute it, and skim any oil from the surface.",
+    "If hạt nêm is hard to find, use a little salt and a pinch of chicken stock powder instead. Taste as you go."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Snakehead fish (ปลาช่อน, pla chon): fresh markets. Ask the fishmonger to clean and scale it.",
+      "Young coconut (มะพร้าวอ่อน, ma phrao on): fresh markets, for the coconut water.",
+      "Shallots (หอมแดง, hom daeng) and garlic (กระเทียม, kratiam): any market.",
+      "Bird's-eye chillies (พริกขี้หนู, phrik khi nu): any market.",
+      "Fish sauce (น้ำปลา, nam pla): any supermarket. Choose a mild one.",
+      "Vietnamese caramel colouring (nước màu): Vietnamese or Asian grocers. Substitute: dark soy sauce.",
+      "Hạt nêm (Vietnamese seasoning powder): Asian aisle at Villa Market or Tops, or Vietnamese grocers. Substitute: Thai seasoning powder (ผงปรุงรส, phong prung rot)."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Snakehead (cá lóc): rare in France. Substitute: tilapia, or silure (catfish) from a fishmonger.",
+      "Fresh coconut: sometimes at Carrefour or Leclerc, or an Asian grocer. Substitute: coconut water in a carton (eau de coco en brique), from the drinks aisle.",
+      "Caramel colouring (nước màu): Asian grocer. Substitute: dark soy sauce.",
+      "Hạt nêm: Asian grocer. Substitute: salt and bouillon powder.",
+      "Nuoc-mâm (fish sauce): produits du monde aisle or Asian grocer.",
+      "Shallots, garlic, chillies, spring onion: fruits et légumes aisle."
+     ]
+    }
    ]
   },
   "fr": {
@@ -2148,6 +2896,14 @@ window.RECIPES = [
     "Un citron vert, pour nettoyer le poisson"
    ],
    "ingredients_text": "800 g de poisson serpent (cá lóc), poids nettoyé | 1 noix de coco fraîche, pour son eau (environ 500 ml) | 1 tête d'ail, épluchée | 4 échalotes, épluchées | 4 piments | 2 oignons nouveaux, coupés en morceaux | 3 cuillères à soupe de nuoc-mâm | 1 cuillère à soupe de sucre | 1 cuillère à soupe de caramel (nước màu) | 1 cuillère à café de sel | 1 cuillère à café de poivre noir | 1 cuillère à café de hạt nêm | 2 cuillères à soupe d'huile | Un citron vert, pour nettoyer le poisson",
+   "equipment": [
+    "Terrine en terre cuite (nồi kho tộ) avec couvercle, le choix traditionnel. Substitut : petite cocotte en fonte émaillée ou casserole épaisse avec couvercle",
+    "Wok ou poêle, pour faire revenir l'ail et les échalotes",
+    "Mortier et pilon, ou un bol épais et le dos d'un couteau, pour piler l'ail et les échalotes",
+    "Louche ou cuillère en bois, pour arroser le poisson de sauce",
+    "Écumoire, pour retirer l'écume",
+    "Couteau bien affûté et planche à découper, pour les piments et l'oignon nouveau"
+   ],
    "steps": [
     "Retirer la tête, les écailles et les entrailles du poisson, puis le laver.",
     "Faire tremper le poisson dans de l'eau légèrement salée avec du jus de citron vert pendant 10 minutes, puis rincer et égoutter.",
@@ -2166,7 +2922,34 @@ window.RECIPES = [
     "Un poisson qui sent fort peut être trempé dans de l'eau de riz avant la cuisson.",
     "Hors du Vietnam, utiliser du tilapia ou du silure, qui sont fermes et tiennent bien à la cuisson. Le poisson serpent est rarement vendu ailleurs.",
     "Le caramel (nước màu) se trouve dans les épiceries asiatiques. À défaut, quelques gouttes de sauce soja foncée donnent une couleur proche.",
-    "Se conserve 2 jours au réfrigérateur. Réchauffer doucement."
+    "Se conserve 2 jours au réfrigérateur. Réchauffer doucement.",
+    "Version plus légère : réduisez le sucre de moitié, ou omettez-le, et supprimez le caramel. Pour la couleur, ajoutez quelques gouttes de sauce soja foncée. Diluez d'abord le nuoc-mâm avec 3 c. à soupe d'eau, et retirez l'huile en surface.",
+    "Si le hạt nêm est introuvable, utilisez un peu de sel et une pincée de bouillon de volaille en poudre. Goûtez au fur et à mesure."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Poisson serpent (ปลาช่อน, pla chon) : marchés frais. Demandez au poissonnier de le nettoyer et de l'écailler.",
+      "Noix de coco fraîche (มะพร้าวอ่อน, ma phrao on) : marchés frais, pour son eau.",
+      "Échalotes (หอมแดง, hom daeng) et ail (กระเทียม, kratiam) : tous les marchés.",
+      "Piments oiseau (พริกขี้หนู, phrik khi nu) : tous les marchés.",
+      "Nuoc-mâm (น้ำปลา, nam pla) : tous les supermarchés. Choisissez-en un doux.",
+      "Caramel (nước màu) : épiceries vietnamiennes ou asiatiques. Substitut : sauce soja foncée.",
+      "Hạt nêm : rayon asiatique de Villa Market ou Tops, ou épiceries vietnamiennes. Substitut : ผงปรุงรส (phong prung rot, assaisonnement thaï)."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Poisson serpent (cá lóc) : rare en France. Substitut : tilapia, ou silure du poissonnier.",
+      "Noix de coco fraîche : parfois chez Carrefour ou Leclerc, ou épicerie asiatique. Substitut : eau de coco en brique, rayon boissons.",
+      "Caramel (nước màu) : épicerie asiatique. Substitut : sauce soja foncée.",
+      "Hạt nêm : épicerie asiatique. Substitut : sel et bouillon en poudre.",
+      "Nuoc-mâm : rayon produits du monde ou épicerie asiatique.",
+      "Échalotes, ail, piments, oignon nouveau : rayon fruits et légumes."
+     ]
+    }
    ]
   }
  },
@@ -2528,6 +3311,14 @@ window.RECIPES = [
     "Ground black pepper for serving"
    ],
    "ingredients_text": "600 g pork belly, with alternating lean and fat layers | 1 tbsp black peppercorns, crushed | 1 tbsp green peppercorns (optional) | 4 garlic cloves, minced | 4 shallots, minced (keep the white bottom ends for later) | 3 tbsp sugar (1 tbsp for marinating, 2 tbsp for the caramel) | 2 tbsp fish sauce | 1 tsp salt | 1 tsp seasoning powder (hạt nêm) | About 500 ml fresh coconut water (enough to just cover the meat) | 2 spring onions, cut into pieces | 2 fresh chillies (optional) | Ground black pepper for serving",
+   "equipment": [
+    "Clay pot (nồi đất) with lid, the traditional choice for kho dishes. Substitute: a small enamelled cast-iron casserole or a heavy saucepan with lid",
+    "Light-coloured frying pan, to make the caramel so you can watch its colour",
+    "Wooden spoon, for stirring",
+    "Mortar and pestle, or a spice grinder, to crush the black peppercorns. Substitute: a rolling pin or the back of a heavy knife",
+    "Ladle and skimmer",
+    "Chopping board and sharp knife"
+   ],
    "steps": [
     "Scrape off any hair from the pork skin, rinse, and cut the pork into bite-sized pieces.",
     "Boil the pork for 2 minutes, then drain and rinse with clean water.",
@@ -2545,7 +3336,35 @@ window.RECIPES = [
     "Use the coconut water of one fresh coconut. Plain water can replace it, with a little more sugar.",
     "Green peppercorns in brine are sold in jars in many shops outside Vietnam.",
     "Serve with plain rice and a light vegetable soup to balance the rich taste.",
-    "Keep for up to 3 days in the fridge. Reheat gently with a splash of water."
+    "Keep for up to 3 days in the fridge. Reheat gently with a splash of water.",
+    "Lighter version: use lean pork (pork loin or lean shoulder, with the visible fat trimmed) instead of pork belly. Skip the caramel pan step: dissolve the 3 tbsp of sugar directly into the marinade and use a few drops of dark soy sauce for colour. Skim the fat from the surface before serving. This follows the planner's rule of lean cuts and little caramel.",
+    "Green peppercorns in brine are optional. If you cannot find them, leave them out.",
+    "If hạt nêm is hard to find, use a little salt and a pinch of chicken stock powder instead. Taste as you go."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Pork belly (หมูสามชั้น, mu sam chan): wet market meat stalls, Tops or Lotus's. For the lighter version, ask for lean pork neck or loin (หมูสันคอ, mu san kho / หมูสันนอก, mu san nok).",
+      "Black peppercorns (พริกไทยดำ, phrik thai dam): any market or supermarket. Buy whole grains and crush them yourself.",
+      "Green peppercorns in brine (พริกไทยเขียวดอง, phrik thai khiao dong): Gourmet Market or Villa Market imported-food shelf. Optional.",
+      "Young coconut (มะพร้าวอ่อน, ma phrao on): fresh markets, for the coconut water.",
+      "Fish sauce (น้ำปลา, nam pla): any supermarket. Choose a mild one.",
+      "Shallots (หอมแดง, hom daeng), garlic (กระเทียม, kratiam), chillies (พริกขี้หนู, phrik khi nu): any market.",
+      "Seasoning powder (hạt nêm): Asian aisle or Vietnamese grocers. Substitute: Thai seasoning powder (ผงปรุงรส)."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Pork belly (poitrine fraîche): butcher (boucherie). Ask for a piece with alternating lean and fat layers. Lean alternative: échine or filet (see Tips).",
+      "Green peppercorns in brine (poivre vert en saumure): épicerie fine, Asian grocer, or online. Optional.",
+      "Black peppercorns: spice aisle. Buy whole grains.",
+      "Coconut water: sometimes fresh coconut at Carrefour or Leclerc. Substitute: eau de coco en brique, from the drinks aisle.",
+      "Fish sauce and seasoning powder: produits du monde aisle or Asian grocer. Substitute for seasoning powder: salt and bouillon powder.",
+      "Shallots, garlic, chillies, spring onion: fruits et légumes aisle."
+     ]
+    }
    ]
   },
   "fr": {
@@ -2568,6 +3387,14 @@ window.RECIPES = [
     "Poivre noir moulu pour servir"
    ],
    "ingredients_text": "600 g de ventre de porc, avec des couches alternées de maigre et de gras | 1 cuillère à soupe de grains de poivre noir, écrasés | 1 cuillère à soupe de grains de poivre vert (facultatif) | 4 gousses d'ail, hachées | 4 échalotes, hachées (garder le bas blanc pour plus tard) | 3 cuillères à soupe de sucre (1 pour la marinade, 2 pour le caramel) | 2 cuillères à soupe de nuoc-mâm | 1 cuillère à café de sel | 1 cuillère à café de hạt nêm | Environ 500 ml d'eau de coco fraîche (juste de quoi couvrir la viande) | 2 oignons nouveaux, coupés en morceaux | 2 piments frais (facultatif) | Poivre noir moulu pour servir",
+   "equipment": [
+    "Terrine en terre cuite (nồi đất) avec couvercle, le choix traditionnel pour les plats kho. Substitut : petite cocotte en fonte émaillée ou casserole épaisse avec couvercle",
+    "Poêle à fond clair, pour faire le caramel et en voir la couleur",
+    "Cuillère en bois",
+    "Mortier et pilon, ou moulin à épices, pour écraser les grains de poivre. Substitut : rouleau à pâtisserie ou dos d'un couteau épais",
+    "Louche et écumoire",
+    "Planche à découper et couteau bien affûté"
+   ],
    "steps": [
     "Gratter les éventuels poils de la peau du porc, rincer, puis couper la viande en morceaux de bouchée.",
     "Faire bouillir le porc pendant 2 minutes, puis égoutter et rincer à l'eau propre.",
@@ -2585,7 +3412,35 @@ window.RECIPES = [
     "Utiliser l'eau d'une noix de coco fraîche. De l'eau simple peut la remplacer, avec un peu plus de sucre.",
     "Les grains de poivre vert en saumure se trouvent en bocal dans de nombreux magasins hors du Vietnam.",
     "Servir avec du riz nature et une soupe de légumes légère pour équilibrer le goût riche.",
-    "Se conserve 3 jours au réfrigérateur. Réchauffer doucement avec un peu d'eau."
+    "Se conserve 3 jours au réfrigérateur. Réchauffer doucement avec un peu d'eau.",
+    "Version plus légère : utilisez du porc maigre (échine ou filet, en retirant le gras visible) au lieu du ventre. Supprimez l'étape du caramel dans la poêle : faites fondre directement les 3 c. à soupe de sucre dans la marinade, et ajoutez quelques gouttes de sauce soja foncée pour la couleur. Écumez la graisse en surface avant de servir. Cela suit le principe du planificateur : viandes maigres et peu de caramel.",
+    "Les grains de poivre vert en saumure sont facultatifs. Si vous n'en trouvez pas, omettez-les.",
+    "Si le hạt nêm est introuvable, utilisez un peu de sel et une pincée de bouillon de volaille en poudre. Goûtez au fur et à mesure."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Ventre de porc (หมูสามชั้น, mu sam chan) : étals de viande des marchés frais, Tops ou Lotus's. Pour la version plus légère, demandez du porc maigre de cou ou de longe (หมูสันคอ / หมูสันนอก).",
+      "Grains de poivre noir (พริกไทยดำ, phrik thai dam) : tous les marchés et supermarchés. Achetez des grains entiers et écrasez-les vous-même.",
+      "Poivre vert en saumure (พริกไทยเขียวดอง, phrik thai khiao dong) : rayon produits importés de Gourmet Market ou Villa Market. Facultatif.",
+      "Noix de coco fraîche (มะพร้าวอ่อน, ma phrao on) : marchés frais, pour son eau.",
+      "Nuoc-mâm (น้ำปลา, nam pla) : tous les supermarchés. Choisissez-en un doux.",
+      "Échalotes (หอมแดง, hom daeng), ail (กระเทียม, kratiam), piments (พริกขี้หนู, phrik khi nu) : tous les marchés.",
+      "Hạt nêm : rayon asiatique de Villa Market ou épiceries vietnamiennes. Substitut : ผงปรุงรส (phong prung rot)."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Poitrine fraîche de porc : boucherie. Demandez une pièce avec des couches alternées de maigre et de gras. Alternative maigre : échine ou filet (voir les Astuces).",
+      "Poivre vert en saumure : épicerie fine, épicerie asiatique ou en ligne. Facultatif.",
+      "Grains de poivre noir : rayon épices. Achetez des grains entiers.",
+      "Eau de coco : parfois noix de coco fraîche chez Carrefour ou Leclerc. Substitut : eau de coco en brique, rayon boissons.",
+      "Nuoc-mâm et hạt nêm : rayon produits du monde ou épicerie asiatique. Substitut pour le hạt nêm : sel et bouillon en poudre.",
+      "Échalotes, ail, piments, oignon nouveau : rayon fruits et légumes."
+     ]
+    }
    ]
   }
  },
@@ -2635,6 +3490,13 @@ window.RECIPES = [
     "Black pepper and sliced green onion, to finish"
    ],
    "ingredients_text": "1 kg free-range chicken (thighs and legs work well), cut into pieces 3 to 4 cm wide | 100 g fresh ginger | 5 kaffir lime leaves | 2 tbsp rice liquor (rượu gạo), split in two | 1/2 tbsp coarse salt, for rubbing the chicken | 2 tbsp fish sauce | 1 tsp sugar | 1 tsp salt | 1 tsp seasoning powder (hạt nêm) | 1 tsp MSG (optional) | 1 tbsp cooking oil | 120 ml water (1/2 cup) | Black pepper and sliced green onion, to finish",
+   "equipment": [
+    "Wok or large frying pan with lid (about 28 cm). A traditional clay pot also works for the final braise",
+    "Bowl, to marinate the chicken",
+    "Sharp knife and chopping board",
+    "Wooden spatula or wok shovel",
+    "Fine grater (optional), for the ginger"
+   ],
    "steps": [
     "Rub the chicken with the coarse salt and 1 tbsp rice liquor, then rinse well and drain.",
     "Cut the chicken into pieces about 3 to 4 cm wide.",
@@ -2651,7 +3513,33 @@ window.RECIPES = [
     "Traditional cooks prefer a free-range hen (gà ta or gà mái ta) for this dish, because its meat is firmer and tastier.",
     "Do not overcook the chicken, or the meat becomes dry and soft.",
     "If kaffir lime leaves are hard to find, add a little finely grated lime zest at the end.",
-    "Keep for up to 3 days in the fridge. Reheat with a spoon of water."
+    "Keep for up to 3 days in the fridge. Reheat with a spoon of water.",
+    "Lighter version: remove the skin before marinating. Use 1 tsp oil instead of 1 tbsp, halve the fish sauce and dilute it with a splash of water, and leave out the MSG.",
+    "In Dordogne, if rice liquor is hard to find, use dry sherry or Shaoxing wine.",
+    "If hạt nêm is hard to find, use a little salt and a pinch of chicken stock powder instead. Taste as you go."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Free-range chicken (ไก่บ้าน, kai ban): wet market poultry stalls. A free-range hen is the traditional choice.",
+      "Old ginger (ขิงแก่, khing kae), about 100 g: any fresh market.",
+      "Kaffir lime leaves (ใบมะกรูด, bai ma kroot): fresh markets or Tops. Substitute: a little finely grated lime zest.",
+      "Rice liquor (rượu gạo): Vietnamese grocers. Substitute: Shaoxing rice wine from Tops or Villa Market.",
+      "Fish sauce (น้ำปลา, nam pla): any supermarket.",
+      "Seasoning powder (hạt nêm): Asian aisle or Vietnamese grocers. Substitute: Thai seasoning powder (ผงปรุงรส)."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Free-range chicken (poulet fermier): thighs and drumsticks (cuisses et pilons) from the butcher or the poultry counter.",
+      "Fresh ginger, about 100 g: fruits et légumes aisle.",
+      "Kaffir lime leaves (feuilles de combava): Asian grocer or market. Substitute: lime zest (zeste de citron vert).",
+      "Rice liquor: Asian grocer. Substitute: dry sherry.",
+      "Fish sauce and seasoning powder: produits du monde aisle or Asian grocer."
+     ]
+    }
    ]
   },
   "fr": {
@@ -2674,6 +3562,13 @@ window.RECIPES = [
     "Poivre noir et oignon nouveau émincé, pour finir"
    ],
    "ingredients_text": "1 kg de poulet fermier (cuisses et pilons conviennent bien), coupé en morceaux de 3 à 4 cm | 100 g de gingembre frais | 5 feuilles de combava (kaffir) | 2 cuillères à soupe d'alcool de riz (rượu gạo), à répartir en deux | 1/2 cuillère à soupe de gros sel, pour frotter le poulet | 2 cuillères à soupe de nuoc-mâm | 1 cuillère à café de sucre | 1 cuillère à café de sel | 1 cuillère à café de hạt nêm | 1 cuillère à café de glutamate (facultatif) | 1 cuillère à soupe d'huile | 120 ml d'eau (1/2 tasse) | Poivre noir et oignon nouveau émincé, pour finir",
+   "equipment": [
+    "Wok ou grande poêle avec couvercle (environ 28 cm). Une terrine en terre cuite convient aussi pour la dernière cuisson",
+    "Saladier, pour mariner le poulet",
+    "Couteau bien affûté et planche à découper",
+    "Spatule en bois ou spatule de wok",
+    "Râpe fine (facultatif), pour le gingembre"
+   ],
    "steps": [
     "Frotter le poulet avec le gros sel et 1 cuillère à soupe d'alcool de riz, puis rincer et égoutter.",
     "Couper le poulet en morceaux d'environ 3 à 4 cm.",
@@ -2690,7 +3585,33 @@ window.RECIPES = [
     "Les cuisiniers traditionnels préfèrent une poule fermière (gà ta ou gà mái ta) pour ce plat, car sa viande est plus ferme et plus savoureuse.",
     "Ne pas trop cuire le poulet, sinon la viande devient sèche et farineuse.",
     "Si les feuilles de combava sont introuvables, ajouter à la fin un peu de zeste de citron vert finement râpé.",
-    "Se conserve 3 jours au réfrigérateur. Réchauffer avec une cuillère d'eau."
+    "Se conserve 3 jours au réfrigérateur. Réchauffer avec une cuillère d'eau.",
+    "Version plus légère : retirez la peau avant de mariner. Utilisez 1 c. à café d'huile au lieu d'une cuillère à soupe, réduisez de moitié le nuoc-mâm en le diluant avec un peu d'eau, et omettez le glutamate.",
+    "En Dordogne, si l'alcool de riz est introuvable, utilisez du xérès sec ou du vin de riz Shaoxing.",
+    "Si le hạt nêm est introuvable, utilisez un peu de sel et une pincée de bouillon de volaille en poudre. Goûtez au fur et à mesure."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Poulet fermier (ไก่บ้าน, kai ban) : étals de volaille des marchés frais. Une poule fermière est le choix traditionnel.",
+      "Gingembre frais, environ 100 g (ขิงแก่, khing kae) : marchés frais.",
+      "Feuilles de combava (ใบมะกรูด, bai ma kroot) : marchés frais ou Tops. Substitut : zeste de citron vert finement râpé.",
+      "Alcool de riz (rượu gạo) : épiceries vietnamiennes. Substitut : vin de riz Shaoxing, de Tops ou Villa Market.",
+      "Nuoc-mâm (น้ำปลา, nam pla) : tous les supermarchés.",
+      "Hạt nêm : rayon asiatique de Villa Market ou épiceries vietnamiennes. Substitut : ผงปรุงรส (phong prung rot)."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Poulet fermier : cuisses et pilons chez le boucher ou au rayon volaille.",
+      "Gingembre frais, environ 100 g : rayon fruits et légumes.",
+      "Feuilles de combava : épicerie asiatique ou marché. Substitut : zeste de citron vert.",
+      "Alcool de riz : épicerie asiatique. Substitut : xérès sec.",
+      "Nuoc-mâm et hạt nêm : rayon produits du monde ou épicerie asiatique."
+     ]
+    }
    ]
   }
  },
@@ -2737,6 +3658,14 @@ window.RECIPES = [
     "Salt, to taste"
    ],
    "ingredients_text": "1 black-bone chicken (gà ác), about 1 kg, cleaned | 1 packet Chinese herb mix (thuốc bắc hầm gà) | 1 handful fresh mugwort leaves (ngải cứu) | 3 eggs | 1 fresh coconut, for its water | 3 slices fresh ginger | 1 tsp seasoning powder (hạt nêm) | 1 tsp fish sauce | Salt, to taste",
+   "equipment": [
+    "Large pot or casserole with lid (about 4 L). A clay pot is a traditional alternative",
+    "Medium saucepan, to boil the eggs",
+    "Large bowl and a sieve, to rinse the chicken and herbs",
+    "Skimmer or slotted spoon, to lift out the chicken and mugwort",
+    "Ladle, for serving the broth",
+    "Small knife, to cut the eggs in half"
+   ],
    "steps": [
     "Rinse the chicken in lightly salted water and drain.",
     "Rinse the herb packet and drain it.",
@@ -2754,7 +3683,31 @@ window.RECIPES = [
     "Before using herbs after a caesarean birth, or if you have a health condition, ask a doctor or traditional practitioner first.",
     "If black-bone chicken is not available, use a free-range chicken, about 1.2 kg, and stew it for 1 hour 15 minutes.",
     "If mugwort is not available, leave it out rather than using another herb.",
-    "Serve with plain bread or rice, as is common in Vietnamese homes."
+    "Serve with plain bread or rice, as is common in Vietnamese homes.",
+    "Lighter version: remove the skin from the chicken before stewing, and skim the fat from the broth before serving. Add only a little salt, and taste first.",
+    "If hạt nêm is hard to find, use a little salt and a pinch of chicken stock powder instead. Taste as you go."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Black-bone chicken: ask for ไก่ดำ (kai dam) at a wet market or Yaowarat poultry stall. Substitute: free-range chicken (ไก่บ้าน, kai ban) of about 1.2 kg.",
+      "Chinese herb mix for chicken stew: Yaowarat Chinese herb shops (ร้านยาจีน). Ask for a ready-made packet for chicken soup.",
+      "Mugwort (ngải cứu, Thai จิงจูฉ่าย, jing ju chai): Bangkok fresh markets and Chinese herb stalls, as the meal planner notes. If you cannot find it, leave it out.",
+      "Young coconut (มะพร้าวอ่อน, ma phrao on): fresh markets, for the water.",
+      "Seasoning powder (hạt nêm): Asian aisle or Vietnamese grocers. Substitute: Thai seasoning powder (ผงปรุงรส)."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Black-bone chicken (gà ác): rare. Ask a farmer (éleveur) for poulet noir. Substitute: poulet fermier of about 1.2 kg.",
+      "Chinese herb packet (thuốc bắc): herbalist shop or Asian grocer in Périgueux or Bergerac, or online. Substitute: leave it out.",
+      "Mugwort (ngải cứu, armoise): herb gardens or herbalist shops. Substitute: leave it out rather than replace it with another herb.",
+      "Fresh coconut: Asian grocer, sometimes Carrefour. Substitute: coconut water in a carton (eau de coco en brique), from the drinks aisle.",
+      "Seasoning powder (hạt nêm): Asian grocer. Substitute: salt and bouillon powder."
+     ]
+    }
    ]
   },
   "fr": {
@@ -2773,6 +3726,14 @@ window.RECIPES = [
     "Sel, au goût"
    ],
    "ingredients_text": "1 poulet noir (gà ác), environ 1 kg, nettoyé | 1 sachet de mélange d'herbes chinoises (thuốc bắc pour gà hầm) | 1 poignée de feuilles fraîches d'armoise (ngải cứu) | 3 œufs | 1 noix de coco fraîche, pour son eau | 3 tranches de gingembre frais | 1 cuillère à café de hạt nêm | 1 cuillère à café de nuoc-mâm | Sel, au goût",
+   "equipment": [
+    "Grande marmite ou cocotte avec couvercle (environ 4 L). Une marmite en terre cuite est une alternative traditionnelle",
+    "Casserole moyenne, pour cuire les œufs",
+    "Grand saladier et passoire, pour rincer le poulet et les herbes",
+    "Écumoire ou cuillère à trou, pour sortir le poulet et l'armoise",
+    "Louche, pour servir le bouillon",
+    "Petit couteau, pour couper les œufs en deux"
+   ],
    "steps": [
     "Rincer le poulet à l'eau légèrement salée et égoutter.",
     "Rincer le sachet d'herbes et l'égoutter.",
@@ -2790,7 +3751,31 @@ window.RECIPES = [
     "Après une césarienne, ou en cas de problème de santé, demander l'avis d'un médecin ou d'un praticien de médecine traditionnelle avant d'utiliser ces herbes.",
     "Si le poulet noir est introuvable, utiliser un poulet fermier d'environ 1,2 kg et prolonger la cuisson à 1 heure 15.",
     "Si l'armoise manque, la retirer plutôt que de la remplacer par une autre herbe.",
-    "Servir avec du pain ou du riz nature, comme dans les foyers vietnamiens."
+    "Servir avec du pain ou du riz nature, comme dans les foyers vietnamiens.",
+    "Version plus légère : retirez la peau du poulet avant la cuisson, et écumez la graisse du bouillon avant de servir. Ajoutez peu de sel et goûtez d'abord.",
+    "Si le hạt nêm est introuvable, utilisez un peu de sel et une pincée de bouillon de volaille en poudre. Goûtez au fur et à mesure."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Poulet noir (gà ác) : demandez du ไก่ดำ (kai dam) aux marchés frais ou aux étals de volaille de Yaowarat. Substitut : poulet fermier (ไก่บ้าน, kai ban) d'environ 1,2 kg.",
+      "Mélange d'herbes chinoises pour poulet mijoté : magasins de plantes chinoises (ร้านยาจีน) à Yaowarat. Demandez un sachet tout prêt pour la soupe de poulet.",
+      "Armoise (ngải cứu, จิงจูฉ่าย, jing ju chai) : marchés frais de Bangkok et étals de plantes chinoises, comme le signale le planificateur de repas. Si vous ne la trouvez pas, omettez-la.",
+      "Noix de coco fraîche (มะพร้าวอ่อน, ma phrao on) : marchés frais, pour son eau.",
+      "Hạt nêm : rayon asiatique de Villa Market ou épiceries vietnamiennes. Substitut : ผงปรุงรส (phong prung rot)."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Poulet noir (gà ác) : rare. Demandez à un éleveur du poulet noir. Substitut : poulet fermier d'environ 1,2 kg.",
+      "Sachet d'herbes chinoises (thuốc bắc) : herboristerie ou épicerie asiatique à Périgueux ou Bergerac, ou en ligne. Substitut : omettre.",
+      "Armoise (ngải cứu) : jardins d'herbes aromatiques ou herboristerie. Substitut : omettre plutôt que de la remplacer par une autre herbe.",
+      "Noix de coco fraîche : épicerie asiatique, parfois Carrefour. Substitut : eau de coco en brique, rayon boissons.",
+      "Hạt nêm : épicerie asiatique. Substitut : sel et bouillon en poudre."
+     ]
+    }
    ]
   }
  },
@@ -2836,6 +3821,12 @@ window.RECIPES = [
     "Ground black pepper, to taste"
    ],
    "ingredients_text": "1 bunch katuk leaves (rau ngót), about 250 g of leaves | 200 g minced pork | 2 shallots, finely minced | 1 litre water | 1 tbsp fish sauce | 1 tsp salt | 1 tsp seasoning powder (hạt nêm) | 1 spring onion, finely chopped | Ground black pepper, to taste",
+   "equipment": [
+    "Medium pot with lid (about 2 L)",
+    "Ladle, and a skimmer for the foam",
+    "Chopping board and sharp knife",
+    "Small bowl, to mix the pork with the seasoning"
+   ],
    "steps": [
     "Pick the leaves off the stems, discard the tough stems, then rinse and drain the leaves.",
     "Mix the minced pork with half of the shallots, 1 tsp fish sauce and a pinch of seasoning powder.",
@@ -2853,7 +3844,29 @@ window.RECIPES = [
     "Do not overcook the leaves, or they lose colour and become slimy.",
     "Outside Vietnam, use spinach or Swiss chard. The taste is milder, so add a little more seasoning.",
     "Serve it with warm dishes, such as ginger chicken, because katuk is traditionally seen as a cooling leaf.",
-    "Keep for 1 day in the fridge. Add fresh leaves when reheating."
+    "Keep for 1 day in the fridge. Add fresh leaves when reheating.",
+    "In Bangkok, if phak wan ban is not available, use sweet potato leaves (ใบมันเทศ, bai man thet) or amaranth greens (ผักขม, phak khom), as the meal planner suggests.",
+    "If hạt nêm is hard to find, use a little salt and a pinch of chicken stock powder instead. Taste as you go."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Katuk leaves (ผักหวานบ้าน, phak wan ban): fresh markets (talat sot). Substitutes: sweet potato leaves (ใบมันเทศ, bai man thet), or amaranth greens (ผักขม, phak khom).",
+      "Minced pork (หมูสับ, mu sap): wet market meat stalls, Tops or Lotus's.",
+      "Shallots (หอมแดง, hom daeng) and spring onion (ต้นหอม, ton hom): any market.",
+      "Seasoning powder (hạt nêm): Asian aisle or Vietnamese grocers. Substitute: Thai seasoning powder (ผงปรุงรส)."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Katuk leaves (rau ngót): very rare in France. Substitute: spinach (épinards) or Swiss chard (blettes), from the fruits et légumes aisle.",
+      "Minced pork: butcher (boucherie) or the fresh meat counter.",
+      "Shallots and spring onion: fruits et légumes aisle.",
+      "Seasoning powder (hạt nêm): Asian grocer. Substitute: salt and bouillon powder."
+     ]
+    }
    ]
   },
   "fr": {
@@ -2872,6 +3885,12 @@ window.RECIPES = [
     "Poivre noir moulu, au goût"
    ],
    "ingredients_text": "1 botte de feuilles de katuk (rau ngót), environ 250 g de feuilles | 200 g de porc haché | 2 échalotes, finement hachées | 1 litre d'eau | 1 cuillère à soupe de nuoc-mâm | 1 cuillère à café de sel | 1 cuillère à café de hạt nêm | 1 oignon nouveau, finement haché | Poivre noir moulu, au goût",
+   "equipment": [
+    "Casserole moyenne avec couvercle (environ 2 L)",
+    "Louche et écumoire, pour l'écume",
+    "Planche à découper et couteau bien affûté",
+    "Petit bol, pour mélanger le porc et l'assaisonnement"
+   ],
    "steps": [
     "Détacher les feuilles des tiges, jeter les tiges dures, puis rincer et égoutter les feuilles.",
     "Mélanger le porc haché avec la moitié des échalotes, 1 cuillère à café de nuoc-mâm et une pincée de hạt nêm.",
@@ -2889,7 +3908,29 @@ window.RECIPES = [
     "Ne pas trop cuire les feuilles, sinon elles perdent leur couleur et deviennent visqueuses.",
     "Hors du Vietnam, utiliser des épinards ou des blettes. Le goût est plus discret, il faut donc un peu plus d'assaisonnement.",
     "Servir avec des plats chauds, comme le poulet au gingembre, car le katuk est traditionnellement considéré comme une feuille rafraîchissante.",
-    "Se conserve 1 jour au réfrigérateur. Ajouter des feuilles fraîches en réchauffant."
+    "Se conserve 1 jour au réfrigérateur. Ajouter des feuilles fraîches en réchauffant.",
+    "À Bangkok, si le phak wan ban est introuvable, utilisez des feuilles de patate douce (bai man thet) ou des épinards amarante (phak khom), comme le suggère le planificateur de repas.",
+    "Si le hạt nêm est introuvable, utilisez un peu de sel et une pincée de bouillon de volaille en poudre. Goûtez au fur et à mesure."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Feuilles de katuk (ผักหวานบ้าน, phak wan ban) : marchés frais (talat sot). Substituts : feuilles de patate douce (ใบมันเทศ, bai man thet), ou amarante (ผักขม, phak khom).",
+      "Porc haché (หมูสับ, mu sap) : étals de viande des marchés frais, Tops ou Lotus's.",
+      "Échalotes (หอมแดง, hom daeng) et oignon nouveau (ต้นหอม, ton hom) : tous les marchés.",
+      "Hạt nêm : rayon asiatique de Villa Market ou épiceries vietnamiennes. Substitut : ผงปรุงรส (phong prung rot)."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Feuilles de katuk (rau ngót) : très rares en France. Substitut : épinards ou blettes, du rayon fruits et légumes.",
+      "Porc haché : boucherie ou rayon viande fraîche.",
+      "Échalotes et oignon nouveau : rayon fruits et légumes.",
+      "Hạt nêm : épicerie asiatique. Substitut : sel et bouillon en poudre."
+     ]
+    }
    ]
   }
  },
@@ -2936,6 +3977,14 @@ window.RECIPES = [
     "2 litres water"
    ],
    "ingredients_text": "500 g pork trotter (chân giò), cut into pieces | 1 medium green papaya (about 600 g) | 2 shallots, finely minced | 2 spring onions, finely chopped | 1 small bunch Vietnamese coriander (mùi tàu), finely chopped | 1 tbsp cooking oil | 1 tbsp fish sauce | 1 tsp salt | 1 tsp seasoning powder (hạt nêm or MSG) | 2 litres water",
+   "equipment": [
+    "Large pot with lid (about 3 L), for the trotter and broth",
+    "Small frying pan, to fry the shallots",
+    "Large spoon or skimmer, for the foam",
+    "Colander or sieve, to drain the trotter and papaya",
+    "Ladle, for serving",
+    "Chopping board, sharp knife, and a spoon to scoop out the papaya seeds"
+   ],
    "steps": [
     "Rinse the pork trotter and cut it into pieces.",
     "Blanch the trotter in boiling water for about 2 minutes, then drain and rinse.",
@@ -2954,7 +4003,32 @@ window.RECIPES = [
     "Green papaya has latex that can irritate the mouth. Soaking it first helps.",
     "Outside Vietnam, use ordinary coriander or parsley if Vietnamese coriander is hard to find.",
     "Keep the soup in the fridge for up to 3 days. Bring it back to a full boil before serving.",
-    "Milk supply depends mainly on frequent breastfeeding, rest, fluids and good meals. Talk to a doctor or midwife if you are worried about milk."
+    "Milk supply depends mainly on frequent breastfeeding, rest, fluids and good meals. Talk to a doctor or midwife if you are worried about milk.",
+    "Lighter version: chill the soup overnight, then lift off the hardened fat before reheating. Use less hạt nêm and fish sauce, and rely on the spring onion and coriander for flavour.",
+    "In Dordogne, if green papaya is hard to find, use chayote (christophine), cooked for the same time.",
+    "If hạt nêm is hard to find, use a little salt and a pinch of chicken stock powder instead. Taste as you go."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Pork trotter (ขาหมู, kha mu): the meat counter at Tops or Lotus's, or any wet market butcher. Ask them to cut it into pieces.",
+      "Green papaya (มะละกอดิบ, ma la ko dip): fresh markets. Choose a hard, fully green fruit.",
+      "Shallots (หอมแดง, hom daeng) and spring onion (ต้นหอม, ton hom): fresh markets.",
+      "Sawtooth coriander (mùi tàu): ask a vendor for culantro (ผักชีฝรั่ง). Substitute: ordinary coriander (ผักชี).",
+      "Seasoning powder (hạt nêm): Asian aisle at Villa Market, or Vietnamese grocers. Substitute: Thai seasoning powder (ผงปรุงรส)."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Pork trotters: butcher (boucherie). Ask the butcher to cut them in pieces.",
+      "Green papaya: Asian grocer in Périgueux or Bergerac. Substitute: chayote (christophine), from a market or Asian grocer.",
+      "Shallots and spring onion: fruits et légumes aisle.",
+      "Sawtooth coriander: rare in France. Substitute: ordinary coriander or flat-leaf parsley.",
+      "Seasoning powder (hạt nêm): Asian grocer. Substitute: salt and bouillon powder."
+     ]
+    }
    ]
   },
   "fr": {
@@ -2974,6 +4048,14 @@ window.RECIPES = [
     "2 litres d'eau"
    ],
    "ingredients_text": "500 g de pied de porc (chân giò), coupé en morceaux | 1 papaye verte moyenne (environ 600 g) | 2 échalotes, finement hachées | 2 oignons nouveaux, finement hachés | 1 petit bouquet de coriandre vietnamienne (mùi tàu), hachée | 1 cuillère à soupe d'huile | 1 cuillère à soupe de nuoc-mâm | 1 cuillère à café de sel | 1 cuillère à café de hạt nêm (ou de glutamate) | 2 litres d'eau",
+   "equipment": [
+    "Grande casserole avec couvercle (environ 3 L), pour le pied et le bouillon",
+    "Petite poêle, pour faire revenir les échalotes",
+    "Grande cuillère ou écumoire, pour l'écume",
+    "Passoire, pour égoutter le pied et la papaye",
+    "Louche, pour servir",
+    "Planche à découper, couteau bien affûté et cuillère pour épépiner la papaye"
+   ],
    "steps": [
     "Rincer le pied de porc et le couper en morceaux.",
     "Plonger les morceaux dans l'eau bouillante pendant environ 2 minutes, puis égoutter et rincer.",
@@ -2992,7 +4074,32 @@ window.RECIPES = [
     "La papaye verte contient un latex qui peut irriter la bouche. La faire tremper aide à le réduire.",
     "En dehors du Vietnam, utiliser de la coriandre ordinaire ou du persil si la coriandre vietnamienne est introuvable.",
     "Se conserve 3 jours au réfrigérateur. Refaire bouillir avant de servir.",
-    "La production de lait dépend surtout de tétées fréquentes, du repos, de l'hydratation et de bons repas. En cas d'inquiétude, parler à un médecin ou à une sage-femme."
+    "La production de lait dépend surtout de tétées fréquentes, du repos, de l'hydratation et de bons repas. En cas d'inquiétude, parler à un médecin ou à une sage-femme.",
+    "Version plus légère : mettez la soupe au réfrigérateur pour la nuit, puis enlevez la graisse figée en surface avant de réchauffer. Réduisez le hạt nêm et le nuoc-mâm, et comptez sur la ciboule et la coriandre pour le goût.",
+    "En Dordogne, si la papaye verte est introuvable, utilisez de la christophine (chayote), en suivant le même temps de cuisson.",
+    "Si le hạt nêm est introuvable, utilisez un peu de sel et une pincée de bouillon de volaille en poudre. Goûtez au fur et à mesure."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Pied de porc (ขาหมู, kha mu) : rayon boucherie de Tops ou Lotus's, ou boucher des marchés frais. Demandez-lui de le couper en morceaux.",
+      "Papaye verte (มะละกอดิบ, ma la ko dip) : marchés frais. Choisissez un fruit dur et entièrement vert.",
+      "Échalotes (หอมแดง, hom daeng) et oignon nouveau (ต้นหอม, ton hom) : marchés frais.",
+      "Coriandre dentelée (mùi tàu) : demandez à un vendeur du culantro (ผักชีฝรั่ง). Substitut : coriandre ordinaire (ผักชี).",
+      "Hạt nêm : rayon asiatique de Villa Market, ou épiceries vietnamiennes. Substitut : ผงปรุงรส (phong prung rot)."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Pieds de porc : boucherie. Demandez au boucher de les couper en morceaux.",
+      "Papaye verte : épicerie asiatique à Périgueux ou Bergerac. Substitut : christophine (chayote) du marché ou d'une épicerie asiatique.",
+      "Échalotes et oignon nouveau : rayon fruits et légumes.",
+      "Coriandre dentelée : rare en France. Substitut : coriandre ou persil plat.",
+      "Hạt nêm : épicerie asiatique. Substitut : sel et bouillon en poudre."
+     ]
+    }
    ]
   }
  },
@@ -3194,6 +4301,14 @@ window.RECIPES = [
     "Ground black pepper, to taste"
    ],
    "ingredients_text": "450 g orange pumpkin (kabocha or butternut), peeled and deseeded | 250 g minced pork (belly or shoulder) | 4 shallots, finely chopped | 1 litre water | 2 tbsp cooking oil | 1 tsp seasoning powder (hạt nêm), for the pumpkin | 1/2 tsp MSG (optional) | 1 tsp fish sauce | Salt, to taste | 1 spring onion, chopped | A small amount of sawtooth coriander (mùi tàu), chopped | Ground black pepper, to taste",
+   "equipment": [
+    "Medium pot with lid (about 3 L)",
+    "Frying pan, for the shallots and pork",
+    "Wooden spoon",
+    "Skimmer, to remove the foam",
+    "Chopping board and sharp knife",
+    "Ladle, for serving"
+   ],
    "steps": [
     "Cut the pumpkin into bite-sized pieces.",
     "Rub the pumpkin pieces with 1 tsp seasoning powder.",
@@ -3212,7 +4327,33 @@ window.RECIPES = [
     "If the soup has foam on top, skim it off for a clearer broth.",
     "Any orange-fleshed pumpkin works. In Europe, butternut or kabocha are good choices.",
     "Serve hot with plain rice.",
-    "Keep for 2 days in the fridge and reheat gently."
+    "Keep for 2 days in the fridge and reheat gently.",
+    "Lighter version: use lean minced pork (pork tenderloin or lean shoulder) and halve the seasoning powder and MSG. Use the fish sauce sparingly. Kabocha is naturally sweet, so no sugar is needed.",
+    "If hạt nêm is hard to find, use a little salt and a pinch of chicken stock powder instead. Taste as you go."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Kabocha pumpkin (ฟักทอง, fak thong): fresh markets. Substitute: butternut pumpkin, from Tops or Gourmet Market.",
+      "Minced pork (หมูสับ, mu sap): wet market meat stalls, Tops or Lotus's.",
+      "Shallots (หอมแดง, hom daeng) and spring onion (ต้นหอม, ton hom): any market.",
+      "Sawtooth coriander (mùi tàu): ask a vendor for culantro (ผักชีฝรั่ง, phak chi farang). Substitute: ordinary coriander (ผักชี, phak chi).",
+      "Seasoning powder (hạt nêm): Asian aisle at Villa Market, or Vietnamese grocers. Substitute: Thai seasoning powder (ผงปรุงรส).",
+      "MSG (ผงชูรส, phong chu rot): any supermarket. Optional."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Kabocha (potiron orange, courge kabocha): fruits et légumes aisle, or the market in autumn. Substitute: butternut (courge butternut).",
+      "Minced pork: butcher (boucherie) or the fresh meat counter.",
+      "Shallots and spring onion: fruits et légumes aisle.",
+      "Sawtooth coriander (mùi tàu): rare in France. Substitute: ordinary coriander or flat-leaf parsley.",
+      "Hạt nêm: Asian grocer. Substitute: salt and bouillon powder.",
+      "MSG (glutamate): Asian grocer. Optional."
+     ]
+    }
    ]
   },
   "fr": {
@@ -3234,6 +4375,14 @@ window.RECIPES = [
     "Poivre noir moulu, au goût"
    ],
    "ingredients_text": "450 g de potiron orange (kabocha ou butternut), épluché et épépiné | 250 g de porc haché (poitrine ou épaule) | 4 échalotes, finement hachées | 1 litre d'eau | 2 cuillères à soupe d'huile | 1 cuillère à café de hạt nêm, pour le potiron | 1/2 cuillère à café de glutamate (facultatif) | 1 cuillère à café de nuoc-mâm | Sel, au goût | 1 oignon nouveau, haché | Une petite quantité de coriandre vietnamienne dentelée (mùi tàu), hachée | Poivre noir moulu, au goût",
+   "equipment": [
+    "Casserole moyenne avec couvercle (environ 3 L)",
+    "Poêle, pour les échalotes et le porc",
+    "Cuillère en bois",
+    "Écumoire, pour retirer l'écume",
+    "Planche à découper et couteau bien affûté",
+    "Louche, pour servir"
+   ],
    "steps": [
     "Couper le potiron en morceaux de bouchée.",
     "Frotter les morceaux de potiron avec 1 cuillère à café de hạt nêm.",
@@ -3252,7 +4401,33 @@ window.RECIPES = [
     "S'il y a de l'écume en surface, l'enlever pour un bouillon plus clair.",
     "Tout potiron à chair orange convient. En Europe, le butternut ou le kabocha sont de bons choix.",
     "Servir chaud avec du riz nature.",
-    "Se conserve 2 jours au réfrigérateur. Réchauffer doucement."
+    "Se conserve 2 jours au réfrigérateur. Réchauffer doucement.",
+    "Version plus légère : utilisez du porc haché maigre (filet ou épaule maigre) et réduisez de moitié le hạt nêm et le glutamate. Limitez le nuoc-mâm. Le potiron est naturellement sucré : aucun sucre n'est nécessaire.",
+    "Si le hạt nêm est introuvable, utilisez un peu de sel et une pincée de bouillon de volaille en poudre. Goûtez au fur et à mesure."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Potiron kabocha (ฟักทอง, fak thong) : marchés frais. Substitut : potiron butternut, de Tops ou Gourmet Market.",
+      "Porc haché (หมูสับ, mu sap) : étals de viande des marchés frais, Tops ou Lotus's.",
+      "Échalotes (หอมแดง, hom daeng) et oignon nouveau (ต้นหอม, ton hom) : tous les marchés.",
+      "Coriandre vietnamienne dentelée (mùi tàu) : demandez à un vendeur du culantro (ผักชีฝรั่ง, phak chi farang). Substitut : coriandre ordinaire (ผักชี, phak chi).",
+      "Hạt nêm : rayon asiatique de Villa Market, ou épiceries vietnamiennes. Substitut : ผงปรุงรส (phong prung rot).",
+      "Glutamate (ผงชูรส, phong chu rot) : tous les supermarchés. Facultatif."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Kabocha (potiron orange) : rayon fruits et légumes, ou marché en automne. Substitut : courge butternut.",
+      "Porc haché : boucherie ou rayon viande fraîche.",
+      "Échalotes et oignon nouveau : rayon fruits et légumes.",
+      "Mùi tàu (coriandre dentelée) : rare en France. Substitut : coriandre ou persil plat.",
+      "Hạt nêm : épicerie asiatique. Substitut : sel et bouillon en poudre.",
+      "Glutamate : épicerie asiatique. Facultatif."
+     ]
+    }
    ]
   }
  },
@@ -3450,6 +4625,14 @@ window.RECIPES = [
     "Optional: 1 tsp cornstarch (bột năng) dissolved in a little water, to thicken the soup"
    ],
    "ingredients_text": "300 g dried black beans (green-core variety if possible) | 1.5 litres water | 150 to 200 g white sugar, to taste | 1/2 tsp salt | Optional: 200 ml coconut milk, mixed with a pinch of salt, to pour on top | Optional: 1 tsp cornstarch (bột năng) dissolved in a little water, to thicken the soup",
+   "equipment": [
+    "Medium pot with lid (about 3 L)",
+    "Large bowl, for soaking the beans overnight",
+    "Sieve or colander, to drain the beans",
+    "Ladle and skimmer, for the foam",
+    "Small cup, to dissolve the cornstarch in a little water (optional)",
+    "Small bowls for serving"
+   ],
    "steps": [
     "Rinse the black beans and remove any floating, damaged or spoiled beans.",
     "Soak the beans in cold water for 6 to 8 hours, or overnight.",
@@ -3467,7 +4650,27 @@ window.RECIPES = [
     "Serve it warm, not iced, to follow the golden month tradition.",
     "Dried black beans are sold in Asian and Latin American shops. Rinsed canned black beans work too: cook them with the sugar for about 15 minutes.",
     "Cut the sugar if the family prefers a lighter taste.",
-    "Keep for 2 days in the fridge. Reheat gently."
+    "Keep for 2 days in the fridge. Reheat gently.",
+    "Lighter version: cut the sugar to about 80 g, since the recipe uses 150 to 200 g. Leave out the coconut cream. For natural sweetness, add 4 dried red dates to the pot instead, as the meal planner suggests."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Dried black beans (ถั่วดำ, thua dam): dried-goods stalls at the wet market, in Yaowarat, or at Tops. Canned black beans also work.",
+      "Coconut cream (กะทิ, ka thi): fresh markets, or the canned section of Tops or Lotus's.",
+      "Tapioca starch (แป้งมันสำปะหลัง, paeng man sampalang): Tops, Lotus's or the wet market. This is the bột năng.",
+      "White sugar (น้ำตาลทราย, nam tan sai): any shop."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Dried black beans (haricots noirs secs): dried-legumes aisle of Carrefour or Leclerc, Asian grocer in Périgueux or Bergerac, or organic shop. Substitute: rinsed tinned black beans.",
+      "Coconut milk (lait de coco): tinned, in the grocery or produits du monde aisle.",
+      "Tapioca starch (fécule de manioc, bột năng): Asian grocer or organic shop. Substitute: cornflour (fécule de maïs, Maïzena)."
+     ]
+    }
    ]
   },
   "fr": {
@@ -3483,6 +4686,14 @@ window.RECIPES = [
     "Facultatif : 1 cuillère à café de fécule de manioc (bột năng) diluée dans un peu d'eau, pour épaissir"
    ],
    "ingredients_text": "300 g de haricots noirs secs (de préférence à cœur vert) | 1,5 litre d'eau | 150 à 200 g de sucre blanc, selon le goût | 1/2 cuillère à café de sel | Facultatif : 200 ml de lait de coco, mélangé à une pincée de sel, à verser dessus | Facultatif : 1 cuillère à café de fécule de manioc (bột năng) diluée dans un peu d'eau, pour épaissir",
+   "equipment": [
+    "Casserole moyenne avec couvercle (environ 3 L)",
+    "Grand saladier, pour faire tremper les haricots toute la nuit",
+    "Passoire, pour égoutter les haricots",
+    "Louche et écumoire, pour l'écume",
+    "Petit bol, pour délayer la fécule dans un peu d'eau (facultatif)",
+    "Petits bols pour servir"
+   ],
    "steps": [
     "Rincer les haricots noirs et retirer ceux qui flottent, sont abîmés ou gâtés.",
     "Faire tremper les haricots dans de l'eau froide pendant 6 à 8 heures, ou toute une nuit.",
@@ -3500,7 +4711,327 @@ window.RECIPES = [
     "Servir chaud, et non glacé, pour respecter la tradition du mois d'or.",
     "Les haricots noirs secs se trouvent dans les épiceries asiatiques et latino-américaines. Les haricots noirs en conserve, rincés, conviennent aussi : les cuire avec le sucre pendant environ 15 minutes.",
     "Réduire le sucre si la famille préfère un goût plus léger.",
-    "Se conserve 2 jours au réfrigérateur. Réchauffer doucement."
+    "Se conserve 2 jours au réfrigérateur. Réchauffer doucement.",
+    "Version plus légère : réduisez le sucre à environ 80 g, car la recette en prévoit 150 à 200 g. Omettez la crème de coco. Pour une douceur naturelle, ajoutez plutôt 4 jujubes séchés dans la casserole, comme le suggère le planificateur de repas."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Haricots noirs secs (ถั่วดำ, thua dam) : étals de produits secs des marchés frais, Yaowarat, ou Tops. Les haricots noirs en conserve conviennent aussi.",
+      "Lait de coco (กะทิ, ka thi) : marchés frais, ou rayon conserves de Tops ou Lotus's.",
+      "Fécule de manioc (แป้งมันสำปะหลัง, paeng man sampalang) : Tops, Lotus's ou marché frais. C'est le bột năng.",
+      "Sucre blanc (น้ำตาลทราย, nam tan sai) : toutes les boutiques."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Haricots noirs secs : rayon légumes secs de Carrefour ou Leclerc, épicerie asiatique à Périgueux ou Bergerac, ou magasin bio. Substitut : haricots noirs en conserve, rincés.",
+      "Lait de coco : en conserve, rayon épicerie ou produits du monde.",
+      "Fécule de manioc (bột năng) : épicerie asiatique ou magasin bio. Substitut : fécule de maïs (Maïzena)."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "poisson-en-papillote",
+  "cuisine": "french",
+  "native_name": "Cabillaud en papillote aux herbes et au citron",
+  "title_en": "Cod en papillote with fennel, zucchini, herbs and lemon",
+  "title_fr": "Cabillaud en papillote au fenouil, à la courgette, aux herbes et au citron",
+  "tags": [
+   "main",
+   "fish",
+   "milk-supply",
+   "digestion"
+  ],
+  "prep_minutes": 20,
+  "cook_minutes": 15,
+  "total_minutes": 35,
+  "time_category": "normal",
+  "servings": 3,
+  "difficulty": "easy",
+  "photo": "",
+  "photo_credit": "",
+  "photo_source": "",
+  "wikipedia_en": "",
+  "sources": [],
+  "en": {
+   "summary": "<p>White fish fillets are baked in parchment parcels with thin slices of fennel and zucchini, lemon, fresh dill and a little olive oil. The steam keeps the fish soft and moist, and no frying is needed.</p>",
+   "summary_text": "White fish fillets are baked in parchment parcels with thin slices of fennel and zucchini, lemon, fresh dill and a little olive oil. The steam keeps the fish soft and moist, and no frying is needed.",
+   "why": "<p>Fennel is traditionally eaten to ease bloating and wind, and is also a herb often linked with milk flow. White fish is lean protein and gives iodine and phosphorus. Cooking in parchment needs very little oil.</p>",
+   "ingredients": [
+    "3 white fish fillets, about 130 g each (cod, Asian sea bass or red snapper)",
+    "1 small fennel bulb (about 200 g), very thinly sliced",
+    "1 small zucchini (about 150 g), cut into thin ribbons with a peeler",
+    "1 lemon: 6 thin slices, plus the juice of the rest of the lemon (about 2 tablespoons)",
+    "2 tablespoons fresh dill, chopped (or fresh tarragon)",
+    "3 teaspoons extra-virgin olive oil (15 ml in total), measured, 1 teaspoon per parcel",
+    "A small pinch of sea salt and black pepper"
+   ],
+   "ingredients_text": "3 white fish fillets, about 130 g each (cod, Asian sea bass or red snapper) | 1 small fennel bulb (about 200 g), very thinly sliced | 1 small zucchini (about 150 g), cut into thin ribbons with a peeler | 1 lemon: 6 thin slices, plus the juice of the rest of the lemon (about 2 tablespoons) | 2 tablespoons fresh dill, chopped (or fresh tarragon) | 3 teaspoons extra-virgin olive oil (15 ml in total), measured, 1 teaspoon per parcel | A small pinch of sea salt and black pepper",
+   "equipment": [
+    "Baking tray",
+    "Parchment paper, 3 sheets of about 35 × 40 cm (or aluminium foil)",
+    "Oven",
+    "Chopping board and sharp knife",
+    "Vegetable peeler",
+    "Lemon squeezer",
+    "Measuring spoons",
+    "Fish slice or spatula"
+   ],
+   "steps": [
+    "Preheat the oven to 190 °C.",
+    "Cut the 3 sheets of parchment paper, each about 35 × 40 cm.",
+    "Divide the fennel and the zucchini ribbons into 3 equal piles, and place one pile in the centre of each sheet.",
+    "Lay one fish fillet on top of each pile of vegetables.",
+    "Add a small pinch of sea salt and pepper to each fillet.",
+    "Place 2 lemon slices on each fillet, then spoon on the lemon juice from the rest of the lemon.",
+    "Drizzle 1 teaspoon of olive oil over each fillet and sprinkle with the dill.",
+    "Fold each sheet in half over the fish and seal the edges with small folds, to make a tight parcel. Place the parcels on the baking tray.",
+    "Bake for 12 to 15 minutes, until the parcels puff up and the fish is opaque and flakes easily.",
+    "Open each parcel carefully, away from your face, because the steam is very hot. Serve it in the parcel."
+   ],
+   "tips": [
+    "If a fillet is thicker than 3 cm, add 3 minutes to the cooking time.",
+    "You can make the parcels a few hours ahead and keep them in the fridge before baking.",
+    "Serve with steamed rice or boiled potatoes.",
+    "If you do not have fennel, use 2 celery sticks, cut thinly, and add a little more dill."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Cod fillets (ปลาค็อด, pla kot) or Asian sea bass fillets (ปลากะพง, pla kapong): fish counter at Gourmet Market or Tops, or a fish stall at talat sot. Substitute: red snapper (ปลากะพงแดง, pla kapong daeng).",
+      "Fennel bulb (เฟนเนล, fennel): Gourmet Market produce. Substitute: 2 celery sticks (ขึ้นฉ่าย, khuen chai), cut thinly.",
+      "Zucchini (ซุกินี, zucchini): Tops, Villa Market or Gourmet Market produce. Substitute: cucumber (แตงกวา, taeng kwa).",
+      "Lemon (เลมอน, lemon): Gourmet Market or Villa Market. Substitute: Thai lime (มะนาว, ma nao).",
+      "Fresh dill (ผักชีลาว, phak chi lao): herb stalls at talat sot, or Gourmet Market. Substitute: fresh flat-leaf parsley (ผักชีฝรั่ง, phak chi farang).",
+      "Extra-virgin olive oil (น้ำมันมะกอกเอ็กซ์ตร้าเวอร์จิ้น): oil shelf at Villa Market or Gourmet Market."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Cod, sea bass or sea bream fillets: the fishmonger, or the fresh fish counter (rayon marée) at Leclerc, Carrefour or Intermarché. Substitute: lieu noir (pollock) or colin.",
+      "Fennel bulb: fruit and vegetable aisle, or the local market in autumn and winter. Substitute: celery stalks.",
+      "Courgette: fruit and vegetable aisle.",
+      "Lemon: fruit and vegetable aisle.",
+      "Fresh dill or fresh tarragon: fresh herbs section or the local market. Substitute: fresh flat-leaf parsley.",
+      "Extra-virgin olive oil: oil section of the grocery aisle."
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "summary": "<p>Des filets de poisson blanc cuisent en papillote, avec de fines tranches de fenouil et de courgette, du citron, de l'aneth frais et un peu d'huile d'olive. La vapeur garde le poisson tendre et moelleux, sans friture.</p>",
+   "summary_text": "Des filets de poisson blanc cuisent en papillote, avec de fines tranches de fenouil et de courgette, du citron, de l'aneth frais et un peu d'huile d'olive. La vapeur garde le poisson tendre et moelleux, sans friture.",
+   "why": "<p>Le fenouil est traditionnellement consommé pour apaiser les ballonnements et les gaz, et il est aussi souvent associé à la montée du lait. Le poisson blanc est une source de protéines maigres, avec de l'iode et du phosphore. La cuisson en papillote n'a besoin que de très peu d'huile.</p>",
+   "ingredients": [
+    "3 filets de poisson blanc d'environ 130 g chacun (cabillaud, bar ou dorade)",
+    "1 petit bulbe de fenouil (environ 200 g), émincé très finement",
+    "1 petite courgette (environ 150 g), coupée en fins rubans avec un économe",
+    "1 citron : 6 fines rondelles, plus le jus du reste du citron (environ 2 cuillères à soupe)",
+    "2 cuillères à soupe d'aneth frais haché (ou d'estragon frais)",
+    "3 cuillères à café d'huile d'olive vierge extra (15 ml au total), mesurées, soit 1 cuillère à café par papillote",
+    "Une petite pincée de gros sel et de poivre noir"
+   ],
+   "ingredients_text": "3 filets de poisson blanc d'environ 130 g chacun (cabillaud, bar ou dorade) | 1 petit bulbe de fenouil (environ 200 g), émincé très finement | 1 petite courgette (environ 150 g), coupée en fins rubans avec un économe | 1 citron : 6 fines rondelles, plus le jus du reste du citron (environ 2 cuillères à soupe) | 2 cuillères à soupe d'aneth frais haché (ou d'estragon frais) | 3 cuillères à café d'huile d'olive vierge extra (15 ml au total), mesurées, soit 1 cuillère à café par papillote | Une petite pincée de gros sel et de poivre noir",
+   "equipment": [
+    "Plaque de four",
+    "Papier sulfurisé, 3 feuilles d'environ 35 × 40 cm (ou papier aluminium)",
+    "Four",
+    "Planche à découper et couteau bien aiguisé",
+    "Économe",
+    "Presse-citron",
+    "Cuillères doseuses",
+    "Spatule à poisson"
+   ],
+   "steps": [
+    "Préchauffez le four à 190 °C.",
+    "Découpez les 3 feuilles de papier sulfurisé, d'environ 35 × 40 cm chacune.",
+    "Répartissez le fenouil et les rubans de courgette en 3 tas égaux, et posez un tas au centre de chaque feuille.",
+    "Posez un filet de poisson sur chaque tas de légumes.",
+    "Ajoutez une petite pincée de gros sel et de poivre sur chaque filet.",
+    "Posez 2 rondelles de citron sur chaque filet, puis versez dessus un peu de jus de citron.",
+    "Arrosez chaque filet d'une cuillère à café d'huile d'olive et saupoudrez d'aneth.",
+    "Repliez chaque feuille sur le poisson et fermez les bords par de petits plis, pour faire une papillote bien close. Posez les papillotes sur la plaque.",
+    "Enfournez pendant 12 à 15 minutes, jusqu'à ce que les papillotes soient gonflées et que le poisson ne soit plus translucide et se défasse facilement.",
+    "Ouvrez chaque papillote avec précaution, en éloignant votre visage, car la vapeur est très chaude. Servez dans la papillote."
+   ],
+   "tips": [
+    "Si un filet dépasse 3 cm d'épaisseur, ajoutez 3 minutes de cuisson.",
+    "Vous pouvez préparer les papillotes quelques heures à l'avance et les garder au réfrigérateur avant la cuisson.",
+    "Accompagnez de riz vapeur ou de pommes de terre vapeur.",
+    "Sans fenouil, utilisez 2 branches de céleri coupées très finement, et un peu plus d'aneth."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Filets de cabillaud (ปลาค็อด, pla kot) ou de bar asiatique (ปลากะพง, pla kapong) : rayon poissonnerie de Gourmet Market ou Tops, ou étal de poisson du talat sot. Substitut : vivaneau (ปลากะพงแดง, pla kapong daeng).",
+      "Bulbe de fenouil (เฟนเนล, fennel) : rayon fruits et légumes de Gourmet Market. Substitut : 2 branches de céleri (ขึ้นฉ่าย, khuen chai), coupées finement.",
+      "Courgette (ซุกินี, zucchini) : Tops, Villa Market ou Gourmet Market. Substitut : concombre (แตงกวา, taeng kwa).",
+      "Citron (เลมอน, lemon) : Gourmet Market ou Villa Market. Substitut : citron vert thaï (มะนาว, ma nao).",
+      "Aneth frais (ผักชีลาว, phak chi lao) : étals d'herbes du talat sot, ou Gourmet Market. Substitut : persil plat frais (ผักชีฝรั่ง, phak chi farang).",
+      "Huile d'olive vierge extra (น้ำมันมะกอกเอ็กซ์ตร้าเวอร์จิ้น) : rayon huiles de Villa Market ou Gourmet Market."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Filets de cabillaud, de bar ou de dorade : poissonnerie, ou rayon marée de Leclerc, Carrefour ou Intermarché. Substitut : lieu noir ou colin.",
+      "Fenouil (bulbe) : rayon fruits et légumes, ou marché local en automne et en hiver. Substitut : branches de céleri.",
+      "Courgette : rayon fruits et légumes.",
+      "Citron : rayon fruits et légumes.",
+      "Aneth frais ou estragon frais : rayon fines herbes, ou marché local. Substitut : persil plat frais.",
+      "Huile d'olive vierge extra : rayon épicerie, huiles."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "compote-pommes-poires",
+  "cuisine": "french",
+  "native_name": "Compote de pommes et poires à la cannelle",
+  "title_en": "Apple and pear compote with cinnamon, no added sugar",
+  "title_fr": "Compote de pommes et poires à la cannelle, sans sucre ajouté",
+  "tags": [
+   "sweet",
+   "vegetarian",
+   "digestion",
+   "recovery"
+  ],
+  "prep_minutes": 10,
+  "cook_minutes": 20,
+  "total_minutes": 30,
+  "time_category": "quick",
+  "servings": 3,
+  "difficulty": "easy",
+  "photo": "",
+  "photo_credit": "",
+  "photo_source": "",
+  "wikipedia_en": "",
+  "sources": [],
+  "en": {
+   "summary": "<p>Apples and pears are cooked gently with a little water, a cinnamon stick and a strip of lemon peel until soft, then lightly mashed. The fruit is naturally sweet, so no sugar is needed.</p>",
+   "summary_text": "Apples and pears are cooked gently with a little water, a cinnamon stick and a strip of lemon peel until soft, then lightly mashed. The fruit is naturally sweet, so no sugar is needed.",
+   "why": "<p>Pectin, a fibre found in apples and pears, helps keep bowel movements regular without straining. Cooked fruit is soft and easy to digest. Cinnamon adds warmth and flavour, so the compote needs no added sugar.</p>",
+   "ingredients": [
+    "2 sweet apples (about 300 g), peeled, cored and diced",
+    "2 ripe pears (about 300 g), peeled, cored and diced",
+    "3 tablespoons water (45 ml)",
+    "1 cinnamon stick (or ½ teaspoon ground cinnamon)",
+    "1 strip of lemon peel, about 5 cm, with no white pith",
+    "Extra ground cinnamon to serve (optional)"
+   ],
+   "ingredients_text": "2 sweet apples (about 300 g), peeled, cored and diced | 2 ripe pears (about 300 g), peeled, cored and diced | 3 tablespoons water (45 ml) | 1 cinnamon stick (or ½ teaspoon ground cinnamon) | 1 strip of lemon peel, about 5 cm, with no white pith | Extra ground cinnamon to serve (optional)",
+   "equipment": [
+    "Medium saucepan with lid (2 litres)",
+    "Vegetable peeler",
+    "Chopping board and sharp knife",
+    "Apple corer or small knife",
+    "Wooden spoon",
+    "Fork (for mashing)",
+    "Serving bowls"
+   ],
+   "steps": [
+    "Peel, core and dice the apples and pears into pieces of about 1 cm.",
+    "Put the fruit in the saucepan with the water.",
+    "Add the cinnamon stick and the strip of lemon peel.",
+    "Cover and cook over low heat for 15 to 20 minutes, stirring now and then, until the fruit is soft.",
+    "Take out the cinnamon stick and the lemon peel.",
+    "Mash the fruit lightly with the fork, leaving some small pieces.",
+    "Taste the compote. If it is still very sharp, let it sit for 5 minutes, as the fruit will sweeten a little as it cools.",
+    "Serve warm or cool, with a sprinkle of ground cinnamon if you like."
+   ],
+   "tips": [
+    "Choose ripe, sweet fruit. The sweeter the fruit, the better the compote.",
+    "Keeps 3 days in the fridge, or can be frozen in small portions.",
+    "Serve with plain Greek yogurt for a breakfast or snack.",
+    "Use a little more water if the pan starts to stick."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Sweet apples (แอปเปิ้ล, aep pern): Tops or Gourmet Market produce, imported red or green apples.",
+      "Ripe pears (ลูกแพร์, luk pae): Gourmet Market or Tops produce. Substitute: a third apple.",
+      "Cinnamon sticks (อบเชยแท่ง, op choei thaeng): spice shelf at Gourmet Market or Villa Market, or Chinese herb shops in Yaowarat. Substitute: ground cinnamon (อบเชยผง, op choei phong), a half teaspoon.",
+      "Lemon (เลมอน, lemon): Gourmet Market or Villa Market, for the peel. Substitute: Thai lime (มะนาว, ma nao) peel."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Apples (Golden, Reinette or other cooking apples): fruit and vegetable aisle, or the local market and Périgord orchards.",
+      "Pears (Williams or Conférence): fruit and vegetable aisle, or the local market. Substitute: a third apple.",
+      "Cinnamon stick: spice aisle or organic-shop section. Substitute: ground cinnamon (spice aisle).",
+      "Lemon: fruit and vegetable aisle, for the peel."
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "summary": "<p>Des pommes et des poires cuisent doucement avec un peu d'eau, un bâton de cannelle et un zeste de citron, jusqu'à devenir tendres, puis sont légèrement écrasées. Le fruit est naturellement sucré : aucun sucre n'est nécessaire.</p>",
+   "summary_text": "Des pommes et des poires cuisent doucement avec un peu d'eau, un bâton de cannelle et un zeste de citron, jusqu'à devenir tendres, puis sont légèrement écrasées. Le fruit est naturellement sucré : aucun sucre n'est nécessaire.",
+   "why": "<p>La pectine, une fibre présente dans les pommes et les poires, aide à garder un transit régulier sans effort. Le fruit cuit est tendre et facile à digérer. La cannelle apporte du goût et de la chaleur, si bien que la compote n'a pas besoin de sucre ajouté.</p>",
+   "ingredients": [
+    "2 pommes sucrées (environ 300 g), épluchées, évidées et coupées en dés",
+    "2 poires bien mûres (environ 300 g), épluchées, évidées et coupées en dés",
+    "3 cuillères à soupe d'eau (45 ml)",
+    "1 bâton de cannelle (ou ½ cuillère à café de cannelle moulue)",
+    "1 bande de zeste de citron d'environ 5 cm, sans la partie blanche",
+    "De la cannelle moulue en supplément, pour servir (facultatif)"
+   ],
+   "ingredients_text": "2 pommes sucrées (environ 300 g), épluchées, évidées et coupées en dés | 2 poires bien mûres (environ 300 g), épluchées, évidées et coupées en dés | 3 cuillères à soupe d'eau (45 ml) | 1 bâton de cannelle (ou ½ cuillère à café de cannelle moulue) | 1 bande de zeste de citron d'environ 5 cm, sans la partie blanche | De la cannelle moulue en supplément, pour servir (facultatif)",
+   "equipment": [
+    "Casserole moyenne avec couvercle (2 litres)",
+    "Éplucheur",
+    "Planche à découper et couteau bien aiguisé",
+    "Vide-pomme ou petit couteau",
+    "Cuillère en bois",
+    "Fourchette (pour écraser)",
+    "Bols de service"
+   ],
+   "steps": [
+    "Épluchez, évidez et coupez les pommes et les poires en dés d'environ 1 cm.",
+    "Mettez les fruits dans la casserole avec l'eau.",
+    "Ajoutez le bâton de cannelle et la bande de zeste de citron.",
+    "Couvrez et laissez cuire à feu doux pendant 15 à 20 minutes, en remuant de temps en temps, jusqu'à ce que les fruits soient tendres.",
+    "Retirez le bâton de cannelle et le zeste de citron.",
+    "Écrasez légèrement les fruits à la fourchette, en laissant quelques petits morceaux.",
+    "Goûtez la compote. Si elle est encore très acide, laissez-la reposer 5 minutes : elle deviendra un peu plus douce en refroidissant.",
+    "Servez tiède ou froide, avec un peu de cannelle moulue si vous le souhaitez."
+   ],
+   "tips": [
+    "Choisissez des fruits bien mûrs et sucrés : plus le fruit est sucré, meilleure sera la compote.",
+    "Se garde 3 jours au réfrigérateur, ou se congèle en petites portions.",
+    "Servez-la avec du yaourt grec nature pour le petit-déjeuner ou une collation.",
+    "Ajoutez un peu d'eau si la casserole commence à attacher."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Pommes sucrées (แอปเปิ้ล, aep pern) : rayon fruits de Tops ou Gourmet Market, pommes rouges ou vertes importées.",
+      "Poires bien mûres (ลูกแพร์, luk pae) : rayon fruits de Gourmet Market ou Tops. Substitut : une troisième pomme.",
+      "Bâtons de cannelle (อบเชยแท่ง, op choei thaeng) : rayon épices de Gourmet Market ou Villa Market, ou boutiques de plantes chinoises à Yaowarat. Substitut : cannelle moulue (อบเชยผง, op choei phong), une demi-cuillère à café.",
+      "Citron (เลมอน, lemon) : Gourmet Market ou Villa Market, pour le zeste. Substitut : zeste de citron vert thaï (มะนาว, ma nao)."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Pommes (Golden, Reinette ou autres pommes à cuire) : rayon fruits et légumes, ou marché local et vergers du Périgord.",
+      "Poires (Williams ou Conférence) : rayon fruits et légumes, ou marché local. Substitut : une troisième pomme.",
+      "Bâton de cannelle : rayon épices ou épicerie bio. Substitut : cannelle moulue (rayon épices).",
+      "Citron : rayon fruits et légumes, pour le zeste."
+     ]
+    }
    ]
   }
  },
@@ -3667,6 +5198,169 @@ window.RECIPES = [
       "Carottes, oignons, échalotes, ail : fruits et légumes ou marché local.",
       "Huile d'olive : rayon épicerie (huiles).",
       "Épinards ou blettes (pour l'adaptation) : fruits et légumes."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "lentilles-vertes-carottes",
+  "cuisine": "french",
+  "native_name": "Lentilles vertes du Puy aux carottes et au thym",
+  "title_en": "Green Puy lentils with carrots and thyme",
+  "title_fr": "Lentilles vertes du Puy aux carottes et au thym",
+  "tags": [
+   "side",
+   "vegetarian",
+   "iron-rich",
+   "recovery",
+   "digestion"
+  ],
+  "prep_minutes": 10,
+  "cook_minutes": 30,
+  "total_minutes": 40,
+  "time_category": "normal",
+  "servings": 3,
+  "difficulty": "easy",
+  "photo": "",
+  "photo_credit": "",
+  "photo_source": "",
+  "wikipedia_en": "",
+  "sources": [],
+  "en": {
+   "summary": "<p>Green Puy lentils simmer in light stock with diced carrots, shallots, garlic, a bay leaf and fresh thyme until tender but still whole. Olive oil and parsley are stirred in at the end.</p>",
+   "summary_text": "Green Puy lentils simmer in light stock with diced carrots, shallots, garlic, a bay leaf and fresh thyme until tender but still whole. Olive oil and parsley are stirred in at the end.",
+   "why": "<p>Lentils give plant iron, protein, copper and manganese, which help the body make new red blood cells. They also contain fibre that keeps digestion regular. Carrots add natural sweetness, and thyme adds flavour without salt.</p>",
+   "ingredients": [
+    "200 g green Puy lentils, rinsed",
+    "2 carrots, finely diced (about 180 g)",
+    "2 shallots, finely chopped (about 60 g)",
+    "1 garlic clove, lightly crushed",
+    "1 bay leaf",
+    "3 fresh thyme sprigs (or ½ teaspoon dried thyme)",
+    "500 ml light vegetable or chicken stock",
+    "2 tablespoons flat-leaf parsley, chopped",
+    "1 tablespoon extra-virgin olive oil (15 ml), measured",
+    "Salt and black pepper"
+   ],
+   "ingredients_text": "200 g green Puy lentils, rinsed | 2 carrots, finely diced (about 180 g) | 2 shallots, finely chopped (about 60 g) | 1 garlic clove, lightly crushed | 1 bay leaf | 3 fresh thyme sprigs (or ½ teaspoon dried thyme) | 500 ml light vegetable or chicken stock | 2 tablespoons flat-leaf parsley, chopped | 1 tablespoon extra-virgin olive oil (15 ml), measured | Salt and black pepper",
+   "equipment": [
+    "Medium saucepan with lid (2 litres)",
+    "Fine sieve",
+    "Chopping board and sharp knife",
+    "Wooden spoon",
+    "Ladle and serving bowls",
+    "Measuring spoons"
+   ],
+   "steps": [
+    "Rinse the lentils in cold water in the sieve and drain them. Check for small stones.",
+    "Put the lentils, carrots, shallots, garlic and bay leaf in the saucepan.",
+    "Pour in the stock, so it covers the lentils by about 2 cm.",
+    "Add the thyme sprigs and bring to a boil, then lower the heat to a gentle simmer.",
+    "Cover partly and simmer for 25 minutes, stirring once or twice. If the lentils look dry, add a little hot water.",
+    "Taste a lentil: it should be tender but still hold its shape.",
+    "Take out the bay leaf and the thyme stalks.",
+    "Season with salt and pepper, then stir in the olive oil and the parsley.",
+    "Serve warm in bowls."
+   ],
+   "tips": [
+    "Add salt near the end of cooking, because salt slows the softening of lentils.",
+    "Keeps 3 days in the fridge. Reheat with a splash of water.",
+    "Serve as a side dish with a little chicken, as the planner suggests.",
+    "Brown lentils can be used if Puy lentils are not available, but they cook softer."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Green Puy lentils (ถั่วเลนทิลเขียว, thua lenthin khiao): dried-goods shelf at Gourmet Market or Villa Market. Substitute: green lentils from Tops, or brown lentils (softer).",
+      "Carrots (แครอท, kae-rot): talat sot or Tops.",
+      "Shallots (หอมแดง, hom daeng): talat sot. Substitute: a quarter of a small red onion.",
+      "Fresh thyme (ไทม์, thaim): fresh herbs at Gourmet Market or Villa Market. Substitute: dried thyme.",
+      "Flat-leaf parsley (ผักชีฝรั่ง, phak chi farang): Gourmet Market or Villa Market. Substitute: leave out.",
+      "Bay leaves (ใบเบย์, bai bay): spice shelf at Gourmet Market.",
+      "Vegetable stock cubes (ผงซุปผัก, phong sup phak): Tops or Lotus's seasoning aisle."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Green Puy lentils (AOP): the dried-vegetables aisle (légumes secs) at Leclerc, Carrefour, Intermarché or Super U. Substitute: ordinary green lentils.",
+      "Carrots: fruit and vegetable aisle.",
+      "Shallots: fruit and vegetable aisle. Substitute: a small white onion.",
+      "Fresh thyme: the herb stall at the local market, or the fresh herbs section. Substitute: dried thyme.",
+      "Flat-leaf parsley: fresh herbs section or the local market.",
+      "Vegetable or chicken stock (cube or liquid): grocery aisle.",
+      "Bay leaf: spice aisle."
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "summary": "<p>Des lentilles vertes du Puy mijotent dans un bouillon léger avec des carottes en dés, des échalotes, de l'ail, une feuille de laurier et du thym frais, jusqu'à être tendres mais encore entières. De l'huile d'olive et du persil sont ajoutés à la fin.</p>",
+   "summary_text": "Des lentilles vertes du Puy mijotent dans un bouillon léger avec des carottes en dés, des échalotes, de l'ail, une feuille de laurier et du thym frais, jusqu'à être tendres mais encore entières. De l'huile d'olive et du persil sont ajoutés à la fin.",
+   "why": "<p>Les lentilles apportent du fer végétal, des protéines, du cuivre et du manganèse, qui aident le corps à fabriquer de nouveaux globules rouges. Elles contiennent aussi des fibres qui aident la digestion à rester régulière. Les carottes apportent une douceur naturelle, et le thym donne du goût sans sel.</p>",
+   "ingredients": [
+    "200 g de lentilles vertes du Puy, rincées",
+    "2 carottes, coupées en petits dés (environ 180 g)",
+    "2 échalotes, hachées finement (environ 60 g)",
+    "1 gousse d'ail, légèrement écrasée",
+    "1 feuille de laurier",
+    "3 brins de thym frais (ou ½ cuillère à café de thym séché)",
+    "500 ml de bouillon léger de volaille ou de légumes",
+    "2 cuillères à soupe de persil plat haché",
+    "1 cuillère à soupe d'huile d'olive vierge extra (15 ml), mesurée",
+    "Sel et poivre noir"
+   ],
+   "ingredients_text": "200 g de lentilles vertes du Puy, rincées | 2 carottes, coupées en petits dés (environ 180 g) | 2 échalotes, hachées finement (environ 60 g) | 1 gousse d'ail, légèrement écrasée | 1 feuille de laurier | 3 brins de thym frais (ou ½ cuillère à café de thym séché) | 500 ml de bouillon léger de volaille ou de légumes | 2 cuillères à soupe de persil plat haché | 1 cuillère à soupe d'huile d'olive vierge extra (15 ml), mesurée | Sel et poivre noir",
+   "equipment": [
+    "Casserole moyenne avec couvercle (2 litres)",
+    "Passoire fine",
+    "Planche à découper et couteau bien aiguisé",
+    "Cuillère en bois",
+    "Louche et bols de service",
+    "Cuillères doseuses"
+   ],
+   "steps": [
+    "Rincez les lentilles à l'eau froide dans la passoire, puis égouttez-les. Vérifiez qu'il n'y a pas de petits cailloux.",
+    "Mettez les lentilles, les carottes, les échalotes, l'ail et la feuille de laurier dans la casserole.",
+    "Versez le bouillon, de façon à couvrir les lentilles d'environ 2 cm.",
+    "Ajoutez les brins de thym, portez à ébullition, puis baissez le feu pour obtenir un léger frémissement.",
+    "Couvrez à moitié et laissez mijoter pendant 25 minutes, en remuant une ou deux fois. Si les lentilles semblent sèches, ajoutez un peu d'eau chaude.",
+    "Goûtez une lentille : elle doit être tendre mais garder sa forme.",
+    "Retirez la feuille de laurier et les tiges de thym.",
+    "Salez et poivrez, puis ajoutez l'huile d'olive et le persil, et remuez.",
+    "Servez tiède dans des bols."
+   ],
+   "tips": [
+    "Salez vers la fin de la cuisson, car le sel ralentit le ramollissement des lentilles.",
+    "Se garde 3 jours au réfrigérateur. Réchauffez avec un peu d'eau.",
+    "Servez-les en accompagnement, avec un peu de poulet, comme le suggère le menu.",
+    "Les lentilles brunes peuvent remplacer les vertes du Puy, mais elles seront plus fondantes."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Lentilles vertes du Puy (ถั่วเลนทิลเขียว, thua lenthin khiao) : rayon produits secs de Gourmet Market ou Villa Market. Substitut : lentilles vertes de Tops, ou lentilles brunes (plus fondantes).",
+      "Carottes (แครอท, kae-rot) : talat sot ou Tops.",
+      "Échalotes (หอมแดง, hom daeng) : talat sot. Substitut : un quart de petit oignon rouge.",
+      "Thym frais (ไทม์, thaim) : herbes fraîches de Gourmet Market ou Villa Market. Substitut : thym séché.",
+      "Persil plat (ผักชีฝรั่ง, phak chi farang) : Gourmet Market ou Villa Market. Substitut : on peut s'en passer.",
+      "Feuilles de laurier (ใบเบย์, bai bay) : rayon épices de Gourmet Market.",
+      "Cubes de bouillon de légumes (ผงซุปผัก, phong sup phak) : rayon assaisonnements de Tops ou Lotus's."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Lentilles vertes du Puy (AOP) : rayon épicerie « légumes secs » (Leclerc, Carrefour, Intermarché, Super U). Substitut : lentilles vertes classiques.",
+      "Carottes : rayon fruits et légumes.",
+      "Échalotes : rayon fruits et légumes. Substitut : petit oignon blanc.",
+      "Thym frais : marché local (étal d'aromates), ou rayon fines herbes. Substitut : thym séché.",
+      "Persil plat : rayon fines herbes ou marché local.",
+      "Bouillon de volaille ou de légumes (cube ou liquide) : rayon épicerie.",
+      "Feuille de laurier : rayon épices."
      ]
     }
    ]
@@ -3841,6 +5535,171 @@ window.RECIPES = [
       "Gros sel, poivre en grains : rayon épicerie.",
       "Cornichons et moutarde : rayon condiments.",
       "Pain de campagne : boulangerie."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "pot-au-feu-volaille",
+  "cuisine": "french",
+  "native_name": "Pot-au-feu de volaille",
+  "title_en": "Poultry pot-au-feu with leeks, carrots and turnips",
+  "title_fr": "Pot-au-feu de volaille aux poireaux, carottes et navets",
+  "tags": [
+   "stew",
+   "chicken",
+   "meat",
+   "warming",
+   "recovery"
+  ],
+  "prep_minutes": 20,
+  "cook_minutes": 60,
+  "total_minutes": 80,
+  "time_category": "normal",
+  "servings": 3,
+  "difficulty": "easy",
+  "photo": "",
+  "photo_credit": "",
+  "photo_source": "",
+  "wikipedia_en": "",
+  "sources": [],
+  "en": {
+   "summary": "<p>Bone-in chicken pieces simmer gently in cold water with leeks, carrots, turnips, celery and a bouquet garni. The clear golden broth is served first, then the chicken and tender vegetables, with a little Dijon mustard.</p>",
+   "summary_text": "Bone-in chicken pieces simmer gently in cold water with leeks, carrots, turnips, celery and a bouquet garni. The clear golden broth is served first, then the chicken and tender vegetables, with a little Dijon mustard.",
+   "why": "<p>The broth is light, warm and easy to sip, which helps with fluids. Leeks contain inulin, a fibre that feeds the friendly bacteria in the gut. Turnips add vitamin C, and chicken gives easy-to-digest protein. With the skin removed, the broth stays lean.</p>",
+   "ingredients": [
+    "800 g bone-in chicken thighs or drumsticks, skin on (removed before serving)",
+    "2 leeks, white and light green parts only, cut into 5 cm pieces",
+    "2 carrots, peeled and cut into large pieces (about 200 g)",
+    "2 small turnips, peeled and quartered (about 200 g)",
+    "1 celery stalk, cut into pieces (about 40 g)",
+    "1 bouquet garni: 1 thyme sprig, 1 bay leaf and 3 parsley stalks, tied together",
+    "6 black peppercorns",
+    "1.5 litres cold water",
+    "1 teaspoon coarse salt (about 8 g)",
+    "To serve: Dijon mustard and crusty bread"
+   ],
+   "ingredients_text": "800 g bone-in chicken thighs or drumsticks, skin on (removed before serving) | 2 leeks, white and light green parts only, cut into 5 cm pieces | 2 carrots, peeled and cut into large pieces (about 200 g) | 2 small turnips, peeled and quartered (about 200 g) | 1 celery stalk, cut into pieces (about 40 g) | 1 bouquet garni: 1 thyme sprig, 1 bay leaf and 3 parsley stalks, tied together | 6 black peppercorns | 1.5 litres cold water | 1 teaspoon coarse salt (about 8 g) | To serve: Dijon mustard and crusty bread",
+   "equipment": [
+    "Large pot with lid (5 litres)",
+    "Ladle and slotted spoon",
+    "Skimmer or large spoon (to remove the foam)",
+    "Fine sieve and a jug",
+    "Kitchen string (to tie the bouquet garni)",
+    "Vegetable peeler, chopping board and sharp knife",
+    "Large warm serving dish",
+    "Soup bowls"
+   ],
+   "steps": [
+    "Put the chicken pieces in the pot, cover with the cold water and add the coarse salt.",
+    "Bring slowly to a boil over medium heat, and skim off the foam with a spoon as it rises.",
+    "Add the leeks, carrots, turnips, celery, peppercorns and bouquet garni.",
+    "Lower the heat so the liquid barely trembles. Cover partly and simmer for 45 minutes.",
+    "Check the chicken: it should be tender when pierced with a knife. If not, simmer 10 minutes more.",
+    "Lift the chicken and vegetables out with a slotted spoon and place them on the warm dish.",
+    "Remove the skin from the chicken pieces and discard it.",
+    "Strain the broth through the sieve into a jug, taste it and add salt if needed.",
+    "Serve the broth in bowls with bread. Then serve the chicken and vegetables, with a little broth poured over and a spoon of Dijon mustard on the side."
+   ],
+   "tips": [
+    "Keep the broth at a gentle tremble. A hard boil makes it cloudy and the meat tough.",
+    "Leftover broth keeps 3 days in the fridge or can be frozen. Skim off any fat that sets on top.",
+    "If the turnips taste strong, use one turnip and an extra carrot.",
+    "Leftover chicken can be shredded into the broth the next day."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Bone-in chicken thighs or drumsticks (สะโพกไก่ / น่องไก่, sa-phok kai / nong kai): fresh chicken stall at talat sot, or the meat counter at Tops or Lotus's.",
+      "Leeks (ลีก, leek): Gourmet Market or Villa Market produce. Substitute: 2 thick spring onions (ต้นหอมใหญ่), white part only, for a lighter flavour.",
+      "White turnips (เทอร์นิป, turnip): Gourmet Market or Villa Market produce. Substitute: daikon (หัวไชเท้า, hua chai tao) from talat sot, which is milder and sweet in broth.",
+      "Carrots (แครอท, kae-rot): Tops or talat sot.",
+      "Celery (ขึ้นฉ่าย, khuen chai): talat sot or Tops produce.",
+      "Fresh thyme (ไทม์, thaim) and bay leaves (ใบเบย์, bai bay): Gourmet Market. Substitute: dried thyme.",
+      "Dijon mustard (มัสตาร์ดดีฌง, mustard Dijon): Villa Market or Gourmet Market condiments shelf."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Bone-in chicken thighs or drumsticks: poultry or butcher counter at Leclerc, Carrefour or Intermarché. Substitute: a whole farm chicken, cut into pieces.",
+      "Leeks: fruit and vegetable aisle, or the local market.",
+      "Turnips: fruit and vegetable aisle (sweeter in autumn and winter). Substitute: one extra carrot.",
+      "Carrots and celery stalks: fruit and vegetable aisle.",
+      "Bouquet garni (thyme, bay, parsley): spice aisle, or fresh herbs at the market. Substitute: dried thyme and a bay leaf.",
+      "Dijon mustard: condiments section of the grocery aisle."
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "summary": "<p>Des morceaux de poulet avec os mijotent doucement dans de l'eau froide avec des poireaux, des carottes, des navets, du céleri et un bouquet garni. On sert d'abord le bouillon clair et doré, puis le poulet et les légumes tendres, avec un peu de moutarde de Dijon.</p>",
+   "summary_text": "Des morceaux de poulet avec os mijotent doucement dans de l'eau froide avec des poireaux, des carottes, des navets, du céleri et un bouquet garni. On sert d'abord le bouillon clair et doré, puis le poulet et les légumes tendres, avec un peu de moutarde de Dijon.",
+   "why": "<p>Le bouillon est léger, chaud et facile à boire, ce qui aide à bien s'hydrater. Les poireaux contiennent de l'inuline, une fibre qui nourrit les bonnes bactéries de l'intestin. Les navets apportent de la vitamine C, et le poulet donne des protéines faciles à digérer. Sans la peau, le bouillon reste léger.</p>",
+   "ingredients": [
+    "800 g de cuisses ou de pilons de poulet avec os, avec la peau (à retirer avant de servir)",
+    "2 poireaux, uniquement la partie blanche et le vert clair, coupés en tronçons de 5 cm",
+    "2 carottes, épluchées et coupées en gros morceaux (environ 200 g)",
+    "2 petits navets, épluchés et coupés en quartiers (environ 200 g)",
+    "1 branche de céleri, coupée en morceaux (environ 40 g)",
+    "1 bouquet garni : 1 brin de thym, 1 feuille de laurier et 3 queues de persil, attachés ensemble",
+    "6 grains de poivre noir",
+    "1,5 litre d'eau froide",
+    "1 cuillère à café de gros sel (environ 8 g)",
+    "Pour servir : moutarde de Dijon et pain de campagne"
+   ],
+   "ingredients_text": "800 g de cuisses ou de pilons de poulet avec os, avec la peau (à retirer avant de servir) | 2 poireaux, uniquement la partie blanche et le vert clair, coupés en tronçons de 5 cm | 2 carottes, épluchées et coupées en gros morceaux (environ 200 g) | 2 petits navets, épluchés et coupés en quartiers (environ 200 g) | 1 branche de céleri, coupée en morceaux (environ 40 g) | 1 bouquet garni : 1 brin de thym, 1 feuille de laurier et 3 queues de persil, attachés ensemble | 6 grains de poivre noir | 1,5 litre d'eau froide | 1 cuillère à café de gros sel (environ 8 g) | Pour servir : moutarde de Dijon et pain de campagne",
+   "equipment": [
+    "Grande marmite avec couvercle (5 litres)",
+    "Louche et écumoire",
+    "Écumoire ou grande cuillère (pour retirer la mousse)",
+    "Passoire fine et une carafe",
+    "Ficelle de cuisine (pour attacher le bouquet garni)",
+    "Éplucheur, planche à découper et couteau bien aiguisé",
+    "Grand plat de service chaud",
+    "Bols à soupe"
+   ],
+   "steps": [
+    "Mettez les morceaux de poulet dans la marmite, couvrez d'eau froide et ajoutez le gros sel.",
+    "Portez doucement à ébullition à feu moyen, et retirez la mousse avec une cuillère à mesure qu'elle monte.",
+    "Ajoutez les poireaux, les carottes, les navets, le céleri, les grains de poivre et le bouquet garni.",
+    "Baissez le feu pour que le liquide frémisse à peine. Couvrez à moitié et laissez mijoter pendant 45 minutes.",
+    "Vérifiez le poulet : il doit être tendre quand on le pique avec un couteau. Sinon, laissez encore mijoter 10 minutes.",
+    "Sortez le poulet et les légumes avec une écumoire et disposez-les sur le plat chaud.",
+    "Retirez la peau des morceaux de poulet et jetez-la.",
+    "Passez le bouillon à travers la passoire fine dans une carafe, goûtez-le et ajoutez du sel si nécessaire.",
+    "Servez d'abord le bouillon dans des bols avec du pain. Servez ensuite le poulet et les légumes, arrosés d'un peu de bouillon, avec une cuillère de moutarde de Dijon à côté."
+   ],
+   "tips": [
+    "Gardez le bouillon à frémissement doux. Une ébullition forte le trouble et rend la viande dure.",
+    "Le bouillon restant se garde 3 jours au réfrigérateur ou se congèle. Retirez la graisse figée en surface.",
+    "Si les navets ont un goût fort, utilisez-en un seul et une carotte de plus.",
+    "Le lendemain, vous pouvez effilocher le poulet restant dans le bouillon."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Cuisses ou pilons de poulet avec os (สะโพกไก่ / น่องไก่, sa-phok kai / nong kai) : étal de volaille du talat sot, ou rayon boucherie de Tops ou Lotus's.",
+      "Poireaux (ลีก, leek) : Gourmet Market ou Villa Market. Substitut : 2 ciboules épaisses (ต้นหอมใหญ่), partie blanche seulement, au goût plus léger.",
+      "Navets blancs (เทอร์นิป, turnip) : Gourmet Market ou Villa Market. Substitut : daikon (หัวไชเท้า, hua chai tao) du talat sot, plus doux dans le bouillon.",
+      "Carottes (แครอท, kae-rot) : Tops ou talat sot.",
+      "Céleri (ขึ้นฉ่าย, khuen chai) : talat sot ou Tops.",
+      "Thym frais (ไทม์, thaim) et feuilles de laurier (ใบเบย์, bai bay) : Gourmet Market. Substitut : thym séché.",
+      "Moutarde de Dijon (มัสตาร์ดดีฌง, mustard Dijon) : rayon condiments de Villa Market ou Gourmet Market."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Cuisses ou pilons de poulet avec os : rayon volaille ou boucherie (Leclerc, Carrefour, Intermarché), ou un poulet fermier entier découpé. Substitut : poulet entier fermier, découpé.",
+      "Poireaux : rayon fruits et légumes, ou marché local.",
+      "Navets : rayon fruits et légumes (plus tendres en automne et en hiver). Substitut : une carotte de plus.",
+      "Carottes et céleri branche : rayon fruits et légumes.",
+      "Bouquet garni (thym, laurier, persil) : rayon épices, ou herbes fraîches au marché. Substitut : thym séché et feuille de laurier.",
+      "Moutarde de Dijon : rayon condiments (épicerie)."
      ]
     }
    ]
@@ -4030,6 +5889,165 @@ window.RECIPES = [
       "Farine : rayon épicerie (farines).",
       "Thym, laurier, persil : herbes fraîches au rayon fruits et légumes ; laurier séché au rayon épices.",
       "Clous de girofle : rayon épices."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "ratatouille-oeufs-poches",
+  "cuisine": "french",
+  "native_name": "Ratatouille mijotée aux œufs pochés",
+  "title_en": "Gently simmered ratatouille with poached eggs",
+  "title_fr": "Ratatouille mijotée douce aux œufs pochés",
+  "tags": [
+   "main",
+   "egg",
+   "vegetarian",
+   "digestion",
+   "recovery"
+  ],
+  "prep_minutes": 20,
+  "cook_minutes": 30,
+  "total_minutes": 50,
+  "time_category": "normal",
+  "servings": 3,
+  "difficulty": "easy",
+  "photo": "",
+  "photo_credit": "",
+  "photo_source": "",
+  "wikipedia_en": "",
+  "sources": [],
+  "en": {
+   "summary": "<p>Courgette, aubergine, red pepper, onion and tomatoes are stewed slowly in a spoon of olive oil with dried Provence herbs. Three eggs are then poached right in the vegetables.</p>",
+   "summary_text": "Courgette, aubergine, red pepper, onion and tomatoes are stewed slowly in a spoon of olive oil with dried Provence herbs. Three eggs are then poached right in the vegetables.",
+   "why": "<p>Eggs give choline, vitamin D and biotin, which help the brain, nerves and skin. The vegetables give potassium, vitamin C and plenty of water. Slow stewing makes the vegetables soft and gentle on digestion.</p>",
+   "ingredients": [
+    "1 small courgette (about 150 g), diced",
+    "1 small aubergine (about 200 g), diced",
+    "1 red bell pepper (about 150 g), diced",
+    "1 yellow onion (about 120 g), diced",
+    "2 garlic cloves, finely chopped",
+    "3 ripe tomatoes (about 450 g), diced",
+    "1 tablespoon extra-virgin olive oil (15 ml), measured",
+    "1 teaspoon dried herbes de Provence",
+    "3 eggs",
+    "Salt and black pepper"
+   ],
+   "ingredients_text": "1 small courgette (about 150 g), diced | 1 small aubergine (about 200 g), diced | 1 red bell pepper (about 150 g), diced | 1 yellow onion (about 120 g), diced | 2 garlic cloves, finely chopped | 3 ripe tomatoes (about 450 g), diced | 1 tablespoon extra-virgin olive oil (15 ml), measured | 1 teaspoon dried herbes de Provence | 3 eggs | Salt and black pepper",
+   "equipment": [
+    "Large deep frying pan with lid (26 to 28 cm), or a wide pot with lid",
+    "Wooden spatula or spoon",
+    "Chopping board and sharp knife",
+    "Measuring spoons",
+    "Small cup or bowl (to crack each egg into first)",
+    "Ladle and plates"
+   ],
+   "steps": [
+    "Dice the courgette, aubergine, red pepper and tomatoes into pieces of about 2 cm.",
+    "Heat the olive oil in the pan over low to medium heat.",
+    "Add the onion and garlic, and cook gently for 3 minutes, until soft but not brown.",
+    "Add the red pepper, aubergine and courgette, and stir well.",
+    "Add the tomatoes, the herbes de Provence, a pinch of salt and some pepper, and stir.",
+    "Cover and simmer over low heat for 20 minutes, stirring now and then, until the vegetables are very tender.",
+    "Use the back of a spoon to make 3 small wells in the vegetables.",
+    "Crack one egg into the small cup, then slide it into one well. Repeat with the other 2 eggs.",
+    "Cover and cook for 5 to 6 minutes, until the whites are set but the yolks are still soft, or cook a little longer if you prefer.",
+    "Serve each portion with one egg on top of the vegetables, with a slice of bread."
+   ],
+   "tips": [
+    "Keep the heat low and the lid on. Browned vegetables taste harsher and are less soft.",
+    "If the pan looks dry while the eggs cook, add 1 tablespoon of water.",
+    "The vegetables can be made a day ahead. Reheat them gently, then add the eggs.",
+    "Aubergine absorbs a lot of oil. Measure the oil exactly, and add only what is in the recipe."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Courgette (ซุกินี, zucchini): Tops, Villa Market or talat sot.",
+      "Aubergine (มะเขือยาว, ma kheua yao): talat sot. Substitute: Japanese aubergine (มะเขือยาวญี่ปุ่น).",
+      "Red bell pepper (พริกหวาน, phrik wan): Gourmet Market, Villa Market or Tops produce.",
+      "Ripe tomatoes (มะเขือเทศ, ma kheua thet): talat sot.",
+      "Eggs (ไข่ไก่, khai kai): Tops or Lotus's, or a fresh egg stall at talat sot.",
+      "Dried herbes de Provence (เฮิร์บเดอโพรวองซ์, herbes de Provence): spice shelf at Gourmet Market or Villa Market. Substitute: dried thyme with a pinch of dried oregano.",
+      "Extra-virgin olive oil (น้ำมันมะกอกเอ็กซ์ตร้าเวอร์จิ้น): oil shelf at Villa Market or Gourmet Market."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Courgette, aubergine, red pepper, tomatoes: fruit and vegetable aisle, or the local market in summer.",
+      "Herbes de Provence: spice aisle. Substitute: dried thyme with a pinch of dried oregano.",
+      "Eggs: egg section at Leclerc, Carrefour or Intermarché, or farm eggs from the local market.",
+      "Extra-virgin olive oil: oil section of the grocery aisle."
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "summary": "<p>Courgette, aubergine, poivron rouge, oignon et tomates mijotent doucement dans une cuillère d'huile d'olive avec des herbes de Provence. Trois œufs sont ensuite pochés directement dans les légumes.</p>",
+   "summary_text": "Courgette, aubergine, poivron rouge, oignon et tomates mijotent doucement dans une cuillère d'huile d'olive avec des herbes de Provence. Trois œufs sont ensuite pochés directement dans les légumes.",
+   "why": "<p>Les œufs apportent de la choline, de la vitamine D et de la biotine, utiles pour le cerveau, les nerfs et la peau. Les légumes apportent du potassium, de la vitamine C et beaucoup d'eau. La cuisson lente rend les légumes tendres et douces pour la digestion.</p>",
+   "ingredients": [
+    "1 petite courgette (environ 150 g), en dés",
+    "1 petite aubergine (environ 200 g), en dés",
+    "1 poivron rouge (environ 150 g), en dés",
+    "1 oignon jaune (environ 120 g), en dés",
+    "2 gousses d'ail, hachées finement",
+    "3 tomates bien mûres (environ 450 g), en dés",
+    "1 cuillère à soupe d'huile d'olive vierge extra (15 ml), mesurée",
+    "1 cuillère à café d'herbes de Provence séchées",
+    "3 œufs",
+    "Sel et poivre noir"
+   ],
+   "ingredients_text": "1 petite courgette (environ 150 g), en dés | 1 petite aubergine (environ 200 g), en dés | 1 poivron rouge (environ 150 g), en dés | 1 oignon jaune (environ 120 g), en dés | 2 gousses d'ail, hachées finement | 3 tomates bien mûres (environ 450 g), en dés | 1 cuillère à soupe d'huile d'olive vierge extra (15 ml), mesurée | 1 cuillère à café d'herbes de Provence séchées | 3 œufs | Sel et poivre noir",
+   "equipment": [
+    "Grande sauteuse avec couvercle (26 à 28 cm), ou grand faitout avec couvercle",
+    "Spatule ou cuillère en bois",
+    "Planche à découper et couteau bien aiguisé",
+    "Cuillères doseuses",
+    "Petite tasse ou petit bol (pour casser chaque œuf avant de le verser)",
+    "Louche et assiettes"
+   ],
+   "steps": [
+    "Coupez la courgette, l'aubergine, le poivron et les tomates en dés d'environ 2 cm.",
+    "Faites chauffer l'huile d'olive dans la sauteuse à feu doux à moyen.",
+    "Ajoutez l'oignon et l'ail, et faites-les revenir doucement pendant 3 minutes, jusqu'à ce qu'ils soient tendres mais non dorés.",
+    "Ajoutez le poivron, l'aubergine et la courgette, et remuez bien.",
+    "Ajoutez les tomates, les herbes de Provence, une pincée de sel et du poivre, puis remuez.",
+    "Couvrez et laissez mijoter à feu doux pendant 20 minutes, en remuant de temps en temps, jusqu'à ce que les légumes soient très tendres.",
+    "Avec le dos d'une cuillère, faites 3 petits creux dans les légumes.",
+    "Cassez un œuf dans la petite tasse, puis glissez-le dans un creux. Répétez avec les 2 autres œufs.",
+    "Couvrez et laissez cuire 5 à 6 minutes, jusqu'à ce que le blanc soit ferme mais que le jaune reste coulant, ou plus longtemps selon votre goût.",
+    "Servez chaque part avec un œuf posé sur les légumes, accompagné d'une tranche de pain."
+   ],
+   "tips": [
+    "Gardez le feu doux et le couvercle sur la casserole. Des légumes dorés ont un goût plus fort et sont moins fondants.",
+    "Si la sauteuse semble sèche pendant la cuisson des œufs, ajoutez 1 cuillère à soupe d'eau.",
+    "La ratatouille peut être préparée la veille. Réchauffez-la doucement, puis ajoutez les œufs.",
+    "L'aubergine absorbe beaucoup d'huile : mesurez l'huile exactement, et n'en ajoutez pas plus."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Courgette (ซุกินี, zucchini) : Tops, Villa Market ou talat sot.",
+      "Aubergine (มะเขือยาว, ma kheua yao) : talat sot. Substitut : aubergine japonaise (มะเขือยาวญี่ปุ่น).",
+      "Poivron rouge (พริกหวาน, phrik wan) : rayon fruits et légumes de Gourmet Market, Villa Market ou Tops.",
+      "Tomates bien mûres (มะเขือเทศ, ma kheua thet) : talat sot.",
+      "Œufs (ไข่ไก่, khai kai) : Tops ou Lotus's, ou étal d'œufs frais du talat sot.",
+      "Herbes de Provence (เฮิร์บเดอโพรวองซ์, herbes de Provence) : rayon épices de Gourmet Market ou Villa Market. Substitut : thym séché avec une pincée d'origan séché.",
+      "Huile d'olive vierge extra (น้ำมันมะกอกเอ็กซ์ตร้าเวอร์จิ้น) : rayon huiles de Villa Market ou Gourmet Market."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Courgette, aubergine, poivron rouge, tomates : rayon fruits et légumes, ou marché local en été.",
+      "Herbes de Provence : rayon épices (épicerie). Substitut : thym séché avec une pincée d'origan.",
+      "Œufs : rayon œufs (Leclerc, Carrefour, Intermarché), ou œufs fermiers du marché local.",
+      "Huile d'olive vierge extra : rayon épicerie, huiles."
      ]
     }
    ]
@@ -4358,6 +6376,464 @@ window.RECIPES = [
   }
  },
  {
+  "id": "greek-yogurt-bowl",
+  "cuisine": "greek",
+  "native_name": "Γιαούρτι με καρύδια, λιναρόσπορο και φρούτα",
+  "title_en": "Unsweetened Greek yogurt bowl with walnuts, flax and fruit",
+  "title_fr": "Bol de yaourt grec nature aux noix, au lin et aux fruits",
+  "tags": [
+   "sweet",
+   "vegetarian",
+   "digestion",
+   "recovery"
+  ],
+  "prep_minutes": 10,
+  "cook_minutes": 0,
+  "total_minutes": 10,
+  "time_category": "quick",
+  "servings": 3,
+  "difficulty": "easy",
+  "photo": "",
+  "photo_credit": "",
+  "photo_source": "",
+  "wikipedia_en": "",
+  "sources": [],
+  "en": {
+   "summary": "<p>Plain, unsweetened Greek yogurt is topped with crushed walnuts, ground flaxseed, a pinch of cinnamon and sliced pear. It is a quick breakfast or an afternoon snack with no added sugar.</p>",
+   "summary_text": "Plain, unsweetened Greek yogurt is topped with crushed walnuts, ground flaxseed, a pinch of cinnamon and sliced pear. It is a quick breakfast or an afternoon snack with no added sugar.",
+   "why": "<p>Yogurt gives calcium and protein for bones and strength. Yogurt with live cultures can help the gut stay healthy. Walnuts and flaxseed add plant omega-3 fats, and the fruit adds natural sweetness and fibre.</p>",
+   "ingredients": [
+    "450 g plain unsweetened Greek yogurt (about 150 g per bowl)",
+    "30 g walnuts, crushed",
+    "2 tablespoons ground flaxseed (about 15 g)",
+    "1 ripe pear (about 250 g), or 150 g of berries or papaya",
+    "A pinch of ground cinnamon"
+   ],
+   "ingredients_text": "450 g plain unsweetened Greek yogurt (about 150 g per bowl) | 30 g walnuts, crushed | 2 tablespoons ground flaxseed (about 15 g) | 1 ripe pear (about 250 g), or 150 g of berries or papaya | A pinch of ground cinnamon",
+   "equipment": [
+    "3 serving bowls",
+    "Chopping board and sharp knife",
+    "Small teaspoon and tablespoon",
+    "Small bowl (for the crushed walnuts)",
+    "Small grinder or coffee mill (only if you have whole flaxseed)"
+   ],
+   "steps": [
+    "Crush the walnuts with a knife or with your fingers into small pieces.",
+    "If you have whole flaxseed, grind 2 tablespoons in a small grinder.",
+    "Wash the pear, cut it in quarters, remove the core, then slice it thinly.",
+    "Divide the yogurt equally between the 3 bowls.",
+    "Scatter the walnuts over the yogurt in each bowl.",
+    "Sprinkle the ground flaxseed over each bowl.",
+    "Arrange the pear slices on top.",
+    "Add a pinch of cinnamon to each bowl and serve at once."
+   ],
+   "tips": [
+    "Check the label: choose yogurt with no added sugar, and only milk and cultures as ingredients.",
+    "Ground flaxseed goes stale quickly. Keep it in the fridge in a sealed jar.",
+    "Chia seeds can replace flaxseed, and do not need grinding.",
+    "Make the bowl the night before and keep it covered in the fridge, but add the fruit in the morning so it stays fresh."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Plain unsweetened Greek yogurt (โยเกิร์ตกรีกไม่ใส่น้ำตาล, yoghurt krik mai sai nam tan): dairy fridge at Gourmet Market, Villa Market or Tops.",
+      "Walnuts (วอลนัท, walnut): nuts shelf at Gourmet Market or Villa Market. Substitute: pecans or almonds.",
+      "Ground flaxseed (เมล็ดแฟลกซ์บด, met flax bot): health-food shelf at Gourmet Market or Villa Market. Substitute: ground chia seeds (เมล็ดเชียบด, met chia bot).",
+      "Pear (ลูกแพร์, luk pae): Tops or Gourmet Market produce. Substitute: ripe papaya (มะละกอ, ma la-o) or berries.",
+      "Ground cinnamon (อบเชยผง, op choei phong): spice shelf at Villa Market or Gourmet Market."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Plain unsweetened Greek yogurt: dairy section (crèmerie) at Leclerc, Carrefour or Intermarché. Substitute: plain yogurt or plain fromage blanc.",
+      "Walnuts: the local Périgord walnut (noix du Périgord, AOP) is sold in the dried-fruit section and at local markets. Substitute: any walnuts.",
+      "Ground flaxseed: organic or health-food section (Biocoop, Leclerc). Substitute: chia seeds.",
+      "Pear: fruit and vegetable aisle, or the local market. Substitute: apple.",
+      "Ground cinnamon: spice aisle."
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "summary": "<p>Du yaourt grec nature, sans sucre, est garni de noix concassées, de graines de lin moulues, d'une pincée de cannelle et de tranches de poire. C'est un petit-déjeuner ou une collation rapide, sans sucre ajouté.</p>",
+   "summary_text": "Du yaourt grec nature, sans sucre, est garni de noix concassées, de graines de lin moulues, d'une pincée de cannelle et de tranches de poire. C'est un petit-déjeuner ou une collation rapide, sans sucre ajouté.",
+   "why": "<p>Le yaourt apporte du calcium et des protéines pour les os et la force. Un yaourt avec des ferments vivants peut aider l'intestin à rester en bonne santé. Les noix et le lin apportent des oméga-3 d'origine végétale, et le fruit apporte une douceur naturelle et des fibres.</p>",
+   "ingredients": [
+    "450 g de yaourt grec nature, sans sucre (environ 150 g par bol)",
+    "30 g de noix, concassées",
+    "2 cuillères à soupe de graines de lin moulues (environ 15 g)",
+    "1 poire bien mûre (environ 250 g), ou 150 g de baies ou de papaye",
+    "Une pincée de cannelle moulue"
+   ],
+   "ingredients_text": "450 g de yaourt grec nature, sans sucre (environ 150 g par bol) | 30 g de noix, concassées | 2 cuillères à soupe de graines de lin moulues (environ 15 g) | 1 poire bien mûre (environ 250 g), ou 150 g de baies ou de papaye | Une pincée de cannelle moulue",
+   "equipment": [
+    "3 bols de service",
+    "Planche à découper et couteau bien aiguisé",
+    "Petite cuillère et cuillère à soupe",
+    "Petit bol (pour les noix concassées)",
+    "Petit moulin à épices ou à café (seulement si vous avez des graines de lin entières)"
+   ],
+   "steps": [
+    "Concassez les noix au couteau ou avec les doigts, en petits morceaux.",
+    "Si vous avez des graines de lin entières, moulez 2 cuillères à soupe dans un petit moulin.",
+    "Lavez la poire, coupez-la en quatre, retirez le cœur, puis émincez-la finement.",
+    "Répartissez le yaourt également dans les 3 bols.",
+    "Répartissez les noix sur le yaourt de chaque bol.",
+    "Saupoudrez chaque bol de graines de lin moulues.",
+    "Disposez les tranches de poire sur le dessus.",
+    "Ajoutez une pincée de cannelle dans chaque bol et servez aussitôt."
+   ],
+   "tips": [
+    "Lisez l'étiquette : choisissez un yaourt sans sucre ajouté, avec seulement du lait et des ferments.",
+    "Les graines de lin moulues s'abîment vite. Conservez-les au réfrigérateur dans un pot fermé.",
+    "Les graines de chia peuvent remplacer le lin ; elles ne se moulent pas.",
+    "Vous pouvez préparer les noix et le lin la veille, mais ajoutez la poire le matin pour qu'elle reste fraîche."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Yaourt grec nature sans sucre (โยเกิร์ตกรีกไม่ใส่น้ำตาล, yoghurt krik mai sai nam tan) : rayon frais de Gourmet Market, Villa Market ou Tops.",
+      "Noix (วอลนัท, walnut) : rayon fruits secs de Gourmet Market ou Villa Market. Substitut : pécans ou amandes.",
+      "Graines de lin moulues (เมล็ดแฟลกซ์บด, met flax bot) : rayon diététique de Gourmet Market ou Villa Market. Substitut : graines de chia moulues (เมล็ดเชียบด, met chia bot).",
+      "Poire (ลูกแพร์, luk pae) : rayon fruits de Tops ou Gourmet Market. Substitut : papaye mûre (มะละกอ, ma la-o) ou baies.",
+      "Cannelle moulue (อบเชยผง, op choei phong) : rayon épices de Villa Market ou Gourmet Market."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Yaourt grec nature sans sucre : crèmerie, rayon frais (Leclerc, Carrefour, Intermarché). Substitut : yaourt nature ou fromage blanc nature.",
+      "Noix du Périgord (AOP) : rayon fruits secs, ou marché local. Substitut : noix ordinaires.",
+      "Graines de lin moulues : rayon bio ou diététique (Biocoop, Leclerc). Substitut : graines de chia.",
+      "Poire : rayon fruits et légumes, ou marché local. Substitut : pomme.",
+      "Cannelle moulue : rayon épices."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "baked-fish-tomato-dill",
+  "cuisine": "greek",
+  "native_name": "Ψάρι φούρνου με ντοματίνια, ελιές και άνηθο",
+  "title_en": "Baked fish with cherry tomatoes, olives and dill",
+  "title_fr": "Poisson au four aux tomates cerises, olives et aneth",
+  "tags": [
+   "main",
+   "fish",
+   "milk-supply",
+   "recovery"
+  ],
+  "prep_minutes": 15,
+  "cook_minutes": 18,
+  "total_minutes": 33,
+  "time_category": "normal",
+  "servings": 3,
+  "difficulty": "easy",
+  "photo": "",
+  "photo_credit": "",
+  "photo_source": "",
+  "wikipedia_en": "",
+  "sources": [],
+  "en": {
+   "summary": "<p>Fish fillets bake on a bed of halved cherry tomatoes and garlic, with a few rinsed olives and a little olive oil. Fresh dill is scattered over the fish at the end.</p>",
+   "summary_text": "Fish fillets bake on a bed of halved cherry tomatoes and garlic, with a few rinsed olives and a little olive oil. Fresh dill is scattered over the fish at the end.",
+   "why": "<p>Fish gives protein, omega-3 fats and vitamin D, which are useful after birth. Dill is a herb that has long been used in home cooking to help milk flow and to ease wind. Cooked tomatoes give lycopene, a natural antioxidant.</p>",
+   "ingredients": [
+    "3 fish fillets, about 130 g each (Asian sea bass, salmon or red snapper)",
+    "250 g cherry tomatoes, halved",
+    "2 garlic cloves, crushed",
+    "6 Kalamata olives (about 30 g), pitted",
+    "2 tablespoons fresh dill, chopped",
+    "1 tablespoon extra-virgin olive oil (15 ml), measured",
+    "A small pinch of salt and black pepper"
+   ],
+   "ingredients_text": "3 fish fillets, about 130 g each (Asian sea bass, salmon or red snapper) | 250 g cherry tomatoes, halved | 2 garlic cloves, crushed | 6 Kalamata olives (about 30 g), pitted | 2 tablespoons fresh dill, chopped | 1 tablespoon extra-virgin olive oil (15 ml), measured | A small pinch of salt and black pepper",
+   "equipment": [
+    "Baking dish about 25 × 20 cm (glass or ceramic)",
+    "Oven",
+    "Chopping board and sharp knife",
+    "Sieve (for rinsing the olives)",
+    "Measuring spoons",
+    "Fish slice or spatula",
+    "Small bowl"
+   ],
+   "steps": [
+    "Preheat the oven to 190 °C.",
+    "Rinse the olives under cold water in the sieve, drain them, and cut each one in half.",
+    "Spread the halved cherry tomatoes and the crushed garlic in the baking dish.",
+    "Lay the fish fillets on top of the tomatoes.",
+    "Drizzle the olive oil over the fish, then add a small pinch of salt and some black pepper.",
+    "Scatter the halved olives over the fish.",
+    "Bake for 15 minutes, until the fish is opaque and flakes easily with a fork. Add 3 minutes if the fillets are thick.",
+    "Take the dish out of the oven and scatter the chopped dill over the fish.",
+    "Serve hot, spooning the tomato juices over each portion, with steamed rice."
+   ],
+   "tips": [
+    "Fish is cooked when it turns opaque. Overcooking makes it dry.",
+    "Rinsing the olives removes some of their salt. If they are very salty, skip extra salt.",
+    "Ask the fishmonger to cut fillets of about 130 g each.",
+    "Leftovers keep 1 day in the fridge. Reheat gently in a covered dish."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Asian sea bass fillets (ปลากะพง, pla kapong): fish stalls at talat sot, or the fish counter at Gourmet Market or Tops. Substitutes: salmon fillet (ปลาแซลมอน, pla salmon) or red snapper (ปลากะพงแดง, pla kapong daeng).",
+      "Cherry tomatoes (มะเขือเทศเชอร์รี่, ma kheua thet cherry): Gourmet Market or Villa Market produce. Substitute: small ripe tomatoes from talat sot.",
+      "Kalamata olives (มะกอกคาลามาตา, ma kok Kalamata): olive shelf or deli counter at Villa Market or Gourmet Market. Substitute: any pitted black olives.",
+      "Fresh dill (ผักชีลาว, phak chi lao): herb stalls at talat sot or fresh herbs at Gourmet Market. Substitute: a little dried dill.",
+      "Extra-virgin olive oil (น้ำมันมะกอกเอ็กซ์ตร้าเวอร์จิ้น): oil shelf at Villa Market or Gourmet Market."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Sea bass, salmon or sea bream fillets: the fishmonger, or the fresh fish counter (rayon marée) at Leclerc, Carrefour or Intermarché. Substitute: cod, if sea bass or sea bream are not available.",
+      "Cherry tomatoes: fruit and vegetable aisle. Substitute: small round tomatoes, halved.",
+      "Kalamata olives: grocery aisle, in the aperitif section. Substitute: pitted black olives.",
+      "Fresh dill: fresh herbs section or the local market. Substitute: dried dill (spice aisle).",
+      "Extra-virgin olive oil: oil section of the grocery aisle."
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "summary": "<p>Des filets de poisson cuisent au four sur un lit de tomates cerises coupées en deux et d'ail, avec quelques olives rincées et un peu d'huile d'olive. De l'aneth frais est saupoudré sur le poisson à la sortie du four.</p>",
+   "summary_text": "Des filets de poisson cuisent au four sur un lit de tomates cerises coupées en deux et d'ail, avec quelques olives rincées et un peu d'huile d'olive. De l'aneth frais est saupoudré sur le poisson à la sortie du four.",
+   "why": "<p>Le poisson apporte des protéines, des oméga-3 et de la vitamine D, utiles après la naissance. L'aneth est une herbe utilisée depuis longtemps dans la cuisine familiale pour accompagner l'allaitement et calmer les gaz. Les tomates cuites apportent du lycopène, un antioxydant naturel.</p>",
+   "ingredients": [
+    "3 filets de poisson d'environ 130 g chacun (bar, saumon ou dorade royale)",
+    "250 g de tomates cerises, coupées en deux",
+    "2 gousses d'ail, écrasées",
+    "6 olives Kalamata (environ 30 g), dénoyautées",
+    "2 cuillères à soupe d'aneth frais, haché",
+    "1 cuillère à soupe d'huile d'olive vierge extra (15 ml), mesurée",
+    "Une petite pincée de sel et de poivre noir"
+   ],
+   "ingredients_text": "3 filets de poisson d'environ 130 g chacun (bar, saumon ou dorade royale) | 250 g de tomates cerises, coupées en deux | 2 gousses d'ail, écrasées | 6 olives Kalamata (environ 30 g), dénoyautées | 2 cuillères à soupe d'aneth frais, haché | 1 cuillère à soupe d'huile d'olive vierge extra (15 ml), mesurée | Une petite pincée de sel et de poivre noir",
+   "equipment": [
+    "Plat à four d'environ 25 × 20 cm (verre ou terre cuite)",
+    "Four",
+    "Planche à découper et couteau bien aiguisé",
+    "Passoire (pour rincer les olives)",
+    "Cuillères doseuses",
+    "Spatule à poisson",
+    "Petit bol"
+   ],
+   "steps": [
+    "Préchauffez le four à 190 °C.",
+    "Rincez les olives à l'eau froide dans la passoire, égouttez-les, puis coupez chacune en deux.",
+    "Étalez les tomates cerises coupées en deux et l'ail écrasé dans le plat à four.",
+    "Posez les filets de poisson sur les tomates.",
+    "Versez l'huile d'olive sur le poisson, puis ajoutez une petite pincée de sel et du poivre noir.",
+    "Répartissez les moitiés d'olives sur le poisson.",
+    "Enfournez pendant 15 minutes, jusqu'à ce que le poisson ne soit plus translucide et se défasse facilement à la fourchette. Ajoutez 3 minutes si les filets sont épais.",
+    "Sortez le plat du four et saupoudrez le poisson d'aneth haché.",
+    "Servez bien chaud, en arrosant chaque part du jus des tomates, avec du riz vapeur."
+   ],
+   "tips": [
+    "Le poisson est cuit quand il devient opaque. Trop cuit, il devient sec.",
+    "Rincer les olives enlève une partie du sel. Si elles sont très salées, ne salez pas davantage.",
+    "Demandez au poissonnier de découper des filets d'environ 130 g.",
+    "Les restes se gardent 1 jour au réfrigérateur. Réchauffez doucement, couvert."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Filets de bar asiatique (ปลากะพง, pla kapong) : étals de poisson du talat sot, ou rayon poissonnerie de Gourmet Market ou Tops. Substituts : filet de saumon (ปลาแซลมอน, pla salmon) ou vivaneau (ปลากะพงแดง, pla kapong daeng).",
+      "Tomates cerises (มะเขือเทศเชอร์รี่, ma kheua thet cherry) : Gourmet Market ou Villa Market. Substitut : petites tomates bien mûres du talat sot.",
+      "Olives Kalamata (มะกอกคาลามาตา, ma kok Kalamata) : rayon olives ou comptoir traiteur de Villa Market ou Gourmet Market. Substitut : n'importe quelles olives noires dénoyautées.",
+      "Aneth frais (ผักชีลาว, phak chi lao) : étals d'herbes du talat sot, ou herbes fraîches de Gourmet Market. Substitut : un peu d'aneth séché.",
+      "Huile d'olive vierge extra (น้ำมันมะกอกเอ็กซ์ตร้าเวอร์จิ้น) : rayon huiles de Villa Market ou Gourmet Market."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Filets de bar, de saumon ou de dorade royale : poissonnerie, ou rayon marée de Leclerc, Carrefour ou Intermarché. Substitut : cabillaud, si le bar ou la dorade ne sont pas disponibles.",
+      "Tomates cerises : rayon fruits et légumes. Substitut : petites tomates rondes coupées en deux.",
+      "Olives Kalamata : rayon épicerie (apéritifs). Substitut : olives noires dénoyautées.",
+      "Aneth frais : rayon fines herbes ou marché local. Substitut : aneth séché (rayon épices).",
+      "Huile d'olive vierge extra : rayon épicerie, huiles."
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "lemon-chicken-sweet-potato-chard",
+  "cuisine": "greek",
+  "native_name": "Κοτόπουλο λεμονάτο με γλυκοπατάτα και σέσκουλα",
+  "title_en": "Lemon-herb poached chicken with roasted sweet potato and Swiss chard",
+  "title_fr": "Poulet poché au citron et aux herbes, patate douce rôtie et blettes",
+  "tags": [
+   "main",
+   "chicken",
+   "meat",
+   "iron-rich",
+   "recovery",
+   "carbs"
+  ],
+  "prep_minutes": 15,
+  "cook_minutes": 40,
+  "total_minutes": 55,
+  "time_category": "normal",
+  "servings": 3,
+  "difficulty": "easy",
+  "photo": "",
+  "photo_credit": "",
+  "photo_source": "",
+  "wikipedia_en": "",
+  "sources": [],
+  "en": {
+   "summary": "<p>Skinless chicken breasts are gently poached in lemon water with garlic and oregano. They are served with roasted sweet potato wedges and Swiss chard dressed with olive oil and lemon.</p>",
+   "summary_text": "Skinless chicken breasts are gently poached in lemon water with garlic and oregano. They are served with roasted sweet potato wedges and Swiss chard dressed with olive oil and lemon.",
+   "why": "<p>Chicken breast gives lean protein for healing and steady energy while breastfeeding. Swiss chard gives iron, magnesium, potassium and vitamin K. Lemon adds vitamin C, which helps the body take up the iron from the chard. Sweet potato gives slow, steady energy.</p>",
+   "ingredients": [
+    "2 skinless chicken breasts (about 400 g in total)",
+    "1 litre water, for poaching",
+    "1 lemon: half cut into thin slices, half squeezed (about 30 ml juice)",
+    "2 garlic cloves, crushed",
+    "1 teaspoon dried oregano",
+    "1 medium sweet potato (about 300 g), cut into thick wedges",
+    "2 tablespoons extra-virgin olive oil (30 ml), in two parts: 1 tablespoon for the sweet potato, 1 tablespoon for the chard",
+    "200 g Swiss chard, leaves and stems chopped",
+    "Salt and black pepper"
+   ],
+   "ingredients_text": "2 skinless chicken breasts (about 400 g in total) | 1 litre water, for poaching | 1 lemon: half cut into thin slices, half squeezed (about 30 ml juice) | 2 garlic cloves, crushed | 1 teaspoon dried oregano | 1 medium sweet potato (about 300 g), cut into thick wedges | 2 tablespoons extra-virgin olive oil (30 ml), in two parts: 1 tablespoon for the sweet potato, 1 tablespoon for the chard | 200 g Swiss chard, leaves and stems chopped | Salt and black pepper",
+   "equipment": [
+    "Large deep frying pan or saucepan with lid (28 cm)",
+    "Medium pan with lid (for the chard)",
+    "Baking tray and parchment paper",
+    "Oven",
+    "Chopping board and sharp knife",
+    "Lemon squeezer",
+    "Measuring spoons",
+    "Slotted spoon or tongs",
+    "Plate and aluminium foil",
+    "Instant-read thermometer (optional)"
+   ],
+   "steps": [
+    "Preheat the oven to 200 °C and line the baking tray with parchment paper.",
+    "Put the sweet potato wedges on the tray, add 1 tablespoon of olive oil, a pinch of salt and pepper, and toss with your hands.",
+    "Spread the wedges in one layer and roast for 30 to 35 minutes, turning once, until soft and golden at the edges.",
+    "Meanwhile, pour the 1 litre of water into the large pan. Add the lemon slices, the garlic, the oregano and a pinch of salt. Bring to a boil, then lower the heat.",
+    "Keep the water at a very gentle simmer, with only small bubbles. Add the chicken breasts, cover and cook for 15 to 18 minutes.",
+    "Cut the thickest part of one breast. It should be white all the way through, with clear juices.",
+    "Lift the chicken onto a plate, cover loosely with foil and rest for 5 minutes.",
+    "Put the chopped chard and 30 ml of water in the medium pan. Cover and cook for 3 to 4 minutes, until wilted.",
+    "Turn off the heat under the chard. Stir in the remaining tablespoon of olive oil and the juice of the lemon half. Add pepper and a very small pinch of salt.",
+    "Slice the chicken, serve it with the sweet potato and chard, and spoon a little of the warm poaching water over the chicken."
+   ],
+   "tips": [
+    "Poach, do not boil. A hard boil makes the chicken dry and tough.",
+    "Keep the poaching water. It can be used as the base of a light soup.",
+    "If you cannot find Swiss chard, use baby spinach and add it at the end for 1 minute only.",
+    "Cooked chicken keeps 2 days in the fridge."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Skinless chicken breast (อกไก่ไม่มีหนัง, ok kai mai mi nang): fresh chicken stall at talat sot, or the meat counter at Tops or Lotus's.",
+      "Sweet potato, orange-flesh (มันเทศ, man thet): talat sot, Tops or Gourmet Market produce. Substitute: ordinary potato.",
+      "Swiss chard (ผักชาร์ด, phak chat): Gourmet Market or Villa Market produce. Substitute: Thai amaranth (ผักขม, phak khom) from talat sot, or baby spinach.",
+      "Lemon (เลมอน, lemon): Gourmet Market or Villa Market. Substitute: Thai lime (มะนาว, ma nao).",
+      "Dried oregano (ออริกาโนแห้ง, or-ri-ga-no haeng): spice shelf at Villa Market or Gourmet Market. Substitute: dried thyme.",
+      "Extra-virgin olive oil (น้ำมันมะกอกเอ็กซ์ตร้าเวอร์จิ้น): oil shelf at Villa Market or Gourmet Market."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Skinless chicken breasts: poultry or butcher counter at Leclerc, Carrefour or Intermarché, or your local butcher. Substitute: boneless skinless chicken thighs.",
+      "Sweet potato: fruit and vegetable aisle. Substitute: firm-fleshed potatoes.",
+      "Swiss chard (blettes): fruit and vegetable aisle, or the local market. Substitute: spinach stalks (épinards en branches).",
+      "Lemon: fruit and vegetable aisle.",
+      "Dried oregano: spice aisle. Substitute: dried thyme.",
+      "Extra-virgin olive oil: oil section of the grocery aisle."
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "summary": "<p>Des blancs de poulet sans peau pochent doucement dans de l'eau citronnée, parfumée à l'ail et à l'origan. Ils sont servis avec des quartiers de patate douce rôtis et des blettes assaisonnées d'huile d'olive et de citron.</p>",
+   "summary_text": "Des blancs de poulet sans peau pochent doucement dans de l'eau citronnée, parfumée à l'ail et à l'origan. Ils sont servis avec des quartiers de patate douce rôtis et des blettes assaisonnées d'huile d'olive et de citron.",
+   "why": "<p>Le poulet apporte des protéines maigres pour la récupération et une énergie stable pendant l'allaitement. Les blettes apportent du fer, du magnésium, du potassium et de la vitamine K. Le citron apporte de la vitamine C, qui aide le corps à mieux absorber le fer des végétaux. La patate douce donne une énergie lente et régulière.</p>",
+   "ingredients": [
+    "2 blancs de poulet sans peau (environ 400 g au total)",
+    "1 litre d'eau, pour le pochage",
+    "1 citron : une moitié en fines rondelles, l'autre pressée (environ 30 ml de jus)",
+    "2 gousses d'ail, écrasées",
+    "1 cuillère à café d'origan séché",
+    "1 patate douce moyenne (environ 300 g), coupée en quartiers épais",
+    "2 cuillères à soupe d'huile d'olive vierge extra (30 ml), en deux fois : 1 pour la patate douce, 1 pour les blettes",
+    "200 g de blettes, feuilles et côtes hachées",
+    "Sel et poivre noir"
+   ],
+   "ingredients_text": "2 blancs de poulet sans peau (environ 400 g au total) | 1 litre d'eau, pour le pochage | 1 citron : une moitié en fines rondelles, l'autre pressée (environ 30 ml de jus) | 2 gousses d'ail, écrasées | 1 cuillère à café d'origan séché | 1 patate douce moyenne (environ 300 g), coupée en quartiers épais | 2 cuillères à soupe d'huile d'olive vierge extra (30 ml), en deux fois : 1 pour la patate douce, 1 pour les blettes | 200 g de blettes, feuilles et côtes hachées | Sel et poivre noir",
+   "equipment": [
+    "Grande sauteuse ou faitout avec couvercle (28 cm)",
+    "Petite casserole avec couvercle (pour les blettes)",
+    "Plaque de four et papier sulfurisé",
+    "Four",
+    "Planche à découper et couteau bien aiguisé",
+    "Presse-citron",
+    "Cuillères doseuses",
+    "Écumoire ou pinces",
+    "Assiette et papier aluminium",
+    "Thermomètre de cuisson (facultatif)"
+   ],
+   "steps": [
+    "Préchauffez le four à 200 °C et tapissez la plaque de papier sulfurisé.",
+    "Mettez les quartiers de patate douce sur la plaque, ajoutez 1 cuillère à soupe d'huile d'olive, une pincée de sel et de poivre, puis mélangez avec les mains.",
+    "Étalez les quartiers en une seule couche et enfournez pendant 30 à 35 minutes, en les retournant une fois, jusqu'à ce qu'ils soient tendres et dorés sur les bords.",
+    "Pendant ce temps, versez le litre d'eau dans la sauteuse. Ajoutez les rondelles de citron, l'ail écrasé, l'origan et une pincée de sel. Portez à ébullition, puis baissez le feu.",
+    "Gardez l'eau à frémissement très doux, avec seulement quelques petites bulles. Ajoutez les blancs de poulet, couvrez et laissez pocher 15 à 18 minutes.",
+    "Coupez la partie la plus épaisse d'un blanc. La chair doit être blanche jusqu'au centre, et le jus doit être clair.",
+    "Sortez le poulet sur une assiette, couvrez-le légèrement de papier aluminium et laissez-le reposer 5 minutes.",
+    "Mettez les blettes hachées et 30 ml d'eau dans la petite casserole. Couvrez et laissez cuire 3 à 4 minutes, jusqu'à ce qu'elles soient fondantes.",
+    "Éteignez le feu sous les blettes. Ajoutez la cuillère d'huile d'olive restante et le jus de l'autre moitié du citron. Poivrez et ajoutez une toute petite pincée de sel.",
+    "Coupez le poulet en tranches et servez-le avec la patate douce et les blettes. Arrosez le poulet d'un peu d'eau de pochage chaude."
+   ],
+   "tips": [
+    "Pochez sans faire bouillir. Une ébullition forte rend le poulet sec et dur.",
+    "Gardez l'eau de pochage : elle peut servir de base à une soupe légère.",
+    "Si vous ne trouvez pas de blettes, utilisez des jeunes épinards et ajoutez-les à la fin, pendant 1 minute seulement.",
+    "Le poulet cuit se garde 2 jours au réfrigérateur."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Blanc de poulet sans peau (อกไก่ไม่มีหนัง, ok kai mai mi nang) : étal de volaille du talat sot, ou rayon boucherie de Tops ou Lotus's.",
+      "Patate douce à chair orange (มันเทศ, man thet) : talat sot, Tops ou Gourmet Market. Substitut : pomme de terre ordinaire.",
+      "Blettes (ผักชาร์ด, phak chat) : Gourmet Market ou Villa Market. Substitut : amarante thaï (ผักขม, phak khom) du talat sot, ou jeunes épinards.",
+      "Citron (เลมอน, lemon) : Gourmet Market ou Villa Market. Substitut : citron vert thaï (มะนาว, ma nao).",
+      "Origan séché (ออริกาโนแห้ง, or-ri-ga-no haeng) : rayon épices de Villa Market ou Gourmet Market. Substitut : thym séché.",
+      "Huile d'olive vierge extra (น้ำมันมะกอกเอ็กซ์ตร้าเวอร์จิ้น) : rayon huiles de Villa Market ou Gourmet Market."
+     ]
+    },
+    {
+     "label": "France (Dordogne)",
+     "items": [
+      "Blancs de poulet sans peau : rayon boucherie-volaille (Leclerc, Carrefour, Intermarché), ou votre boucher. Substitut : cuisses de poulet désossées sans peau.",
+      "Patate douce : rayon fruits et légumes. Substitut : pommes de terre à chair ferme.",
+      "Blettes : rayon fruits et légumes, ou marché local. Substitut : épinards en branches.",
+      "Citron : rayon fruits et légumes.",
+      "Origan séché : rayon épices. Substitut : thym séché.",
+      "Huile d'olive vierge extra : rayon épicerie, huiles."
+     ]
+    }
+   ]
+  }
+ },
+ {
   "id": "stifado",
   "cuisine": "greek",
   "native_name": "Στιφάδο",
@@ -4623,12 +7099,12 @@ window.RECIPES = [
     {
      "label": "France (Dordogne)",
      "items": [
-      "Haricots blancs en conserve (cannellini ou lingots) : rayon épicerie, conserves de légumes (Leclerc, Carrefour, Intermarché). Haricots secs : rayon « légumes secs ».",
-      "Céleri branche : rayon fruits et légumes.",
-      "Tomate : rayon fruits et légumes, ou marché local.",
-      "Thym frais : étal d'aromates du marché, ou rayon fines herbes. Substitut : thym séché (rayon épices).",
-      "Persil plat : rayon fines herbes ou marché local. Substitut : aneth frais.",
-      "Feuille de laurier : rayon épices."
+      "Canned white beans (cannellini or lingots): tinned-vegetables section at Leclerc, Carrefour or Intermarché. Dried beans: the dried-vegetables aisle (légumes secs).",
+      "Celery stalks: fruit and vegetable aisle.",
+      "Tomato: fruit and vegetable aisle, or the local market.",
+      "Fresh thyme: the herb stall at the market, or the fresh herbs section. Substitute: dried thyme (spice aisle).",
+      "Flat-leaf parsley: fresh herbs section or the local market. Substitute: fresh dill.",
+      "Bay leaf: spice aisle."
      ]
     }
    ]
@@ -5122,13 +7598,13 @@ window.RECIPES = [
     {
      "label": "France (Dordogne)",
      "items": [
-      "Lentilles brunes ou vertes : rayon épicerie « légumes secs » (Leclerc, Carrefour, Intermarché, Super U).",
-      "Tomates concassées en boîte : rayon épicerie, avec les conserves de tomates.",
-      "Bouillon de légumes (cube ou bio) : rayon épicerie, près des potages.",
-      "Origan séché : rayon épices. Substitut : thym séché.",
-      "Citron : rayon fruits et légumes.",
-      "Huile d'olive vierge extra : rayon épicerie, huiles.",
-      "Feuille de laurier : rayon épices."
+      "Brown or green lentils: the dried-vegetables aisle (légumes secs) at Leclerc, Carrefour, Intermarché or Super U.",
+      "Canned crushed tomatoes: grocery aisle, with the tinned tomatoes.",
+      "Vegetable stock (cube or organic): grocery aisle, near the soups.",
+      "Dried oregano: spice aisle. Substitute: dried thyme.",
+      "Lemon: fruit and vegetable aisle.",
+      "Extra-virgin olive oil: oil section of the grocery aisle.",
+      "Bay leaves: spice aisle."
      ]
     }
    ]

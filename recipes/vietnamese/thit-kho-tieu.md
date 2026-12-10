@@ -40,6 +40,14 @@ Black pepper is a classic warming spice in Vietnamese cooking, and families use 
 - 2 fresh chillies (optional)
 - Ground black pepper for serving
 
+### Equipment
+- Clay pot (nồi đất) with lid, the traditional choice for kho dishes. Substitute: a small enamelled cast-iron casserole or a heavy saucepan with lid
+- Light-coloured frying pan, to make the caramel so you can watch its colour
+- Wooden spoon, for stirring
+- Mortar and pestle, or a spice grinder, to crush the black peppercorns. Substitute: a rolling pin or the back of a heavy knife
+- Ladle and skimmer
+- Chopping board and sharp knife
+
 ### Steps
 1. Scrape off any hair from the pork skin, rinse, and cut the pork into bite-sized pieces.
 2. Boil the pork for 2 minutes, then drain and rinse with clean water.
@@ -58,6 +66,27 @@ Black pepper is a classic warming spice in Vietnamese cooking, and families use 
 - Green peppercorns in brine are sold in jars in many shops outside Vietnam.
 - Serve with plain rice and a light vegetable soup to balance the rich taste.
 - Keep for up to 3 days in the fridge. Reheat gently with a splash of water.
+- Lighter version: use lean pork (pork loin or lean shoulder, with the visible fat trimmed) instead of pork belly. Skip the caramel pan step: dissolve the 3 tbsp of sugar directly into the marinade and use a few drops of dark soy sauce for colour. Skim the fat from the surface before serving. This follows the planner's rule of lean cuts and little caramel.
+- Green peppercorns in brine are optional. If you cannot find them, leave them out.
+- If hạt nêm is hard to find, use a little salt and a pinch of chicken stock powder instead. Taste as you go.
+
+### Where to buy
+**Bangkok**
+- Pork belly (หมูสามชั้น, mu sam chan): wet market meat stalls, Tops or Lotus's. For the lighter version, ask for lean pork neck or loin (หมูสันคอ, mu san kho / หมูสันนอก, mu san nok).
+- Black peppercorns (พริกไทยดำ, phrik thai dam): any market or supermarket. Buy whole grains and crush them yourself.
+- Green peppercorns in brine (พริกไทยเขียวดอง, phrik thai khiao dong): Gourmet Market or Villa Market imported-food shelf. Optional.
+- Young coconut (มะพร้าวอ่อน, ma phrao on): fresh markets, for the coconut water.
+- Fish sauce (น้ำปลา, nam pla): any supermarket. Choose a mild one.
+- Shallots (หอมแดง, hom daeng), garlic (กระเทียม, kratiam), chillies (พริกขี้หนู, phrik khi nu): any market.
+- Seasoning powder (hạt nêm): Asian aisle or Vietnamese grocers. Substitute: Thai seasoning powder (ผงปรุงรส).
+
+**France (Dordogne)**
+- Pork belly (poitrine fraîche): butcher (boucherie). Ask for a piece with alternating lean and fat layers. Lean alternative: échine or filet (see Tips).
+- Green peppercorns in brine (poivre vert en saumure): épicerie fine, Asian grocer, or online. Optional.
+- Black peppercorns: spice aisle. Buy whole grains.
+- Coconut water: sometimes fresh coconut at Carrefour or Leclerc. Substitute: eau de coco en brique, from the drinks aisle.
+- Fish sauce and seasoning powder: produits du monde aisle or Asian grocer. Substitute for seasoning powder: salt and bouillon powder.
+- Shallots, garlic, chillies, spring onion: fruits et légumes aisle.
 
 ## FR
 
@@ -82,6 +111,14 @@ Le poivre noir est une épice réchauffante très utilisée dans la cuisine viet
 - 2 piments frais (facultatif)
 - Poivre noir moulu pour servir
 
+### Ustensiles
+- Terrine en terre cuite (nồi đất) avec couvercle, le choix traditionnel pour les plats kho. Substitut : petite cocotte en fonte émaillée ou casserole épaisse avec couvercle
+- Poêle à fond clair, pour faire le caramel et en voir la couleur
+- Cuillère en bois
+- Mortier et pilon, ou moulin à épices, pour écraser les grains de poivre. Substitut : rouleau à pâtisserie ou dos d'un couteau épais
+- Louche et écumoire
+- Planche à découper et couteau bien affûté
+
 ### Étapes
 1. Gratter les éventuels poils de la peau du porc, rincer, puis couper la viande en morceaux de bouchée.
 2. Faire bouillir le porc pendant 2 minutes, puis égoutter et rincer à l'eau propre.
@@ -100,3 +137,24 @@ Le poivre noir est une épice réchauffante très utilisée dans la cuisine viet
 - Les grains de poivre vert en saumure se trouvent en bocal dans de nombreux magasins hors du Vietnam.
 - Servir avec du riz nature et une soupe de légumes légère pour équilibrer le goût riche.
 - Se conserve 3 jours au réfrigérateur. Réchauffer doucement avec un peu d'eau.
+- Version plus légère : utilisez du porc maigre (échine ou filet, en retirant le gras visible) au lieu du ventre. Supprimez l'étape du caramel dans la poêle : faites fondre directement les 3 c. à soupe de sucre dans la marinade, et ajoutez quelques gouttes de sauce soja foncée pour la couleur. Écumez la graisse en surface avant de servir. Cela suit le principe du planificateur : viandes maigres et peu de caramel.
+- Les grains de poivre vert en saumure sont facultatifs. Si vous n'en trouvez pas, omettez-les.
+- Si le hạt nêm est introuvable, utilisez un peu de sel et une pincée de bouillon de volaille en poudre. Goûtez au fur et à mesure.
+
+### Où acheter
+**Bangkok**
+- Ventre de porc (หมูสามชั้น, mu sam chan) : étals de viande des marchés frais, Tops ou Lotus's. Pour la version plus légère, demandez du porc maigre de cou ou de longe (หมูสันคอ / หมูสันนอก).
+- Grains de poivre noir (พริกไทยดำ, phrik thai dam) : tous les marchés et supermarchés. Achetez des grains entiers et écrasez-les vous-même.
+- Poivre vert en saumure (พริกไทยเขียวดอง, phrik thai khiao dong) : rayon produits importés de Gourmet Market ou Villa Market. Facultatif.
+- Noix de coco fraîche (มะพร้าวอ่อน, ma phrao on) : marchés frais, pour son eau.
+- Nuoc-mâm (น้ำปลา, nam pla) : tous les supermarchés. Choisissez-en un doux.
+- Échalotes (หอมแดง, hom daeng), ail (กระเทียม, kratiam), piments (พริกขี้หนู, phrik khi nu) : tous les marchés.
+- Hạt nêm : rayon asiatique de Villa Market ou épiceries vietnamiennes. Substitut : ผงปรุงรส (phong prung rot).
+
+**France (Dordogne)**
+- Poitrine fraîche de porc : boucherie. Demandez une pièce avec des couches alternées de maigre et de gras. Alternative maigre : échine ou filet (voir les Astuces).
+- Poivre vert en saumure : épicerie fine, épicerie asiatique ou en ligne. Facultatif.
+- Grains de poivre noir : rayon épices. Achetez des grains entiers.
+- Eau de coco : parfois noix de coco fraîche chez Carrefour ou Leclerc. Substitut : eau de coco en brique, rayon boissons.
+- Nuoc-mâm et hạt nêm : rayon produits du monde ou épicerie asiatique. Substitut pour le hạt nêm : sel et bouillon en poudre.
+- Échalotes, ail, piments, oignon nouveau : rayon fruits et légumes.

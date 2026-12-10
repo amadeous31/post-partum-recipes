@@ -36,6 +36,14 @@ Ginger and vinegar are traditionally seen as warming foods, and this dish is bel
 - 6 eggs
 - Salt, to taste
 
+### Equipment
+- Clay pot, enamel or stainless steel pot, about 5 L, with lid. Avoid aluminium, cast iron and copper, which react with vinegar
+- Wok, to dry-fry the ginger (or a large dry frying pan)
+- Spatula or wok shovel, to stir the ginger
+- Medium saucepan, to boil the eggs
+- Slotted spoon, to lift out the pork and eggs
+- Large bowl of ice water, to cool the eggs
+
 ### Steps
 1. Scrape the skin off the ginger with the back of a spoon, then rinse and dry the pieces.
 2. Lightly smash each piece of ginger with the flat of a knife, keeping the pieces large.
@@ -55,6 +63,21 @@ Ginger and vinegar are traditionally seen as warming foods, and this dish is bel
 - The finished dish keeps about one week in the fridge. Reheat only the portion you need.
 - The wine is optional, so you can leave it out.
 - If the mother has a health condition, ask a doctor about her diet first.
+- Lighter version: do not add the palm or brown sugar, and use the plain Chinkiang vinegar for part of the liquid to cut the sugar. Chill the finished dish overnight, lift off the hardened fat before reheating, and eat smaller portions of the skin.
+- If Shaoxing wine is hard to find in France, use dry sherry instead. The wine is optional anyway.
+
+### Where to buy
+**Bangkok**
+- Pork trotter with shin (ขาหมู, kha mu): the butcher at any wet market, or the meat counter at Tops or Lotus's.
+- Fresh old ginger, about 450 g (ขิงแก่, khing kae): any fresh market.
+- Chinese black vinegar (น้ำส้มสายชูดำ, nam som sa chu dam): Yaowarat grocers and Chinese shops. Look for Chinkiang black vinegar, and a sweet black vinegar if you can find one.
+- Shaoxing rice wine: Tops or Villa Market (Asian aisle), or Yaowarat grocers.
+
+**France (Dordogne)**
+- Pork trotter with shin (pied de porc avec jarret): boucherie. Ask the butcher to cut it into pieces.
+- Fresh ginger, about 450 g: fruits et légumes aisle of any supermarket.
+- Chinese black vinegar (Chinkiang) and sweet black vinegar: Asian grocer in Périgueux or Bergerac, or online. Substitute: balsamic vinegar with 1 tbsp brown sugar, which is milder and sweeter.
+- Shaoxing rice wine: Asian grocer or online. Substitute: dry sherry.
 
 ## FR
 
@@ -72,6 +95,14 @@ Selon la tradition, le gingembre et le vinaigre sont des aliments « chauds » q
 - 2 c. à soupe de vin de riz Shaoxing (facultatif)
 - 6 œufs
 - Sel, selon le goût
+
+### Ustensiles
+- Casserole en terre cuite, en émail ou en inox, d'environ 5 L, avec couvercle. Évitez l'aluminium, la fonte et le cuivre, qui réagissent avec le vinaigre
+- Wok, pour faire sécher le gingembre à sec (ou une grande poêle sèche)
+- Spatule ou pelle à wok, pour remuer le gingembre
+- Casserole moyenne, pour cuire les œufs
+- Écumoire, pour sortir le porc et les œufs
+- Saladier d'eau glacée, pour refroidir les œufs
 
 ### Étapes
 1. Grattez la peau du gingembre avec le dos d'une cuillère, puis rincez et séchez les morceaux.
@@ -92,3 +123,18 @@ Selon la tradition, le gingembre et le vinaigre sont des aliments « chauds » q
 - Le plat se conserve environ une semaine au réfrigérateur. Ne réchauffez que la portion nécessaire.
 - Le vin de riz est facultatif : vous pouvez le omettre.
 - Si la mère a un problème de santé, demandez d'abord l'avis d'un médecin pour son alimentation.
+- Version plus légère : n'ajoutez ni sucre de palme ni cassonade, et utilisez une part de vinaigre noir non sucré pour réduire le sucre. Mettez le plat au réfrigérateur pour la nuit, puis enlevez la graisse figée en surface avant de réchauffer. Mangez de petites portions de couenne.
+- En Dordogne, si le vin de riz Shaoxing est introuvable, utilisez du xérès sec. Le vin est de toute façon facultatif.
+
+### Où acheter
+**Bangkok**
+- Pied de porc avec jarret (ขาหมู, kha mu) : boucher des marchés frais, ou rayon boucherie de Tops ou Lotus's.
+- Gingembre frais, environ 450 g (ขิงแก่, khing kae) : marchés frais.
+- Vinaigre noir chinois (น้ำส้มสายชูดำ, nam som sa chu dam) : épiceries et magasins chinois de Yaowarat. Cherchez le vinaigre noir Chinkiang, et un vinaigre noir sucré si vous en trouvez un.
+- Vin de riz Shaoxing : Tops, Villa Market (rayon asiatique), épiceries de Yaowarat.
+
+**France (Dordogne)**
+- Pied de porc avec jarret : boucherie. Demandez au boucher de le couper en morceaux.
+- Gingembre frais, environ 450 g : rayon fruits et légumes de tous les supermarchés.
+- Vinaigre noir chinois (Chinkiang) et vinaigre noir sucré : épicerie asiatique à Périgueux ou Bergerac, ou en ligne. Substitut : vinaigre balsamique avec 1 c. à soupe de cassonade, plus doux et plus sucré.
+- Vin de riz Shaoxing : épicerie asiatique ou en ligne. Substitut : xérès sec.

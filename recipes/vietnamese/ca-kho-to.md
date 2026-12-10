@@ -41,6 +41,14 @@ In Vietnamese tradition, fish is a gentle, easy-to-digest protein, and snakehead
 - 2 tbsp cooking oil
 - Lime, for washing the fish
 
+### Equipment
+- Clay pot (kho to) with lid, the traditional choice. Substitute: a small enamelled cast-iron casserole or a heavy saucepan with lid
+- Wok or frying pan, to fry the garlic and shallots
+- Mortar and pestle, or a heavy bowl and the back of a knife, to pound the garlic and shallots
+- Ladle or wooden spoon, to spoon the sauce over the fish
+- Skimmer, to remove the foam
+- Sharp knife and chopping board, for the chillies and spring onion
+
 ### Steps
 1. Remove the head, scales and guts of the fish, then wash it.
 2. Soak the fish in lightly salted water with lime juice for 10 minutes, then rinse and drain.
@@ -60,6 +68,26 @@ In Vietnamese tradition, fish is a gentle, easy-to-digest protein, and snakehead
 - Outside Vietnam, use tilapia or catfish, which are firm and hold their shape well. Snakehead is rarely sold there.
 - Caramel colouring is sold in Asian grocery shops. Otherwise, a few drops of dark soy sauce give a similar colour.
 - Keep for up to 2 days in the fridge and reheat gently.
+- Lighter version: halve the sugar or leave it out, and skip the caramel colouring. Use a few drops of dark soy sauce for colour instead. Mix the fish sauce with 3 tbsp water first to dilute it, and skim any oil from the surface.
+- If hạt nêm is hard to find, use a little salt and a pinch of chicken stock powder instead. Taste as you go.
+
+### Where to buy
+**Bangkok**
+- Snakehead fish (ปลาช่อน, pla chon): fresh markets. Ask the fishmonger to clean and scale it.
+- Young coconut (มะพร้าวอ่อน, ma phrao on): fresh markets, for the coconut water.
+- Shallots (หอมแดง, hom daeng) and garlic (กระเทียม, kratiam): any market.
+- Bird's-eye chillies (พริกขี้หนู, phrik khi nu): any market.
+- Fish sauce (น้ำปลา, nam pla): any supermarket. Choose a mild one.
+- Vietnamese caramel colouring (nước màu): Vietnamese or Asian grocers. Substitute: dark soy sauce.
+- Hạt nêm (Vietnamese seasoning powder): Asian aisle at Villa Market or Tops, or Vietnamese grocers. Substitute: Thai seasoning powder (ผงปรุงรส, phong prung rot).
+
+**France (Dordogne)**
+- Snakehead (cá lóc): rare in France. Substitute: tilapia, or silure (catfish) from a fishmonger.
+- Fresh coconut: sometimes at Carrefour or Leclerc, or an Asian grocer. Substitute: coconut water in a carton (eau de coco en brique), from the drinks aisle.
+- Caramel colouring (nước màu): Asian grocer. Substitute: dark soy sauce.
+- Hạt nêm: Asian grocer. Substitute: salt and bouillon powder.
+- Nuoc-mâm (fish sauce): produits du monde aisle or Asian grocer.
+- Shallots, garlic, chillies, spring onion: fruits et légumes aisle.
 
 ## FR
 
@@ -85,6 +113,14 @@ Dans la tradition vietnamienne, le poisson est une protéine douce et facile à 
 - 2 cuillères à soupe d'huile
 - Un citron vert, pour nettoyer le poisson
 
+### Ustensiles
+- Terrine en terre cuite (nồi kho tộ) avec couvercle, le choix traditionnel. Substitut : petite cocotte en fonte émaillée ou casserole épaisse avec couvercle
+- Wok ou poêle, pour faire revenir l'ail et les échalotes
+- Mortier et pilon, ou un bol épais et le dos d'un couteau, pour piler l'ail et les échalotes
+- Louche ou cuillère en bois, pour arroser le poisson de sauce
+- Écumoire, pour retirer l'écume
+- Couteau bien affûté et planche à découper, pour les piments et l'oignon nouveau
+
 ### Étapes
 1. Retirer la tête, les écailles et les entrailles du poisson, puis le laver.
 2. Faire tremper le poisson dans de l'eau légèrement salée avec du jus de citron vert pendant 10 minutes, puis rincer et égoutter.
@@ -104,3 +140,23 @@ Dans la tradition vietnamienne, le poisson est une protéine douce et facile à 
 - Hors du Vietnam, utiliser du tilapia ou du silure, qui sont fermes et tiennent bien à la cuisson. Le poisson serpent est rarement vendu ailleurs.
 - Le caramel (nước màu) se trouve dans les épiceries asiatiques. À défaut, quelques gouttes de sauce soja foncée donnent une couleur proche.
 - Se conserve 2 jours au réfrigérateur. Réchauffer doucement.
+- Version plus légère : réduisez le sucre de moitié, ou omettez-le, et supprimez le caramel. Pour la couleur, ajoutez quelques gouttes de sauce soja foncée. Diluez d'abord le nuoc-mâm avec 3 c. à soupe d'eau, et retirez l'huile en surface.
+- Si le hạt nêm est introuvable, utilisez un peu de sel et une pincée de bouillon de volaille en poudre. Goûtez au fur et à mesure.
+
+### Où acheter
+**Bangkok**
+- Poisson serpent (ปลาช่อน, pla chon) : marchés frais. Demandez au poissonnier de le nettoyer et de l'écailler.
+- Noix de coco fraîche (มะพร้าวอ่อน, ma phrao on) : marchés frais, pour son eau.
+- Échalotes (หอมแดง, hom daeng) et ail (กระเทียม, kratiam) : tous les marchés.
+- Piments oiseau (พริกขี้หนู, phrik khi nu) : tous les marchés.
+- Nuoc-mâm (น้ำปลา, nam pla) : tous les supermarchés. Choisissez-en un doux.
+- Caramel (nước màu) : épiceries vietnamiennes ou asiatiques. Substitut : sauce soja foncée.
+- Hạt nêm : rayon asiatique de Villa Market ou Tops, ou épiceries vietnamiennes. Substitut : ผงปรุงรส (phong prung rot, assaisonnement thaï).
+
+**France (Dordogne)**
+- Poisson serpent (cá lóc) : rare en France. Substitut : tilapia, ou silure du poissonnier.
+- Noix de coco fraîche : parfois chez Carrefour ou Leclerc, ou épicerie asiatique. Substitut : eau de coco en brique, rayon boissons.
+- Caramel (nước màu) : épicerie asiatique. Substitut : sauce soja foncée.
+- Hạt nêm : épicerie asiatique. Substitut : sel et bouillon en poudre.
+- Nuoc-mâm : rayon produits du monde ou épicerie asiatique.
+- Échalotes, ail, piments, oignon nouveau : rayon fruits et légumes.
