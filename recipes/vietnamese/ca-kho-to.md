@@ -1,7 +1,7 @@
 ---
 id: ca-kho-to
 cuisine: vietnamese
-native_name: Cá rô kho tộ
+native_name: Cá lóc kho tộ
 title_en: Clay-Pot Caramelised Snakehead Fish
 title_fr: Poisson serpent caramélisé en terrine
 tags: [main, fish, warming, recovery, digestion]
@@ -20,13 +20,13 @@ sources:
 ## EN
 
 ### Summary
-Snakehead fish (cá rô) braised slowly in coconut water, fish sauce and caramel until the sauce is thick and glossy. Southern Vietnamese cooks often make it in a clay pot, which gives the fish its name.
+Snakehead fish (cá lóc) braised slowly in coconut water, fish sauce and caramel until the sauce is thick and glossy. Southern Vietnamese cooks often make it in a clay pot, which gives the fish its name.
 
 ### Why it helps after delivery
 In Vietnamese tradition, fish is a gentle, easy-to-digest protein, and snakehead is often served to people who are regaining their strength. Black pepper adds warmth to the dish. The slow braise makes the fish soft, so it is easy to eat when a mother is tired. Fish gives protein and some healthy fats.
 
 ### Ingredients
-- 800 g snakehead fish (cá rô), cleaned weight
+- 800 g snakehead fish (cá lóc), cleaned weight
 - 1 fresh coconut, for its water (about 500 ml)
 - 1 garlic bulb, peeled
 - 4 shallots, peeled
@@ -64,13 +64,13 @@ In Vietnamese tradition, fish is a gentle, easy-to-digest protein, and snakehead
 ## FR
 
 ### Résumé
-Du poisson serpent (cá rô) mijoté lentement dans de l'eau de coco, du nuoc-mâm et du caramel, jusqu'à ce que la sauce soit épaisse et brillante. Dans le sud du Vietnam, on le cuit souvent dans une terrine en terre cuite, d'où le nom du plat.
+Du poisson serpent (cá lóc) mijoté lentement dans de l'eau de coco, du nuoc-mâm et du caramel, jusqu'à ce que la sauce soit épaisse et brillante. Dans le sud du Vietnam, on le cuit souvent dans une terrine en terre cuite, d'où le nom du plat.
 
 ### Pourquoi c'est bon après l'accouchement
 Dans la tradition vietnamienne, le poisson est une protéine douce et facile à digérer, et le poisson serpent est souvent servi aux personnes qui reprennent des forces. Le poivre noir apporte de la chaleur. La longue cuisson rend le poisson tendre, facile à manger quand on est fatiguée. Le poisson apporte des protéines et de bonnes graisses.
 
 ### Ingrédients
-- 800 g de poisson serpent (cá rô), poids nettoyé
+- 800 g de poisson serpent (cá lóc), poids nettoyé
 - 1 noix de coco fraîche, pour son eau (environ 500 ml)
 - 1 tête d'ail, épluchée
 - 4 échalotes, épluchées
