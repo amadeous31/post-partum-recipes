@@ -1,0 +1,456 @@
+/* Golden Month Recipes - single page app (hash routing). Classic script, no dependencies. */
+(function () {
+  'use strict';
+  var I = window.I18N;
+  var RECIPES = window.RECIPES || [];
+  var GUIDE = window.GUIDE;
+
+  /* ---------- storage with fallbacks ---------- */
+  var mem = {}, smem = {};
+  function lget(k) { try { var v = window.localStorage.getItem(k); return v === null ? (mem[k] || null) : v; } catch (e) { return mem[k] || null; } }
+  function lset(k, v) { mem[k] = v; try { window.localStorage.setItem(k, v); } catch (e) { /* in-memory only */ } }
+  function sget(k) { try { var v = window.sessionStorage.getItem(k); return v === null ? (smem[k] || null) : v; } catch (e) { return smem[k] || null; } }
+  function sset(k, v) { smem[k] = v; try { window.sessionStorage.setItem(k, v); } catch (e) { /* ignore */ } }
+
+  /* ---------- state ---------- */
+  var lang = lget('gm_lang') === 'en' ? 'en' : 'fr';
+  var size = ['0', '1', '2'].indexOf(lget('gm_size')) >= 0 ? lget('gm_size') : '0';
+  var filters = { cuisine: '', tags: [], q: '' };
+  var homeHash = '#/';
+  var currentRoute = null;
+  var wakeLock = null;
+
+  function T(k) { return I.ui[lang][k] || I.ui.fr[k] || k; }
+  function other(l) { return l === 'fr' ? 'en' : 'fr'; }
+
+  /* ---------- tiny DOM helper ---------- */
+  function h(tag, attrs, kids) {
+    var e = document.createElement(tag);
+    if (attrs) for (var k in attrs) {
+      if (!Object.prototype.hasOwnProperty.call(attrs, k) || attrs[k] === null || attrs[k] === undefined || attrs[k] === false) continue;
+      if (k === 'class') e.className = attrs[k];
+      else if (k === 'html') e.innerHTML = attrs[k];
+      else if (k === 'text') e.textContent = attrs[k];
+      else if (k.slice(0, 2) === 'on') e.addEventListener(k.slice(2), attrs[k]);
+      else e.setAttribute(k, attrs[k] === true ? '' : attrs[k]);
+    }
+    (kids || []).forEach(function (c) {
+      if (c === null || c === undefined || c === false) return;
+      e.appendChild(typeof c === 'string' ? document.createTextNode(c) : c);
+    });
+    return e;
+  }
+  function clear(n) { while (n.firstChild) n.removeChild(n.firstChild); }
+
+  function norm(s) {
+    return String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+  }
+  function fmtTime(m) {
+    if (!m) return '';
+    if (m < 60) return m + ' min';
+    var hh = Math.floor(m / 60), mm = m % 60;
+    return hh + ' h' + (mm ? ' ' + (mm < 10 ? '0' : '') + mm : '');
+  }
+  function title(r) { return r['title_' + lang] || r['title_' + other(lang)] || r.id; }
+  function tagLabel(t) { return I.tags[lang][t] || t; }
+
+  /* ---------- routing ---------- */
+  function parseHash() {
+    var hash = location.hash || '#/';
+    var qi = hash.indexOf('?');
+    var path = qi >= 0 ? hash.slice(1, qi) : hash.slice(1);
+    var query = qi >= 0 ? hash.slice(qi + 1) : '';
+    var m;
+    if ((m = path.match(/^\/recipe\/(.+)$/))) return { name: 'recipe', id: decodeURIComponent(m[1]) };
+    if (path === '/guide') return { name: 'guide' };
+    var f = { cuisine: '', tags: [], q: '' };
+    query.split('&').forEach(function (p) {
+      if (!p) return;
+      var kv = p.split('='), k = kv[0], v = '';
+      try { v = decodeURIComponent((kv[1] || '').replace(/\+/g, ' ')); } catch (e) { v = ''; }
+      if (k === 'c') f.cuisine = v;
+      else if (k === 't') f.tags = v ? v.split(',') : [];
+      else if (k === 'q') f.q = v;
+    });
+    return { name: 'home', filters: f };
+  }
+  function homeHashFor(f) {
+    var parts = [];
+    if (f.cuisine) parts.push('c=' + encodeURIComponent(f.cuisine));
+    if (f.tags.length) parts.push('t=' + f.tags.join(','));
+    if (f.q) parts.push('q=' + encodeURIComponent(f.q));
+    return '#/' + (parts.length ? '?' + parts.join('&') : '');
+  }
+  function syncHash() {
+    homeHash = homeHashFor(filters);
+    sset('gm_home', homeHash);
+    try { history.replaceState(null, '', homeHash); } catch (e) { /* file:// quirks: ignore */ }
+  }
+
+  var scrollMem = {};
+  function saveScroll() {
+    if (currentRoute && currentRoute.name === 'home') {
+      scrollMem[homeHash] = window.pageYOffset;
+      sset('gm_scroll_' + homeHash, String(window.pageYOffset));
+    }
+  }
+  window.addEventListener('scroll', function () {
+    if (currentRoute && currentRoute.name === 'home') saveScroll();
+  }, { passive: true });
+
+  function route() {
+    var r = parseHash();
+    releaseWake();
+    currentRoute = r;
+    var main = document.getElementById('main');
+    clear(main);
+    if (r.name === 'home') {
+      filters = r.filters;
+      homeHash = homeHashFor(filters);
+      sset('gm_home', homeHash);
+      renderHome(main);
+      var y = scrollMem[homeHash];
+      if (y === undefined) { var s = sget('gm_scroll_' + homeHash); y = s ? parseInt(s, 10) : 0; }
+      window.scrollTo(0, y || 0);
+    } else {
+      homeHash = sget('gm_home') || '#/';
+      if (r.name === 'recipe') renderRecipe(main, r.id); else renderGuide(main);
+      window.scrollTo(0, 0);
+    }
+    renderChrome();
+    document.title = (r.name === 'recipe' ? (function () { var rec = byId(r.id); return rec ? title(rec) + ' - ' : ''; })() :
+      r.name === 'guide' ? T('guideTitle') + ' - ' : '') + T('siteTitle');
+  }
+  function byId(id) { for (var i = 0; i < RECIPES.length; i++) if (RECIPES[i].id === id) return RECIPES[i]; return null; }
+
+  /* ---------- top bar / footer ---------- */
+  function setLang(l) {
+    lang = l; lset('gm_lang', l);
+    route();
+  }
+  function setSize(s) {
+    size = s; lset('gm_size', s);
+    applySize(); renderChrome();
+  }
+  function applySize() {
+    document.documentElement.className = size === '0' ? '' : 'size-' + size;
+  }
+  function renderChrome() {
+    document.documentElement.lang = lang;
+    document.getElementById('skip').textContent = lang === 'fr' ? 'Aller au contenu' : 'Skip to content';
+    var bar = document.getElementById('topbar');
+    clear(bar);
+    var isGuide = currentRoute && currentRoute.name === 'guide';
+    var langSeg = h('div', { class: 'seg', role: 'group', 'aria-label': T('language') }, [
+      h('button', { type: 'button', 'aria-pressed': String(lang === 'fr'), lang: 'fr', onclick: function () { setLang('fr'); } }, ['FR']),
+      h('button', { type: 'button', 'aria-pressed': String(lang === 'en'), lang: 'en', onclick: function () { setLang('en'); } }, ['EN'])
+    ]);
+    var sizeSeg = h('div', { class: 'seg size', role: 'group', 'aria-label': T('textSize') }, [
+      ['0', 'A', 'sizeSmall'], ['1', 'A+', 'sizeMed'], ['2', 'A++', 'sizeLarge']
+    ].map(function (s) {
+      return h('button', { type: 'button', 'aria-pressed': String(size === s[0]), 'aria-label': T(s[2]), title: T(s[2]), onclick: function () { setSize(s[0]); } }, [s[1]]);
+    }));
+    bar.appendChild(h('div', { class: 'wrap' }, [
+      h('a', { class: 'brand', href: '#/' }, ['🏮 ' + T('siteTitle')]),
+      h('div', { class: 'controls' }, [
+        h('a', { class: 'toplink', href: '#/guide', 'aria-current': isGuide ? 'page' : null }, [T('guideLink')]),
+        langSeg, sizeSeg
+      ])
+    ]));
+    document.getElementById('footer').textContent = T('footer');
+  }
+
+  /* ---------- placeholder / media ---------- */
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  function bowlSvg(color) {
+    var s = document.createElementNS(SVG_NS, 'svg');
+    s.setAttribute('viewBox', '0 0 120 90');
+    s.setAttribute('aria-hidden', 'true');
+    s.innerHTML =
+      '<g fill="none" stroke="' + color + '" stroke-width="5" stroke-linecap="round">' +
+      '<path d="M30 22c-5 7 5 10 0 17M52 16c-5 7 5 10 0 17M74 22c-5 7 5 10 0 17" opacity=".7"/></g>' +
+      '<path d="M10 48h100c0 22-18 38-50 38S10 70 10 48z" fill="' + color + '"/>' +
+      '<rect x="8" y="44" width="104" height="8" rx="4" fill="' + color + '"/>' +
+      '<path d="M38 88h44" stroke="' + color + '" stroke-width="6" stroke-linecap="round"/>';
+    return s;
+  }
+  function media(r, big) {
+    var box = h('div', { class: 'media' });
+    if (r.photo) {
+      var img = h('img', { src: r.photo, alt: title(r) + (r.native_name ? ' (' + r.native_name + ')' : ''), loading: big ? null : 'lazy' });
+      img.addEventListener('error', function () { clear(box); box.appendChild(placeholder(r)); });
+      box.appendChild(img);
+    } else box.appendChild(placeholder(r));
+    return box;
+  }
+  function placeholder(r) {
+    var c = I.cuisineColors[r.cuisine] || { bg: '#eee', fg: '#444' };
+    var ph = h('div', { class: 'ph', role: 'img', 'aria-label': title(r), style: 'background:' + c.bg + ';color:' + c.fg }, []);
+    ph.appendChild(bowlSvg(c.fg));
+    ph.appendChild(h('div', { class: 'ph-name', 'aria-hidden': 'true' }, [r.native_name || title(r)]));
+    return ph;
+  }
+
+  /* ---------- home ---------- */
+  function matches(r) {
+    if (filters.cuisine && r.cuisine !== filters.cuisine) return false;
+    // within a group: OR; between groups: AND
+    for (var g = 0; g < I.tagGroups.length; g++) {
+      var sel = I.tagGroups[g].tags.filter(function (t) { return filters.tags.indexOf(t) >= 0; });
+      if (sel.length && !sel.some(function (t) { return r.tags.indexOf(t) >= 0; })) return false;
+    }
+    var q = norm(filters.q).trim();
+    if (q) {
+      var hay = r._hay || (r._hay = norm([r.title_en, r.title_fr, r.native_name,
+        (r.en && r.en.ingredients_text) || '', (r.fr && r.fr.ingredients_text) || ''].join(' | ')));
+      if (!q.split(/\s+/).every(function (w) { return hay.indexOf(w) >= 0; })) return false;
+    }
+    return true;
+  }
+
+  var homeRefs = null;
+  function renderHome(main) {
+    var wrap = h('div', { class: 'wrap' });
+    var refs = homeRefs = { cuisineBtns: [], chips: [] };
+
+    var cuisines = h('div', { class: 'cuisines', role: 'group', 'aria-label': T('cuisineTitle') });
+    [''].concat(Object.keys(I.cuisines.fr)).forEach(function (c) {
+      var label = c ? I.cuisineIcons[c] + ' ' + I.cuisines[lang][c] : T('all');
+      var b = h('button', { type: 'button', class: 'btn', onclick: function () { filters.cuisine = c; refresh(); } }, [label]);
+      refs.cuisineBtns.push([c, b]);
+      cuisines.appendChild(b);
+    });
+
+    var groups = h('div', { class: 'groups' });
+    I.tagGroups.forEach(function (g) {
+      var chips = h('div', { class: 'chips', role: 'group', 'aria-label': g[lang] });
+      g.tags.forEach(function (t) {
+        var b = h('button', { type: 'button', class: 'chip', onclick: function () {
+          var i = filters.tags.indexOf(t);
+          if (i >= 0) filters.tags.splice(i, 1); else filters.tags.push(t);
+          refresh();
+        } }, [tagLabel(t)]);
+        refs.chips.push([t, b]);
+        chips.appendChild(b);
+      });
+      groups.appendChild(h('div', {}, [h('h2', {}, [g[lang]]), chips]));
+    });
+
+    var input = h('input', { type: 'search', id: 'q', value: filters.q, placeholder: T('searchPlaceholder'), autocomplete: 'off', enterkeyhint: 'search' });
+    input.addEventListener('input', function () { filters.q = input.value; refresh(true); });
+    var clearBtn = h('button', { type: 'button', class: 'btn', onclick: function () {
+      filters = { cuisine: '', tags: [], q: '' }; input.value = ''; refresh();
+    } }, [T('clear')]);
+    refs.clearBtn = clearBtn;
+    refs.input = input;
+
+    refs.count = h('div', { class: 'count', 'aria-live': 'polite' });
+    refs.grid = h('ul', { class: 'grid' });
+
+    wrap.appendChild(h('h1', { class: 'home-title' }, [T('siteTitle')]));
+    wrap.appendChild(h('div', { class: 'panel' }, [h('h2', {}, [T('cuisineTitle')]), cuisines]));
+    wrap.appendChild(h('div', { class: 'panel' }, [
+      h('div', { class: 'searchrow' }, [
+        h('div', { class: 'field' }, [h('label', { for: 'q' }, [T('searchLabel')]), input]),
+        clearBtn
+      ])
+    ]));
+    var det = h('details', { class: 'panel filters' }, [h('summary', {}, [T('filtersTitle')]), groups]);
+    if (filters.tags.length) det.setAttribute('open', '');
+    refs.det = det;
+    wrap.appendChild(det);
+    wrap.appendChild(refs.count);
+    wrap.appendChild(refs.grid);
+    main.appendChild(wrap);
+    refresh(true, true);
+  }
+
+  function refresh(keepScroll, initial) {
+    var refs = homeRefs;
+    refs.cuisineBtns.forEach(function (p) { p[1].setAttribute('aria-pressed', String(filters.cuisine === p[0])); });
+    refs.chips.forEach(function (p) { p[1].setAttribute('aria-pressed', String(filters.tags.indexOf(p[0]) >= 0)); });
+    var any = filters.cuisine || filters.tags.length || filters.q;
+    refs.clearBtn.disabled = !any;
+    refs.clearBtn.style.opacity = any ? '1' : '.5';
+    var list = RECIPES.filter(matches);
+    var n = list.length;
+    refs.count.textContent = !RECIPES.length ? '' : n === 0 ? T('count0') : n === 1 ? T('count1') : T('countN').replace('{n}', n);
+    clear(refs.grid);
+    list.forEach(function (r) { refs.grid.appendChild(card(r)); });
+    if (!RECIPES.length) refs.grid.appendChild(h('li', {}, [h('p', {}, [T('noRecipes')])]));
+    else if (!n) refs.grid.appendChild(h('li', {}, [h('p', {}, [T('noResults')])]));
+    if (!initial) { syncHash(); }
+  }
+
+  function card(r) {
+    var tags = r.tags.slice(0, 3).map(function (t) { return h('span', { class: 'tag' }, [tagLabel(t)]); });
+    var cu = I.cuisineIcons[r.cuisine] + ' ' + (I.cuisines[lang][r.cuisine] || r.cuisine);
+    return h('li', {}, [h('a', { class: 'card', href: '#/recipe/' + encodeURIComponent(r.id) }, [
+      media(r, false),
+      h('div', { class: 'body' }, [
+        h('h3', {}, [title(r)]),
+        r.native_name && r.native_name !== title(r) ? h('div', { class: 'native', lang: r.cuisine === 'chinese' ? 'zh' : r.cuisine === 'vietnamese' ? 'vi' : r.cuisine === 'greek' ? 'el' : null }, [r.native_name]) : null,
+        h('div', { class: 'meta' }, [cu + (r.total_minutes ? '  ·  ⏱ ' + fmtTime(r.total_minutes) : '')]),
+        h('div', { class: 'mini-tags' }, tags)
+      ])
+    ])]);
+  }
+
+  /* ---------- recipe ---------- */
+  function releaseWake() {
+    if (wakeLock) { try { wakeLock.release(); } catch (e) { /* ignore */ } wakeLock = null; }
+  }
+  document.addEventListener('visibilitychange', function () {
+    if (document.visibilityState === 'visible' && wakeWanted && !wakeLock) requestWake();
+  });
+  var wakeWanted = false;
+  function requestWake() {
+    try {
+      navigator.wakeLock.request('screen').then(function (l) {
+        wakeLock = l;
+        l.addEventListener('release', function () { if (wakeLock === l) wakeLock = null; });
+      }, function () { /* denied */ });
+    } catch (e) { /* ignore */ }
+  }
+
+  function pick(r, key) {
+    var v = r[lang] && r[lang][key];
+    var empty = function (x) { return !x || (Array.isArray(x) && !x.length); };
+    if (!empty(v)) return { v: v, fb: false };
+    var o = r[other(lang)] && r[other(lang)][key];
+    if (!empty(o)) return { v: o, fb: true };
+    return { v: null, fb: false };
+  }
+
+  function renderRecipe(main, id) {
+    var r = byId(id);
+    var wrap = h('div', { class: 'wrap recipe' });
+    var back = h('a', { class: 'btn', href: homeHash }, [T('back')]);
+    if (!r) {
+      wrap.appendChild(h('div', { class: 'recipe-top' }, [back]));
+      wrap.appendChild(h('p', {}, [T('notFound')]));
+      main.appendChild(wrap); return;
+    }
+    var fallback = false;
+    var sec = {};
+    ['summary', 'why', 'ingredients', 'steps', 'tips'].forEach(function (k) {
+      var p = pick(r, k); sec[k] = p.v; if (p.fb) fallback = true;
+    });
+
+    var top = h('div', { class: 'recipe-top' }, [back, h('button', { type: 'button', class: 'btn', onclick: function () { window.print(); } }, ['🖨 ' + T('print')])]);
+    if (navigator.wakeLock && navigator.wakeLock.request) {
+      var wb = h('button', { type: 'button', class: 'btn', 'aria-pressed': 'false' }, [T('keepOn')]);
+      wb.addEventListener('click', function () {
+        wakeWanted = !wakeWanted;
+        wb.setAttribute('aria-pressed', String(wakeWanted));
+        wb.textContent = wakeWanted ? '✓ ' + T('keepOnActive') : T('keepOn');
+        if (wakeWanted) requestWake(); else releaseWake();
+      });
+      wakeWanted = false;
+      top.appendChild(wb);
+    }
+    wrap.appendChild(top);
+
+    var cu = I.cuisineIcons[r.cuisine] + ' ' + (I.cuisines[lang][r.cuisine] || r.cuisine);
+    var text = h('div', {}, [
+      h('div', { class: 'meta' }, [cu]),
+      h('h1', {}, [title(r)]),
+      r.native_name && r.native_name !== title(r) ? h('div', { class: 'native' }, [r.native_name]) : null
+    ]);
+    if (sec.summary) text.appendChild(h('div', { html: sec.summary }));
+    var info = h('div', { class: 'info' }, []);
+    function cell(k, v) { if (v) info.appendChild(h('div', {}, [h('span', { class: 'k' }, [T(k)]), h('span', { class: 'v' }, [v])])); }
+    cell('prep', fmtTime(r.prep_minutes)); cell('cook', fmtTime(r.cook_minutes));
+    cell('total', fmtTime(r.total_minutes));
+    cell('servings', r.servings ? r.servings + ' ' + T('persons') : '');
+    cell('difficulty', I.difficulty[lang][r.difficulty] || r.difficulty);
+    text.appendChild(info);
+    text.appendChild(h('div', { class: 'tags' }, r.tags.map(function (t) { return h('span', { class: 'tag' }, [tagLabel(t)]); })));
+
+    var hero = h('div', { class: 'hero has-media' }, []);
+    var left = h('div', {}, [media(r, true)]);
+    if (r.photo && r.photo_credit) {
+      var cr = h('div', { class: 'credit' }, [T('photoBy') + ' ']);
+      if (/^https?:/.test(r.photo_source)) cr.appendChild(h('a', { href: r.photo_source, target: '_blank', rel: 'noopener' }, [r.photo_credit]));
+      else cr.appendChild(document.createTextNode(r.photo_credit));
+      left.appendChild(cr);
+    }
+    hero.appendChild(left); hero.appendChild(text);
+    wrap.appendChild(hero);
+
+    if (fallback) wrap.appendChild(h('div', { class: 'note', role: 'note' }, [T('fallbackNote')]));
+
+    if (sec.why) wrap.appendChild(h('div', { class: 'why' }, [h('h2', {}, ['💛 ' + T('why')]), h('div', { html: sec.why })]));
+
+    if (sec.ingredients) {
+      var ul = h('ul', { class: 'ing' });
+      sec.ingredients.forEach(function (it) {
+        ul.appendChild(h('li', {}, [h('label', {}, [h('input', { type: 'checkbox' }), h('span', { html: it })])]));
+      });
+      wrap.appendChild(h('section', { class: 'section' }, [h('h2', {}, [T('ingredients')]), h('p', { class: 'hint' }, [T('ingredientsHint')]), ul]));
+    }
+
+    if (sec.steps) {
+      var ol = h('ol', { class: 'steps' });
+      var stepEls = [];
+      var update = function () {
+        var cur = -1;
+        stepEls.forEach(function (s, i) {
+          var done = s.getAttribute('aria-checked') === 'true';
+          s.classList.toggle('done', done);
+          if (!done && cur < 0) cur = i;
+        });
+        stepEls.forEach(function (s, i) { s.classList.toggle('current', i === cur); });
+      };
+      sec.steps.forEach(function (st, i) {
+        var li = h('li', { class: 'step', role: 'checkbox', 'aria-checked': 'false', tabindex: '0' }, [
+          h('span', { class: 'num', 'aria-hidden': 'true' }, [h('span', {}, [String(i + 1)])]),
+          h('div', { class: 'txt' }, [h('div', { class: 'state' }, [T('current')]), h('div', { html: st })])
+        ]);
+        var toggle = function () { li.setAttribute('aria-checked', li.getAttribute('aria-checked') === 'true' ? 'false' : 'true'); update(); };
+        li.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('a')) return; toggle(); });
+        li.addEventListener('keydown', function (e) { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); toggle(); } });
+        stepEls.push(li); ol.appendChild(li);
+      });
+      update();
+      wrap.appendChild(h('section', { class: 'section' }, [h('h2', {}, [T('steps')]), h('p', { class: 'hint' }, [T('stepsHint')]), ol]));
+    }
+
+    if (sec.tips) {
+      wrap.appendChild(h('section', { class: 'section tips' }, [h('h2', {}, ['💡 ' + T('tips')]),
+        h('ul', {}, sec.tips.map(function (t) { return h('li', { html: t }); }))]));
+    }
+
+    if (r.sources && r.sources.length) {
+      wrap.appendChild(h('section', { class: 'section sources' }, [h('h2', {}, [T('sources')]),
+        h('ul', {}, r.sources.map(function (u) {
+          var label = u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
+          return h('li', {}, [h('a', { href: u, target: '_blank', rel: 'noopener' }, [label])]);
+        }))]));
+    }
+    main.appendChild(wrap);
+  }
+
+  /* ---------- guide ---------- */
+  function renderGuide(main) {
+    var g = GUIDE[lang];
+    var wrap = h('div', { class: 'wrap guide' }, [
+      h('div', { class: 'recipe-top' }, [h('a', { class: 'btn', href: homeHash }, [T('back')])]),
+      h('h1', {}, [g.title]),
+      h('p', { class: 'lead' }, [g.intro])
+    ]);
+    g.sections.forEach(function (s) {
+      var sec = h('section', { class: s.warning ? 'warning' : '' }, [h('h2', {}, [(s.warning ? '⚠ ' : '') + s.h])]);
+      (s.p || []).forEach(function (p) { sec.appendChild(h('p', { html: p })); });
+      if (s.ul) sec.appendChild(h('ul', {}, s.ul.map(function (x) { return h('li', { html: x }); })));
+      if (s.note) sec.appendChild(h('p', { class: 'gnote', html: s.note }));
+      wrap.appendChild(sec);
+    });
+    main.appendChild(wrap);
+  }
+
+  /* ---------- init ---------- */
+  applySize();
+  window.addEventListener('hashchange', route);
+  route();
+})();

@@ -1,0 +1,76 @@
+---
+id: red-date-goji-tea
+cuisine: chinese
+native_name: 红枣枸杞茶
+title_en: Red Date and Goji Tea
+title_fr: Thé aux jujubes rouges et aux baies de goji
+tags: [drink, warming, recovery, quick]
+prep_minutes: 5
+cook_minutes: 25
+servings: 3
+difficulty: easy
+wikipedia_en:
+photo:
+photo_credit:
+photo_source:
+sources:
+  - https://adashofsoy.com/blog-1/2020/10/17/red-date-tea-%e7%ba%a2%e6%9e%a3%e6%b0%b4/amp/
+---
+
+## EN
+
+### Summary
+A simple, lightly sweet tea made by simmering dried red dates, ginger and goji berries in water. It is served warm between meals during the first weeks after birth.
+
+### Why it helps after delivery
+Red dates are traditionally seen as sweet, nourishing foods that support blood and energy, and they are a common choice for new mothers. Ginger adds warmth. Goji berries are a long-used ingredient in Chinese tonics. These are traditional beliefs, and the tea is simply a gentle, drinkable way to take in fluids.
+
+### Ingredients
+- 6 dried red dates (jujubes)
+- 700 ml water (about 3 cups)
+- 3 thin slices fresh ginger, lightly crushed
+- 1 tbsp dried goji berries (about 10 g)
+
+### Steps
+1. Rinse the red dates, cut each one in half, and remove the pits.
+2. Lightly crush the ginger slices with the flat of a knife.
+3. Bring the water to a boil in a small pot over medium heat.
+4. Add the red dates, ginger and goji berries to the water.
+5. Lower the heat to medium-low, cover, and simmer for 20 to 30 minutes.
+6. Turn off the heat and keep the pot covered for 10 minutes.
+7. Strain into cups and serve warm.
+
+### Tips
+- For a second, milder cup, add 700 ml of fresh hot water to the same dates and steep for about 2 hours in a thermos.
+- Add a little water if the tea reduces too much during simmering.
+- A small spoon of brown sugar or rock sugar makes it sweeter, if you like.
+- Keep leftover tea in the fridge for up to 2 days and reheat gently.
+
+## FR
+
+### Résumé
+Une tisane simple et légèrement sucrée, préparée en faisant mijoter des jujubes rouges séchés, du gingembre et des baies de goji dans de l'eau. On la sert tiède entre les repas pendant les premières semaines après la naissance.
+
+### Pourquoi c'est bon après l'accouchement
+Selon la tradition, les jujubes rouges sont des aliments sucrés et nourrissants, souvent choisis pour les jeunes mères afin de soutenir le sang et l'énergie. Le gingembre apporte de la chaleur, et les baies de goji sont un ingrédient ancien des tonifiants chinois. Ce sont des croyances traditionnelles ; la tisane est surtout une façon douce de boire.
+
+### Ingrédients
+- 6 jujubes rouges séchés
+- 700 ml d'eau (environ 3 tasses)
+- 3 fines tranches de gingembre frais, légèrement écrasées
+- 1 c. à soupe de baies de goji séchées (environ 10 g)
+
+### Étapes
+1. Rincez les jujubes, coupez-les en deux et retirez les noyaux.
+2. Écrasez légèrement les tranches de gingembre avec le plat d'un couteau.
+3. Faites chauffer l'eau dans une petite casserole à feu moyen jusqu'à ébullition.
+4. Ajoutez les jujubes, le gingembre et les baies de goji dans l'eau.
+5. Baissez le feu à moyen-doux, couvrez et laissez mijoter 20 à 30 minutes.
+6. Éteignez le feu et laissez la casserole couverte pendant 10 minutes.
+7. Filtrez dans des tasses et servez tiède.
+
+### Astuces
+- Pour une deuxième tasse plus légère, versez 700 ml d'eau chaude fraîche sur les mêmes jujubes et laissez infuser environ 2 heures dans une bouteille isotherme.
+- Ajoutez un peu d'eau si la tisane réduit trop pendant la cuisson.
+- Une petite cuillère de sucre roux ou de sucre de roche la rend plus sucrée, si vous le souhaitez.
+- Gardez les restes jusqu'à 2 jours au réfrigérateur et réchauffez doucement.
