@@ -4,6 +4,7 @@ cuisine: vietnamese
 native_name: Chè đậu đen
 title_en: Black Bean Sweet Soup
 title_fr: Soupe sucrée aux haricots noirs (chè đậu đen)
+title_vi: Chè đậu đen
 tags: [sweet, vegetarian, iron-rich, digestion]
 prep_minutes: 15
 cook_minutes: 55
@@ -129,3 +130,59 @@ Les familles vietnamiennes servent des soupes sucrées et chaudes pour redonner 
 - Haricots noirs secs : rayon légumes secs de Carrefour ou Leclerc, épicerie asiatique à Périgueux ou Bergerac, ou magasin bio. Substitut : haricots noirs en conserve, rincés.
 - Lait de coco : en conserve, rayon épicerie ou produits du monde.
 - Fécule de manioc (bột năng) : épicerie asiatique ou magasin bio. Substitut : fécule de maïs (Maïzena).
+
+## VI
+
+### Tóm tắt
+Chè đậu đen nấu nhừ với nước và đường, ngọt nhẹ, ăn ấm trong bát nhỏ. Đây là món tráng miệng hoặc ăn vặt nhẹ. Có thể rưới nước cốt dừa lên trên nếu thích.
+
+### Vì sao tốt cho mẹ sau sinh
+Người Việt thường nấu chè ấm để lấy lại sức. Trong tháng ở cữ, người xưa khuyên dùng đồ uống và món tráng miệng ấm thay vì đồ lạnh. Đậu đen cho chất xơ, đạm thực vật và một ít sắt. Đường cho năng lượng nhanh cho người mệt. Đậu nấu kỹ thì mềm và dễ tiêu.
+
+### Nguyên liệu
+- 300 g đậu đen khô (tốt nhất là loại có lõi xanh)
+- 1,5 lít nước
+- 150 đến 200 g đường trắng, tùy khẩu vị
+- 1/2 thìa cà phê muối
+- Tùy chọn: 200 ml nước cốt dừa, trộn với một chút muối, để rưới lên trên
+- Tùy chọn: 1 thìa cà phê bột năng hòa với ít nước, để làm chè sánh hơn
+
+### Dụng cụ
+- Nồi vừa, có vung (khoảng 3 lít)
+- Bát lớn, để ngâm đậu qua đêm
+- Rây hoặc rổ, để ráo đậu
+- Muôi và muôi vớt bọt
+- Cốc nhỏ, để hòa bột năng với ít nước (tùy chọn)
+- Bát nhỏ, để ăn chè
+
+### Cách làm
+1. Rửa đậu đen và nhặt bỏ những hạt nổi, hạt hỏng hoặc bị mốc.
+2. Ngâm đậu trong nước lạnh 6 đến 8 tiếng, hoặc qua đêm.
+3. Vớt đậu đã ngâm ra để ráo, rồi cho vào nồi với 1,5 lít nước.
+4. Đun sôi trên lửa vừa.
+5. Hạ lửa và đun liu riu 30 đến 45 phút, đến khi đậu mềm. Vừa đun vừa vớt bọt.
+6. Cho đường và muối vào, khuấy đều.
+7. Đun thêm 10 đến 15 phút để đậu thấm vị ngọt.
+8. Nếm thử, điều chỉnh lượng đường, và cho bột năng đã hòa vào nếu muốn chè sánh hơn.
+9. Múc ra bát nhỏ và ăn khi còn ấm.
+10. Rưới một thìa nước cốt dừa lên trên, nếu dùng.
+
+### Mẹo
+- Ngâm đậu qua đêm. Đậu không ngâm sẽ lâu chín hơn nhiều và có thể vẫn cứng.
+- Ăn chè ấm, không ăn lạnh, để giữ đúng tập tục tháng ở cữ.
+- Đậu đen khô bán ở các cửa hàng đồ châu Á và Mỹ Latinh. Đậu đen đóng hộp đã rửa sạch cũng dùng được: nấu cùng đường khoảng 15 phút.
+- Giảm đường nếu cả nhà thích vị nhạt hơn.
+- Có thể để trong tủ lạnh 2 ngày. Hâm lại nhẹ lửa.
+- Bản nhẹ hơn: giảm đường còn khoảng 80 g, vì công thức gốc dùng 150 đến 200 g. Bỏ nước cốt dừa. Để có vị ngọt tự nhiên, thay vào đó cho 4 quả táo tàu khô vào nồi, theo gợi ý trong thực đơn sau sinh.
+
+### Mua ở đâu
+**Bangkok**
+- Đậu đen khô (ถั่วดำ, thua dam): quầy hàng khô ở chợ tươi, ở Yaowarat, hoặc ở Tops. Đậu đen đóng hộp cũng dùng được.
+- Nước cốt dừa (กะทิ, ka thi): chợ tươi, hoặc quầy đồ hộp của Tops hay Lotus's.
+- Bột năng (แป้งมันสำปะหลัง, paeng man sampalang): Tops, Lotus's hoặc chợ tươi.
+- Đường trắng (น้ำตาลทราย, nam tan sai): cửa hàng nào cũng có.
+
+**Pháp (Dordogne)**
+- Đậu đen khô (haricots noirs secs): quầy đậu khô (rayon légumes secs) của Carrefour hoặc Leclerc, cửa hàng châu Á ở Périgueux hoặc Bergerac, hoặc cửa hàng thực phẩm hữu cơ. Thay thế: đậu đen đóng hộp đã rửa sạch.
+- Nước cốt dừa (lait de coco): đóng hộp, ở quầy thực phẩm khô hoặc quầy hàng thế giới (produits du monde).
+- Bột năng (fécule de manioc, bột năng): cửa hàng châu Á hoặc cửa hàng hữu cơ. Thay thế: bột ngô (fécule de maïs, Maïzena).

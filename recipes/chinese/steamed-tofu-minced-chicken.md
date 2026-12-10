@@ -4,6 +4,7 @@ cuisine: chinese
 native_name: 葱姜鸡末蒸嫩豆腐
 title_en: Steamed Silken Tofu and Minced Chicken with Scallion-Ginger Oil
 title_fr: Tofu soyeux vapeur au poulet haché et huile à l'oignon vert et au gingembre
+title_vi: Đậu phụ non hấp thịt gà băm
 tags: [main, chicken, meat, recovery, digestion]
 prep_minutes: 10
 cook_minutes: 12
@@ -150,3 +151,70 @@ Le tofu soyeux est tendre et facile à digérer ; il apporte du calcium et des p
 - Fécule de maïs (maïzena) : rayon épicerie, près de la farine.
 - Huile de sésame grillé pressée à froid : rayon produits du monde. Pas de substitut réellement équivalent : c'est elle qui donne le goût, donc la chercher si possible.
 - Sauce soja faible en sel : rayon produits du monde ou épicerie asiatique.
+
+## VI
+
+### Tóm tắt
+Đậu phụ non mềm phủ thịt gà băm, hấp khoảng 12 phút, sau đó rưới dầu mè nóng, hành lá và gừng. Món này nhanh, nhẹ và chỉ cần một xửng hấp.
+
+### Vì sao tốt cho mẹ sau sinh
+Đậu phụ non mềm và dễ tiêu, cung cấp canxi và đạm thực vật. Thịt gà băm cho đạm hoàn chỉnh mà không có nhiều mỡ. Gừng và hành lá theo truyền thống dùng để làm ấm cơ thể và làm đậm vị mà không cần nhiều muối.
+
+### Nguyên liệu
+- 300 g đậu phụ non (1 hộp), để ráo nước
+- 150 g thịt ức gà hoặc đùi gà không xương, băm nhuyễn
+- 1 thìa cà phê gừng tươi, bào nhỏ
+- 1/2 thìa cà phê bột năng (tinh bột ngô)
+- Một chút muối mịn
+- Một chút tiêu trắng xay
+- 2 cọng hành lá: phần trắng băm nhỏ, phần xanh thái mỏng
+- 15 g gừng tươi, thái sợi nhỏ
+- 1 thìa canh dầu mè ép lạnh, đã rang
+- 1 thìa cà phê xì dầu ít natri
+
+### Dụng cụ
+- Xửng hấp: xửng tre, hoặc chảo hay nồi có giá hấp và nắp
+- Đĩa nông chịu nhiệt (khoảng 20 cm), vừa để trong xửng hấp
+- Nồi nhỏ
+- Thớt và dao sắc
+- Bát nhỏ, để trộn thịt gà
+- Bát nhỏ chịu nhiệt, để làm dầu hành gừng
+
+### Cách làm
+1. Để ráo đậu phụ, cắt thành miếng 4 cm. Xếp lên đĩa chịu nhiệt.
+2. Trong bát nhỏ, trộn thịt gà băm với gừng bào, bột năng, muối và tiêu trắng cho đều.
+3. Múc hỗn hợp thịt gà lên trên đậu phụ.
+4. Đun sôi nước trong xửng hấp.
+5. Đặt đĩa vào xửng, đậy nắp và hấp lửa to 10 đến 12 phút, đến khi thịt gà hết hồng.
+6. Trong lúc đó, cho phần trắng của hành lá và sợi gừng vào bát chịu nhiệt.
+7. Đun dầu mè trong nồi nhỏ trên lửa nhỏ, đến khi dầu ấm và bắt đầu óng ánh. Không để dầu bốc khói.
+8. Rót dầu ấm lên hành và gừng trong bát. Để yên trong lúc đậu phụ hấp xong.
+9. Nhấc đĩa ra khỏi xửng. Nghiêng nhẹ đĩa và đổ bỏ nước thừa.
+10. Rắc phần xanh của hành lá lên đậu phụ và thịt gà.
+11. Múc dầu hành gừng rưới lên trên, rồi nhỏ xì dầu quanh mép đĩa.
+12. Ăn ấm với cơm trắng.
+
+### Mẹo
+- Đậu phụ non dễ vỡ. Dùng xẻng nhỏ dẹt để gắp, không dùng nĩa.
+- Hấp thịt gà đến khi trắng hẳn bên trong, nhưng đừng hấp quá lâu, nếu không thịt sẽ khô.
+- Nếu không tìm được đậu phụ non, dùng đậu phụ rất mềm và hấp ít hơn 2 phút.
+- Nên ăn ngay trong ngày. Đậu phụ mất độ mềm khi hâm lại.
+
+### Mua ở đâu
+**Bangkok**
+- Đậu phụ non (เต้าหู้อ่อน, tao hu on): quầy đậu phụ tươi của Tops hoặc Gourmet Market, hoặc cửa hàng đậu phụ ở chợ tươi (talat sot).
+- Ức gà không xương (อกไก่, ok kai): sạp gà ở chợ tươi, hoặc quầy gà tươi của Tops. Nhờ người bán băm nhuyễn.
+- Hành lá (ต้นหอม, ton hom): bất kỳ sạp chợ nào.
+- Gừng tươi (ขิงแก่, khing kae): chợ tươi (talat sot), hoặc quầy rau củ tươi của Tops.
+- Bột năng (แป้งข้าวโพด, paeng khao phot): quầy làm bánh (rayon pâtisserie) của Tops hoặc Lotus's.
+- Dầu mè ép lạnh đã rang: Gourmet Market hoặc Villa Market, hoặc cửa hàng Trung Quốc ở Yaowarat.
+- Xì dầu ít natri: Villa Market hoặc Gourmet Market, hoặc cửa hàng Trung Quốc ở Yaowarat.
+
+**Pháp (Dordogne)**
+- Đậu phụ non nguyên chất (tofu soyeux nature): quầy hàng tươi hoặc quầy hữu cơ (rayon bio) của Carrefour, Leclerc hoặc Intermarché, hoặc cửa hàng châu Á ở Périgueux hoặc Bergerac.
+- Thịt ức gà băm (blanc de poulet haché): nhờ hàng thịt băm, hoặc tự băm bằng dao sắc. Quầy gia cầm (rayon volaille) của Leclerc, Carrefour hoặc Intermarché cũng có bán.
+- Hành lá (ciboule, oignons nouveaux): quầy rau củ quả (rayon fruits et légumes).
+- Gừng tươi: quầy rau củ quả (rayon fruits et légumes).
+- Bột năng (fécule de maïs, maïzena): quầy thực phẩm khô (rayon épicerie), gần quầy bột mì.
+- Dầu mè rang ép lạnh (huile de sésame grillé pressée à froid): quầy thực phẩm thế giới (rayon produits du monde). Không có thay thế thật sự tương đương: chính dầu này tạo nên hương vị cho món ăn, nên hãy mua nếu có thể.
+- Xì dầu ít muối: quầy thực phẩm thế giới (rayon produits du monde) hoặc cửa hàng châu Á.

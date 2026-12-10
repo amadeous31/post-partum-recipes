@@ -4,6 +4,7 @@ cuisine: vietnamese
 native_name: Gà ác tần thuốc bắc
 title_en: Black-Bone Chicken Herbal Stew
 title_fr: Ragoût de poulet noir aux herbes chinoises
+title_vi: Gà ác hầm thuốc bắc
 tags: [stew, chicken, meat, warming, recovery]
 prep_minutes: 20
 cook_minutes: 70
@@ -143,3 +144,66 @@ Le poulet noir est considéré, dans la médecine vietnamienne et chinoise, comm
 - Armoise (ngải cứu) : jardins d'herbes aromatiques ou herboristerie. Substitut : omettre plutôt que de la remplacer par une autre herbe.
 - Noix de coco fraîche : épicerie asiatique, parfois Carrefour. Substitut : eau de coco en brique, rayon boissons.
 - Hạt nêm : épicerie asiatique. Substitut : sel et bouillon en poudre.
+
+## VI
+
+### Tóm tắt
+Một con gà ác nguyên con được hầm chậm với gói thuốc bắc, lá ngải cứu, trứng luộc, nước dừa tươi và gừng. Đây là món bổ truyền thống, thường nấu cho mẹ để lấy lại sức.
+
+### Vì sao tốt cho mẹ sau sinh
+Trong y học cổ truyền Việt Nam và Trung Quốc, gà ác được coi là món ăn giàu dinh dưỡng và có tác dụng phục hồi. Nhiều gia đình nấu món này để bồi bổ cho người yếu sau sinh hoặc sau ốm. Ngải cứu từ lâu đã được dùng để làm ấm cơ thể. Gà và trứng cho đạm, còn hầm lâu làm thịt mềm. Các vị thuốc là một phần của truyền thống, không phải là phương thuốc chữa bệnh.
+
+### Nguyên liệu
+- 1 con gà ác, khoảng 1 kg, đã làm sạch
+- 1 gói thuốc bắc hầm gà
+- 1 nắm lá ngải cứu tươi
+- 3 quả trứng
+- 1 quả dừa tươi, lấy nước
+- 3 lát gừng tươi
+- 1 thìa cà phê hạt nêm
+- 1 thìa cà phê nước mắm
+- Muối, nêm vừa ăn
+
+### Dụng cụ
+- Nồi lớn hoặc nồi hầm có vung (khoảng 4 lít). Nồi đất là lựa chọn truyền thống
+- Nồi vừa, để luộc trứng
+- Thau lớn và rây, để rửa gà và thuốc bắc
+- Muôi có lỗ hoặc thìa có lỗ, để vớt gà và ngải cứu
+- Muôi, để múc nước dùng
+- Dao nhỏ, để bổ đôi trứng
+
+### Cách làm
+1. Rửa gà bằng nước có pha ít muối, rồi để ráo.
+2. Rửa gói thuốc bắc và để ráo.
+3. Nhặt lấy lá ngải cứu non, rửa sạch và để ráo.
+4. Luộc trứng 8 phút, rồi bóc vỏ.
+5. Chần nhanh gà và ngải cứu trong nước sôi để khử mùi tanh, rồi vớt ra để ráo.
+6. Xoa hạt nêm và nước mắm lên gà, để ngấm 5 phút.
+7. Cho gà vào nồi cùng gói thuốc bắc, ngải cứu, trứng và gừng.
+8. Đổ nước dừa và thêm nước sôi vừa đủ ngập gà.
+9. Đậy vung, hầm lửa nhỏ khoảng 1 giờ, đến khi gà mềm.
+10. Nêm muối cho vừa, rồi múc ra bát và bổ đôi trứng cho vào.
+
+### Mẹo
+- Mua gói thuốc bắc có sẵn ở hiệu thuốc bắc uy tín. Hỏi người bán loại dành cho món gà hầm.
+- Sau mổ đẻ, hoặc nếu có bệnh lý, hãy hỏi ý kiến bác sĩ hoặc thầy thuốc đông y trước khi dùng các vị thuốc này.
+- Nếu không có gà ác, dùng gà ta (gà thả vườn) khoảng 1,2 kg, và hầm thêm 1 giờ 15 phút.
+- Nếu không có ngải cứu, bỏ đi chứ đừng thay bằng loại rau khác.
+- Ăn kèm cơm trắng hoặc bánh mì nguyên vị, như trong bữa cơm gia đình Việt.
+- Bản nhẹ hơn: bỏ da gà trước khi hầm, và vớt mỡ nổi trên nước dùng trước khi ăn. Chỉ cho ít muối, và nếm trước.
+- Nếu khó tìm hạt nêm, dùng một chút muối và một nhúm bột canh gà. Nếm dần.
+
+### Mua ở đâu
+**Bangkok**
+- Gà ác: hỏi mua ไก่ดำ (kai dam) ở chợ tươi hoặc quầy gia cầm ở Yaowarat. Thay thế: gà ta (ไก่บ้าน, kai ban) khoảng 1,2 kg.
+- Gói thuốc bắc hầm gà: hiệu thuốc bắc ở Yaowarat (ร้านยาจีน). Hỏi mua gói có sẵn cho món gà hầm.
+- Ngải cứu (tiếng Thái: จิงจูฉ่าย, jing ju chai): chợ tươi ở Bangkok và quầy thảo dược Trung Quốc, như thực đơn đã ghi chú. Nếu không tìm được thì bỏ đi.
+- Dừa tươi (มะพร้าวอ่อน, ma phrao on): chợ tươi, lấy nước.
+- Hạt nêm: quầy hàng châu Á của Villa Market, hoặc cửa hàng đồ Việt. Thay thế: bột nêm kiểu Thái (ผงปรุงรส).
+
+**Pháp (Dordogne)**
+- Gà ác (gà ác): hiếm. Hỏi người nuôi gà (éleveur) mua poulet noir. Thay thế: gà ta (poulet fermier) khoảng 1,2 kg.
+- Gói thuốc bắc: hiệu thuốc thảo dược hoặc cửa hàng châu Á ở Périgueux hoặc Bergerac, hoặc mua trực tuyến. Thay thế: bỏ đi.
+- Ngải cứu (armoise): vườn thảo mộc hoặc hiệu thảo dược. Thay thế: bỏ đi, đừng thay bằng loại rau khác.
+- Dừa tươi: cửa hàng châu Á, đôi khi có ở Carrefour. Thay thế: nước dừa đóng hộp (eau de coco en brique), ở quầy đồ uống.
+- Hạt nêm: cửa hàng châu Á. Thay thế: muối và bột nêm gà (bouillon en poudre).

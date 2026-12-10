@@ -4,6 +4,7 @@ cuisine: chinese
 native_name: 木瓜鱼汤
 title_en: Papaya Fish Soup
 title_fr: Soupe de poisson à la papaye verte
+title_vi: Canh cá đu đủ xanh
 tags: [soup, fish, milk-supply, warming, digestion]
 prep_minutes: 20
 cook_minutes: 120
@@ -130,3 +131,60 @@ Selon la tradition, cette soupe aide à faire couler le lait, et elle est consid
 - Tête de poisson : demandez à un poissonnier une tête de carpe ou de daurade. Substitut : 500 g de tronçons de carpe ou de daurade.
 - Papaye verte : épicerie asiatique à Périgueux ou Bergerac, ou certains marchés. Substitut : christophine (chayote) du marché ou d'une épicerie asiatique.
 - Jujubes rouges et goji : voir les substituts dans les Astuces ci-dessus.
+
+## VI
+
+### Tóm tắt
+Canh cá trong, vị ngọt nhẹ, nấu bằng đầu cá nguyên, đu đủ xanh chưa chín, táo đỏ và kỷ tử. Đây là món canh nổi tiếng trong các gia đình Trung Quốc và Đông Nam Á trong những tuần sau khi sinh.
+
+### Vì sao tốt cho mẹ sau sinh
+Theo truyền thống, gia đình thường nấu canh này để giúp sữa về nhiều, và canh được coi là nhẹ và ấm. Cá cho đạm nhẹ, đu đủ xanh cho chất xơ và vitamin C, còn táo đỏ và kỷ tử từ lâu đã được dùng trong canh và trà. Chưa có bằng chứng khoa học nào cho thấy canh này làm tăng sữa, nên đây chỉ là một truyền thống.
+
+### Nguyên liệu
+- 1 đầu cá lớn (khoảng 500 g), như cá chép hoặc cá tráp biển, đã làm sạch
+- 300 g đu đủ xanh (chưa chín)
+- 8 quả táo đỏ khô, bỏ hạt
+- 15 g kỷ tử khô (khoảng 20 quả)
+- 3 lát gừng tươi, đập dập nhẹ
+- 1,5 lít nước
+- 2 thìa canh dầu ăn trung tính
+- Muối, nêm theo vị
+
+### Dụng cụ
+- Nồi nặng đáy lớn có nắp (khoảng 4 lít), để nấu đầu cá, đu đủ và nước dùng. Nồi đất để hầm lâu cũng là lựa chọn truyền thống
+- Chảo lớn, để rán vàng đầu cá (hoặc dùng luôn nồi)
+- Rây mịn, hoặc rổ lót vải màn, để lọc nước dùng
+- Dao sắc và thớt, để gọt và thái đu đủ
+- Thìa lớn hoặc muôi có lỗ, để vớt bọt
+- Muôi múc canh
+
+### Cách làm
+1. Gọt vỏ đu đủ xanh rồi thái thành miếng lớn.
+2. Đun nóng dầu trong nồi lớn với lửa vừa to.
+3. Rán vàng đầu cá khoảng 2 phút mỗi mặt.
+4. Cho đu đủ, táo đỏ, kỷ tử, gừng và nước vào nồi.
+5. Đun sôi.
+6. Vặn nhỏ lửa, đậy nắp và hầm khoảng 2 tiếng, cho đến khi đu đủ mềm.
+7. Lọc canh qua rây mịn sang bát hoặc nồi sạch.
+8. Nêm muối theo vị và ăn nóng.
+
+### Mẹo
+- Có thể thay đầu cá bằng khúc cá chép hoặc cá tráp biển nếu khó tìm đầu cá.
+- Đu đủ xanh cho canh ít ngọt hơn. Đu đủ chín làm canh ngọt hơn nhiều.
+- Có người hầm lâu hơn để nước dùng đậm hơn. Trước khi ăn, kiểm tra đu đủ đã mềm chưa.
+- Đồ ăn thừa đậy kín và để trong tủ lạnh tối đa 2 ngày, hâm lại nhẹ nhàng.
+- Nếu cho con bú khó khăn, hãy gặp chuyên gia tư vấn cho con bú (lactation consultant) hoặc bác sĩ.
+- Phiên bản nhẹ hơn: dùng 1 thìa cà phê dầu thay vì 2 thìa canh, hoặc rán đầu cá trong chảo chống dính không dùng dầu. Gạt bỏ mỡ trên mặt trước khi lọc.
+- Ở Dordogne, nếu không có đu đủ xanh, dùng su su (christophine, chayote). Su su giữ cho canh nhẹ và thanh.
+
+### Mua ở đâu
+**Bangkok**
+- Đầu cá: nhờ người bán cá lấy đầu cá lóc (ปลาช่อน, pla chon) hoặc đầu cá rô phi đỏ (ปลาทับทิม, pla thap thim). Thay thế: khúc cá.
+- Đu đủ xanh (มะละกอดิบ, ma la ko dip): chợ tươi. Chọn quả cứng, xanh hoàn toàn.
+- Táo đỏ (พุทราจีนแห้ง, phutsa chin haeng) và kỷ tử (เก๋ากี้, kao kao): cửa hàng thuốc bắc ở Yaowarat, hoặc Tops.
+- Gừng già (ขิงแก่, khing kae): bất kỳ chợ tươi nào.
+
+**Pháp (Dordogne)**
+- Đầu cá: hỏi người bán cá để mua đầu cá chép (carpe) hoặc cá tráp biển (daurade). Thay thế: 500 g khúc cá chép hoặc cá tráp biển.
+- Đu đủ xanh: cửa hàng châu Á ở Périgueux hoặc Bergerac, hoặc một số chợ. Thay thế: su su (christophine, chayote) mua ở chợ hoặc cửa hàng châu Á.
+- Táo đỏ khô và kỷ tử: xem phần thay thế trong Mẹo ở trên.

@@ -4,6 +4,7 @@ cuisine: vietnamese
 native_name: Thịt kho tiêu
 title_en: Black Pepper Caramelised Pork
 title_fr: Porc caramélisé au poivre noir
+title_vi: Thịt kho tiêu
 tags: [main, pork, meat, warming, recovery]
 prep_minutes: 20
 cook_minutes: 40
@@ -158,3 +159,74 @@ Le poivre noir est une épice réchauffante très utilisée dans la cuisine viet
 - Eau de coco : parfois noix de coco fraîche chez Carrefour ou Leclerc. Substitut : eau de coco en brique, rayon boissons.
 - Nuoc-mâm et hạt nêm : rayon produits du monde ou épicerie asiatique. Substitut pour le hạt nêm : sel et bouillon en poudre.
 - Échalotes, ail, piments, oignon nouveau : rayon fruits et légumes.
+
+## VI
+
+### Tóm tắt
+Thịt ba chỉ kho trong nước hàng, có tiêu đen và nước dừa. Đây là món đậm đà, thơm, người Việt thường ăn với cơm trắng.
+
+### Vì sao tốt cho mẹ sau sinh
+Tiêu đen là gia vị ấm quen thuộc trong ẩm thực Việt, và gia đình dùng để làm bữa ăn thêm ấm. Thịt ba chỉ, với lớp nạc và lớp mỡ xen kẽ, cho năng lượng, đạm và sắt. Vị đậm đà giúp mẹ ăn được nhiều cơm, là cách dễ để có đủ năng lượng khi cho con bú.
+
+### Nguyên liệu
+- 600 g thịt ba chỉ, có lớp nạc và lớp mỡ xen kẽ
+- 1 thìa canh hạt tiêu đen, giã dập
+- 1 thìa canh hạt tiêu xanh (tùy chọn)
+- 4 tép tỏi, băm nhỏ
+- 4 củ hành khô, băm nhỏ (để phần gốc trắng lại sau)
+- 3 thìa canh đường (1 thìa cho lúc ướp, 2 thìa để làm nước hàng)
+- 2 thìa canh nước mắm
+- 1 thìa cà phê muối
+- 1 thìa cà phê hạt nêm
+- Khoảng 500 ml nước dừa tươi (vừa đủ ngập thịt)
+- 2 cây hành lá, cắt khúc
+- 2 quả ớt tươi (tùy chọn)
+- Tiêu đen xay, để ăn kèm
+
+### Dụng cụ
+- Nồi đất có vung, lựa chọn truyền thống cho món kho. Thay thế: nồi gang tráng men nhỏ, hoặc nồi dày đáy có vung
+- Chảo sáng màu, để làm nước hàng và nhìn rõ màu
+- Thìa gỗ, để đảo
+- Cối và chày, hoặc máy xay tiêu, để giã hạt tiêu. Thay thế: cán bột hoặc sống dao dày
+- Muôi và muôi vớt bọt
+- Thớt và dao sắc
+
+### Cách làm
+1. Cạo sạch lông còn sót trên da lợn, rửa sạch, rồi thái thịt thành miếng vừa ăn.
+2. Luộc thịt trong 2 phút, rồi vớt ra và rửa lại bằng nước sạch.
+3. Trộn thịt với tỏi, hành khô và 1 thìa canh đường, để yên 15 phút.
+4. Thêm nước mắm, muối, hạt nêm, tiêu đã giã và phần gốc hành khô, rồi trộn đều.
+5. Đun 2 thìa canh đường trong chảo trên lửa nhỏ, đến khi chuyển màu nâu vàng (màu cánh gián) và nổi bọt nhỏ.
+6. Cho thịt vào đảo đều, đến khi mỗi miếng đều được bọc nước hàng và thịt săn lại.
+7. Đổ nước dừa vừa ngập thịt.
+8. Đun sôi, rồi vặn nhỏ lửa và đun liu riu 30 phút.
+9. Cho tiêu xanh và ớt nguyên quả vào, nếm xem đã vừa muối chưa.
+10. Đun tiếp đến khi nước kho hơi sánh, rồi rắc hành lá và tiêu xay.
+
+### Mẹo
+- Nước hàng nấu quá lâu sẽ đắng, nên canh chừng kỹ.
+- Dùng nước của một quả dừa tươi. Có thể thay bằng nước lọc, thêm ít đường.
+- Tiêu xanh ngâm nước muối được bán trong lọ ở nhiều cửa hàng ngoài Việt Nam.
+- Ăn kèm cơm trắng và canh rau nhẹ để cân bằng vị đậm.
+- Có thể để trong tủ lạnh tới 3 ngày. Hâm nhẹ lửa với chút nước.
+- Bản nhẹ hơn: dùng thịt nạc (thịt vai hoặc thịt thăn, bỏ bớt mỡ nhìn thấy) thay cho ba chỉ. Bỏ bước làm nước hàng trong chảo: hòa tan 3 thìa canh đường trực tiếp vào nước ướp, và thêm vài giọt xì dầu đen để lấy màu. Vớt mỡ nổi trên mặt trước khi ăn. Cách này theo nguyên tắc của thực đơn: thịt nạc và ít nước hàng.
+- Tiêu xanh ngâm nước muối là tùy chọn. Nếu không có thì bỏ đi.
+- Nếu khó tìm hạt nêm, dùng một chút muối và một nhúm bột canh gà. Nếm dần.
+
+### Mua ở đâu
+**Bangkok**
+- Thịt ba chỉ (หมูสามชั้น, mu sam chan): quầy thịt ở chợ tươi, Tops hoặc Lotus's. Với bản nhẹ hơn, hỏi mua thịt cổ hoặc thịt thăn lưng (หมูสันคอ, mu san kho / หมูสันนอก, mu san nok).
+- Hạt tiêu đen (พริกไทยดำ, phrik thai dam): chợ hoặc siêu thị nào cũng có. Mua hạt nguyên và tự giã.
+- Hạt tiêu xanh ngâm nước muối (พริกไทยเขียวดอง, phrik thai khiao dong): quầy hàng nhập khẩu của Gourmet Market hoặc Villa Market. Tùy chọn.
+- Dừa tươi (มะพร้าวอ่อน, ma phrao on): chợ tươi, lấy nước.
+- Nước mắm (น้ำปลา, nam pla): siêu thị nào cũng có. Chọn loại nhẹ.
+- Hành khô (หอมแดง, hom daeng), tỏi (กระเทียม, kratiam), ớt (พริกขี้หนู, phrik khi nu): chợ nào cũng có.
+- Hạt nêm: quầy hàng châu Á của Villa Market, hoặc cửa hàng đồ Việt. Thay thế: bột nêm kiểu Thái (ผงปรุงรส).
+
+**Pháp (Dordogne)**
+- Thịt ba chỉ (poitrine fraîche): quầy thịt (boucherie). Hỏi mua miếng có lớp nạc và mỡ xen kẽ. Thay thế nạc: thịt vai (échine) hoặc thịt thăn (filet), xem phần Mẹo.
+- Hạt tiêu xanh ngâm nước muối (poivre vert en saumure): cửa hàng thực phẩm cao cấp, cửa hàng châu Á hoặc mua trực tuyến. Tùy chọn.
+- Hạt tiêu đen: quầy gia vị. Mua hạt nguyên.
+- Nước dừa: đôi khi có dừa tươi ở Carrefour hoặc Leclerc. Thay thế: nước dừa đóng hộp (eau de coco en brique), ở quầy đồ uống.
+- Nước mắm và hạt nêm: quầy hàng thế giới hoặc cửa hàng châu Á. Thay thế cho hạt nêm: muối và bột nêm gà.
+- Hành khô, tỏi, ớt, hành lá: quầy rau củ quả.

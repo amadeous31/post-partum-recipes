@@ -4,6 +4,7 @@ cuisine: chinese
 native_name: 乌鸡汤
 title_en: Black Chicken Herbal Soup
 title_fr: Soupe de poulet noir aux plantes chinoises
+title_vi: Canh gà ác hầm thuốc bắc
 tags: [soup, chicken, meat, warming, recovery]
 prep_minutes: 20
 cook_minutes: 120
@@ -126,3 +127,58 @@ Dans la tradition chinoise, le poulet noir (poulet soyeux) est considéré comme
 - Plantes chinoises séchées : herboristerie, épicerie asiatique à Périgueux ou Bergerac, ou en ligne. Substitut : les omettre.
 - Baies de goji : rayon fruits secs ou bio de Leclerc, Carrefour ou Intermarché, ou magasin bio.
 - Gingembre frais : rayon fruits et légumes de tous les supermarchés.
+
+## VI
+
+### Tóm tắt
+Món canh hầm lâu, nhẹ nhàng, làm từ một con gà ác nguyên con, nấu cùng thuốc bắc khô, táo đỏ, kỷ tử và gừng. Nước dùng trong, chỉ nêm muối khi ăn.
+
+### Vì sao tốt cho mẹ sau sinh
+Theo y học cổ truyền Trung Quốc, gà ác được coi là rất bổ cho người đang hồi phục sau ốm hoặc sau sinh. Đảng sâm và củ mài là các vị thuốc nhẹ, thường dùng để lấy lại sức và cảm giác ngon miệng. Canh nhạt, đạm của gà dễ tiêu. Đây là quan niệm truyền thống, không phải phương thuốc đã được chứng minh.
+
+### Nguyên liệu
+- 1 con gà ác nguyên con (khoảng 1,1 kg), làm sạch kỹ, hoặc dùng gà ta thông thường
+- 40 g củ mài khô (hoài sơn)
+- 20 g đảng sâm khô (đảng sâm, dang shen)
+- 15 g kỷ tử khô
+- 10 g hoàng kỳ khô (hoàng kỳ, huang qi)
+- 10 g ngọc trúc khô (ngọc trúc, yu zhu)
+- 3 lát gừng tươi dày
+- 3 lít nước (khoảng 13 cốc)
+- Muối, nêm theo vị
+
+### Dụng cụ
+- Nồi súp nặng có nắp (khoảng 5 lít), đủ lớn để chứa cả con gà. Nồi đất (sandpot) là lựa chọn truyền thống, nhẹ nhàng
+- Muôi lớn hoặc thìa có lỗ, để hớt bọt trên mặt
+- Muôi múc, để múc nước dùng
+- Bát nhỏ để đựng canh
+
+### Cách làm
+1. Đặt gà vào nồi súp nặng, phần chân hướng xuống dưới.
+2. Cho các vị thuốc khô, gừng và nước vào nồi.
+3. Đun sôi với lửa to, sau đó hớt bọt nổi lên trên mặt.
+4. Vặn lửa vừa nhỏ, đậy nắp và hầm 2 tiếng, giữ nước sôi liu riu.
+5. Dùng thìa vớt lớp mỡ trên mặt.
+6. Múc nước dùng ra bát, nêm muối theo vị, rồi ăn kèm với miếng gà.
+
+### Mẹo
+- Gà ác được bán ở nhiều chợ Á Đông. Gà ta hoặc gà mái cũng dùng được.
+- Đương quy (angelica) thường được cho vào các món canh này, nhưng ở đây không dùng vì có thể làm tăng chảy máu. Hỏi ý kiến bác sĩ trước khi dùng bất kỳ vị thuốc bắc nào.
+- Thuốc bắc khô bán ở tiệm thuốc bắc và siêu thị châu Á.
+- Làm lượng nhỏ hơn: chia đôi gà, nước và thuốc, rồi hầm khoảng 90 phút.
+- Nước dùng còn thừa để trong tủ lạnh tối đa 3 ngày, hâm lại từ từ.
+- Phiên bản nhẹ hơn: bỏ da gà trước khi hầm. Sau khi nước dùng nguội, gạt lớp mỡ đông trên mặt trước khi hâm lại.
+- Ở Dordogne khó tìm thuốc bắc. Nếu không có, cứ bỏ đi. Canh vẫn ngon với gà, kỷ tử và gừng.
+
+### Mua ở đâu
+**Bangkok**
+- Gà ác (ไก่ดำ, kai dam): quầy gà ở chợ tươi (talat sot), hoặc hỏi ở Yaowarat. Thay thế: gà ta thả vườn (ไก่บ้าน, kai ban).
+- Thuốc bắc khô (củ mài 山药, đảng sâm 党参, hoàng kỳ 黄芪, ngọc trúc 玉竹): cửa hàng thuốc bắc (ร้านยาจีน) ở Yaowarat. Đưa chữ Hán cho người bán xem.
+- Kỷ tử (เก๋ากี้, kao kao): cửa hàng thuốc bắc ở Yaowarat, hoặc quầy thực phẩm sức khỏe và trái cây khô ở Tops hay Villa Market.
+- Gừng già (ขิงแก่, khing kae): bất kỳ chợ tươi nào.
+
+**Pháp (Dordogne)**
+- Gà ác (poulet noir): hiếm. Hỏi người nuôi gà thả vườn ở chợ, hoặc đặt mua online. Thay thế: gà fermier khoảng 1,2 kg (poulet fermier).
+- Thuốc bắc khô: tiệm thảo dược (herboristerie), cửa hàng châu Á ở Périgueux hoặc Bergerac, hoặc mua online. Thay thế: bỏ đi.
+- Kỷ tử (baies de goji): quầy trái cây khô hoặc quầy bio ở Leclerc, Carrefour hay Intermarché, hoặc cửa hàng bio.
+- Gừng tươi: quầy rau củ quả (fruits et légumes) của bất kỳ siêu thị nào.

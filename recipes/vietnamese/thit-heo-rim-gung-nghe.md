@@ -4,6 +4,7 @@ cuisine: vietnamese
 native_name: Thịt heo rim nhạt gừng nghệ
 title_en: Light Ginger-Turmeric Braised Pork
 title_fr: Porc braisé léger au gingembre et curcuma
+title_vi: Thịt lợn rim gừng nghệ
 tags: [main, pork, meat, warming, recovery]
 prep_minutes: 15
 cook_minutes: 25
@@ -136,3 +137,63 @@ Le gingembre et le curcuma sont traditionnellement utilisés pour réchauffer le
 - Curcuma frais (racine) : épicerie asiatique à Périgueux ou Bergerac, ou rayon produits du monde. Substitut : 1/2 cuillère à café de curcuma en poudre, du rayon épices.
 - Eau de coco nature, sans sucre : rayon épicerie ou produits du monde. Substitut : de l'eau.
 - Huile de sésame grillé : rayon produits du monde ou épicerie asiatique. Substitut : 1 cuillère à café d'une huile neutre.
+
+## VI
+
+### Tóm tắt
+Thịt thăn lợn thái mỏng, rim nhẹ với gừng tươi và nghệ tươi trong một ít nước. Không có nước hàng và không có đường, nên vị thanh và màu vàng óng.
+
+### Vì sao tốt cho mẹ sau sinh
+Gừng và nghệ từ lâu được dùng để làm ấm cơ thể và hỗ trợ hồi phục. Thịt thăn nạc cho sắt và vitamin nhóm B với ít chất béo, dễ tiêu với dạ dày đang yếu. Rim thịt từ từ trong nước giữ cho thịt mềm và dễ nhai.
+
+### Nguyên liệu
+- 350 g thịt thăn hoặc thịt lưng lợn nạc, thái lát mỏng (khoảng 5 mm)
+- 20 g gừng tươi, nạo
+- 1 thìa cà phê nghệ tươi, nạo (hoặc 1/2 thìa cà phê bột nghệ)
+- 2 củ hành khô, băm nhỏ
+- 1 thìa canh nước mắm loại nhẹ, pha với 2 thìa canh nước
+- 1/2 thìa cà phê tiêu đen, vừa xay vừa giã
+- 1 thìa cà phê dầu vừng ép lạnh, đã rang
+- 100 ml nước dừa tươi không đường, hoặc nước lọc
+- 1 cây hành lá, thái mỏng
+
+### Dụng cụ
+- Chảo có vung (24 cm), hoặc nồi nhỏ dày đáy có vung
+- Thìa gỗ
+- Cái nạo
+- Thớt và dao sắc
+- Bát nhỏ để ướp
+
+### Cách làm
+1. Cho thịt thái lát vào bát nhỏ. Thêm gừng nạo, nghệ, tiêu và 1 thìa cà phê nước mắm đã pha loãng. Trộn đều và để 15 phút.
+2. Đun nóng dầu vừng trong chảo ở lửa vừa.
+3. Cho hành khô vào, đảo khoảng 1 phút đến khi mềm. Không để hành vàng.
+4. Cho thịt cùng nước ướp vào. Đảo 2 phút đến khi thịt đổi màu.
+5. Đổ nước dừa hoặc nước lọc vào.
+6. Đậy vung, vặn nhỏ lửa và đun liu riu 20 phút, thỉnh thoảng đảo.
+7. Kiểm tra thịt đã mềm chưa. Nếu chảo khô, thêm 2 thìa canh nước.
+8. Cho phần nước mắm pha loãng còn lại vào và nếm thử. Giữ vị nhẹ.
+9. Tắt bếp và rắc hành lá.
+10. Ăn nóng với cơm trắng.
+
+### Mẹo
+- Không cho đường hay nước hàng. Vị ngọt của hành khô và nước dừa đã đủ.
+- Nghệ làm vàng quần áo và tay. Mặc tạp dề, và lau thớt cùng tay ngay.
+- Muốn dùng loại thịt khác, dùng đùi gà rút xương, bỏ da. Thời gian nấu gần như nhau.
+- Có thể để trong tủ lạnh tới 2 ngày. Hâm lại nhẹ lửa với chút nước.
+
+### Mua ở đâu
+**Bangkok**
+- Thịt thăn lợn (หมูสันใน, mu san nai): quầy thịt lợn của Tops, Villa Market hoặc Gourmet Market, hoặc quầy thịt lợn ở chợ tươi (talat sot).
+- Nghệ tươi (ขมิ้นชัน, khamin chan): quầy thảo mộc ở chợ tươi, hoặc cửa hàng thuốc bắc ở Yaowarat.
+- Gừng già (ขิงแก่, khing kae): chợ tươi, hoặc quầy rau củ tươi của Tops.
+- Hành khô (หอมแดง, hom daeng): chợ tươi.
+- Nước dừa tươi không đường (น้ำมะพร้าว, nam ma phrao): tủ lạnh đựng đồ uống của Tops hoặc Gourmet Market. Kiểm tra không có đường thêm.
+- Nước mắm loại nhẹ (น้ำปลา, nam pla): quầy nước chấm của Tops, Lotus's hoặc Gourmet Market.
+
+**Pháp (Dordogne)**
+- Filet mignon lợn (hoặc longe de porc, thái mỏng): quầy thịt (boucherie) của Leclerc, Carrefour hoặc Intermarché, hoặc người bán thịt quanh đây.
+- Gừng tươi: quầy rau củ quả (rayon fruits et légumes).
+- Nghệ tươi (củ): cửa hàng châu Á ở Périgueux hoặc Bergerac, hoặc quầy hàng thế giới (produits du monde). Thay thế: 1/2 thìa cà phê bột nghệ, lấy ở quầy gia vị.
+- Nước dừa nguyên chất không đường: quầy thực phẩm hoặc quầy hàng thế giới. Thay thế: nước lọc.
+- Dầu vừng rang (huile de sésame grillé): quầy hàng thế giới hoặc cửa hàng châu Á. Thay thế: 1 thìa cà phê dầu thực vật nhạt.

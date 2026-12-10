@@ -1,4 +1,4 @@
-/* Content of the "Golden Month" guide page (FR + EN). Defines window.GUIDE */
+/* Content of the "Golden Month" guide page (FR + EN + VI). Defines window.GUIDE */
 window.GUIDE = {
   fr: {
     title: "Le mois d'or",
@@ -152,6 +152,84 @@ window.GUIDE = {
         p: [
           "These recipes are based on <strong>traditional knowledge</strong>. They are not medical advice.",
           "Always follow the advice of the <strong>midwife or doctor</strong>, especially about <strong>herbs</strong>, <strong>alcohol</strong> (some traditional recipes include it: it can be left out) and <strong>allergies</strong> (nuts, shellfish, eggs…). If in doubt, ask before cooking."
+        ]
+      }
+    ]
+  },
+  vi: {
+    title: "Tháng ở cữ",
+    intro: "Ở nhiều nền văn hóa, những tuần sau sinh là khoảng thời gian đặc biệt: người mẹ được nghỉ ngơi và cả gia đình chăm sóc mẹ, nhất là qua bữa ăn.",
+    sections: [
+      {
+        h: "Tháng ở cữ là gì?",
+        p: [
+          "Ở Trung Quốc, người ta gọi là <strong>zuò yuèzi</strong> (坐月子, \"ngồi cữ một tháng\"). Ở Việt Nam, đó là <strong>ở cữ</strong>. Trong khoảng một tháng, sản phụ được giữ ấm, nghỉ ngơi và được ăn những món nấu riêng để mau lại sức và có sữa nuôi con.",
+          "Ẩm thực các vùng khác cũng có những ý tưởng tương tự: nước dùng gà, súp, các món hầm, đồ uống nóng. Trang web này tập hợp các công thức của Trung Quốc, Việt Nam, Pháp, Hy Lạp và Ý."
+        ]
+      },
+      {
+        h: "Những nguyên tắc chính",
+        ul: [
+          "<strong>Ăn nóng, ăn chín.</strong> Canh, súp, nước hầm, các món hầm, đồ uống nóng. Cơ thể đang mệt: cần giữ ấm và giúp dễ tiêu hóa.",
+          "<strong>Gừng</strong> là nguyên liệu quan trọng nhất, nhất là trong truyền thống Trung Quốc và Việt Nam.",
+          "<strong>Nước hầm</strong> (gà, thịt lợn, xương) cung cấp nước, muối và chất đạm dễ tiêu.",
+          "<strong>Chất đạm và sắt</strong>: thịt gia cầm, trứng, thịt, gan, cá, đậu lăng. Giúp cơ thể lấy lại sức sau sinh.",
+          "<strong>Ăn ít một, nhiều bữa</strong>: 5 hoặc 6 bữa nhỏ tốt hơn 3 bữa lớn.",
+          "<strong>Uống nhiều nước</strong>: nước ấm, trà thảo mộc nhẹ, canh, súp. Nhất là khi mẹ cho con bú.",
+          "<strong>Nghỉ ngơi</strong>: đó cũng là một phần của \"phép chữa\". Mọi người khác lo việc nhà và bếp núc."
+        ]
+      },
+      {
+        h: "Nguyên tắc dành cho mẹ",
+        ul: [
+          "<strong>Nước dùng trong</strong>, thanh nhẹ và vớt hết mỡ.",
+          "<strong>Nấu nhẹ nhàng</strong>: hầm, hấp, nấu gói giấy, nướng lò lửa nhỏ.",
+          "<strong>Không chiên rán.</strong>",
+          "<strong>Ít đường.</strong>",
+          "<strong>Dầu ô liu và dầu vừng dùng vừa phải</strong>: một thìa thôi, không hơn.",
+          "<strong>Chất đạm nạc</strong>: thịt gia cầm, cá, trứng, đậu phụ, đậu lăng.",
+          "<strong>Sắt + vitamin C</strong>: ví dụ đậu lăng hoặc thịt ăn với rau hoặc hoa quả tươi (chanh, ớt chuông, các loại cam quýt).",
+          "<strong>Rau xanh luôn nấu chín.</strong>"
+        ]
+      },
+      {
+        h: "Kế hoạch 30 ngày",
+        p: [
+          "Trang <a href=\"#/plan\"><strong>Kế hoạch 30 ngày</strong></a> gợi ý ba bữa mỗi ngày, dưới dạng lịch tính từ ngày sinh (có thể thay đổi), cùng danh sách việc cần chuẩn bị trước khi sinh. Có thể đổi bữa thoải mái tùy theo cảm giác thèm ăn."
+        ]
+      },
+      {
+        h: "Mua ở đâu: Bangkok và Dordogne",
+        p: [
+          "Mỗi công thức đều cho biết nơi mua nguyên liệu <strong>ở Bangkok</strong> (chợ, Tops, Lotus's, khu Yaowarat) và <strong>ở Dordogne</strong> (Leclerc, Intermarché, Carrefour, Super U, chợ, tiệm tạp hóa châu Á ở Périgueux và Bergerac, hoặc mua trên mạng), kèm nguyên liệu thay thế khi cần."
+        ]
+      },
+      {
+        h: "Những điều dân gian khuyên tránh",
+        ul: [
+          "Đồ ăn, thức uống <strong>lạnh hoặc có đá</strong>: nước uống có đá, kem, salad lạnh.",
+          "Đồ <strong>sống</strong> hoặc nấu chưa chín kỹ.",
+          "Các món quá béo, quá cay hoặc quá mặn.",
+          "Uống nhiều cà phê và <strong>rượu bia</strong>."
+        ],
+        note: "Đây là những thói quen truyền thống. Mỗi gia đình có cách riêng: hãy hỏi mẹ xem mẹ thích gì."
+      },
+      {
+        h: "Lời khuyên cho người nấu",
+        ul: [
+          "<strong>Chuẩn bị trước</strong>: nấu một nồi nước dùng lớn rồi chia thành từng phần.",
+          "<strong>Cấp đông</strong> trong hộp hoặc túi, ghi ngày lên trên. Canh, súp và các món hầm cấp đông rất tốt.",
+          "<strong>Hâm nóng</strong> từ từ cho đến khi món ăn thật nóng, rồi để nguội bớt một chút trước khi ăn.",
+          "<strong>Đồ đi chợ cơ bản</strong>: gừng tươi, gà, trứng, gạo, rau xanh, cà rốt, nấm, hành, tỏi, muối, dầu ăn, một chút giấm hoặc xì dầu.",
+          "<strong>Cùng nhau nấu</strong> một hai lần trước khi sinh: đó là cách tốt nhất để thấy tự tin khi ngày ấy đến."
+        ]
+      },
+      {
+        h: "Quan trọng",
+        warning: true,
+        p: [
+          "Các công thức này dựa trên <strong>kinh nghiệm dân gian</strong>. Chúng không thay thế lời khuyên của bác sĩ.",
+          "Luôn làm theo lời khuyên của <strong>nữ hộ sinh hoặc bác sĩ</strong>, nhất là về <strong>cây thuốc, thảo mộc</strong>, <strong>rượu</strong> (một số công thức truyền thống có rượu: có thể bỏ đi) và <strong>dị ứng</strong> (các loại hạt, hải sản, trứng…). Nếu còn nghi ngờ, hãy hỏi trước khi nấu."
         ]
       }
     ]

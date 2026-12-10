@@ -26,7 +26,10 @@ const NUMERIC = ['prep_minutes', 'cook_minutes', 'servings'];
 const SECTION_KEYS = {
   en: { 'summary': 'summary', 'why it helps after delivery': 'why', 'ingredients': 'ingredients', 'equipment': 'equipment', 'steps': 'steps', 'tips': 'tips', 'where to buy': 'where' },
   fr: { 'resume': 'summary', "pourquoi c'est bon apres l'accouchement": 'why', 'ingredients': 'ingredients', 'ustensiles': 'equipment', 'etapes': 'steps', 'astuces': 'tips', 'ou acheter': 'where' },
+  vi: { 'tom tat': 'summary', 'vi sao tot cho me sau sinh': 'why', 'nguyen lieu': 'ingredients', 'dung cu': 'equipment', 'cach lam': 'steps', 'meo': 'tips', 'mua o dau': 'where' },
 };
+const LANGS = ['en', 'fr', 'vi'];
+const OPTIONAL_LANGS = ['vi']; // missing section = one warning, site falls back to English
 const REQUIRED_SECTIONS = ['summary', 'why', 'ingredients', 'steps']; // tips optional
 const WARN_SECTIONS = ['equipment', 'where']; // optional for now: one-line warning if missing
 
@@ -34,7 +37,7 @@ const warnings = [];
 function warn(file, msg) { warnings.push(file + ': ' + msg); }
 
 function norm(s) {
-  return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’‘]/g, "'").toLowerCase().trim();
+  return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[đĐ]/g, 'd').replace(/[’‘]/g, "'").toLowerCase().trim();
 }
 
 // ---------- front matter ----------
@@ -136,16 +139,16 @@ function parseBody(body, file) {
     const h3 = line.match(/^###\s+(.+?)\s*$/);
     if (h2 && !line.startsWith('###')) {
       const l = h2[1].trim().toLowerCase();
-      if (l === 'en' || l === 'fr') { lang = l; secs[lang] = secs[lang] || []; sec = null; }
-      else warn(file, 'unknown language heading "' + h2[1] + '" (expected ## EN or ## FR)');
+      if (LANGS.includes(l)) { lang = l; secs[lang] = secs[lang] || []; sec = null; }
+      else warn(file, 'unknown language heading "' + h2[1] + '" (expected ## EN, ## FR or ## VI)');
       return;
     }
     if (h3 && lang) { sec = { name: h3[1], lines: [] }; secs[lang].push(sec); return; }
     if (sec) sec.lines.push(line);
   });
   const missing = [];
-  ['en', 'fr'].forEach(l => {
-    if (!secs[l]) { warn(file, 'missing "## ' + l.toUpperCase() + '" section'); return; }
+  LANGS.forEach(l => {
+    if (!secs[l]) { warn(file, OPTIONAL_LANGS.includes(l) ? 'missing ' + l.toUpperCase() + ' section' : 'missing "## ' + l.toUpperCase() + '" section'); return; }
     const out = {};
     secs[l].forEach(s => {
       const key = SECTION_KEYS[l][norm(s.name)];
@@ -233,11 +236,13 @@ function main() {
         photo = '';
       }
       const body = parseBody(fm.body, rel);
+      if (body.vi && !m.title_vi) warn(rel, 'has a VI section but no title_vi');
       recipes.push({
         id, cuisine,
         native_name: m.native_name || '',
         title_en: m.title_en || '',
         title_fr: m.title_fr || '',
+        title_vi: m.title_vi || '',
         tags,
         prep_minutes: nums.prep_minutes,
         cook_minutes: nums.cook_minutes,
@@ -252,6 +257,7 @@ function main() {
         sources: (m.sources || []).filter(u => /^https?:\/\//.test(u)),
         en: body.en || {},
         fr: body.fr || {},
+        vi: body.vi || {},
       });
     });
   });

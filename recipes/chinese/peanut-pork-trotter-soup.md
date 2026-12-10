@@ -4,6 +4,7 @@ cuisine: chinese
 native_name: 花生猪脚汤
 title_en: Peanut and Pork Trotter Soup
 title_fr: Soupe de cacahuètes et de pieds de porc
+title_vi: Canh lạc chân giò lợn
 tags: [soup, pork, meat, milk-supply, recovery]
 prep_minutes: 20
 cook_minutes: 150
@@ -131,3 +132,60 @@ Les pieds de porc sont riches en collagène, qui devient un bouillon souple et g
 - Cacahuètes crues avec la peau : rayon épicerie sèche ou bio.
 - Papaye verte : épicerie asiatique. Substitut : christophine (chayote).
 - Jujubes rouges et goji : voir les substituts dans les Astuces ci-dessus.
+
+## VI
+
+### Tóm tắt
+Canh hầm lâu từ chân giò lợn và lạc sống, nấu cùng gừng và táo đỏ. Nhiều gia đình còn thêm đu đủ xanh. Đây là món canh truyền thống cho các mẹ mới sinh cần sức khỏe và nhiều sữa.
+
+### Vì sao tốt cho mẹ sau sinh
+Chân giò lợn giàu collagen. Sau khi hầm lâu, collagen tạo thành nước dùng sánh và dẻo, rất bổ dưỡng. Lạc cho đạm thực vật và chất béo tốt. Theo truyền thống, gừng và táo đỏ được coi là có tính ấm và vị ngọt. Tác dụng về sữa là quan niệm dân gian, chưa được khoa học chứng minh.
+
+### Nguyên liệu
+- 1 chân giò lợn (khoảng 1 kg), chặt thành miếng lớn
+- 100 g lạc sống còn vỏ lụa, rửa sạch
+- 8 lát gừng tươi
+- 10 quả táo đỏ khô
+- 2,5 lít nước
+- 300 g đu đủ xanh (chưa chín), gọt vỏ và cắt miếng lớn (tùy chọn)
+- 1 thìa canh kỷ tử khô (tùy chọn)
+- Muối, nêm theo vị
+- 1 cây hành lá, băm nhỏ
+
+### Dụng cụ
+- Nồi lớn có nắp (khoảng 4 lít), để hầm chân giò và nước dùng. Nồi đất là lựa chọn truyền thống
+- Thìa lớn hoặc muôi có lỗ, để hớt bọt
+- Kẹp hoặc thìa có lỗ, để gắp chân giò ra
+- Tô lớn, để rửa và ráo nước các miếng chân giò
+- Nồi áp suất (tùy chọn) giúp rút ngắn thời gian nấu rất nhiều. Nồi nấu chậm cũng là lựa chọn tốt (xem Mẹo)
+
+### Cách làm
+1. Nhờ người bán thịt chặt chân giò thành miếng lớn, rồi rửa sạch các mảnh xương hoặc máu còn sót.
+2. Cho các miếng vào nồi, đổ nước ngập, đun sôi và luộc 2 phút.
+3. Vớt chân giò ra, rửa từng miếng dưới vòi nước chảy, rồi rửa sạch nồi.
+4. Cho chân giò, lạc, gừng, táo đỏ và 2,5 lít nước vào nồi đã rửa sạch.
+5. Đun sôi, vặn nhỏ lửa cho nước sôi liu riu, đậy nắp và nấu 90 phút.
+6. Nếu dùng, cho đu đủ và kỷ tử vào, đun sôi lại rồi hầm thêm 1 tiếng, cho đến khi chân giò thật mềm.
+7. Nêm muối và rắc hành lá trước khi ăn.
+
+### Mẹo
+- Nồi nấu chậm rất tốt. Nấu ở chế độ cao trong 6 tiếng hoặc lâu hơn, đến khi chân giò mềm.
+- Vớt bọt trong 10 phút đầu nấu.
+- Dùng đu đủ xanh để canh ít ngọt hơn. Đu đủ chín làm canh ngọt hơn.
+- Có thể cấp đông đồ ăn thừa trong hộp kín, tối đa khoảng 3 tháng.
+- Phiên bản nhẹ hơn: để canh trong tủ lạnh, rồi gạt lớp mỡ đông trên mặt trước khi hâm lại. Ăn ít da hơn. Dùng đu đủ xanh và không cho đường, vì món này không cần đường.
+- Ở Dordogne, nếu khó tìm đu đủ xanh, dùng su su (christophine, chayote).
+
+### Mua ở đâu
+**Bangkok**
+- Chân giò lợn (ขาหมู, kha mu): người bán thịt ở chợ tươi bất kỳ, hoặc quầy thịt của Tops hay Lotus's. Nhờ họ chặt thành miếng lớn.
+- Lạc sống còn vỏ lụa (ถั่วลิสงดิบ, thua lisong dip): sạp đồ khô ở chợ tươi, hoặc Tops.
+- Táo đỏ (พุทราจีนแห้ง, phutsa chin haeng) và kỷ tử (เก๋ากี้, kao kao): cửa hàng thuốc bắc ở Yaowarat.
+- Đu đủ xanh (มะละกอดิบ, ma la ko dip): chợ tươi.
+- Gừng già (ขิงแก่, khing kae): bất kỳ chợ tươi nào.
+
+**Pháp (Dordogne)**
+- Chân giò lợn (pieds de porc): hàng thịt (boucherie), hoặc quầy thịt (rayon boucherie) của Leclerc hay Carrefour. Nhờ người bán thịt chặt.
+- Lạc sống còn vỏ lụa (cacahuètes crues avec la peau): quầy đồ khô (rayon épicerie sèche) hoặc quầy bio.
+- Đu đủ xanh: cửa hàng châu Á. Thay thế: su su (christophine, chayote).
+- Táo đỏ và kỷ tử: xem phần thay thế trong Mẹo ở trên.

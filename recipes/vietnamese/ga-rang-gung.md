@@ -4,6 +4,7 @@ cuisine: vietnamese
 native_name: Gà rang gừng
 title_en: Ginger Chicken
 title_fr: Poulet sauté au gingembre
+title_vi: Gà rang gừng
 tags: [main, chicken, meat, warming, recovery]
 prep_minutes: 15
 cook_minutes: 30
@@ -150,3 +151,70 @@ Le gingembre est l'ingrédient réchauffant le plus connu de la cuisine vietnami
 - Feuilles de combava : épicerie asiatique ou marché. Substitut : zeste de citron vert.
 - Alcool de riz : épicerie asiatique. Substitut : xérès sec.
 - Nuoc-mâm et hạt nêm : rayon produits du monde ou épicerie asiatique.
+
+## VI
+
+### Tóm tắt
+Miếng gà nấu với nhiều gừng tươi, nước mắm và một chút rượu gạo, cho đến khi nước sốt sánh lại và bám vào thịt. Đây là món đơn giản, đậm vị, nhiều gia đình Việt nấu cho mẹ sau sinh.
+
+### Vì sao tốt cho mẹ sau sinh
+Gừng là vị ấm quen thuộc nhất trong ẩm thực Việt. Gia đình dùng gừng để làm ấm cơ thể và át mùi tanh của gà. Gà cho đạm và sắt, nhất là phần thịt sẫm màu. Cách nấu khô, ít nước sốt nên món không bị ngấy hay loãng.
+
+### Nguyên liệu
+- 1 kg gà ta (đùi và chân gà rất hợp), cắt miếng rộng khoảng 3 đến 4 cm
+- 100 g gừng tươi
+- 5 lá chanh (lá chanh kaffir)
+- 2 thìa canh rượu gạo, chia làm hai phần
+- 1/2 thìa canh muối hạt thô, để xát gà
+- 2 thìa canh nước mắm
+- 1 thìa cà phê đường
+- 1 thìa cà phê muối
+- 1 thìa cà phê hạt nêm
+- 1 thìa cà phê mì chính (tùy chọn)
+- 1 thìa canh dầu ăn
+- 120 ml nước (1/2 cốc)
+- Tiêu đen và hành lá thái lát, để rắc khi dọn
+
+### Dụng cụ
+- Chảo sâu lòng hoặc chảo rán lớn có vung (khoảng 28 cm). Nồi đất cũng dùng được cho bước kho cuối
+- Bát, để ướp gà
+- Dao sắc và thớt
+- Thìa gỗ hoặc xẻng chảo
+- Cái nạo mịn (tùy chọn), để nạo gừng
+
+### Cách làm
+1. Xát gà với muối hạt và 1 thìa canh rượu gạo, rồi rửa sạch và để ráo.
+2. Cắt gà thành miếng khoảng 3 đến 4 cm.
+3. Giã dập một phần ba số gừng, và thái sợi nhỏ phần còn lại.
+4. Thái nhỏ lá chanh.
+5. Trộn gà với gừng đã giã, đường, mì chính, nước mắm, muối, hạt nêm và phần rượu gạo còn lại, rồi để ngấm 30 đến 60 phút.
+6. Đun dầu lửa to, xào gừng thái sợi trong 2 phút.
+7. Cho gà đã ướp vào và đảo 3 đến 4 phút, đến khi miếng thịt săn lại.
+8. Đổ nước vào, vặn nhỏ lửa, đậy vung và nấu 15 đến 20 phút, đến khi gà mềm.
+9. Mở vung và tiếp tục nấu đến khi nước gần cạn và sốt sánh lại.
+10. Tắt bếp, rắc lá chanh lên gà, rồi thêm tiêu đen và hành lá.
+
+### Mẹo
+- Người nấu lâu năm thường chọn gà ta (gà mái ta) cho món này, vì thịt chắc và thơm hơn.
+- Không nấu gà quá lâu, nếu không thịt sẽ khô và bở.
+- Nếu khó tìm lá chanh, cho thêm một chút vỏ chanh xanh bào mịn vào cuối.
+- Có thể để trong tủ lạnh tới 3 ngày. Hâm lại với một thìa nước.
+- Bản nhẹ hơn: bỏ da trước khi ướp. Dùng 1 thìa cà phê dầu thay vì 1 thìa canh, giảm nước mắm còn một nửa và pha loãng với chút nước, và bỏ mì chính.
+- Ở Dordogne, nếu khó tìm rượu gạo, dùng rượu sherry khô hoặc rượu Thiệu Hưng (Shaoxing).
+- Nếu khó tìm hạt nêm, dùng một chút muối và một nhúm bột canh gà. Nếm dần.
+
+### Mua ở đâu
+**Bangkok**
+- Gà ta (ไก่บ้าน, kai ban): quầy gia cầm ở chợ tươi. Gà mái ta là lựa chọn truyền thống.
+- Gừng tươi, khoảng 100 g (ขิงแก่, khing kae): chợ tươi.
+- Lá chanh (ใบมะกรูด, bai ma kroot): chợ tươi hoặc Tops. Thay thế: một chút vỏ chanh xanh bào mịn.
+- Rượu gạo (rượu gạo): cửa hàng đồ Việt. Thay thế: rượu Thiệu Hưng (Shaoxing) của Tops hoặc Villa Market.
+- Nước mắm (น้ำปลา, nam pla): siêu thị nào cũng có.
+- Hạt nêm: quầy hàng châu Á của Villa Market, hoặc cửa hàng đồ Việt. Thay thế: bột nêm kiểu Thái (ผงปรุงรส).
+
+**Pháp (Dordogne)**
+- Gà ta (poulet fermier): đùi và chân gà ở quầy thịt của người bán thịt, hoặc quầy gia cầm.
+- Gừng tươi, khoảng 100 g: quầy rau củ quả (rayon fruits et légumes).
+- Lá chanh (feuilles de combava): cửa hàng châu Á hoặc chợ. Thay thế: vỏ chanh xanh (zeste de citron vert).
+- Rượu gạo: cửa hàng châu Á. Thay thế: rượu sherry khô.
+- Nước mắm và hạt nêm: quầy hàng thế giới (produits du monde) hoặc cửa hàng châu Á.

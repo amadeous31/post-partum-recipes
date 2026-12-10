@@ -1,4 +1,4 @@
-/* UI strings (FR + EN). Classic script: defines window.I18N */
+/* UI strings (FR + EN + VI). Classic script: defines window.I18N */
 window.I18N = {
   ui: {
     fr: {
@@ -146,11 +146,85 @@ window.I18N = {
       nativeName: "Original name",
       current: "Do this now",
       footer: "Traditional knowledge, not a substitute for professional medical advice."
+    },
+    vi: {
+      siteTitle: "Công thức tháng ở cữ",
+      guide: "Tháng ở cữ",
+      guideLink: "Hướng dẫn: tháng ở cữ",
+      language: "Ngôn ngữ",
+      textSize: "Cỡ chữ",
+      sizeSmall: "Chữ thường", sizeMed: "Chữ to hơn", sizeLarge: "Chữ rất to",
+      cuisineTitle: "Ẩm thực",
+      all: "Tất cả",
+      filtersTitle: "Thêm bộ lọc: loại món, đạm, công dụng…",
+      searchLabel: "Tìm công thức",
+      searchPlaceholder: "Ví dụ: gà, gừng, 猪脚姜…",
+      clear: "Xóa bộ lọc",
+      count0: "Không có công thức nào",
+      count1: "1 công thức",
+      countN: "{n} công thức",
+      noResults: "Không có công thức nào phù hợp. Hãy thử bỏ bớt một bộ lọc.",
+      noRecipes: "Chưa có công thức nào. Hãy thêm tệp vào thư mục recipes/ rồi chạy \"node tools/build.js\".",
+      back: "← Quay lại danh sách công thức",
+      prep: "Sơ chế", cook: "Nấu", total: "Tổng cộng", servings: "Khẩu phần", difficulty: "Độ khó",
+      persons: "người",
+      equipment: "Dụng cụ",
+      whereToBuy: "Mua ở đâu",
+      difficultyTitle: "Độ khó",
+      timeTitle: "Thời gian",
+      inPlan: "Trong kế hoạch: ngày",
+      inPlanDay: "Trong kế hoạch: ngày",
+      planLink: "Kế hoạch 30 ngày",
+      planBannerTitle: "Kế hoạch 30 ngày",
+      planBannerText: "Ba bữa mỗi ngày trong một tháng, từng ngày một, tính từ ngày sinh.",
+      planBannerBtn: "Mở kế hoạch",
+      why: "Vì sao tốt cho mẹ sau sinh",
+      ingredients: "Nguyên liệu",
+      steps: "Cách làm",
+      tips: "Mẹo",
+      sources: "Nguồn",
+      print: "In",
+      printRecipe: "In công thức",
+      printRecipes: "In các công thức này ({n})",
+      printBook: "In cả cuốn sách",
+      printWeek: "In công thức của tuần này",
+      printPlanAll: "In tất cả công thức trong kế hoạch",
+      printBack: "← Quay lại",
+      printNow: "In",
+      printPageTitle: "Xem trước khi in",
+      printHelp: "Đây chính là những gì sẽ được in ra. Hãy chọn các tùy chọn, rồi bấm nút lớn \"In\".",
+      optWhere: "Mua ở đâu", whereBoth: "Cả hai", whereFr: "Pháp", whereBkk: "Bangkok", whereNone: "Không in",
+      optImg: "Ảnh món ăn", optNo: "Không", optYes: "Có",
+      optSize: "Cỡ chữ", sizeNormal: "Thường", sizeBig: "Lớn",
+      pagesEst: "khoảng {n} trang",
+      sheetOf: "Công thức {a} trên {b}",
+      notes: "Ghi chú của tôi",
+      bookTitle: "Công thức tháng ở cữ",
+      selectionOf: "Tuyển chọn {n} công thức",
+      fullBookOf: "Cả cuốn sách: {n} công thức",
+      tocTitle: "Mục lục",
+      planWeekTitle: "Kế hoạch — Tuần {n} ({d})",
+      planAllTitle: "Kế hoạch 30 ngày — tất cả công thức",
+      noPrintRecipes: "Không có công thức nào để in.",
+      keepOn: "Giữ màn hình luôn sáng",
+      keepOnActive: "Màn hình đang được giữ sáng (chạm để tắt)",
+      stepsHint: "Chạm vào từng bước khi đã làm xong.",
+      ingredientsHint: "Đánh dấu nguyên liệu khi đã chuẩn bị xong.",
+      fallbackNote: "Phần này chưa có bằng tiếng Việt; đây là bản tiếng Anh.",
+      photoBy: "Ảnh:",
+      illustrationNote: "Hình minh họa — hãy thay bằng ảnh món ăn của chính bạn.",
+      notFound: "Không tìm thấy công thức.",
+      guideTitle: "Tháng ở cữ",
+      planTitle: "Kế hoạch 30 ngày",
+      nativeName: "Tên gốc",
+      current: "Làm ngay bây giờ",
+      footer: "Đây là kinh nghiệm dân gian, không thay thế lời khuyên của nhân viên y tế."
     }
   },
   cuisines: {
     fr: { chinese: "Chinois", vietnamese: "Vietnamien", french: "Français", greek: "Grec", italian: "Italien" },
-    en: { chinese: "Chinese", vietnamese: "Vietnamese", french: "French", greek: "Greek", italian: "Italian" }
+    en: { chinese: "Chinese", vietnamese: "Vietnamese", french: "French", greek: "Greek", italian: "Italian" },
+    vi: { chinese: "Trung Quốc", vietnamese: "Việt Nam", french: "Pháp", greek: "Hy Lạp", italian: "Ý" }
   },
   cuisineIcons: { chinese: "🥢", vietnamese: "🍜", french: "🥖", greek: "🫒", italian: "🍝" },
   cuisineColors: {
@@ -161,22 +235,24 @@ window.I18N = {
     italian: { bg: "#e6dff0", fg: "#4a2f6b" }
   },
   tagGroups: [
-    { id: "type", fr: "Type de plat", en: "Type of dish",
+    { id: "type", fr: "Type de plat", en: "Type of dish", vi: "Loại món",
       tags: ["soup", "stew", "porridge", "main", "carbs", "side", "sweet", "drink"] },
-    { id: "protein", fr: "Protéine", en: "Protein",
+    { id: "protein", fr: "Protéine", en: "Protein", vi: "Chất đạm",
       tags: ["meat", "chicken", "pork", "beef", "lamb", "fish", "seafood", "egg", "vegetarian"] },
-    { id: "benefit", fr: "Bienfaits", en: "Benefits",
+    { id: "benefit", fr: "Bienfaits", en: "Benefits", vi: "Công dụng",
       tags: ["warming", "milk-supply", "iron-rich", "recovery", "digestion"] }
   ],
   difficultyList: ["easy", "medium", "hard"],
   timeList: ["quick", "normal", "long"],
   timeLabels: {
     fr: { quick: "Rapide", normal: "Normal", long: "Long" },
-    en: { quick: "Quick", normal: "Normal", long: "Long" }
+    en: { quick: "Quick", normal: "Normal", long: "Long" },
+    vi: { quick: "Nhanh", normal: "Bình thường", long: "Lâu" }
   },
   timeRanges: {
     fr: { quick: "≤ 30 min", normal: "30–90 min", long: "> 90 min" },
-    en: { quick: "≤ 30 min", normal: "30–90 min", long: "> 90 min" }
+    en: { quick: "≤ 30 min", normal: "30–90 min", long: "> 90 min" },
+    vi: { quick: "≤ 30 phút", normal: "30–90 phút", long: "> 90 phút" }
   },
   tags: {
     fr: {
@@ -188,11 +264,17 @@ window.I18N = {
       soup: "Soup", stew: "Stew", porridge: "Porridge / congee", main: "Main dish", carbs: "Rice, noodles, bread", side: "Side dish", sweet: "Sweet", drink: "Drink",
       meat: "Meat", chicken: "Chicken", pork: "Pork", beef: "Beef", lamb: "Lamb", fish: "Fish", seafood: "Seafood", egg: "Egg", vegetarian: "Vegetarian",
       warming: "Warming", "milk-supply": "Milk supply", "iron-rich": "Iron-rich", recovery: "Recovery", digestion: "Digestion"
+    },
+    vi: {
+      soup: "Súp / canh", stew: "Món hầm, kho", porridge: "Cháo", main: "Món chính", carbs: "Cơm, mì, bánh mì", side: "Món ăn kèm", sweet: "Món ngọt", drink: "Đồ uống",
+      meat: "Thịt", chicken: "Thịt gà", pork: "Thịt lợn", beef: "Thịt bò", lamb: "Thịt cừu", fish: "Cá", seafood: "Hải sản", egg: "Trứng", vegetarian: "Món chay",
+      warming: "Ấm bụng", "milk-supply": "Lợi sữa", "iron-rich": "Nhiều sắt", recovery: "Hồi phục sức khỏe", digestion: "Dễ tiêu hóa"
     }
   },
   difficulty: {
     fr: { easy: "Facile", medium: "Moyen", hard: "Difficile" },
-    en: { easy: "Easy", medium: "Medium", hard: "Hard" }
+    en: { easy: "Easy", medium: "Medium", hard: "Hard" },
+    vi: { easy: "Dễ", medium: "Trung bình", hard: "Khó" }
   },
   plan: {
     fr: {
@@ -255,6 +337,37 @@ window.I18N = {
         "Batch-cook and freeze in portions: chicken broth and pork-rib broth.",
         "Prepare a shopping list for each week.",
         "Check the equipment: steamer, large pots, clay pot, parchment paper."
+      ]
+    },
+    vi: {
+      intro: "Đây là kế hoạch ăn uống của mẹ: ba bữa mỗi ngày trong 30 ngày. Không bắt buộc phải theo đúng: có thể đổi ngày, đổi bữa thoải mái tùy theo cảm giác thèm ăn và sức khỏe của mẹ. Các món canh, súp ăn kèm với cơm.",
+      birthLabel: "Ngày sinh",
+      birthHelp: "Ngày 1 là ngày sinh em bé. Nếu bé chào đời sớm hoặc muộn hơn dự kiến, hãy đổi ngày: cả kế hoạch sẽ tự dời theo.",
+      reset: "Đặt lại",
+      today: "Hôm nay",
+      goToday: "Đến hôm nay",
+      countdown: "Còn {n} ngày nữa là đến ngày dự sinh",
+      countdown1: "Ngày mai là ngày dự sinh",
+      countdown0: "Hôm nay là ngày dự sinh",
+      ended: "Kế hoạch 30 ngày đã hoàn thành. Chúc mừng mẹ!",
+      week: "Tuần {n}",
+      days: "ngày {a}–{b}",
+      day: "Ngày",
+      b: "Bữa sáng", l: "Bữa trưa", d: "Bữa tối",
+      shopping: "Danh sách đi chợ của tuần",
+      shoppingHide: "Ẩn danh sách đi chợ",
+      shoppingTitle: "Công thức của tuần",
+      shoppingHint: "Mở từng công thức để xem nguyên liệu và nơi mua.",
+      beforeTitle: "Trước khi sinh",
+      beforeDone: "Đã xong {a} trên {b}",
+      printPlan: "In kế hoạch",
+      noDate: "Ngày không hợp lệ",
+      checklist: [
+        "Nấu thử mỗi công thức ít nhất một lần.",
+        "Mua sẵn các thứ để dự trữ: táo tàu đỏ, câu kỷ tử, hạt kê, đỗ xanh tách vỏ, đậu lăng, nấm hương khô, đỗ đen, hạt sen, dầu vừng, dầu ô liu.",
+        "Nấu nhiều một lần rồi chia phần cấp đông: nước dùng gà và nước dùng sườn lợn.",
+        "Chuẩn bị danh sách đi chợ cho từng tuần.",
+        "Kiểm tra dụng cụ: nồi hấp, nồi to, nồi đất, giấy nến."
       ]
     }
   }

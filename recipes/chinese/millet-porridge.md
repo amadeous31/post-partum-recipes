@@ -4,6 +4,7 @@ cuisine: chinese
 native_name: 小米粥
 title_en: Millet Porridge with Red Dates
 title_fr: Bouillie de millet aux jujubes et aux baies de goji
+title_vi: Cháo kê táo đỏ
 tags: [porridge, carbs, sweet, digestion, warming]
 prep_minutes: 75
 cook_minutes: 135
@@ -141,3 +142,65 @@ Les bouillies sont douces, faciles à digérer et agréables pour l'estomac pend
 - Haricots azuki : épicerie asiatique ou magasin bio. Substitut : haricots rouges secs.
 - Longanes séchés : épicerie asiatique. Facultatif, vous pouvez les omettre.
 - Jujubes et goji : voir les substituts dans les Astuces ci-dessus.
+
+## VI
+
+### Tóm tắt
+Cháo ngọt nấu lâu từ kê, gạo đen, lạc và đậu đỏ, có vị táo đỏ, gừng, kỷ tử và một ít đường đỏ. Món này thường được gọi là "cháo ở cữ", ăn vào bữa sáng hoặc ăn xế.
+
+### Vì sao tốt cho mẹ sau sinh
+Cháo mềm, dễ tiêu và nhẹ bụng trong vài ngày đầu sau sinh. Kê và gạo đen cho năng lượng từ từ nhờ ngũ cốc nguyên hạt, còn lạc thêm đạm và chất béo. Theo truyền thống, táo đỏ và đường đỏ là thực phẩm có vị ngọt và tính ấm.
+
+### Nguyên liệu
+- 50 g kê (khoảng 1/4 cốc)
+- 50 g gạo đen hoặc gạo nếp đen
+- 50 g lạc sống còn vỏ lụa
+- 50 g đậu đỏ (đậu azuki)
+- 1,5 đến 2 lít nước (6 đến 8 cốc)
+- 12 quả táo đỏ
+- 20 g long nhãn khô (tùy chọn)
+- 2 lát gừng tươi
+- 15 g kỷ tử khô
+- 30 g đường đỏ, tùy khẩu vị (tùy chọn)
+
+### Dụng cụ
+- Nồi nặng đáy có nắp (khoảng 4 lít), đáy dày để cháo không bị dính. Nồi đất kiểu Trung Quốc là lựa chọn truyền thống; nồi nấu chậm để chế độ nhỏ cũng dùng được
+- Rây mịn, để rửa ngũ cốc
+- Tô lớn, để ngâm
+- Thìa gỗ hoặc muôi
+- Bát nhỏ để đựng cháo
+
+### Cách làm
+1. Rửa kê, gạo đen, lạc và đậu đỏ, rồi cho vào nồi nặng đáy với 1,5 đến 2 lít nước.
+2. Ngâm 1 đến 2 tiếng, hoặc qua đêm.
+3. Bổ đôi táo đỏ, bỏ hạt, rồi cho táo, long nhãn và gừng vào nồi.
+4. Đun sôi, đậy nắp, vặn nhỏ lửa và hầm 1 tiếng, không khuấy.
+5. Tắt bếp và để cháo nghỉ, đậy nắp, trong 1 tiếng.
+6. Cho kỷ tử và đường đỏ vào, đun sôi lại rồi nấu thêm 10 đến 15 phút cho cháo sánh.
+7. Múc ra ăn nóng.
+
+### Mẹo
+- Trong lúc nấu, để nắp hé một chút để cháo không trào ra ngoài.
+- Thêm nước nếu muốn cháo loãng hơn, bớt nước nếu muốn cháo đặc hơn.
+- Ngâm qua đêm giúp rút ngắn thời gian nấu.
+- Nếu trong nhà có người bị tiểu đường, giảm hoặc bỏ đường đỏ và táo đỏ.
+- Bảo quản đồ ăn thừa tối đa 2 ngày trong tủ lạnh. Khi hâm lại, thêm một chút nước.
+- Phiên bản nhẹ hơn: giảm một nửa đường đỏ (15 g) hoặc bỏ hẳn. Táo đỏ và long nhãn đã đủ ngọt.
+- Nếu khó tìm gạo đen hoặc đậu azuki, dùng gạo lứt và đậu đỏ khô. Cháo sẽ bớt sẫm màu nhưng vẫn ngon.
+
+### Mua ở đâu
+**Bangkok**
+- Kê vàng (ข้าวฟ่าง, khao fang): Tops, Gourmet Market, hoặc các sạp đồ khô ở chợ tươi.
+- Gạo nếp đen (ข้าวเหนียวดำ, khao niao dam): Tops, Villa Market, hoặc cửa hàng tạp hóa ở Yaowarat.
+- Lạc sống còn vỏ lụa (ถั่วลิสงดิบ, thua lisong dip): sạp đồ khô ở chợ tươi, hoặc Tops.
+- Đậu đỏ azuki (ถั่วแดง, thua daeng): cửa hàng đồ khô ở Yaowarat, hoặc Tops.
+- Táo đỏ (พุทราจีนแห้ง, phutsa chin haeng) và kỷ tử (เก๋ากี้, kao kao): cửa hàng thuốc bắc ở Yaowarat.
+- Long nhãn khô (ลำไยแห้ง, lam yai haeng): Yaowarat hoặc cửa hàng thuốc bắc.
+
+**Pháp (Dordogne)**
+- Kê: quầy bio hoặc quầy ngũ cốc (rayon céréales) của Carrefour hoặc Leclerc. Thay thế: yến mạch cán dẹt (flocons d'avoine), theo gợi ý trong thực đơn 30 ngày.
+- Gạo đen: cửa hàng châu Á hoặc cửa hàng bio. Thay thế: gạo lứt (riz complet).
+- Lạc sống còn vỏ lụa (cacahuètes crues avec la peau): quầy đồ khô (rayon épicerie sèche) hoặc quầy bio.
+- Đậu azuki (haricots azuki): cửa hàng châu Á hoặc cửa hàng bio. Thay thế: đậu đỏ khô (haricots rouges secs).
+- Long nhãn khô: cửa hàng châu Á. Không bắt buộc, có thể bỏ.
+- Táo đỏ và kỷ tử: xem phần thay thế trong Mẹo ở trên.

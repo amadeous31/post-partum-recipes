@@ -4,6 +4,7 @@ cuisine: vietnamese
 native_name: Cháo móng giò
 title_en: Pork Trotter Rice Porridge
 title_fr: Bouillie de riz au pied de porc
+title_vi: Cháo móng giò
 tags: [porridge, pork, meat, digestion, recovery]
 prep_minutes: 15
 cook_minutes: 90
@@ -138,3 +139,63 @@ La bouillie est l'aliment classique de la mère après l'accouchement. Elle est 
 - Riz rond : rayon riz de tous les supermarchés. Substitut : riz long.
 - Coriandre et oignon nouveau : rayon fruits et légumes.
 - Hạt nêm : épicerie asiatique. Substitut : sel et bouillon en poudre.
+
+## VI
+
+### Tóm tắt
+Cháo gạo nấu nhừ trong nước hầm móng giò đậm đà, có thêm những miếng thịt móng giò mềm. Ăn lúc còn nóng, rắc hành lá và rau mùi.
+
+### Vì sao tốt cho mẹ sau sinh
+Cháo là món đầu tiên của mẹ sau sinh. Cháo mềm, ấm và dễ tiêu, ít làm việc cho một cơ thể đang mệt. Nước hầm móng giò cho đạm, khoáng chất và vị ngọt đậm. Người xưa cho rằng ăn cháo là cách nhẹ nhàng nhất để lấy lại sức từ từ.
+
+### Nguyên liệu
+- 500 g móng giò (chân giò), cắt thành 3 hoặc 4 miếng
+- 1 cốc (khoảng 150 g) gạo tẻ, vo sạch
+- 2 lít nước
+- 1 thìa cà phê muối
+- 1 thìa cà phê hạt nêm
+- 1 thìa cà phê nước mắm
+- 2 cây hành lá, thái nhỏ
+- Một nắm nhỏ rau mùi, thái nhỏ
+- Tiêu đen xay, để ăn kèm
+
+### Dụng cụ
+- Nồi lớn, dày đáy, có vung (khoảng 4 lít). Đáy dày để cháo không bị dính. Có thể dùng nồi nấu chậm để chế độ nhỏ lửa
+- Rây lọc mịn, để lọc nước dùng
+- Muôi và thìa gỗ, để khuấy
+- Thìa lớn hoặc muôi vớt bọt
+- Bát để ăn
+
+### Cách làm
+1. Rửa móng giò, chần qua nước sôi trong 2 phút, rồi vớt ra và rửa lại cho sạch.
+2. Cho móng giò vào nồi với 2 lít nước và đun sôi.
+3. Hạ lửa nhỏ và đun liu riu khoảng 1 giờ, vớt bọt thường xuyên.
+4. Vớt móng giò ra, gỡ thịt khỏi xương và để thịt vào bát.
+5. Lọc nước dùng sang một nồi sạch, hoặc giữ nguyên nếu nước đã trong.
+6. Cho gạo đã vo vào nồi nước dùng.
+7. Nấu lửa nhỏ khoảng 40 phút, khuấy thường xuyên, đến khi gạo nhừ và sánh.
+8. Cho thịt móng giò trở lại nồi và khuấy đều.
+9. Nêm muối, hạt nêm và nước mắm, rồi nếm lại cho vừa miệng.
+10. Múc ra bát, rắc hành lá, rau mùi và tiêu đen.
+
+### Mẹo
+- Khuấy thường xuyên ở cuối quá trình nấu để cháo không bị dính đáy.
+- Nếu cháo quá đặc, thêm dần nước sôi.
+- Cháo có thể đông lạnh thành từng phần nhỏ để ăn dần.
+- Ngoài Việt Nam, nếu khó tìm móng giò, dùng giò lợn (jarret) hoặc đùi gà.
+- Muốn cháo mịn hơn, nấu gạo lâu hơn một chút, hoặc dùng nồi nấu chậm để chế độ nhỏ lửa.
+- Bản nhẹ hơn: vớt hết mỡ nổi trên nước dùng trước khi cho gạo, và bỏ da khi gỡ móng giò. Giảm muối, hạt nêm và nước mắm, nếm trước khi thêm.
+- Ở Dordogne, dùng gạo hạt tròn (riz rond) để cháo sánh hơn. Gạo hạt dài cũng được, nhưng nấu lâu hơn một chút.
+
+### Mua ở đâu
+**Bangkok**
+- Móng giò lợn (ขาหมู, kha mu): quầy thịt lợn ở chợ tươi, hoặc quầy thịt của Tops hay Lotus's.
+- Gạo tẻ, hạt dài thường (ข้าวเจ้า, khao chao): siêu thị hoặc chợ nào cũng có. Gạo thơm (jasmine) cũng dùng được.
+- Rau mùi (ผักชี, phak chi) và hành lá (ต้นหอม, ton hom): chợ nào cũng có.
+- Hạt nêm: quầy hàng châu Á của Villa Market, hoặc cửa hàng đồ Việt. Thay thế: bột nêm kiểu Thái (ผงปรุงรส).
+
+**Pháp (Dordogne)**
+- Móng giò lợn: quầy thịt (boucherie). Hỏi mua pieds de porc.
+- Gạo hạt tròn (riz rond): quầy gạo (rayon riz) của siêu thị nào cũng có. Thay thế: gạo hạt dài (riz long).
+- Rau mùi và hành lá: quầy rau củ quả (rayon fruits et légumes).
+- Hạt nêm: cửa hàng châu Á. Thay thế: muối và bột nêm gà (bouillon en poudre).

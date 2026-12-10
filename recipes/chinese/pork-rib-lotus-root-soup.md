@@ -4,6 +4,7 @@ cuisine: chinese
 native_name: 莲藕排骨汤
 title_en: Pork Rib, Lotus Root and Red Date Soup
 title_fr: Soupe de travers de porc, racine de lotus et jujubes
+title_vi: Canh sườn lợn hầm củ sen
 tags: [soup, pork, meat, recovery, digestion]
 prep_minutes: 20
 cook_minutes: 60
@@ -138,3 +139,64 @@ Les travers de porc avec leur os donnent un bouillon naturellement riche en coll
 - Graines de lotus séchées : épicerie asiatique ou en ligne. Facultatif.
 - Jujubes séchés (dattes chinoises) : épicerie asiatique à Périgueux ou Bergerac, ou en ligne. Substitut : 4 dattes séchées dénoyautées, du rayon fruits secs.
 - Gingembre frais : rayon fruits et légumes.
+
+## VI
+
+### Tóm tắt
+Canh trong, thanh đạm, gồm sườn lợn nhiều thịt, củ sen giòn mềm và táo đỏ. Sườn được chần trước nên nước canh trong và không bị ngấy.
+
+### Vì sao tốt cho mẹ sau sinh
+Sườn lợn còn xương cho nước canh giàu collagen và gelatin tự nhiên. Theo truyền thống, nước canh này được coi là tốt cho việc hồi phục và bồi bổ cơ thể sau khi sinh. Củ sen là loại củ giàu tinh bột, dễ tiêu với dạ dày và được coi là món mát, giúp thanh lọc cơ thể. Táo đỏ thêm vị ngọt tự nhiên và một ít sắt. Canh đủ nhẹ để mẹ ăn từng bát nhỏ trong ngày.
+
+### Nguyên liệu
+- 400 g sườn lợn nhiều thịt, cắt miếng 4 cm
+- 250 g củ sen tươi, gọt vỏ và thái lát 2 cm
+- 20 g hạt sen khô (tùy chọn)
+- 6 quả táo đỏ khô (táo tàu), bỏ hạt
+- 25 g gừng tươi, thái 5 lát mỏng
+- 1,8 lít nước để chần và nấu, cộng thêm một ít nước cho nồi
+- 1 thìa cà phê muối mịn
+
+### Dụng cụ
+- Nồi lớn có nắp (4 lít)
+- Bát nhỏ, để ngâm hạt sen
+- Muôi lọc hoặc thìa kim loại
+- Dao nạo vỏ
+- Dao chặt hoặc dao nặng, để chặt sườn và củ sen
+- Rổ lọc
+- Muôi múc canh
+
+### Cách làm
+1. Nhờ người bán thịt chặt sườn thành miếng 4 cm, hoặc tự chặt bằng dao chặt.
+2. Cho sườn vào nồi nước lạnh, đun sôi và luộc 3 phút.
+3. Vớt sườn ra, đổ bỏ nước luộc, rồi rửa sườn bằng nước ấm. Rửa sạch nồi.
+4. Gọt vỏ củ sen và thái lát dày 2 cm. Ngâm ngay vào nước lạnh để củ không bị thâm.
+5. Nếu dùng hạt sen, ngâm hạt sen trong nước ấm 30 phút, rồi vớt ra.
+6. Rửa sạch táo đỏ.
+7. Cho sườn đã chần, gừng thái lát và 1,8 lít nước lọc mới vào nồi sạch. Đun sôi trên lửa to.
+8. Vớt bọt ở trên mặt nước.
+9. Vặn nhỏ lửa, cho củ sen, hạt sen và táo đỏ vào, đậy nắp hờ.
+10. Hầm lửa nhỏ 50 phút, đến khi sườn mềm và củ sen bở.
+11. Nêm muối, nếm thử, rồi múc ra bát và ăn nóng.
+
+### Mẹo
+- Củ sen dễ thâm khi tiếp xúc với không khí. Giữ các lát trong nước lạnh cho đến khi cho vào nồi.
+- Củ sen có thể giòn hoặc mềm. Muốn mềm hơn, hầm thêm 10 phút.
+- Phải chần sườn, nếu không nước canh sẽ đục và ngấy.
+- Trước khi ăn, nếu muốn, hãy vớt bớt lớp mỡ nổi trên mặt canh.
+- Bảo quản được tối đa 2 ngày trong tủ lạnh. Khi hâm nóng, gạt bỏ lớp mỡ đã đông lại.
+
+### Mua ở đâu
+**Bangkok**
+- Sườn lợn nhiều thịt (ซี่โครงหมู, si khrong mu): quầy thịt lợn ở Tops, Villa Market hoặc Gourmet Market, hoặc sạp thịt lợn ở chợ tươi (talat sot). Nên nói rõ là sườn nhiều thịt để nấu canh.
+- Củ sen tươi (รากบัว, rak bua): cửa hàng rau củ Trung Quốc ở Yaowarat, hoặc một số chợ tươi buổi sáng.
+- Hạt sen khô (เม็ดบัว, met bua): cửa hàng thảo dược ở Yaowarat.
+- Táo đỏ khô (พุทราจีนแห้ง, phutsa chin haeng): cửa hàng thảo dược Trung Quốc ở Yaowarat, hoặc quầy hàng khô của Tops.
+- Gừng tươi (ขิงแก่, khing kae): chợ tươi (talat sot), hoặc quầy rau củ tươi của Tops.
+
+**Pháp (Dordogne)**
+- Sườn lợn nhiều thịt (travers de porc): quầy thịt (rayon boucherie) của Leclerc, Carrefour hoặc Intermarché, hoặc hàng thịt ở địa phương.
+- Củ sen (racine de lotus): cửa hàng thực phẩm châu Á ở Périgueux hoặc Bergerac, loại đông lạnh hoặc hút chân không. Thay thế: 250 g củ panais (parsnip), gọt vỏ và thái lát. Vị không giống hẳn, nhưng củ này có vị ngọt và bở.
+- Hạt sen khô (graines de lotus séchées): cửa hàng thực phẩm châu Á hoặc mua trên mạng. Không bắt buộc.
+- Táo đỏ khô (jujubes séchés, dattes chinoises): cửa hàng thực phẩm châu Á ở Périgueux hoặc Bergerac, hoặc mua trên mạng. Thay thế: 4 quả chà là khô (dattes séchées), bỏ hạt, lấy ở quầy trái cây khô.
+- Gừng tươi: quầy rau củ quả (rayon fruits et légumes).
