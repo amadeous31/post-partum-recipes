@@ -56,6 +56,16 @@
   function tagLabel(t) { return I.tags[lang][t] || t; }
 
   /* ---------- routing ---------- */
+  function qparse(query) {
+    var o = {};
+    String(query || '').split('&').forEach(function (p) {
+      if (!p) return;
+      var kv = p.split('='), v = '';
+      try { v = decodeURIComponent((kv[1] || '').replace(/\+/g, ' ')); } catch (e) { v = ''; }
+      o[kv[0]] = v;
+    });
+    return o;
+  }
   function parseHash() {
     var hash = location.hash || '#/';
     var qi = hash.indexOf('?');
@@ -64,6 +74,7 @@
     var m;
     if ((m = path.match(/^\/recipe\/(.+)$/))) return { name: 'recipe', id: decodeURIComponent(m[1]) };
     if (path === '/guide') return { name: 'guide' };
+    if (path === '/print') return { name: 'print', q: qparse(query) };
     if (path === '/plan') {
       var dm = query.match(/(?:^|&)day=(\d+)/);
       return { name: 'plan', day: dm ? parseInt(dm[1], 10) : 0 };
@@ -113,6 +124,7 @@
     currentRoute = r;
     var main = document.getElementById('main');
     clear(main);
+    document.body.classList.toggle('route-print', r.name === 'print');
     if (r.name === 'home') {
       filters = r.filters;
       homeHash = homeHashFor(filters);
@@ -125,13 +137,14 @@
       homeHash = sget('gm_home') || '#/';
       if (r.name === 'recipe') renderRecipe(main, r.id);
       else if (r.name === 'plan') renderPlan(main, r.day);
+      else if (r.name === 'print') renderPrint(main, r.q);
       else renderGuide(main);
       window.scrollTo(0, 0);
       if (r.name === 'plan' && r.day) scrollToDay(r.day);
     }
     renderChrome();
     document.title = (r.name === 'recipe' ? (function () { var rec = byId(r.id); return rec ? title(rec) + ' - ' : ''; })() :
-      r.name === 'guide' ? T('guideTitle') + ' - ' : r.name === 'plan' ? T('planTitle') + ' - ' : '') + T('siteTitle');
+      r.name === 'guide' ? T('guideTitle') + ' - ' : r.name === 'print' ? T('printPageTitle') + ' - ' : r.name === 'plan' ? T('planTitle') + ' - ' : '') + T('siteTitle');
   }
   function byId(id) { for (var i = 0; i < RECIPES.length; i++) if (RECIPES[i].id === id) return RECIPES[i]; return null; }
 
@@ -275,6 +288,9 @@
 
     refs.count = h('div', { class: 'count', 'aria-live': 'polite' });
     refs.grid = h('ul', { class: 'grid' });
+    refs.printBtn = printLink('btn primary printbtn', '', [], '');
+    refs.bookBtn = printLink('btn', '🖨 ' + T('printBook'), allIdsByCuisine(), T('fullBookOf').replace('{n}', RECIPES.length));
+    refs.printRow = h('div', { class: 'printrow' }, [refs.printBtn, refs.bookBtn]);
 
     wrap.appendChild(h('h1', { class: 'home-title' }, [T('siteTitle')]));
     wrap.appendChild(h('div', { class: 'planbanner' }, [
@@ -297,6 +313,7 @@
     refs.det = det;
     wrap.appendChild(det);
     wrap.appendChild(refs.count);
+    wrap.appendChild(refs.printRow);
     wrap.appendChild(refs.grid);
     main.appendChild(wrap);
     refresh(true, true);
@@ -314,6 +331,10 @@
     var list = RECIPES.filter(matches);
     var n = list.length;
     refs.count.textContent = !RECIPES.length ? '' : n === 0 ? T('count0') : n === 1 ? T('count1') : T('countN').replace('{n}', n);
+    refs.printBtn.hidden = !n;
+    refs.printBtn.textContent = '🖨 ' + T('printRecipes').replace('{n}', n);
+    refs.printBtn.setAttribute('href', printHash(list.map(function (r) { return r.id; }), T('selectionOf').replace('{n}', n)));
+    refs.bookBtn.hidden = !RECIPES.length;
     clear(refs.grid);
     list.forEach(function (r) { refs.grid.appendChild(card(r)); });
     if (!RECIPES.length) refs.grid.appendChild(h('li', {}, [h('p', {}, [T('noRecipes')])]));
@@ -384,7 +405,7 @@
       var p = pick(r, k); sec[k] = p.v; if (p.fb) fallback = true;
     });
 
-    var top = h('div', { class: 'recipe-top' }, [back, h('button', { type: 'button', class: 'btn', onclick: function () { window.print(); } }, ['🖨 ' + T('print')])]);
+    var top = h('div', { class: 'recipe-top' }, [back, printLink('btn primary', '🖨 ' + T('printRecipe'), [r.id], '')]);
     if (navigator.wakeLock && navigator.wakeLock.request) {
       var wb = h('button', { type: 'button', class: 'btn', 'aria-pressed': 'false' }, [T('keepOn')]);
       wb.addEventListener('click', function () {
@@ -557,7 +578,8 @@
     var days = PLAN.days || [];
     var wrap = h('div', { class: 'wrap plan' }, [
       h('div', { class: 'recipe-top' }, [h('a', { class: 'btn', href: homeHash }, [T('back')]),
-        h('button', { type: 'button', class: 'btn', onclick: function () { window.print(); } }, ['🖨 ' + P.printPlan])]),
+        h('button', { type: 'button', class: 'btn', onclick: function () { window.print(); } }, ['🖨 ' + P.printPlan]),
+        printLink('btn primary', '🖨 ' + T('printPlanAll'), planIds(1, days.length), T('planAllTitle'))]),
       h('h1', {}, ['📅 ' + T('planTitle')]),
       h('p', { class: 'lead' }, [P.intro])
     ]);
@@ -637,16 +659,13 @@
             shopBtn.setAttribute('aria-expanded', String(open));
             shopBtn.textContent = '🛒 ' + (open ? P.shoppingHide : P.shopping);
           });
+          // distinct recipes of the week
+          var ids = planIds(a, b);
           weekEl.appendChild(h('div', { class: 'weekhead' }, [
             h('h2', {}, [P.week.replace('{n}', w + 1) + ' ', h('span', { class: 'wdays' }, ['(' + P.days.replace('{a}', a).replace('{b}', b) + ')'])]),
-            shopBtn
+            h('div', { class: 'weekbtns' }, [shopBtn,
+              printLink('btn', '🖨 ' + T('printWeek'), ids, T('planWeekTitle').replace('{n}', w + 1).replace('{d}', fmtRange(addDays(start, a - 1), addDays(start, b - 1))))])
           ]));
-          // distinct recipes of the week
-          var ids = [];
-          for (var i = a; i <= b; i++) ['b', 'l', 'd'].forEach(function (k) {
-            var m = days[i - 1] && days[i - 1][k];
-            if (m && m.recipe && ids.indexOf(m.recipe) < 0) ids.push(m.recipe);
-          });
           shop.appendChild(h('h3', {}, [P.shoppingTitle]));
           shop.appendChild(h('p', { class: 'hint' }, [P.shoppingHint]));
           shop.appendChild(h('ul', {}, ids.map(function (id) {
@@ -675,6 +694,256 @@
     }
     drawBody();
   }
+
+  /* ---------- printing: preview route #/print and printable sheets ---------- */
+  function printHash(ids, ttl) {
+    return '#/print?ids=' + ids.map(encodeURIComponent).join(',') + (ttl ? '&title=' + encodeURIComponent(ttl) : '');
+  }
+  function rememberBack() { sset('gm_print_back', location.hash || '#/'); }
+  function printLink(cls, label, ids, ttl) {
+    return h('a', { class: cls, href: printHash(ids, ttl), onclick: rememberBack }, [label]);
+  }
+  function allIdsByCuisine() {
+    var order = Object.keys(I.cuisines.fr);
+    return RECIPES.map(function (r, i) { return { r: r, i: i }; }).sort(function (a, b) {
+      return (order.indexOf(a.r.cuisine) - order.indexOf(b.r.cuisine)) || (a.i - b.i);
+    }).map(function (x) { return x.r.id; });
+  }
+  function planIds(a, b) {
+    var days = PLAN.days || [], ids = [];
+    for (var i = a; i <= b; i++) ['b', 'l', 'd'].forEach(function (k) {
+      var m = days[i - 1] && days[i - 1][k];
+      if (m && m.recipe && ids.indexOf(m.recipe) < 0 && byId(m.recipe)) ids.push(m.recipe);
+    });
+    return ids;
+  }
+  function fmtRange(d1, d2) {
+    var loc = lang === 'fr' ? 'fr-FR' : 'en-GB';
+    try {
+      var m1 = d1.toLocaleDateString(loc, { month: 'long' }), m2 = d2.toLocaleDateString(loc, { month: 'long' });
+      if (m1 === m2) return d1.getDate() + '–' + d2.getDate() + ' ' + m1;
+      return d1.getDate() + ' ' + m1 + ' – ' + d2.getDate() + ' ' + m2;
+    } catch (e) { return iso(d1) + ' – ' + iso(d2); }
+  }
+
+  var WHERE_VALUES = ['both', 'fr', 'bkk', 'none'];
+  function whereKind(label) {
+    var l = norm(label);
+    if (l.indexOf('bangkok') >= 0) return 'bkk';
+    if (l.indexOf('france') >= 0 || l.indexOf('dordogne') >= 0) return 'fr';
+    return '';
+  }
+  function langAttr(r) { return r.cuisine === 'chinese' ? 'zh' : r.cuisine === 'vietnamese' ? 'vi' : r.cuisine === 'greek' ? 'el' : null; }
+
+  function printSheet(r, idx, total, opts) {
+    var sec = {};
+    ['why', 'ingredients', 'equipment', 'steps', 'tips', 'where'].forEach(function (k) { sec[k] = pick(r, k).v; });
+    var inner = h('div', { class: 'ps-in' });
+
+    /* header */
+    var info = [];
+    if (r.prep_minutes) info.push(T('prep') + ' ' + fmtTime(r.prep_minutes));
+    if (r.cook_minutes) info.push(T('cook') + ' ' + fmtTime(r.cook_minutes));
+    if (r.total_minutes) info.push(T('total') + ' ' + fmtTime(r.total_minutes));
+    if (r.servings) info.push(r.servings + ' ' + T('persons'));
+    if (I.difficulty[lang][r.difficulty]) info.push(I.difficulty[lang][r.difficulty]);
+    var head = h('div', { class: 'ps-head' }, []);
+    if (opts.img && r.photo) {
+      var im = h('img', { class: 'ps-img', src: r.photo, alt: '' });
+      im.addEventListener('error', function () { im.style.display = 'none'; });
+      head.appendChild(im);
+    }
+    head.appendChild(h('h1', { class: 'ps-title' }, [title(r)]));
+    head.appendChild(h('div', { class: 'ps-native' }, [
+      r.native_name && r.native_name !== title(r) ? h('i', { lang: langAttr(r) }, [r.native_name]) : null,
+      h('span', { class: 'ps-cuisine' }, [(I.cuisines[lang][r.cuisine] || r.cuisine)])]));
+    head.appendChild(h('div', { class: 'ps-info' }, [info.join(' · ')]));
+    inner.appendChild(head);
+
+    if (sec.why) inner.appendChild(h('div', { class: 'ps-why' }, [h('div', { class: 'ps-why-h' }, [T('why')]), h('div', { class: 'ps-why-t', html: sec.why })]));
+
+    /* ingredients + equipment */
+    var ing = sec.ingredients && sec.ingredients.length ? sec.ingredients : null;
+    var eq = sec.equipment && sec.equipment.length ? sec.equipment : null;
+    function ingList() {
+      return h('ul', { class: 'ps-ing' + (ing.length > 6 ? ' two' : '') }, ing.map(function (t) {
+        return h('li', {}, [h('span', { class: 'ps-cb', 'aria-hidden': 'true' }), h('span', { class: 'ps-li-t', html: t })]);
+      }));
+    }
+    if (ing) inner.appendChild(h('div', { class: 'ps-sec' }, [h('h2', { class: 'ps-h' }, [T('ingredients')]), ingList()]));
+    if (eq) inner.appendChild(h('div', { class: 'ps-sec ps-eqs' }, [h('h2', { class: 'ps-h' }, [T('equipment')]),
+      h('ul', { class: 'ps-eq' }, eq.map(function (t) { return h('li', { html: t }); }))]));
+
+    /* steps */
+    if (sec.steps && sec.steps.length) {
+      var ol = h('ol', { class: 'ps-steps' }, sec.steps.map(function (t, i) {
+        return h('li', {}, [h('span', { class: 'ps-n' }, [String(i + 1)]), h('div', { class: 'ps-st', html: t })]);
+      }));
+      inner.appendChild(h('div', { class: 'ps-sec' }, [h('h2', { class: 'ps-h' }, [T('steps')]), ol]));
+    }
+
+    if (sec.tips && sec.tips.length) {
+      inner.appendChild(h('div', { class: 'ps-sec ps-tips' }, [h('h2', { class: 'ps-h' }, [T('tips')]),
+        h('ul', {}, sec.tips.map(function (t) { return h('li', { html: t }); }))]));
+    }
+
+    /* where to buy */
+    if (opts.where !== 'none' && sec.where && sec.where.length) {
+      var groups = sec.where.filter(function (g) { return opts.where === 'both' || whereKind(g.label) === opts.where; });
+      if (groups.length) {
+        var single = groups.length === 1;
+        inner.appendChild(h('div', { class: 'ps-sec ps-where' }, [h('h2', { class: 'ps-h' }, [T('whereToBuy')]),
+          h('div', { class: 'ps-wcols' }, groups.map(function (g) {
+            return h('div', { class: 'ps-wcol' }, [g.label ? h('h3', {}, [g.label]) : null,
+              h('ul', { class: single && g.items.length > 3 ? 'two' : '' }, g.items.map(function (t) { return h('li', { html: t }); }))]);
+          }))]));
+      }
+    }
+
+    /* notes */
+    var lines = [];
+    for (var i = 0; i < 5; i++) lines.push(h('div', { class: 'ps-line' }, i === 0 ? [h('span', { class: 'ps-notes-h' }, [T('notes')])] : []));
+    inner.appendChild(h('div', { class: 'ps-notes' }, lines));
+
+    inner.appendChild(h('div', { class: 'ps-foot' }, [
+      h('span', {}, [T('bookTitle') + ' — ' + title(r)]),
+      total > 1 ? h('span', {}, [idx + ' / ' + total]) : null
+    ]));
+    return inner;
+  }
+
+  function printCover(recs, ttl) {
+    var inner = h('div', { class: 'ps-in ps-cover' }, [
+      h('div', { class: 'ps-cover-rule' }),
+      h('h1', { class: 'ps-cover-title' }, [T('bookTitle')]),
+      ttl ? h('div', { class: 'ps-cover-sub' }, [ttl]) : null,
+      h('div', { class: 'ps-cover-rule' }),
+      h('h2', { class: 'ps-h' }, [T('tocTitle')])
+    ]);
+    var ol = h('ol', { class: 'ps-toc' + (recs.length > 14 ? ' two' : '') + (recs.length > 36 ? ' dense' : '') }, recs.map(function (r, i) {
+      return h('li', {}, [h('span', { class: 'ps-toc-n' }, [String(i + 1)]),
+        h('span', { class: 'ps-toc-t' }, [h('b', {}, [title(r)]),
+          r.native_name && r.native_name !== title(r) ? h('i', { lang: langAttr(r) }, [' · ' + r.native_name]) : null])]);
+    }));
+    inner.appendChild(ol);
+    return inner;
+  }
+
+  function renderPrint(main, q) {
+    function ov(key, vals, def) {
+      var v = q[key] !== undefined ? q[key] : lget('gm_print_' + key);
+      return vals.indexOf(v) >= 0 ? v : def;
+    }
+    var opts = {
+      where: ov('where', WHERE_VALUES, 'both'),
+      img: ov('img', ['0', '1'], '0') === '1',
+      big: ov('big', ['0', '1'], '0') === '1'
+    };
+    var recs = (q.ids || '').split(',').map(byId).filter(function (r, i, a) { return r && a.indexOf(r) === i; });
+    var ttl = q.title || '';
+    var back = sget('gm_print_back') || homeHash;
+    if (back.indexOf('#/print') === 0) back = homeHash;
+
+    var wrap = h('div', { class: 'wrap print-wrap' });
+    var pages = h('div', { class: 'ps-pages' });
+    var zoomBox = h('div', { class: 'ps-zoom' }, [pages]);
+    var btnRefs = [];
+
+    function groupOf(label, key, choices) {
+      var row = h('div', { class: 'btn-row', role: 'group', 'aria-label': label });
+      choices.forEach(function (c) {
+        var b = h('button', { type: 'button', class: 'btn', onclick: function () {
+          opts[key] = key === 'where' ? c[0] : c[0] === '1';
+          lset('gm_print_' + key, key === 'where' ? c[0] : (opts[key] ? '1' : '0'));
+          try { history.replaceState(null, '', currentPrintHash()); } catch (e) { /* ignore */ }
+          sync(); draw();
+        } }, [c[1]]);
+        btnRefs.push([key, c[0], b]);
+        row.appendChild(b);
+      });
+      return h('div', { class: 'opt' }, [h('h2', {}, [label]), row]);
+    }
+    function currentPrintHash() {
+      return '#/print?ids=' + recs.map(function (r) { return encodeURIComponent(r.id); }).join(',') +
+        (ttl ? '&title=' + encodeURIComponent(ttl) : '') +
+        '&where=' + opts.where + '&img=' + (opts.img ? 1 : 0) + '&big=' + (opts.big ? 1 : 0);
+    }
+    function sync() {
+      btnRefs.forEach(function (x) {
+        var cur = x[0] === 'where' ? opts.where : (opts[x[0]] ? '1' : '0');
+        x[2].setAttribute('aria-pressed', String(cur === x[1]));
+      });
+    }
+
+    var goBtn = h('button', { type: 'button', class: 'btn primary print-go', onclick: function () { window.print(); } }, ['🖨 ' + T('printNow')]);
+    var info = h('p', { class: 'print-info', 'aria-live': 'polite' });
+    wrap.appendChild(h('div', { class: 'print-toolbar' }, [
+      h('div', { class: 'print-top' }, [h('a', { class: 'btn', href: back }, [T('printBack')]), goBtn]),
+      h('p', { class: 'print-help' }, [T('printHelp')]),
+      h('div', { class: 'print-opts' }, [
+        groupOf(T('optWhere'), 'where', [['both', T('whereBoth')], ['fr', T('whereFr')], ['bkk', T('whereBkk')], ['none', T('whereNone')]]),
+        groupOf(T('optImg'), 'img', [['0', T('optNo')], ['1', T('optYes')]]),
+        groupOf(T('optSize'), 'big', [['0', T('sizeNormal')], ['1', T('sizeBig')]])
+      ]),
+      info
+    ]));
+    wrap.appendChild(zoomBox);
+    main.appendChild(wrap);
+    sync();
+
+    function scale() {
+      var avail = Math.max(240, (document.documentElement.clientWidth || window.innerWidth) - 2 * parseFloat(getComputedStyle(wrap).paddingLeft || 0) - 4);
+      var full = 210 * 96 / 25.4;
+      var k = Math.min(1, avail / full);
+      zoomBox.style.zoom = k < 1 ? String(k) : '';
+    }
+    function draw() {
+      clear(pages);
+      zoomBox.style.zoom = '';
+      if (!recs.length) { goBtn.disabled = true; pages.appendChild(h('p', { class: 'ps-empty' }, [T('noPrintRecipes')])); return; }
+      var cls = 'ps' + (opts.big ? ' big' : '');
+      var multi = recs.length > 1;
+      var sheets = [];
+      if (multi) {
+        var c = h('section', { class: cls + ' ps-cover-sheet' }, [h('div', { class: 'ps-cap' }, [T('bookTitle')]), printCover(recs, ttl)]);
+        pages.appendChild(c); sheets.push([c, null]);
+      }
+      recs.forEach(function (r, i) {
+        var s = h('section', { class: cls }, [h('div', { class: 'ps-cap' }, [multi ? T('sheetOf').replace('{a}', i + 1).replace('{b}', recs.length) : '']),
+          printSheet(r, i + 1, recs.length, opts)]);
+        pages.appendChild(s); sheets.push([s, r]);
+      });
+      // normal size only: shrink slightly (never below 11.5pt) so a recipe fits on ONE page when it nearly does
+      var mm0 = 96 / 25.4, onePage = 271 * mm0;
+      if (!opts.big) sheets.forEach(function (x) {
+        var inn = x[0].querySelector('.ps-in');
+        inn.classList.add('measure');
+        var sizes = [13, 12.5, 12, 11.5], fit = 0;
+        for (var i = 0; i < sizes.length && !fit; i++) {
+          x[0].style.fontSize = sizes[i] + 'pt';
+          if (inn.offsetHeight <= onePage - 2) fit = sizes[i];
+        }
+        inn.classList.remove('measure');
+        x[0].style.fontSize = fit ? (fit === 13 ? '' : fit + 'pt') : '';
+      });
+      // on-screen page estimate (A4 content height = 273 mm)
+      var mm = 96 / 25.4, total = 0;
+      sheets.forEach(function (x) {
+        var inn = x[0].querySelector('.ps-in');
+        var n = Math.max(1, Math.ceil((inn.offsetHeight - 2) / (273 * mm)));
+        total += n;
+        var cap = x[0].querySelector('.ps-cap');
+        if (cap) cap.textContent = (cap.textContent ? cap.textContent + ' — ' : '') + T('pagesEst').replace('{n}', n);
+      });
+      info.textContent = (multi ? T('selectionOf').replace('{n}', recs.length) + ' — ' : '') + T('pagesEst').replace('{n}', total) + ' (A4)';
+      scale();
+    }
+    draw();
+    window.removeEventListener('resize', renderPrint.onresize || noop);
+    renderPrint.onresize = function () { if (currentRoute && currentRoute.name === 'print') scale(); };
+    window.addEventListener('resize', renderPrint.onresize);
+  }
+  function noop() {}
 
   /* ---------- guide ---------- */
   function renderGuide(main) {

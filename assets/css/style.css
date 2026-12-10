@@ -281,3 +281,105 @@ details.before .cnt { font-weight: 600; font-size: .9rem; color: var(--muted); m
   .badges, .inplan { display: none; }
 }
 @media (max-width: 699px) { .toplink { padding: 0 .6rem; font-size: .95rem; } }
+
+/* ---------- print entry points ---------- */
+.printrow { display: flex; flex-wrap: wrap; gap: .6rem 1rem; margin: 0 0 1rem; }
+.printrow .btn { min-height: 60px; font-size: 1.1rem; }
+.printrow [hidden], .weekbtns [hidden] { display: none; }
+.weekbtns { display: flex; flex-wrap: wrap; gap: .5rem; }
+
+/* ---------- print preview route (#/print) ---------- */
+body.route-print { background: #d4d0c8; }
+.print-toolbar { background: var(--paper); border: 3px solid var(--line); border-radius: var(--radius); padding: 1rem 1.2rem; margin: 1rem 0; }
+.print-top { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.2rem; }
+.print-go { flex: 1 1 18rem; min-height: 84px; font-size: 1.9rem; padding: .5rem 2rem; }
+.print-help { margin: .8rem 0 0; color: var(--muted); }
+.print-opts { display: grid; gap: 1rem 2rem; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); margin-top: .8rem; }
+.print-opts h2 { font-size: 1rem; margin: 0 0 .4rem; color: var(--muted); }
+.print-opts .btn-row { display: flex; flex-wrap: wrap; gap: .5rem; }
+.print-opts .btn { min-height: 56px; flex: 1 1 auto; }
+.print-opts .btn[aria-pressed="true"]::before { content: "✓ "; }
+.print-info { margin: .8rem 0 0; font-weight: 700; }
+.ps-zoom { padding-bottom: 1rem; }
+.ps-pages { width: 210mm; margin: 0 auto; }
+.ps-empty { background: #fff; padding: 1rem; }
+.ps { width: 210mm; box-sizing: border-box; margin: 0 0 8mm; padding: 12mm; background: #fff; color: #000; box-shadow: 0 2px 12px rgba(0,0,0,.4);
+  font: 13pt/1.22 Arial, "Helvetica Neue", Helvetica, "Liberation Sans", "Noto Sans", "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", sans-serif; }
+.ps.big { font-size: 16pt; }
+.ps-cap { font: 700 12px/1.2 Arial, sans-serif; color: #555; margin: -8mm 0 3mm; text-align: center; }
+.ps-in { position: relative; min-height: 271mm; padding-bottom: 8mm; }
+.ps-in.measure { min-height: 0; }
+.ps * { box-sizing: border-box; }
+.ps h1, .ps h2, .ps h3 { color: #000; margin: 0; }
+.ps p { margin: 0 0 .25em; }
+.ps ul, .ps ol { margin: 0; padding: 0; list-style: none; }
+.ps a { color: #000; text-decoration: none; }
+.ps-head { overflow: hidden; border-bottom: 2pt solid #000; padding-bottom: .35em; margin-bottom: .5em; }
+.ps-img { float: right; width: 5cm; height: 3.75cm; object-fit: cover; margin: 0 0 .3em .8em; border: .5pt solid #888; }
+.ps-cuisine { font-size: .72em; letter-spacing: .08em; text-transform: uppercase; color: #333; font-weight: 700; font-style: normal; }
+.ps-native i + .ps-cuisine::before { content: "  ·  "; }
+.ps-title { font-size: 1.75em; line-height: 1.15; font-weight: 700; }
+.ps-native { font-style: italic; font-size: 1.05em; margin-top: .1em; }
+.ps-info { margin-top: .35em; font-weight: 700; font-size: .95em; }
+.ps-why { border: 1pt solid #000; padding: .3em .6em .35em; margin-bottom: .45em; break-inside: avoid; page-break-inside: avoid; font-size: .9em; line-height: 1.2; }
+.ps-why-h { font-weight: 700; margin-bottom: .1em; }
+.ps-why-t p:last-child { margin: 0; }
+.ps-h { font-size: .95em; text-transform: uppercase; letter-spacing: .06em; border-bottom: .75pt solid #000; padding-bottom: .1em; margin-bottom: .3em !important; break-after: avoid; page-break-after: avoid; }
+.ps-sec { margin-bottom: .45em; }
+.ps-ing li { display: flex; gap: .5em; align-items: baseline; margin-bottom: .15em; break-inside: avoid; page-break-inside: avoid; }
+.ps-ing.two { column-count: 2; column-gap: 1.5em; }
+.ps-cb { flex: none; width: .72em; height: .72em; border: 1pt solid #000; position: relative; top: .05em; }
+.ps-li-t { min-width: 0; }
+.ps-eqs { font-size: .88em; }
+.ps-eq li { display: inline; margin-right: .9em; }
+.ps-eq li::before { content: "• "; }
+
+.ps-steps li { display: flex; gap: .6em; align-items: flex-start; padding: .12em 0; border-bottom: .5pt solid #bbb; break-inside: avoid; page-break-inside: avoid; }
+.ps-steps li:last-child { border-bottom: 0; }
+.ps-n { flex: none; width: 1.5em; text-align: right; font-weight: 700; font-size: 1.35em; line-height: 1.05; }
+.ps-st { flex: 1; min-width: 0; }
+.ps-tips { font-size: .88em; line-height: 1.2; }
+.ps-tips li { padding-left: 1em; text-indent: -1em; margin-bottom: .15em; break-inside: avoid; page-break-inside: avoid; }
+.ps-tips li::before { content: "– "; }
+.ps-where { font-size: .78em; line-height: 1.2; break-inside: avoid; page-break-inside: avoid; }
+.ps-wcols { display: flex; gap: 1.2em; align-items: flex-start; }
+.ps-wcol { flex: 1 1 0; min-width: 0; }
+.ps-wcol h3 { font-size: 1em; margin-bottom: .15em; }
+.ps-wcol li { padding-left: 1em; text-indent: -1em; margin-bottom: .15em; break-inside: avoid; page-break-inside: avoid; overflow-wrap: anywhere; }
+.ps-wcol li::before { content: "• "; }
+.ps-wcol ul.two { column-count: 2; column-gap: 1.5em; }
+.ps-notes { border: 1pt solid #000; padding: 0 .6em; margin-top: .45em; break-inside: avoid; page-break-inside: avoid; }
+.ps-notes-h { font-weight: 700; font-size: .9em; line-height: 6.5mm; }
+.ps-line { height: 6.5mm; border-bottom: .5pt solid #777; }
+.ps-line:last-child { border-bottom: 0; }
+.ps-foot { position: absolute; left: 0; right: 0; bottom: 0; display: flex; justify-content: space-between; font-size: 9pt; color: #333; border-top: .5pt solid #999; padding-top: 1mm; }
+.ps-cover-rule { border-top: 3pt double #000; margin: 6mm 0; }
+.ps-cover-title { font-size: 2.6em; line-height: 1.1; text-align: center; margin-top: 12mm !important; }
+.ps-cover-sub { font-size: 1.4em; text-align: center; margin-bottom: 4mm; }
+.ps-toc { counter-reset: none; }
+.ps-toc li { display: flex; gap: .6em; align-items: baseline; padding: .12em 0; border-bottom: .5pt dotted #888; break-inside: avoid; page-break-inside: avoid; }
+.ps-toc.two { column-count: 2; column-gap: 1.8em; font-size: .85em; }
+.ps-toc.dense { font-size: .72em; }
+.ps-toc-n { flex: none; width: 1.8em; text-align: right; font-weight: 700; }
+.ps-toc-t { min-width: 0; }
+.ps-toc-t i { font-weight: 400; }
+
+@media print {
+  @page { size: A4; margin: 12mm; }
+  body.route-print { background: #fff; }
+  body.route-print .print-toolbar, body.route-print .ps-cap { display: none !important; }
+  body.route-print main { padding: 0; }
+  body.route-print .wrap { max-width: none; padding: 0; margin: 0; }
+  .ps-zoom { zoom: 1 !important; padding: 0; }
+  .ps-pages { width: auto; margin: 0; }
+  .ps { width: auto; margin: 0; padding: 0; box-shadow: none; break-before: page; page-break-before: always; }
+  .ps:first-child { break-before: auto; page-break-before: auto; }
+  .ps-in { min-height: 271mm; }
+  .plan .meal { font-size: 9.5pt; padding: .08rem 0; line-height: 1.3; }
+  .plan .mlink { font-size: 9.5pt; }
+  .plan .daycard h3 { font-size: 10.5pt; margin: 0 0 .1rem; }
+  .plan .lead { font-size: 10pt; margin: .2rem 0; }
+  .plan h1 { font-size: 16pt; margin: 0 0 .2rem; }
+  .plan .daylist { gap: .3rem; }
+  .credit, .printrow, .weekbtns { display: none !important; }
+}

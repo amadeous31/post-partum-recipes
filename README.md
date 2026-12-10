@@ -38,6 +38,14 @@ Sur la page « Plan 30 jours », la maman choisit la date de naissance (enregist
 `python3 tools/fetch_photos.py [cuisine...]` télécharge des photos libres de Wikimedia pour les recettes qui ont `wikipedia_en:`
 (par exemple `python3 tools/fetch_photos.py italian`), puis renseigne `photo`, `photo_credit` et `photo_source`. Relancez ensuite `node tools/build.js`.
 
+### Imprimer
+Le bouton « 🖨 Imprimer la recette » (page d'une recette) ouvre un **aperçu avant impression** (`#/print`) : on voit exactement les feuilles A4 qui sortiront de l'imprimante.
+En haut : le grand bouton « Imprimer », puis des choix simples (mémorisés pour la prochaine fois) : **Où acheter** (les deux / France / Bangkok / aucun), **Image du plat** (non / oui), **Taille du texte** (normale 13 pt / grande 16 pt).
+On peut aussi imprimer plusieurs recettes d'un coup, avec une page de garde et un sommaire : « Imprimer ces recettes (N) » sur la page d'accueil (liste filtrée), « Imprimer le livre complet », et, dans le plan, « Imprimer les recettes de la semaine » ou « … du plan ».
+Chaque fiche commence sur une nouvelle page, avec cases à cocher pour les ingrédients, étapes numérotées et un cadre « Mes notes » ; les liens et crédits photo ne sont pas imprimés. Une fiche tient sur 1 à 2 pages A4 (la plupart sur 2 avec « Où acheter » ; choisir « Aucun » ou « France » en économise souvent une).
+L'adresse de l'aperçu accepte : `#/print?ids=a,b,c&where=both|fr|bkk|none&img=0|1&big=0|1&title=Mon%20titre`.
+« Imprimer le plan » (page Plan) imprime toujours le calendrier jour par jour.
+
 ### Avertissement
 Savoirs traditionnels, pas un avis médical. Suivez les conseils de la sage-femme ou du médecin (plantes, alcool, allergies).
 
@@ -80,6 +88,14 @@ On the "30-day plan" page the mother picks the birth date (saved in the browser)
 ### Free photos (Wikimedia)
 `python3 tools/fetch_photos.py [cuisine...]` downloads free Wikimedia photos for recipes that have `wikipedia_en:`
 (e.g. `python3 tools/fetch_photos.py italian`) and fills `photo`, `photo_credit` and `photo_source`. Then run `node tools/build.js` again.
+
+### Printing
+The "🖨 Print the recipe" button (recipe page) opens a **print preview** (`#/print`) showing exactly the A4 sheets that will come out of the printer.
+At the top: the big "Print" button, then simple choices (remembered for next time): **Where to buy** (both / France / Bangkok / none), **Dish picture** (no / yes), **Text size** (normal 13 pt / large 16 pt).
+Several recipes can be printed at once, with a cover page and contents list: "Print these recipes (N)" on the home page (filtered list), "Print the complete book", and, in the plan, "Print this week's recipes" or "Print all the plan's recipes".
+Each recipe starts on a new page, with tick boxes for ingredients, numbered steps and a "My notes" box; links and photo credits are not printed. A recipe takes 1 to 2 A4 pages (most take 2 with "Where to buy"; choosing "None" or "France" often saves one).
+The preview address accepts: `#/print?ids=a,b,c&where=both|fr|bkk|none&img=0|1&big=0|1&title=My%20title`.
+"Print the plan" (Plan page) still prints the day-by-day calendar.
 
 ### Disclaimer
 Traditional knowledge, not medical advice. Follow your midwife or doctor, especially about herbs, alcohol and allergies.
