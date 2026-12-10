@@ -3,10 +3,22 @@
 Recettes traditionnelles pour l'après-accouchement (chinoises, vietnamiennes, françaises, grecques, italiennes).
 Traditional postpartum "golden month" recipes (Chinese, Vietnamese, French, Greek, Italian).
 
+## 👵👴 Le plus simple : un seul fichier / The easiest way: one single file
+
+**`Recettes-du-mois-d-or.html`** contient tout le site (recettes, plan, images) dans un seul fichier.
+Envoyez-le par e-mail ou copiez-le sur une clé USB : il suffit de **double-cliquer dessus**.
+Pas d'internet, pas d'installation. L'impression fonctionne.
+
+**`Recettes-du-mois-d-or.html`** holds the whole site (recipes, plan, pictures) in one file.
+E-mail it or copy it on a USB stick: just **double-click it**. No internet, no install. Printing works.
+
+Après chaque modification des recettes / after changing recipes:
+`node tools/build.js && node tools/bundle.js`
+
 ## Français
 
 ### Ouvrir le site
-Double-cliquez sur **`index.html`**. Le site fonctionne hors ligne, sans serveur ni installation.
+Double-cliquez sur **`Recettes-du-mois-d-or.html`** (un seul fichier), ou sur **`index.html`** (version en plusieurs fichiers). Le site fonctionne hors ligne, sans serveur ni installation.
 Choisissez la langue (FR / EN) et la taille du texte (A / A+ / A++) en haut de la page.
 
 ### Ajouter ou modifier une recette
