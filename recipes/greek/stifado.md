@@ -24,7 +24,14 @@ sources:
 Beef is browned, then braised slowly with pearl onions, red wine, vinegar, tomato and warm spices such as bay, allspice and nutmeg. The onions become sweet and soft, and the sauce turns rich and thick.
 
 ### Why it helps after delivery
-Beef gives protein and iron. Slow cooking makes the meat very tender and easy to chew. The sweet onions and tomato add flavour without much salt, and the thick sauce is warm and filling. Serve it with rice or pasta for steady energy.
+We found no Greek postpartum custom for stifado; it is an everyday and festive family dish. Beef gives protein and iron, and the slow braise makes the meat very tender and easy to chew. The sweet onions and tomato add flavour without much salt, and the thick sauce is warm and filling. The main concern is the red wine: some alcohol stays in a braised sauce, so replace it with broth for a new mother, as described in the adaptation tip.
+
+### Equipment
+- Large heavy casserole or Dutch oven (5 L) with lid
+- Frying pan, for browning the beef in batches
+- Slotted spoon, to lift out the meat
+- Chopping board and sharp knife
+- Small bowl, for the peeled onions
 
 ### Ingredients
 - 1 kg beef stewing meat (shin or chuck), cut in large pieces
@@ -57,6 +64,30 @@ Beef gives protein and iron. Slow cooking makes the meat very tender and easy to
 - You can add a cinnamon stick in step 6 for a warmer, sweeter taste.
 - Stifado is even better the next day. Reheat gently.
 - Keeps 3 days in the fridge or can be frozen.
+- Postpartum adaptation: replace the 180 ml of red wine with 180 ml of beef broth, and keep the vinegar at 1 tablespoon instead of 3. Serve with rice or potatoes, and add a handful of spinach or chard at the end for iron and fibre.
+
+### Where to buy
+**Bangkok**
+- Beef stewing meat (เนื้อน่อง, nuea nong, or shin): Villa Market or Gourmet Market meat counter (imported beef, ask for shin or chuck), or a Western butcher in Sukhumvit or Silom. Substitute: beef shin from a talat sot butcher.
+- Pearl onions: frozen or jarred pearl onions at Villa Market or Gourmet Market. Substitute: small shallots (หอมแดง, hom daeng), peeled, which are sweeter and easier to find at talat sot.
+- Olive oil (น้ำมันมะกอก, nam man makok): Villa Market or Gourmet Market.
+- Red wine (ไวน์แดง, wine daeng): Villa Market or Gourmet Market wine shelf. For the postpartum version, use beef broth instead.
+- Red wine vinegar: Villa Market or Gourmet Market. Substitute: apple cider vinegar.
+- Tomatoes (มะเขือเทศ, ma khuea thet): any talat sot or Tops. Tinned chopped tomatoes are in the Tops or Lotus's tinned-food aisle.
+- Tomato paste (ทอมาโตเพสต์, tomato paste): Tops, Lotus's or Villa Market, tinned-food aisle.
+- Bay leaves (ใบเบย์, bay leaf) and allspice (ออลสไปซ์, allspice): Villa Market or Gourmet Market spice shelf. Substitute for allspice: a pinch of ground cinnamon plus a pinch of clove.
+- Nutmeg (ลูกจันทน์, luk chan): Tops or Villa Market spice shelf.
+- Pasta, rice or potatoes: any supermarket.
+
+**France (Dordogne)**
+- Bœuf à braiser (paleron, jumeau or gîte): boucherie of Leclerc, Carrefour or Intermarché, or a local butcher.
+- Petits oignons blancs: rayon surgelés (Picard or Leclerc frozen) or fruits et légumes in autumn. Substitute: échalotes, peeled.
+- Huile d'olive: rayon épicerie (huiles).
+- Vin rouge: rayon vins of Leclerc or Carrefour, or a caviste in Bergerac. For the postpartum version, use bouillon de bœuf instead.
+- Vinaigre de vin rouge: rayon épicerie (vinaigres).
+- Tomates bien mûres or tomates concassées en boîte: fruits et légumes or rayon épicerie.
+- Concentré de tomates: rayon épicerie (conserves).
+- Laurier, piment de la Jamaïque, muscade: rayon épices.
 
 ## FR
 
@@ -64,7 +95,14 @@ Beef gives protein and iron. Slow cooking makes the meat very tender and easy to
 Le bœuf est saisi, puis braisé lentement avec des petits oignons, du vin rouge, du vinaigre, de la tomate et des épices douces comme le laurier, le piment de la Jamaïque et la muscade. Les oignons deviennent doux et fondants, et la sauce épaisse et riche.
 
 ### Pourquoi c'est bon après l'accouchement
-Le bœuf apporte des protéines et du fer. La cuisson lente rend la viande très tendre et facile à mâcher. Les oignons doux et la tomate donnent du goût sans beaucoup de sel, et la sauce épaisse est chaude et rassasiante. Servez-le avec du riz ou des pâtes pour une énergie régulière.
+Nous n'avons trouvé aucune coutume grecque post-partum pour le stifado ; c'est un plat familial, de tous les jours comme de fête. Le bœuf apporte des protéines et du fer, et la cuisson lente rend la viande très tendre et facile à mâcher. Les oignons doux et la tomate donnent du goût sans beaucoup de sel, et la sauce épaisse est chaude et rassasiante. Le point faible est le vin rouge : une part de l'alcool reste dans une sauce braisée. Pour une jeune mère, remplacez-le par du bouillon, comme indiqué dans l'astuce d'adaptation.
+
+### Ustensiles
+- Grande cocotte en fonte ou faitout épais (5 L) avec couvercle
+- Poêle, pour saisir la viande en plusieurs fois
+- Écumoire, pour sortir la viande
+- Planche à découper et couteau bien aiguisé
+- Petit bol, pour les oignons épluchés
 
 ### Ingrédients
 - 1 kg de bœuf à braiser (paleron ou jumeau), coupé en gros morceaux
@@ -97,3 +135,27 @@ Le bœuf apporte des protéines et du fer. La cuisson lente rend la viande très
 - Vous pouvez ajouter un bâton de cannelle à l'étape 6 pour un goût plus chaud et plus sucré.
 - Le stifado est encore meilleur le lendemain. Réchauffez doucement.
 - Se garde 3 jours au réfrigérateur ou se congèle.
+- **Adaptation post-partum** : remplacez les 180 ml de vin rouge par 180 ml de bouillon de bœuf, et réduisez le vinaigre à 1 cuillère à soupe au lieu de 3. Servez avec du riz ou des pommes de terre, et ajoutez une poignée d'épinards ou de blettes à la fin pour le fer et les fibres.
+
+### Où acheter
+**Bangkok**
+- Bœuf à braiser (เนื้อน่อง, nuea nong, ou shin) : rayon viande de Villa Market ou Gourmet Market (bœuf importé, demandez gîte ou paleron), ou boucher occidental de Sukhumvit ou Silom. Substitut : jarret de bœuf chez un boucher de talat sot.
+- Petits oignons blancs : surgelés ou en bocal à Villa Market ou Gourmet Market. Substitut : petites échalotes (หอมแดง, hom daeng), pelées, plus sucrées et faciles à trouver au talat sot.
+- Huile d'olive (น้ำมันมะกอก, nam man makok) : Villa Market ou Gourmet Market.
+- Vin rouge (ไวน์แดง, wine daeng) : rayon vins de Villa Market ou Gourmet Market. Pour la version post-partum, utilisez du bouillon de bœuf.
+- Vinaigre de vin rouge : Villa Market ou Gourmet Market. Substitut : vinaigre de cidre.
+- Tomates (มะเขือเทศ, ma khuea thet) : talat sot ou Tops. Tomates concassées en boîte : rayon conserves de Tops ou Lotus's.
+- Concentré de tomates (ทอมาโตเพสต์, tomato paste) : Tops, Lotus's ou Villa Market, rayon conserves.
+- Laurier (ใบเบย์, bay leaf) et piment de la Jamaïque (ออลสไปซ์, allspice) : rayon épices de Villa Market ou Gourmet Market. Substitut au piment de la Jamaïque : une pincée de cannelle et une pincée de clou de girofle.
+- Muscade (ลูกจันทน์, luk chan) : rayon épices de Tops ou Villa Market.
+- Pâtes, riz ou pommes de terre : tout supermarché.
+
+**France (Dordogne)**
+- Bœuf à braiser (paleron, jumeau ou gîte) : boucherie de Leclerc, Carrefour ou Intermarché, ou boucher local.
+- Petits oignons blancs : rayon surgelés (Picard ou Leclerc), ou fruits et légumes en automne. Substitut : échalotes pelées.
+- Huile d'olive : rayon épicerie (huiles).
+- Vin rouge : rayon vins de Leclerc ou Carrefour, ou caviste de Bergerac. Pour la version post-partum, utilisez du bouillon de bœuf.
+- Vinaigre de vin rouge : rayon épicerie (vinaigres).
+- Tomates mûres ou tomates concassées en boîte : fruits et légumes ou rayon épicerie.
+- Concentré de tomates : rayon épicerie (conserves).
+- Laurier, piment de la Jamaïque, muscade : rayon épices.
