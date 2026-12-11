@@ -4,6 +4,7 @@ cuisine: vietnamese
 native_name: Canh bí đỏ thịt bằm
 title_en: Pumpkin Soup with Minced Pork
 title_fr: Soupe de potiron au porc haché
+title_vi: Canh bí đỏ thịt băm
 tags: [soup, pork, meat, digestion, recovery]
 prep_minutes: 15
 cook_minutes: 25
@@ -155,3 +156,72 @@ Le potiron est tendre, naturellement sucré et facile à digérer, ce qui convie
 - Mùi tàu (coriandre dentelée) : rare en France. Substitut : coriandre ou persil plat.
 - Hạt nêm : épicerie asiatique. Substitut : sel et bouillon en poudre.
 - Glutamate : épicerie asiatique. Facultatif.
+
+## VI
+
+### Tóm tắt
+Canh bí đỏ màu cam với thịt lợn băm, hành khô và rau thơm, vị ngọt mềm. Đây là một trong những món canh phổ biến nhất trong gia đình Việt Nam, và ông bà dễ nấu.
+
+### Vì sao tốt cho mẹ sau sinh
+Bí đỏ mềm, có vị ngọt tự nhiên và dễ tiêu, phù hợp với cơ thể đang hồi phục. Bí giàu vitamin A và chất xơ. Thịt lợn cung cấp protein và sắt. Theo truyền thống, trong những tuần đầu sau khi sinh, mẹ thường được ăn canh nóng, nêm nhẹ thay vì đồ lạnh hay đồ sống.
+
+### Nguyên liệu
+- 450 g bí đỏ (kabocha hoặc butternut), gọt vỏ và bỏ hạt
+- 250 g thịt lợn băm (ba chỉ hoặc vai)
+- 4 củ hành khô, băm nhỏ
+- 1 lít nước
+- 2 thìa canh dầu ăn
+- 1 thìa cà phê hạt nêm, dùng để ướp bí
+- 1/2 thìa cà phê mì chính (tùy chọn)
+- 1 thìa cà phê nước mắm
+- Muối, nêm theo khẩu vị
+- 1 cây hành lá, thái nhỏ
+- Một ít mùi tàu (ngò gai), thái nhỏ
+- Tiêu đen xay, nêm theo khẩu vị
+
+### Dụng cụ
+- Nồi vừa có nắp (khoảng 3 lít)
+- Chảo, để phi hành khô và xào thịt
+- Thìa gỗ
+- Thìa vớt bọt
+- Thớt và dao sắc
+- Môi múc canh, để múc canh ra bát
+
+### Cách làm
+1. Cắt bí thành miếng vừa ăn.
+2. Xoa đều miếng bí với 1 thìa cà phê hạt nêm.
+3. Trộn thịt lợn băm với 1 thìa cà phê nước mắm và mì chính, rồi ướp 10 phút.
+4. Đun nóng 1 thìa canh dầu, phi thơm một nửa số hành khô.
+5. Cho thịt vào xào đến khi thịt săn và hơi vàng. Vớt ra để riêng.
+6. Đun nóng thìa canh dầu còn lại trong nồi, phi thơm số hành khô còn lại.
+7. Cho bí vào đảo nhanh.
+8. Đổ nước vào, đun sôi khoảng 10 phút đến khi bí mềm.
+9. Cho thịt đã xào trở lại nồi, đun liu riu 5 đến 7 phút.
+10. Nêm muối, hạt nêm và nước mắm, rồi nếm thử.
+11. Rắc hành lá, mùi tàu và tiêu đen, rồi tắt bếp.
+
+### Mẹo
+- Đừng đun bí quá lâu, nếu không bí sẽ nát.
+- Nếu có bọt nổi trên mặt, vớt bỏ để nước canh trong hơn.
+- Loại bí nào có ruột màu cam cũng được. Ở châu Âu, butternut hoặc kabocha là lựa chọn tốt.
+- Ăn nóng với cơm trắng.
+- Có thể để trong tủ lạnh 2 ngày. Hâm nóng nhẹ lửa.
+- Phiên bản nhẹ hơn: dùng thịt lợn băm nạc (thăn hoặc vai nạc), và giảm một nửa hạt nêm và mì chính. Hạn chế nước mắm. Bí tự có vị ngọt nên không cần đường.
+- Nếu khó tìm hạt nêm, dùng một chút muối và một chút bột nêm gà thay thế. Nếm dần khi nấu.
+
+### Mua ở đâu
+**Bangkok**
+- Bí kabocha (ฟักทอง, fak thong): chợ tươi. Thay thế: bí butternut, mua ở Tops hoặc Gourmet Market.
+- Thịt lợn băm (หมูสับ, mu sap): quầy thịt ở chợ tươi, Tops hoặc Lotus's.
+- Hành khô (หอมแดง, hom daeng) và hành lá (ต้นหอม, ton hom): chợ bất kỳ.
+- Ngò gai (mùi tàu): nhờ người bán tìm culantro (ผักชีฝรั่ง, phak chi farang). Thay thế: rau mùi thông thường (ผักชี, phak chi).
+- Hạt nêm: quầy đồ châu Á ở Villa Market, hoặc cửa hàng Việt Nam. Thay thế: bột gia vị Thái (ผงปรุงรส, phong prung rot).
+- Mì chính (ผงชูรส, phong chu rot): siêu thị nào cũng có. Không bắt buộc.
+
+**Pháp (Dordogne)**
+- Kabocha (bí đỏ cam, courge kabocha): quầy rau củ (rayon fruits et légumes), hoặc chợ vào mùa thu. Thay thế: bí butternut (courge butternut).
+- Thịt lợn băm: quầy thịt (boucherie) hoặc quầy thịt tươi (rayon viande fraîche).
+- Hành khô và hành lá: quầy rau củ (rayon fruits et légumes).
+- Ngò gai (mùi tàu): hiếm ở Pháp. Thay thế: rau mùi thông thường hoặc mùi tây lá phẳng (persil plat).
+- Hạt nêm: cửa hàng châu Á. Thay thế: muối và bột nêm gà.
+- Mì chính (glutamate): cửa hàng châu Á. Không bắt buộc.

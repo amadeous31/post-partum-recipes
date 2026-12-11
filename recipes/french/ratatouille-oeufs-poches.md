@@ -4,6 +4,7 @@ cuisine: french
 native_name: Ratatouille mijotée aux œufs pochés
 title_en: Gently simmered ratatouille with poached eggs
 title_fr: Ratatouille mijotée douce aux œufs pochés
+title_vi: Ratatouille hầm nhỏ lửa với trứng chần (ratatouille mijotée aux œufs pochés)
 tags: [main, egg, vegetarian, digestion, recovery]
 prep_minutes: 20
 cook_minutes: 30
@@ -140,3 +141,65 @@ Les œufs apportent de la choline, de la vitamine D et de la biotine, utiles pou
 - Herbes de Provence : rayon épices (épicerie). Substitut : thym séché avec une pincée d'origan.
 - Œufs : rayon œufs (Leclerc, Carrefour, Intermarché), ou œufs fermiers du marché local.
 - Huile d'olive vierge extra : rayon épicerie, huiles.
+
+## VI
+
+### Tóm tắt
+Bí xanh, cà tím, ớt chuông đỏ, hành tây và cà chua được hầm nhỏ lửa trong một thìa canh dầu ô liu với hỗn hợp thảo mộc Provence khô. Sau đó, 3 quả trứng được chần ngay trong rau củ.
+
+### Vì sao tốt cho mẹ sau sinh
+Trứng cung cấp choline, vitamin D và biotin, tốt cho não, dây thần kinh và da. Rau củ cung cấp kali, vitamin C và nhiều nước. Hầm lâu lửa nhỏ làm rau củ mềm, dễ tiêu hóa.
+
+### Nguyên liệu
+- 1 quả bí xanh nhỏ (khoảng 150 g), thái hạt lựu
+- 1 quả cà tím nhỏ (khoảng 200 g), thái hạt lựu
+- 1 quả ớt chuông đỏ (khoảng 150 g), thái hạt lựu
+- 1 củ hành tây vàng (khoảng 120 g), thái hạt lựu
+- 2 tép tỏi, băm nhỏ
+- 3 quả cà chua chín (khoảng 450 g), thái hạt lựu
+- 1 thìa canh dầu ô liu nguyên chất (15 ml), đong đúng lượng
+- 1 thìa cà phê hỗn hợp thảo mộc Provence khô (herbes de Provence)
+- 3 quả trứng
+- Muối và tiêu đen
+
+### Dụng cụ
+- Chảo sâu lớn có nắp (26 đến 28 cm), hoặc nồi rộng có nắp
+- Xẻng gỗ hoặc thìa gỗ
+- Thớt và dao sắc
+- Thìa đong
+- Chén nhỏ hoặc bát nhỏ (để đập từng quả trứng vào trước)
+- Muôi và đĩa ăn
+
+### Cách làm
+1. Thái bí xanh, cà tím, ớt chuông đỏ và cà chua thành hạt lựu khoảng 2 cm.
+2. Đun nóng dầu ô liu trong chảo trên lửa nhỏ đến vừa.
+3. Cho hành tây và tỏi vào, xào nhỏ lửa 3 phút, cho mềm nhưng không cháy vàng.
+4. Cho ớt chuông đỏ, cà tím và bí xanh vào, đảo đều.
+5. Cho cà chua, hỗn hợp thảo mộc Provence, một chút muối và tiêu vào, rồi đảo đều.
+6. Đậy nắp, hầm nhỏ lửa trong 20 phút, thỉnh thoảng đảo, cho đến khi rau củ rất mềm.
+7. Dùng mặt sau của thìa, ấn 3 chỗ lõm nhỏ vào rau củ.
+8. Đập một quả trứng vào bát nhỏ, rồi trượt vào một chỗ lõm. Làm tương tự với 2 quả còn lại.
+9. Đậy nắp, nấu 5 đến 6 phút, cho đến khi lòng trắng đông lại nhưng lòng đỏ vẫn mềm, hoặc nấu lâu hơn nếu thích.
+10. Mỗi phần ăn kèm một quả trứng đặt lên rau củ, và một lát bánh mì.
+
+### Mẹo
+- Giữ lửa nhỏ và đậy nắp. Rau củ bị cháy vàng sẽ có vị gắt và không mềm.
+- Nếu chảo bị khô khi trứng đang chín, thêm 1 thìa canh nước.
+- Có thể nấu rau củ trước một ngày. Hâm lại nhẹ nhàng rồi mới cho trứng vào.
+- Cà tím hút rất nhiều dầu. Đong dầu cho đúng, và chỉ thêm đúng lượng trong công thức.
+
+### Mua ở đâu
+**Bangkok**
+- Bí xanh (ซุกินี, zucchini): Tops, Villa Market hoặc talat sot.
+- Cà tím (มะเขือยาว, ma kheua yao): talat sot. Thay thế: cà tím Nhật (มะเขือยาวญี่ปุ่น).
+- Ớt chuông đỏ (พริกหวาน, phrik wan): rau củ quả của Gourmet Market, Villa Market hoặc Tops.
+- Cà chua chín (มะเขือเทศ, ma kheua thet): talat sot.
+- Trứng (ไข่ไก่, khai kai): Tops hoặc Lotus's, hoặc sạp trứng tươi ở talat sot.
+- Hỗn hợp thảo mộc Provence khô (เฮิร์บเดอโพรวองซ์, herbes de Provence): quầy gia vị của Gourmet Market hoặc Villa Market. Thay thế: húng tây khô với một chút oregano khô (kinh giới tây).
+- Dầu ô liu nguyên chất (น้ำมันมะกอกเอ็กซ์ตร้าเวอร์จิ้น): quầy dầu ăn của Villa Market hoặc Gourmet Market.
+
+**Pháp (Dordogne)**
+- Bí xanh (courgette), cà tím, ớt chuông đỏ, cà chua: quầy rau củ quả, hoặc chợ địa phương vào mùa hè.
+- Hỗn hợp thảo mộc Provence (herbes de Provence): quầy gia vị (rayon épices). Thay thế: húng tây khô với một chút oregano khô.
+- Trứng: quầy trứng của Leclerc, Carrefour hoặc Intermarché, hoặc trứng gà ta ở chợ địa phương.
+- Dầu ô liu nguyên chất: quầy dầu ăn trong khu thực phẩm khô (rayon épicerie, huiles).

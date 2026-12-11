@@ -4,6 +4,7 @@ cuisine: french
 native_name: Lentilles au petit salé
 title_en: Green lentils with salted pork belly and sausage
 title_fr: Lentilles au petit salé
+title_vi: Đậu lăng xanh với thịt ba chỉ muối và xúc xích (lentilles au petit salé)
 tags: [stew, pork, meat, iron-rich, warming, recovery]
 prep_minutes: 10
 cook_minutes: 60
@@ -146,3 +147,67 @@ Nous n'avons trouvé aucune tradition post-partum pour ce plat. Les lentilles ap
 - Carottes, oignons, échalotes, ail : fruits et légumes ou marché local.
 - Huile d'olive : rayon épicerie (huiles).
 - Épinards ou blettes (pour l'adaptation) : fruits et légumes.
+
+## VI
+
+### Tóm tắt
+Đậu lăng xanh được nấu cùng cà rốt, hành tây và bó gia vị, sau đó thêm thịt ba chỉ muối và xúc xích Morteau. Đây là món ăn một nồi, no bụng, giống bữa tối ở trang trại kiểu Pháp.
+
+### Vì sao tốt cho mẹ sau sinh
+Chúng tôi không tìm thấy tục lệ sau sinh nào dành cho món này. Đậu lăng cung cấp sắt từ thực vật và chất xơ, còn cà rốt cung cấp vitamin. Tuy nhiên, thịt ba chỉ muối và xúc xích Morteau rất béo và mặn, trái với nguyên tắc sau sinh là ăn đạm nạc và ít muối. Bằng chứng riêng về đậu lăng còn hạn chế, nên hãy xem đây là nguồn sắt chung, không phải thuốc chữa thiếu sắt. Món ăn sẽ ngon và tốt hơn khi dùng thịt lợn nạc, như đã nêu trong mục mẹo điều chỉnh.
+
+### Nguyên liệu
+- 400 g đậu lăng xanh (đậu lăng xanh Puy hoặc loại tương tự)
+- 400 g thịt ba chỉ muối nhạt (poitrine demi-sel)
+- 2 cái xúc xích Morteau
+- 3 củ cà rốt, gọt vỏ
+- 1 củ hành tây cắm 2 đinh hương
+- 1 bó gia vị (lá nguyệt quế, húng tây và mùi tây)
+- 4 củ hành khô (échalote), băm nhỏ
+- 1 tép tỏi, băm nhỏ
+- 15 ml dầu ô liu (1 thìa canh)
+- Muối và tiêu
+
+### Dụng cụ
+- Nồi lớn (3 đến 4 lít) để nấu đậu lăng
+- Nồi vừa thứ hai để nấu thịt và xúc xích
+- Chảo lớn
+- Rổ lọc hoặc rây
+- Thớt và dao sắc
+
+### Cách làm
+1. Cho đậu lăng vào nồi lớn, đổ nước lạnh ngập, thêm củ hành tây cắm đinh hương, cà rốt nguyên củ và bó gia vị.
+2. Đun sôi rồi hạ lửa, nấu liu riu trong 30 phút.
+3. Trong một nồi khác, đổ nước lạnh ngập thịt ba chỉ, nấu liu riu nhẹ trong 1 giờ.
+4. Trước khi hết giờ 20 phút, cho xúc xích Morteau vào nồi thịt.
+5. Trong chảo lớn, xào hành khô và tỏi với dầu ô liu trong 3 phút cho mềm.
+6. Đổ đậu lăng và cà rốt ra rổ cho ráo nước. Lấy hành tây và bó gia vị ra. Thái cà rốt thành từng khoanh.
+7. Cho đậu lăng và cà rốt đã thái vào chảo có hành khô. Đảo nhẹ.
+8. Thái thịt ba chỉ và xúc xích thành miếng, rồi cho vào chảo.
+9. Nêm muối và tiêu, đun thêm 10 phút rồi ăn nóng.
+
+### Mẹo
+- Thịt ba chỉ muối nhạt (demi-sel) vẫn khá mặn. Nếu thấy quá mặn, ngâm trong nước lạnh 1 giờ trước khi nấu, và nếm đậu lăng trước khi thêm muối.
+- Nhờ người bán thịt chuẩn bị sẵn thịt ba chỉ đã muối để đỡ mất thời gian.
+- Thức ăn thừa để được 2 ngày trong tủ lạnh, hâm lại rất ngon với chút nước.
+- Ăn kèm rau xanh hoặc vài giọt giấm. Chất chua giúp cơ thể hấp thu sắt từ thực vật tốt hơn.
+- Điều chỉnh sau sinh: thay thịt ba chỉ và xúc xích Morteau bằng khoảng 300 g thịt lợn nạc (vai, hoặc giò heo nạc xông khói), vớt bỏ mỡ trong nồi, và không thêm muối. Cuối cùng cho một nắm lớn rau bó xôi (épinards) hoặc cải cầu vồng (blettes) vào, rồi vắt chút nước chanh hoặc giấm.
+
+### Mua ở đâu
+**Bangkok**
+- Đậu lăng xanh (ถั่วเลนทิล, thua lentil): quầy hàng khô của Tops, Gourmet Market hoặc Villa Market. Thay thế: đậu lăng Puy hoặc bất kỳ loại đậu lăng xanh khô nào.
+- Thịt ba chỉ muối (หมูสามชั้นเค็ม, moo sam chan khem): không bán sẵn. Tự ướp thịt ba chỉ tươi (หมูสามชั้น, moo sam chan): 10 g muối cho 500 g thịt, để ngăn mát 1 ngày. Hoặc dùng thịt ba chỉ xông khói hay thịt xông khói từ Villa Market.
+- Xúc xích Morteau: không có ở Bangkok. Thay thế: xúc xích heo xông khói (ไส้กรอกรมควัน, sai krok rom khuan) ở quầy thịt nguội của Villa Market hoặc Gourmet Market, hoặc xúc xích xông khói kiểu Đức.
+- Cà rốt (แครอท, kaeroht) và hành tây (หอมใหญ่, hom yai): Tops, Lotus's hoặc talat sot nào cũng có.
+- Hành khô (หอมแดง, hom daeng): talat sot hoặc siêu thị nào cũng có.
+- Tỏi (กระเทียม, kratiem): talat sot.
+- Dầu ô liu (น้ำมันมะกอก, nam man makok): Villa Market hoặc Gourmet Market.
+- Lá nguyệt quế, húng tây và mùi tây: Villa Market hoặc Gourmet Market (quầy gia vị và rau thơm).
+
+**Pháp (Dordogne)**
+- Đậu lăng xanh Puy: quầy đồ khô (rayon légumes secs) của Leclerc, Intermarché, Carrefour.
+- Thịt ba chỉ muối nhạt: quầy charcuterie-traiteur hoặc quầy thịt của siêu thị, hoặc nhờ người bán thịt địa phương.
+- Xúc xích Morteau: quầy charcuterie tươi (rayon charcuterie fraîche) của Leclerc hoặc Carrefour (theo mùa, hoặc quanh năm ở siêu thị lớn). Thay thế: xúc xích xông khói (saucisse fumée).
+- Cà rốt, hành tây, hành khô, tỏi: quầy rau củ quả (fruits et légumes) hoặc chợ địa phương.
+- Dầu ô liu: quầy dầu ăn (rayon épicerie, huiles).
+- Rau bó xôi hoặc cải cầu vồng (cho phần điều chỉnh): quầy rau củ quả.

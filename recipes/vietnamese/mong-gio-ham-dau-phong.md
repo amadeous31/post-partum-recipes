@@ -4,6 +4,7 @@ cuisine: vietnamese
 native_name: Móng giò hầm đậu phộng
 title_en: Pork Trotter Braised with Peanuts
 title_fr: Pied de porc braisé aux cacahuètes
+title_vi: Móng giò hầm lạc
 tags: [stew, pork, meat, recovery, digestion]
 prep_minutes: 20
 cook_minutes: 70
@@ -134,3 +135,62 @@ Le pied de porc longuement braisé donne une viande tendre et nourrissante, faci
 - Cacahuètes crues : rayon épicerie sèche ou bio. Substitut : noix de cajou, à ajouter plus tard dans la cuisson.
 - Échalotes et oignon nouveau : rayon fruits et légumes.
 - Hạt nêm : épicerie asiatique. Substitut : sel et bouillon en poudre.
+
+## VI
+
+### Tóm tắt
+Móng giò được hầm chậm với lạc sống, cho đến khi thịt mềm và lạc béo bùi. Đây là món gia đình đơn giản, ăn với cơm trắng.
+
+### Vì sao tốt cho mẹ sau sinh
+Móng giò hầm lâu cho thịt mềm, bổ dưỡng, dễ nhai và dễ tiêu. Lạc cho đạm thực vật, chất béo tốt và một ít sắt. Trong gia đình, đây là món giúp bồi bổ cơ thể sau sinh. Đây là phong tục ăn uống chứ không phải phương thuốc chữa bệnh.
+
+### Nguyên liệu
+- 500 g móng giò (chân giò), cắt miếng
+- 100 g lạc sống, ngâm nước
+- 2 củ hành khô, bóc vỏ và bổ đôi (tùy chọn)
+- 1,5 lít nước
+- 2 thìa cà phê muối
+- 1 thìa canh hạt nêm (hoặc mì chính)
+- 2 cây hành lá, cắt khúc
+- Tiêu đen xay, nêm theo khẩu vị
+
+### Dụng cụ
+- Nồi lớn có vung (khoảng 3 lít), đáy dày để hầm lâu và nhỏ lửa
+- Thau lớn, để ngâm lạc
+- Muôi vớt bọt
+- Rổ hoặc rây, để ráo lạc và móng giò
+- Muôi, để múc ra bát
+- Nồi nhỏ, để luộc lạc trước khi chà bỏ vỏ
+
+### Cách làm
+1. Ngâm lạc trong nước 4 đến 6 tiếng, hoặc qua đêm.
+2. Vớt lạc ra, luộc 10 phút, rồi chà cho bong vỏ.
+3. Rửa móng giò và chần trong nước sôi 2 phút.
+4. Vớt móng giò ra và rửa lại.
+5. Cho móng giò và hành khô vào nồi với 1,5 lít nước.
+6. Đun sôi và vớt bọt.
+7. Cho lạc vào, vặn lửa nhỏ và đun liu riu khoảng 1 giờ.
+8. Nêm muối và hạt nêm, rồi nếm thử.
+9. Đun thêm 10 phút, đến khi móng giò rất mềm và lạc bở.
+10. Rắc hành lá và tiêu đen, rồi tắt bếp.
+
+### Mẹo
+- Giữ lửa nhỏ suốt quá trình hầm, để thịt mềm chứ không dai.
+- Lạc là chất gây dị ứng phổ biến. Không dọn món này cho người dị ứng lạc. Nếu trong nhà có người dị ứng, hãy hỏi ý kiến bác sĩ trước khi cho bé bú mẹ ăn món này.
+- Ngoài Việt Nam, hạt điều là lựa chọn thay thế lạc, nhưng hạt điều chín nhanh hơn nên cho vào muộn.
+- Có thể để trong tủ lạnh 3 ngày. Hâm nhẹ lửa với một chút nước.
+- Bản nhẹ hơn: để nguội rồi vớt lớp mỡ đông trên mặt trước khi hâm. Dùng 1 thìa cà phê muối thay vì 2, và chỉ cho rất ít hạt nêm.
+- Nếu khó tìm hạt nêm, dùng một chút muối và một nhúm bột canh gà. Nếm dần.
+
+### Mua ở đâu
+**Bangkok**
+- Móng giò lợn (ขาหมู, kha mu): quầy thịt lợn ở chợ tươi, hoặc quầy thịt của Tops hay Lotus's.
+- Lạc sống (ถั่วลิสงดิบ, thua lisong dip): quầy hàng khô ở chợ tươi, hoặc Tops.
+- Hành khô (หอมแดง, hom daeng) và hành lá (ต้นหอม, ton hom): chợ nào cũng có.
+- Hạt nêm: quầy hàng châu Á của Villa Market, hoặc cửa hàng đồ Việt. Thay thế: bột nêm kiểu Thái (ผงปรุงรส).
+
+**Pháp (Dordogne)**
+- Móng giò lợn: quầy thịt (boucherie).
+- Lạc sống (cacahuètes crues): quầy thực phẩm khô hoặc quầy hữu cơ. Thay thế để lấy vị: hạt điều, cho vào muộn trong lúc nấu, như phần mẹo đã ghi.
+- Hành khô và hành lá: quầy rau củ quả.
+- Hạt nêm: cửa hàng châu Á. Thay thế: muối và bột nêm gà (bouillon en poudre).

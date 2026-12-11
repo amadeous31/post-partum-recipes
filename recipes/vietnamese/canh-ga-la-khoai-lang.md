@@ -4,6 +4,7 @@ cuisine: vietnamese
 native_name: Canh gà nấu lá khoai lang
 title_en: Gentle Ginger Chicken Soup with Sweet Potato Leaves
 title_fr: Soupe douce de poulet au gingembre et feuilles de patate douce
+title_vi: Canh gà nấu lá khoai lang
 tags: [soup, chicken, meat, warming, recovery]
 prep_minutes: 15
 cook_minutes: 30
@@ -136,3 +137,63 @@ Le gingembre et un bouillon chaud sont traditionnellement donnés après la nais
 - Jeunes épinards en branches ou jeunes feuilles de blettes : rayon fruits et légumes. Ils remplacent les feuilles de patate douce. Les épinards tombent en 1 minute, donc les ajouter à la fin.
 - Gingembre frais : rayon fruits et légumes de n'importe quel supermarché. Choisir des racines fermes et lisses.
 - Nuoc-mâm doux : rayon produits du monde ou épicerie asiatique à Périgueux ou Bergerac, ou en ligne.
+
+## VI
+
+### Tóm tắt
+Canh gà nhẹ, hơi ngọt, ninh với gừng tươi và thêm lá khoai lang non. Đây là một trong những món canh hằng ngày nhẹ nhất trong gia đình miền Bắc.
+
+### Vì sao tốt cho mẹ sau sinh
+Theo truyền thống, gừng và nước canh nóng được cho sản phụ sau sinh để làm ấm người và giúp dạ dày dễ chịu. Lá khoai lang mềm, dễ tiêu, giàu sắt và vitamin C. Thịt gà cung cấp protein với ít chất béo, và nước canh là cách đơn giản để bổ sung nước.
+
+### Nguyên liệu
+- 300 g ức gà hoặc đùi gà không da (hoặc 250 g thịt lợn băm nạc, xem Mẹo)
+- 40 g gừng tươi, thái 6 lát mỏng và đập dập nhẹ
+- 1,2 lít nước lạnh
+- 1 thìa canh nước mắm nhạt, pha với 2 thìa canh nước
+- 1 thìa cà phê muối biển mịn
+- 150 g lá khoai lang hoặc phak wan ban
+- 2 cây hành lá, thái vòng mỏng
+- Một chút tiêu trắng xay
+
+### Dụng cụ
+- Nồi vừa có nắp (3 lít)
+- Thìa kim loại hoặc thìa vớt bọt
+- Thớt và dao sắc
+- Hai dĩa, để xé thịt gà
+- Rổ, để rửa lá
+- Môi múc canh
+
+### Cách làm
+1. Rửa gà dưới vòi nước lạnh và thấm khô bằng giấy thấm dầu. Cho gà vào nồi cùng 1,2 lít nước lạnh.
+2. Đun nước sôi, lửa vừa đến to.
+3. Vớt bọt xám trên mặt bằng thìa, rồi thả gừng vào.
+4. Hạ lửa, đun liu riu với nắp đậy hờ trong 20 phút. Gà chín khi phần giữa không còn hồng.
+5. Vớt gà ra thớt để nguội 5 phút.
+6. Trong lúc đó, nhặt lá non và phần ngọn của lá khoai lang. Bỏ cuống to, rồi rửa kỹ lá.
+7. Xé gà thành miếng vừa ăn bằng hai dĩa.
+8. Cho nước mắm đã pha loãng và muối vào nước canh, khuấy đều. Nếm thử, thêm chút muối nếu cần.
+9. Cho gà trở lại nồi và đun canh sôi nhẹ.
+10. Cho lá vào và nấu 2 phút, đến khi lá xanh tươi.
+11. Tắt bếp. Rắc hành lá và một chút tiêu trắng lên trên.
+
+### Mẹo
+- Để nước canh đậm hơn, dùng gà có xương và ninh 35 phút. Vớt xương ra trước khi cho lá.
+- Phiên bản thịt lợn nạc: thay gà bằng 250 g thịt lợn băm nạc. Vo thành viên nhỏ, thả vào nước sôi, nấu 5 phút rồi mới cho lá.
+- Đừng nấu lá quá lâu, nếu không lá mất màu và nhớt.
+- Có thể để trong tủ lạnh tối đa 1 ngày. Khi hâm lại, cho thêm lá tươi.
+
+### Mua ở đâu
+**Bangkok**
+- Ức gà (อกไก่, ok kai): quầy gà ở chợ tươi (talat sot), hoặc quầy thịt gà tươi ở Tops hoặc Villa Market.
+- Lá khoai lang (ใบมันเทศ, bai man thet): quầy rau lá bất kỳ ở talat sot.
+- Phak wan ban (ผักหวานบ้าน): talat sot, theo mùa. Nếu không có, dùng lá khoai lang.
+- Gừng già (ขิงแก่, khing kae): talat sot, hoặc quầy rau củ của Tops.
+- Hành lá (ต้นหอม, ton hom): quầy rau bất kỳ ở chợ.
+- Nước mắm nhạt (น้ำปลา, nam pla): quầy nước chấm ở Tops, Lotus's hoặc Gourmet Market.
+
+**Pháp (Dordogne)**
+- Ức gà hoặc đùi gà không da, rút xương (blanc de poulet sans peau, ou cuisse désossée): quầy gia cầm (rayon volaille) của Leclerc, Carrefour hoặc Intermarché, hoặc người bán thịt ở địa phương.
+- Rau bina non hoặc cải cầu non (jeunes épinards en branches ou jeunes feuilles de blettes): quầy rau củ (rayon fruits et légumes). Chúng thay cho lá khoai lang. Rau bina chín trong khoảng 1 phút nên thả vào cuối cùng.
+- Gừng tươi: quầy rau củ của bất kỳ siêu thị nào. Chọn củ chắc và trơn.
+- Nước mắm nhạt (nuoc-mâm doux): quầy đồ thế giới (rayon produits du monde) hoặc cửa hàng châu Á ở Périgueux hoặc Bergerac, hoặc mua online.

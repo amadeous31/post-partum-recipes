@@ -4,6 +4,7 @@ cuisine: chinese
 native_name: 香菇小白菜蛋花汤
 title_en: Shiitake, Bok Choy and Egg Drop Broth
 title_fr: Bouillon de shiitakés, pak-choï et filaments d'œuf
+title_vi: Canh nấm hương, cải thìa và trứng hoa
 tags: [soup, egg, digestion, recovery]
 prep_minutes: 10
 cook_minutes: 12
@@ -148,3 +149,69 @@ L'œuf est une protéine complète et une source de choline, traditionnellement 
 - Sauce soja faible en sel : rayon produits du monde ou épicerie asiatique.
 - Ciboule (oignons nouveaux) : rayon fruits et légumes.
 - Gingembre frais : rayon fruits et légumes.
+
+## VI
+
+### Tóm tắt
+Canh nhẹ, đậm vị, gồm nấm hương, cải thìa non và những sợi trứng đánh tan. Món này mất khoảng 20 phút từ đầu đến cuối và là một trong những món canh nhanh nhất để nấu.
+
+### Vì sao tốt cho mẹ sau sinh
+Trứng là nguồn đạm hoàn chỉnh và có nhiều choline. Theo truyền thống, choline được coi trọng vì giúp mẹ có sức và có đủ sữa. Nấm hương tạo vị ngọt đậm mà không cần nhiều muối, còn cải thìa cung cấp canxi và vitamin C. Gừng được dùng để làm ấm cơ thể. Canh nhẹ nên hợp với mẹ đang mệt và ăn không ngon miệng.
+
+### Nguyên liệu
+- 1 lít nước dùng gà nhạt (không muối hoặc ít muối), hoặc nước dùng rau củ
+- 100 g nấm hương tươi, bỏ cuống, thái lát mỏng phần mũ
+- 200 g cải thìa non (小白菜), tách lá và rửa sạch
+- 2 quả trứng gà
+- 15 g gừng tươi, thái sợi nhỏ
+- 1/2 thìa cà phê muối mịn, cộng thêm một chút muối để đánh trứng
+- 1 thìa cà phê xì dầu ít natri
+- 1 cọng hành lá, thái nhỏ
+- Một chút tiêu trắng xay
+
+### Dụng cụ
+- Nồi vừa có nắp (2 lít)
+- Thớt và dao sắc
+- Bát nhỏ và chiếc nĩa, để đánh trứng
+- Muôi múc canh
+- Đũa hoặc thìa gỗ, để khuấy trứng vào canh
+- Bát ăn canh
+
+### Cách làm
+1. Cắt phần mũ nấm hương thành lát mỏng. Cắt cải thìa non thành khúc 4 cm, tách riêng cuống và lá.
+2. Trong bát nhỏ, đánh tan trứng với một chút muối cho đến khi mịn.
+3. Đun nước dùng và sợi gừng trong nồi trên lửa vừa, đến khi sôi nhẹ.
+4. Cho nấm hương vào, nấu lửa nhỏ 8 phút.
+5. Cho cuống cải thìa vào nấu 1 phút, rồi cho lá vào nấu thêm 1 phút, đến khi cải mềm nhưng vẫn xanh tươi.
+6. Vặn nhỏ lửa, để nước dùng chỉ sôi lăn tăn.
+7. Nêm muối và xì dầu, rồi nếm thử.
+8. Dùng đũa khuấy nhẹ nước canh theo một chiều để tạo thành vòng xoáy.
+9. Rót trứng đánh tan thành một dòng mỏng vào canh, vừa rót vừa khuấy chậm. Trứng sẽ tạo thành sợi mịn.
+10. Để trứng đông trong 30 giây mà không khuấy, rồi tắt bếp.
+11. Múc canh ra bát, rắc hành lá và một chút tiêu trắng.
+
+### Mẹo
+- Rót trứng từ từ. Dòng mỏng sẽ tạo sợi mịn; rót nhanh sẽ bị vón cục.
+- Không đun sôi canh sau khi cho trứng vào, nếu không trứng sẽ bị dai.
+- Muốn nước dùng đậm hơn, dùng nước dùng gà nấu tại nhà.
+- Có thể dùng nấm hương khô thay nấm tươi. Ngâm 4 cái nấm khô trong nước ấm 30 phút, rồi thái lát và dùng cả nước ngâm nấm đã lọc sạch.
+- Nên ăn ngay trong ngày để canh giữ được độ ngon.
+
+### Mua ở đâu
+**Bangkok**
+- Nấm hương tươi (เห็ดหอม, het hom): quầy rau củ của Tops hoặc Gourmet Market, hoặc quầy nấm ở chợ tươi (talat sot).
+- Cải thìa non (ผักกวางตุ้งเล็ก, phak kwang tung lek): chợ tươi (talat sot), Tops hoặc Villa Market.
+- Trứng gà thả vườn (ไข่ไก่, khai kai): quầy trứng của Tops, Villa Market hoặc Gourmet Market.
+- Nước dùng gà nhạt: tự nấu, hoặc bột nước dùng không muối ở quầy gia vị của Tops hoặc Villa Market.
+- Gừng tươi (ขิงแก่, khing kae): chợ tươi (talat sot), hoặc quầy rau củ tươi của Tops.
+- Xì dầu ít natri: Villa Market hoặc Gourmet Market, hoặc cửa hàng Trung Quốc ở Yaowarat.
+- Hành lá (ต้นหอม, ton hom): bất kỳ sạp chợ nào.
+
+**Pháp (Dordogne)**
+- Nấm hương tươi (shiitakés frais): quầy rau củ quả (rayon fruits et légumes) của Leclerc hoặc Carrefour (đôi khi ở khu rau châu Á), hoặc cửa hàng châu Á ở Périgueux hoặc Bergerac. Thay thế: nấm mỡ Paris (champignons de Paris), cộng thêm 4 cái nấm hương khô đã ngâm nở.
+- Cải thìa non (pak-choï, nhỏ): quầy rau củ quả, hoặc cửa hàng châu Á. Thay thế: lá cải cầu vồng (blettes) non hoặc cải thảo (chou chinois).
+- Trứng trang trại (œufs fermiers): quầy trứng của bất kỳ siêu thị nào, hoặc mua từ trang trại địa phương.
+- Nước dùng gà hoặc rau củ không thêm muối: quầy thực phẩm khô (rayon épicerie).
+- Xì dầu ít muối: quầy thực phẩm thế giới (rayon produits du monde) hoặc cửa hàng châu Á.
+- Hành lá (ciboule, oignons nouveaux): quầy rau củ quả.
+- Gừng tươi: quầy rau củ quả.

@@ -6,6 +6,7 @@ window.RECIPES = [
   "native_name": "黑豆小米红枣粥",
   "title_en": "Black Bean, Millet and Red Date Porridge",
   "title_fr": "Bouillie de haricots noirs, millet et jujubes",
+  "title_vi": "Cháo đậu đen, kê và táo đỏ",
   "tags": [
    "porridge",
    "vegetarian",
@@ -136,6 +137,63 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Cháo đặc và sánh, nấu từ đậu đen, kê vàng và táo đỏ. Táo đỏ làm cháo có vị ngọt tự nhiên nên không cần thêm đường. Món này hợp để ăn sáng hoặc ăn xế.</p>",
+   "summary_text": "Cháo đặc và sánh, nấu từ đậu đen, kê vàng và táo đỏ. Táo đỏ làm cháo có vị ngọt tự nhiên nên không cần thêm đường. Món này hợp để ăn sáng hoặc ăn xế.",
+   "why": "<p>Theo y học cổ truyền, đậu đen giúp bổ thận và bổ huyết, đồng thời là nguồn sắt và khoáng chất tốt. Kê là loại ngũ cốc mềm, dễ tiêu. Táo đỏ thêm vị ngọt và tính ấm. Cháo nóng cũng là cách đơn giản để mẹ uống thêm nước giữa các lần cho con bú.</p>",
+   "ingredients": [
+    "80 g đậu đen, ngâm qua đêm (ít nhất 8 tiếng) rồi vớt ra",
+    "60 g kê vàng đã bóc vỏ (hoặc yến mạch cán dẹt)",
+    "6 quả táo đỏ khô, bỏ hạt và chẻ đôi",
+    "1,5 lít nước, thêm nước để pha loãng"
+   ],
+   "ingredients_text": "80 g đậu đen, ngâm qua đêm (ít nhất 8 tiếng) rồi vớt ra | 60 g kê vàng đã bóc vỏ (hoặc yến mạch cán dẹt) | 6 quả táo đỏ khô, bỏ hạt và chẻ đôi | 1,5 lít nước, thêm nước để pha loãng",
+   "equipment": [
+    "Nồi nặng đáy có nắp (3 lít), để cháo không bị dính đáy",
+    "Muôi gỗ",
+    "Rây lọc",
+    "Tô lớn, để ngâm đậu qua đêm",
+    "Muôi múc",
+    "Bát ăn"
+   ],
+   "steps": [
+    "Tối hôm trước, cho đậu đen vào tô lớn, đổ nước lạnh ngập đậu. Để ngâm qua đêm.",
+    "Vớt đậu ra và rửa lại dưới vòi nước lạnh.",
+    "Cho kê vào rây, rửa dưới nước lạnh rồi để ráo.",
+    "Cho đậu và 1,5 lít nước vào nồi. Đun sôi với lửa vừa to.",
+    "Vặn nhỏ lửa, đậy nắp, hầm 30 phút cho đến khi đậu bắt đầu mềm.",
+    "Cho kê và táo đỏ vào. Khuấy đều.",
+    "Hầm lửa nhỏ, để nắp hé, khoảng 15 đến 20 phút. Cứ vài phút lại khuấy một lần để cháo không cháy đáy.",
+    "Khi đậu đã mềm và cháo đặc, sánh, nếm thử.",
+    "Nếu cháo quá đặc, thêm một chút nước sôi rồi khuấy đều.",
+    "Múc ra bát và ăn khi còn ấm."
+   ],
+   "tips": [
+    "Ngâm đậu qua đêm giúp rút ngắn thời gian nấu và dễ tiêu hơn. Thời gian ngâm không tính vào thời gian chuẩn bị ở trên.",
+    "Dùng nồi nặng đáy và lửa nhỏ. Đậu đen dễ bị cháy đáy.",
+    "Muốn làm nhanh hơn, dùng cùng lượng đậu nhưng hầm 45 phút trước khi cho kê.",
+    "Bảo quản được 2 ngày trong tủ lạnh. Khi hâm lại, thêm một chút nước sôi."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Đậu đen khô (ถั่วดำ, thua dam): quầy đồ khô ở Tops hoặc Villa Market, hoặc sạp đồ khô ở chợ tươi (talat sot).",
+      "Kê vàng đã bóc vỏ (ข้าวฟ่างเหลือง, khao fang lueang): cửa hàng đồ khô ở Yaowarat, hoặc Gourmet Market. Nếu không có, dùng yến mạch cán dẹt.",
+      "Yến mạch cán dẹt (ข้าวโอ๊ต, khao o): quầy bữa sáng ở Tops, Lotus's hoặc Villa Market.",
+      "Táo đỏ khô (พุทราจีนแห้ง, phutsa chin haeng): cửa hàng thuốc bắc ở Yaowarat, hoặc quầy đồ khô ở Tops."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Đậu đen khô (haricots noirs secs): quầy épicerie, hoặc quầy légumes secs ở Carrefour, Leclerc hay Intermarché. Loại hữu cơ ở quầy bio.",
+      "Kê hạt (millet en grains): quầy bio hoặc quầy épicerie ở Carrefour hay Leclerc. Thay thế: yến mạch cán dẹt (flocons d'avoine), ở quầy bữa sáng (rayon petit-déjeuner).",
+      "Táo đỏ khô (jujubes séchés, dattes chinoises): cửa hàng châu Á ở Périgueux hoặc Bergerac, hoặc mua online. Thay thế: 4 quả chà là khô đã bỏ hạt, ở quầy trái cây khô (rayon fruits secs)."
+     ]
+    }
+   ]
   }
  },
  {
@@ -144,6 +202,7 @@ window.RECIPES = [
   "native_name": "小米粥",
   "title_en": "Millet Porridge with Red Dates",
   "title_fr": "Bouillie de millet aux jujubes et aux baies de goji",
+  "title_vi": "Cháo kê táo đỏ",
   "tags": [
    "porridge",
    "carbs",
@@ -298,6 +357,73 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Cháo ngọt nấu lâu từ kê, gạo đen, lạc và đậu đỏ, có vị táo đỏ, gừng, kỷ tử và một ít đường đỏ. Món này thường được gọi là &quot;cháo ở cữ&quot;, ăn vào bữa sáng hoặc ăn xế.</p>",
+   "summary_text": "Cháo ngọt nấu lâu từ kê, gạo đen, lạc và đậu đỏ, có vị táo đỏ, gừng, kỷ tử và một ít đường đỏ. Món này thường được gọi là \"cháo ở cữ\", ăn vào bữa sáng hoặc ăn xế.",
+   "why": "<p>Cháo mềm, dễ tiêu và nhẹ bụng trong vài ngày đầu sau sinh. Kê và gạo đen cho năng lượng từ từ nhờ ngũ cốc nguyên hạt, còn lạc thêm đạm và chất béo. Theo truyền thống, táo đỏ và đường đỏ là thực phẩm có vị ngọt và tính ấm.</p>",
+   "ingredients": [
+    "50 g kê (khoảng 1/4 cốc)",
+    "50 g gạo đen hoặc gạo nếp đen",
+    "50 g lạc sống còn vỏ lụa",
+    "50 g đậu đỏ (đậu azuki)",
+    "1,5 đến 2 lít nước (6 đến 8 cốc)",
+    "12 quả táo đỏ",
+    "20 g long nhãn khô (tùy chọn)",
+    "2 lát gừng tươi",
+    "15 g kỷ tử khô",
+    "30 g đường đỏ, tùy khẩu vị (tùy chọn)"
+   ],
+   "ingredients_text": "50 g kê (khoảng 1/4 cốc) | 50 g gạo đen hoặc gạo nếp đen | 50 g lạc sống còn vỏ lụa | 50 g đậu đỏ (đậu azuki) | 1,5 đến 2 lít nước (6 đến 8 cốc) | 12 quả táo đỏ | 20 g long nhãn khô (tùy chọn) | 2 lát gừng tươi | 15 g kỷ tử khô | 30 g đường đỏ, tùy khẩu vị (tùy chọn)",
+   "equipment": [
+    "Nồi nặng đáy có nắp (khoảng 4 lít), đáy dày để cháo không bị dính. Nồi đất kiểu Trung Quốc là lựa chọn truyền thống; nồi nấu chậm để chế độ nhỏ cũng dùng được",
+    "Rây mịn, để rửa ngũ cốc",
+    "Tô lớn, để ngâm",
+    "Thìa gỗ hoặc muôi",
+    "Bát nhỏ để đựng cháo"
+   ],
+   "steps": [
+    "Rửa kê, gạo đen, lạc và đậu đỏ, rồi cho vào nồi nặng đáy với 1,5 đến 2 lít nước.",
+    "Ngâm 1 đến 2 tiếng, hoặc qua đêm.",
+    "Bổ đôi táo đỏ, bỏ hạt, rồi cho táo, long nhãn và gừng vào nồi.",
+    "Đun sôi, đậy nắp, vặn nhỏ lửa và hầm 1 tiếng, không khuấy.",
+    "Tắt bếp và để cháo nghỉ, đậy nắp, trong 1 tiếng.",
+    "Cho kỷ tử và đường đỏ vào, đun sôi lại rồi nấu thêm 10 đến 15 phút cho cháo sánh.",
+    "Múc ra ăn nóng."
+   ],
+   "tips": [
+    "Trong lúc nấu, để nắp hé một chút để cháo không trào ra ngoài.",
+    "Thêm nước nếu muốn cháo loãng hơn, bớt nước nếu muốn cháo đặc hơn.",
+    "Ngâm qua đêm giúp rút ngắn thời gian nấu.",
+    "Nếu trong nhà có người bị tiểu đường, giảm hoặc bỏ đường đỏ và táo đỏ.",
+    "Bảo quản đồ ăn thừa tối đa 2 ngày trong tủ lạnh. Khi hâm lại, thêm một chút nước.",
+    "Phiên bản nhẹ hơn: giảm một nửa đường đỏ (15 g) hoặc bỏ hẳn. Táo đỏ và long nhãn đã đủ ngọt.",
+    "Nếu khó tìm gạo đen hoặc đậu azuki, dùng gạo lứt và đậu đỏ khô. Cháo sẽ bớt sẫm màu nhưng vẫn ngon."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Kê vàng (ข้าวฟ่าง, khao fang): Tops, Gourmet Market, hoặc các sạp đồ khô ở chợ tươi.",
+      "Gạo nếp đen (ข้าวเหนียวดำ, khao niao dam): Tops, Villa Market, hoặc cửa hàng tạp hóa ở Yaowarat.",
+      "Lạc sống còn vỏ lụa (ถั่วลิสงดิบ, thua lisong dip): sạp đồ khô ở chợ tươi, hoặc Tops.",
+      "Đậu đỏ azuki (ถั่วแดง, thua daeng): cửa hàng đồ khô ở Yaowarat, hoặc Tops.",
+      "Táo đỏ (พุทราจีนแห้ง, phutsa chin haeng) và kỷ tử (เก๋ากี้, kao kao): cửa hàng thuốc bắc ở Yaowarat.",
+      "Long nhãn khô (ลำไยแห้ง, lam yai haeng): Yaowarat hoặc cửa hàng thuốc bắc."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Kê: quầy bio hoặc quầy ngũ cốc (rayon céréales) của Carrefour hoặc Leclerc. Thay thế: yến mạch cán dẹt (flocons d'avoine), theo gợi ý trong thực đơn 30 ngày.",
+      "Gạo đen: cửa hàng châu Á hoặc cửa hàng bio. Thay thế: gạo lứt (riz complet).",
+      "Lạc sống còn vỏ lụa (cacahuètes crues avec la peau): quầy đồ khô (rayon épicerie sèche) hoặc quầy bio.",
+      "Đậu azuki (haricots azuki): cửa hàng châu Á hoặc cửa hàng bio. Thay thế: đậu đỏ khô (haricots rouges secs).",
+      "Long nhãn khô: cửa hàng châu Á. Không bắt buộc, có thể bỏ.",
+      "Táo đỏ và kỷ tử: xem phần thay thế trong Mẹo ở trên."
+     ]
+    }
+   ]
   }
  },
  {
@@ -306,6 +432,7 @@ window.RECIPES = [
   "native_name": "香菇小白菜蛋花汤",
   "title_en": "Shiitake, Bok Choy and Egg Drop Broth",
   "title_fr": "Bouillon de shiitakés, pak-choï et filaments d'œuf",
+  "title_vi": "Canh nấm hương, cải thìa và trứng hoa",
   "tags": [
    "soup",
    "egg",
@@ -464,6 +591,77 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Canh nhẹ, đậm vị, gồm nấm hương, cải thìa non và những sợi trứng đánh tan. Món này mất khoảng 20 phút từ đầu đến cuối và là một trong những món canh nhanh nhất để nấu.</p>",
+   "summary_text": "Canh nhẹ, đậm vị, gồm nấm hương, cải thìa non và những sợi trứng đánh tan. Món này mất khoảng 20 phút từ đầu đến cuối và là một trong những món canh nhanh nhất để nấu.",
+   "why": "<p>Trứng là nguồn đạm hoàn chỉnh và có nhiều choline. Theo truyền thống, choline được coi trọng vì giúp mẹ có sức và có đủ sữa. Nấm hương tạo vị ngọt đậm mà không cần nhiều muối, còn cải thìa cung cấp canxi và vitamin C. Gừng được dùng để làm ấm cơ thể. Canh nhẹ nên hợp với mẹ đang mệt và ăn không ngon miệng.</p>",
+   "ingredients": [
+    "1 lít nước dùng gà nhạt (không muối hoặc ít muối), hoặc nước dùng rau củ",
+    "100 g nấm hương tươi, bỏ cuống, thái lát mỏng phần mũ",
+    "200 g cải thìa non (小白菜), tách lá và rửa sạch",
+    "2 quả trứng gà",
+    "15 g gừng tươi, thái sợi nhỏ",
+    "1/2 thìa cà phê muối mịn, cộng thêm một chút muối để đánh trứng",
+    "1 thìa cà phê xì dầu ít natri",
+    "1 cọng hành lá, thái nhỏ",
+    "Một chút tiêu trắng xay"
+   ],
+   "ingredients_text": "1 lít nước dùng gà nhạt (không muối hoặc ít muối), hoặc nước dùng rau củ | 100 g nấm hương tươi, bỏ cuống, thái lát mỏng phần mũ | 200 g cải thìa non (小白菜), tách lá và rửa sạch | 2 quả trứng gà | 15 g gừng tươi, thái sợi nhỏ | 1/2 thìa cà phê muối mịn, cộng thêm một chút muối để đánh trứng | 1 thìa cà phê xì dầu ít natri | 1 cọng hành lá, thái nhỏ | Một chút tiêu trắng xay",
+   "equipment": [
+    "Nồi vừa có nắp (2 lít)",
+    "Thớt và dao sắc",
+    "Bát nhỏ và chiếc nĩa, để đánh trứng",
+    "Muôi múc canh",
+    "Đũa hoặc thìa gỗ, để khuấy trứng vào canh",
+    "Bát ăn canh"
+   ],
+   "steps": [
+    "Cắt phần mũ nấm hương thành lát mỏng. Cắt cải thìa non thành khúc 4 cm, tách riêng cuống và lá.",
+    "Trong bát nhỏ, đánh tan trứng với một chút muối cho đến khi mịn.",
+    "Đun nước dùng và sợi gừng trong nồi trên lửa vừa, đến khi sôi nhẹ.",
+    "Cho nấm hương vào, nấu lửa nhỏ 8 phút.",
+    "Cho cuống cải thìa vào nấu 1 phút, rồi cho lá vào nấu thêm 1 phút, đến khi cải mềm nhưng vẫn xanh tươi.",
+    "Vặn nhỏ lửa, để nước dùng chỉ sôi lăn tăn.",
+    "Nêm muối và xì dầu, rồi nếm thử.",
+    "Dùng đũa khuấy nhẹ nước canh theo một chiều để tạo thành vòng xoáy.",
+    "Rót trứng đánh tan thành một dòng mỏng vào canh, vừa rót vừa khuấy chậm. Trứng sẽ tạo thành sợi mịn.",
+    "Để trứng đông trong 30 giây mà không khuấy, rồi tắt bếp.",
+    "Múc canh ra bát, rắc hành lá và một chút tiêu trắng."
+   ],
+   "tips": [
+    "Rót trứng từ từ. Dòng mỏng sẽ tạo sợi mịn; rót nhanh sẽ bị vón cục.",
+    "Không đun sôi canh sau khi cho trứng vào, nếu không trứng sẽ bị dai.",
+    "Muốn nước dùng đậm hơn, dùng nước dùng gà nấu tại nhà.",
+    "Có thể dùng nấm hương khô thay nấm tươi. Ngâm 4 cái nấm khô trong nước ấm 30 phút, rồi thái lát và dùng cả nước ngâm nấm đã lọc sạch.",
+    "Nên ăn ngay trong ngày để canh giữ được độ ngon."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Nấm hương tươi (เห็ดหอม, het hom): quầy rau củ của Tops hoặc Gourmet Market, hoặc quầy nấm ở chợ tươi (talat sot).",
+      "Cải thìa non (ผักกวางตุ้งเล็ก, phak kwang tung lek): chợ tươi (talat sot), Tops hoặc Villa Market.",
+      "Trứng gà thả vườn (ไข่ไก่, khai kai): quầy trứng của Tops, Villa Market hoặc Gourmet Market.",
+      "Nước dùng gà nhạt: tự nấu, hoặc bột nước dùng không muối ở quầy gia vị của Tops hoặc Villa Market.",
+      "Gừng tươi (ขิงแก่, khing kae): chợ tươi (talat sot), hoặc quầy rau củ tươi của Tops.",
+      "Xì dầu ít natri: Villa Market hoặc Gourmet Market, hoặc cửa hàng Trung Quốc ở Yaowarat.",
+      "Hành lá (ต้นหอม, ton hom): bất kỳ sạp chợ nào."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Nấm hương tươi (shiitakés frais): quầy rau củ quả (rayon fruits et légumes) của Leclerc hoặc Carrefour (đôi khi ở khu rau châu Á), hoặc cửa hàng châu Á ở Périgueux hoặc Bergerac. Thay thế: nấm mỡ Paris (champignons de Paris), cộng thêm 4 cái nấm hương khô đã ngâm nở.",
+      "Cải thìa non (pak-choï, nhỏ): quầy rau củ quả, hoặc cửa hàng châu Á. Thay thế: lá cải cầu vồng (blettes) non hoặc cải thảo (chou chinois).",
+      "Trứng trang trại (œufs fermiers): quầy trứng của bất kỳ siêu thị nào, hoặc mua từ trang trại địa phương.",
+      "Nước dùng gà hoặc rau củ không thêm muối: quầy thực phẩm khô (rayon épicerie).",
+      "Xì dầu ít muối: quầy thực phẩm thế giới (rayon produits du monde) hoặc cửa hàng châu Á.",
+      "Hành lá (ciboule, oignons nouveaux): quầy rau củ quả.",
+      "Gừng tươi: quầy rau củ quả."
+     ]
+    }
+   ]
   }
  },
  {
@@ -472,6 +670,7 @@ window.RECIPES = [
   "native_name": "麻油猪肝",
   "title_en": "Sesame Oil Pork Liver with Ginger",
   "title_fr": "Foie de porc sauté au gingembre et à l'huile de sésame",
+  "title_vi": "Gan lợn xào dầu vừng gừng",
   "tags": [
    "main",
    "pork",
@@ -632,6 +831,76 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Những lát gan lợn mỏng được xào nhanh với gừng trong dầu vừng và một chút rượu gạo. Đây là món truyền thống giàu sắt cho những tuần sau sinh, chỉ mất khoảng mười phút để nấu.</p>",
+   "summary_text": "Những lát gan lợn mỏng được xào nhanh với gừng trong dầu vừng và một chút rượu gạo. Đây là món truyền thống giàu sắt cho những tuần sau sinh, chỉ mất khoảng mười phút để nấu.",
+   "why": "<p>Gan là nguồn sắt dồi dào, và sắt rất quan trọng sau khi mất máu lúc sinh. Theo truyền thống, người ta ăn gan cùng gừng và dầu vừng, đều là thức ăn có tính ấm. Gừng cũng được dùng trong nhiều món ăn ở cữ để giúp dạ dày dễ chịu. Gan có nhiều cholesterol nên không nên ăn mỗi ngày.</p>",
+   "ingredients": [
+    "225 g gan lợn",
+    "3 thìa cà phê rượu gạo Thiệu Hưng (Shaoxing), chia làm 2 phần (2 thìa cà phê để ướp, 1 thìa cà phê cho chảo)",
+    "1 thìa cà phê xì dầu nhạt",
+    "1/4 thìa cà phê muối, cộng thêm một chút muối để nếm",
+    "1/4 thìa cà phê tiêu trắng",
+    "2 thìa cà phê bột năng (bột ngô)",
+    "30 g gừng tươi, thái sợi mỏng",
+    "2 thìa canh dầu vừng",
+    "1 thìa canh dầu ăn không mùi",
+    "2 cọng hành lá, cắt khúc ngắn"
+   ],
+   "ingredients_text": "225 g gan lợn | 3 thìa cà phê rượu gạo Thiệu Hưng (Shaoxing), chia làm 2 phần (2 thìa cà phê để ướp, 1 thìa cà phê cho chảo) | 1 thìa cà phê xì dầu nhạt | 1/4 thìa cà phê muối, cộng thêm một chút muối để nếm | 1/4 thìa cà phê tiêu trắng | 2 thìa cà phê bột năng (bột ngô) | 30 g gừng tươi, thái sợi mỏng | 2 thìa canh dầu vừng | 1 thìa canh dầu ăn không mùi | 2 cọng hành lá, cắt khúc ngắn",
+   "equipment": [
+    "Chảo (wok) hoặc chảo rán to",
+    "Nồi nước vừa, để chần gan",
+    "Muôi có lỗ hoặc rây nhỏ, để vớt gan ra khỏi nước",
+    "Dao sắc và thớt, để thái gan thật mỏng",
+    "Hai bát: một bát để ngâm, một bát để ướp"
+   ],
+   "steps": [
+    "Rửa gan, ngâm ngập nước lạnh 15 phút để máu ra bớt.",
+    "Vớt gan, đổ bỏ nước, rồi thái gan thành lát dày khoảng 4 mm.",
+    "Trộn gan với 2 thìa cà phê rượu, xì dầu, 1/4 thìa cà phê muối, tiêu trắng và bột năng, để yên 10 phút.",
+    "Đun sôi nhẹ một nồi nước, thả gan vào trong 30 giây, rồi vớt ra và rửa dưới nước lạnh.",
+    "Đun dầu vừng và dầu ăn trong chảo trên lửa vừa nhỏ. Cho gừng vào xào khoảng 1 phút, đến khi thơm.",
+    "Vặn lửa vừa to, cho gan vào xào khoảng 1 phút, đến khi vừa chín tới.",
+    "Đổ 1 thìa cà phê rượu còn lại vào, đảo một lần, rồi cho hành lá vào.",
+    "Nêm thêm một chút muối nếu cần, rồi ăn nóng ngay."
+   ],
+   "tips": [
+    "Chỉ nấu gan đến khi giữa miếng không còn hồng. Gan chín quá sẽ dai.",
+    "Ăn kèm rau xanh như cải thìa hoặc rau bina (cải bó xôi). Vitamin C trong rau giúp cơ thể hấp thu sắt từ gan.",
+    "Hàm lượng sắt thay đổi tùy công thức. Một ước tính trên mạng cho một món canh gan tương tự là khoảng 18 mg mỗi khẩu phần.",
+    "Đừng để dầu vừng bốc khói. Giữ lửa vừa phải.",
+    "Nếu mẹ bị cholesterol cao hoặc thiếu máu, hãy hỏi ý kiến bác sĩ trước khi ăn món này thường xuyên.",
+    "Phiên bản nhẹ hơn: dùng 1 thìa canh dầu vừng thay vì 2, và bỏ dầu ăn. Chảo chống dính nóng sẽ giúp nấu với rất ít mỡ.",
+    "Nếu không có gan lợn, có thể thay bằng gan gà. Xào ngắn hơn, khoảng 30 giây mỗi mặt.",
+    "Ở Pháp, nếu khó tìm rượu Thiệu Hưng, dùng rượu xérès khô thay thế."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Gan lợn (ตับหมู, tap mu): quầy thịt ở chợ tươi (talat sot), hoặc quầy thịt tươi của Tops hoặc Lotus's. Mua tươi trong ngày.",
+      "Gừng già (ขิงแก่, khing kae): bất kỳ chợ tươi nào.",
+      "Dầu mè (น้ำมันงา, nam man nga): Tops hoặc Lotus's.",
+      "Rượu gạo Thiệu Hưng (Shaoxing): Tops, Villa Market hoặc cửa hàng tạp hóa ở Yaowarat.",
+      "Xì dầu nhạt (ซีอิ๊วขาว, si-iu khao): bất kỳ siêu thị nào.",
+      "Cải thìa non (pak choi, ผักกวางตุ้ง): chợ tươi và Tops.",
+      "Tiêu trắng (พริกไทยขาว, phrik thai khao): bất kỳ siêu thị nào."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Gan lợn: hàng thịt (boucherie), hoặc quầy thịt tươi của siêu thị. Hỏi mua gan lợn tươi (foie de porc), không phải gan ngỗng (foie gras). Thay thế: gan gà.",
+      "Dầu mè: quầy thực phẩm thế giới (rayon produits du monde).",
+      "Bột năng (fécule de maïs, Maïzena): quầy làm bánh (rayon pâtisserie).",
+      "Tiêu trắng (poivre blanc): quầy gia vị (rayon épices). Thay thế: tiêu đen, cay hơn.",
+      "Rượu gạo Thiệu Hưng (Shaoxing): cửa hàng châu Á. Thay thế: rượu xérès khô.",
+      "Cải thìa non (pak choi): quầy rau củ quả (rayon fruits et légumes) của Leclerc hoặc Carrefour, thường ở khu đồ châu Á. Thay thế: rau bina (épinards)."
+     ]
+    }
+   ]
   }
  },
  {
@@ -640,6 +909,7 @@ window.RECIPES = [
   "native_name": "猪脚姜",
   "title_en": "Pork Trotters in Ginger and Black Vinegar",
   "title_fr": "Pieds de porc au gingembre et au vinaigre noir",
+  "title_vi": "Móng giò hầm gừng với giấm đen",
   "tags": [
    "stew",
    "pork",
@@ -791,6 +1061,71 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Món hầm kiểu Quảng Đông: móng giò lợn được om nhỏ lửa trong giấm đen ngọt và giấm đen, có nhiều gừng và trứng luộc. Món được nấu trước một ngày rồi hâm lại. Theo truyền thống, món này được dùng cho sản phụ trong những tuần đầu sau sinh.</p>",
+   "summary_text": "Món hầm kiểu Quảng Đông: móng giò lợn được om nhỏ lửa trong giấm đen ngọt và giấm đen, có nhiều gừng và trứng luộc. Món được nấu trước một ngày rồi hâm lại. Theo truyền thống, món này được dùng cho sản phụ trong những tuần đầu sau sinh.",
+   "why": "<p>Theo quan niệm truyền thống, gừng và giấm là thức ăn có tính ấm, và món này được cho là giúp cơ thể phục hồi sau khi sinh. Móng giò giàu collagen, khi hầm sẽ thành gelatin mềm và dẻo, còn trứng cung cấp đạm. Đây là phong tục trong gia đình, không phải phương thuốc đã được chứng minh.</p>",
+   "ingredients": [
+    "450 g gừng tươi",
+    "1,2 lít giấm đen Trung Quốc có vị ngọt (khoảng 5 cốc)",
+    "120 ml giấm đen Trung Quốc, loại Trấn Giang (Chinkiang) (1/2 cốc)",
+    "1 cái móng giò có ống chân (khoảng 1 kg), chặt miếng",
+    "2 thìa canh rượu gạo Thiệu Hưng (Shaoxing) (tùy chọn)",
+    "6 quả trứng gà",
+    "Muối, nêm theo khẩu vị"
+   ],
+   "ingredients_text": "450 g gừng tươi | 1,2 lít giấm đen Trung Quốc có vị ngọt (khoảng 5 cốc) | 120 ml giấm đen Trung Quốc, loại Trấn Giang (Chinkiang) (1/2 cốc) | 1 cái móng giò có ống chân (khoảng 1 kg), chặt miếng | 2 thìa canh rượu gạo Thiệu Hưng (Shaoxing) (tùy chọn) | 6 quả trứng gà | Muối, nêm theo khẩu vị",
+   "equipment": [
+    "Nồi đất, nồi men hoặc nồi inox, khoảng 5 lít, có nắp. Tránh nồi nhôm, nồi gang và nồi đồng vì chúng phản ứng với giấm",
+    "Chảo (wok) để rang khô gừng (hoặc chảo rán to không dầu)",
+    "Xẻng chảo hoặc thìa gỗ, để đảo gừng",
+    "Nồi nhỏ, để luộc trứng",
+    "Muôi có lỗ, để vớt móng giò và trứng",
+    "Tô lớn đựng nước đá, để làm nguội trứng"
+   ],
+   "steps": [
+    "Dùng mặt sau của thìa cạo lớp vỏ gừng, rồi rửa sạch và lau khô.",
+    "Dùng sống dao đập dẹp nhẹ từng miếng gừng, giữ miếng gừng to.",
+    "Rang khô gừng trong chảo sạch trên lửa vừa khoảng 10 phút, đảo đều, đến khi vàng nhẹ.",
+    "Cho gừng và cả hai loại giấm vào nồi đất, nồi men hoặc nồi inox, đậy nắp rồi đun sôi.",
+    "Vặn nhỏ lửa, hầm đậy nắp 90 phút.",
+    "Trong lúc đó, đổ nước lạnh ngập móng giò, đun sôi 3 phút, rồi vớt ra và rửa sạch.",
+    "Cho móng giò vào nồi giấm, hầm đậy nắp 60 đến 90 phút, đến khi đũa xuyên qua lớp da dễ dàng.",
+    "Luộc trứng 11 phút, ngâm ngay vào nước đá, rồi bóc vỏ.",
+    "Cho trứng vào nồi, đun sôi, tắt bếp và để qua đêm.",
+    "Hôm sau, đun nóng thật kỹ, nêm muối cho vừa miệng rồi ăn."
+   ],
+   "tips": [
+    "Dùng nồi đất, nồi men hoặc nồi inox. Tránh nồi nhôm, nồi gang và nồi đồng vì chúng phản ứng với giấm.",
+    "Có thể làm trước phần gừng và giấm, đậy kín rồi để trong tủ lạnh. Trước khi cho móng giò vào, đun sôi lại.",
+    "Muốn vị dịu hơn, thêm một chút đường thốt nốt hoặc đường nâu.",
+    "Món đã nấu xong giữ được khoảng 1 tuần trong tủ lạnh. Chỉ hâm phần sẽ ăn.",
+    "Rượu là tùy chọn, có thể bỏ.",
+    "Nếu mẹ có bệnh nền, hãy hỏi ý kiến bác sĩ về chế độ ăn trước.",
+    "Phiên bản nhẹ hơn: không thêm đường thốt nốt hay đường nâu, và dùng giấm đen Trấn Giang thường cho một phần chất lỏng để giảm đường. Để nguội món qua đêm, gạt bỏ lớp mỡ đã đông lại trước khi hâm, và chỉ ăn phần da với lượng nhỏ.",
+    "Nếu ở Pháp khó tìm rượu Thiệu Hưng, dùng rượu xérès khô thay thế. Dù sao rượu cũng không bắt buộc."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Móng giò có ống chân (ขาหมู, kha mu): người bán thịt ở bất kỳ chợ tươi (talat sot) nào, hoặc quầy thịt của Tops hoặc Lotus's.",
+      "Gừng già khoảng 450 g (ขิงแก่, khing kae): bất kỳ chợ tươi nào.",
+      "Giấm đen Trung Quốc (น้ำส้มสายชูดำ, nam som sa chu dam): cửa hàng tạp hóa và cửa hàng Trung Quốc ở Yaowarat. Tìm giấm đen Trấn Giang, và giấm đen ngọt nếu có.",
+      "Rượu gạo Thiệu Hưng (Shaoxing): Tops hoặc Villa Market (quầy hàng châu Á), hoặc cửa hàng tạp hóa ở Yaowarat."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Móng giò có ống chân (pied de porc avec jarret): hàng thịt (boucherie). Nhờ người bán chặt thành miếng.",
+      "Gừng tươi, khoảng 450 g: quầy rau củ quả (fruits et légumes) của bất kỳ siêu thị nào.",
+      "Giấm đen Trung Quốc (Chinkiang) và giấm đen ngọt: cửa hàng châu Á ở Périgueux hoặc Bergerac, hoặc mua trên mạng. Thay thế: giấm balsamic với 1 thìa canh đường nâu, vị dịu và ngọt hơn.",
+      "Rượu gạo Thiệu Hưng (Shaoxing): cửa hàng châu Á hoặc mua trên mạng. Thay thế: rượu xérès khô."
+     ]
+    }
+   ]
   }
  },
  {
@@ -799,6 +1134,7 @@ window.RECIPES = [
   "native_name": "麻油鸡",
   "title_en": "Sesame Oil Chicken",
   "title_fr": "Poulet sauté à l'huile de sésame et au gingembre",
+  "title_vi": "Gà om dầu vừng gừng",
   "tags": [
    "stew",
    "chicken",
@@ -944,6 +1280,69 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Món gà thơm kiểu Đài Loan, om với gừng trong dầu vừng và xì dầu. Đây là một trong những món nổi tiếng nhất cho những tuần đầu sau sinh.</p>",
+   "summary_text": "Món gà thơm kiểu Đài Loan, om với gừng trong dầu vừng và xì dầu. Đây là một trong những món nổi tiếng nhất cho những tuần đầu sau sinh.",
+   "why": "<p>Dầu mè và gừng theo truyền thống được coi là thức ăn có tính ấm, và món này được dùng để giúp mẹ thấy ấm áp và có sức. Thịt gà cung cấp đạm dễ tiêu, còn dầu vừng cho chất béo để tạo năng lượng. Rượu gạo trong công thức truyền thống là tùy chọn ở đây.</p>",
+   "ingredients": [
+    "500 g thịt gà, chặt miếng nhỏ (nửa con gà, hoặc đùi và cẳng gà)",
+    "2 thìa canh dầu vừng",
+    "1 thìa canh dầu ăn không mùi",
+    "5 lát gừng tươi (khoảng 40 g), thái sợi mỏng",
+    "50 ml nước",
+    "1 thìa cà phê xì dầu đen",
+    "1/2 thìa cà phê xì dầu nhạt",
+    "2 thìa canh rượu gạo Thiệu Hưng (Shaoxing) (tùy chọn)",
+    "Rau mùi, để trang trí",
+    "Cơm trắng, để ăn kèm"
+   ],
+   "ingredients_text": "500 g thịt gà, chặt miếng nhỏ (nửa con gà, hoặc đùi và cẳng gà) | 2 thìa canh dầu vừng | 1 thìa canh dầu ăn không mùi | 5 lát gừng tươi (khoảng 40 g), thái sợi mỏng | 50 ml nước | 1 thìa cà phê xì dầu đen | 1/2 thìa cà phê xì dầu nhạt | 2 thìa canh rượu gạo Thiệu Hưng (Shaoxing) (tùy chọn) | Rau mùi, để trang trí | Cơm trắng, để ăn kèm",
+   "equipment": [
+    "Chảo sâu lòng có nắp, hoặc chảo rán to có nắp (khoảng 28 cm)",
+    "Xẻng chảo hoặc thìa gỗ",
+    "Kẹp, để lật miếng gà",
+    "Nồi cơm điện, hoặc nồi có nắp kín, để nấu cơm trắng",
+    "Đĩa để bày món"
+   ],
+   "steps": [
+    "Đun dầu vừng và dầu ăn trong chảo trên lửa vừa.",
+    "Cho gừng thái sợi vào xào khoảng 2 phút, đến khi thơm.",
+    "Cho gà vào xào 3 đến 4 phút, đến khi mặt thịt chuyển sang màu trắng.",
+    "Đổ nước và cả hai loại xì dầu vào, đảo đều để thịt thấm đều.",
+    "Đậy nắp, om lửa nhỏ 5 phút.",
+    "Lật miếng gà bằng kẹp. Nếu nước sốt bị cạn, thêm một chút nước, đậy nắp và om thêm 5 phút.",
+    "Nếu dùng rượu, đổ vào và để sôi lục bục khoảng 30 giây cho cồn bay hết.",
+    "Rắc rau mùi lên trên và ăn nóng với cơm trắng."
+   ],
+   "tips": [
+    "Nếu bỏ rượu, cho thêm một thìa giấm đen Trấn Giang vào cuối nồi để có vị chua tương tự.",
+    "Đừng để dầu vừng bốc khói. Giữ lửa vừa phải.",
+    "Thức ăn thừa giữ được 2 ngày trong tủ lạnh. Khi hâm lại, đun nhỏ lửa và thêm một chút nước.",
+    "Phiên bản nhẹ hơn: chỉ dùng 1 thìa canh dầu vừng và bỏ dầu ăn. Bỏ da gà trước khi nấu, và nếu chảo khô thì thêm một chút nước thay vì dầu.",
+    "Ở Pháp, nếu khó tìm rượu Thiệu Hưng, dùng rượu xérès khô thay thế."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Gà ta (ไก่บ้าน, kai ban): quầy hàng ở chợ tươi, hoặc đùi và cẳng gà của Tops hoặc Lotus's.",
+      "Dầu mè (น้ำมันงา, nam man nga): Tops, Lotus's hoặc Villa Market. Chọn loại dầu vừng nguyên chất.",
+      "Gừng già (ขิงแก่, khing kae): bất kỳ chợ tươi nào.",
+      "Xì dầu đen (ซีอิ๊วดำ, si-iu dam) và xì dầu nhạt (ซีอิ๊วขาว, si-iu khao): bất kỳ siêu thị nào hoặc cửa hàng tạp hóa ở Yaowarat.",
+      "Rượu gạo Thiệu Hưng (Shaoxing): Tops, Villa Market hoặc cửa hàng tạp hóa ở Yaowarat."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Đùi và cẳng gà (cuisses et pilons): hàng thịt (boucherie) hoặc quầy thịt gia cầm. Thay thế: gà nông trại (poulet fermier).",
+      "Dầu mè (huile de sésame): quầy thực phẩm thế giới (rayon produits du monde) của siêu thị.",
+      "Xì dầu đen và xì dầu nhạt: quầy thực phẩm thế giới (rayon produits du monde) hoặc cửa hàng châu Á.",
+      "Rượu gạo Thiệu Hưng (Shaoxing): cửa hàng châu Á hoặc mua trên mạng. Thay thế: rượu xérès khô."
+     ]
+    }
+   ]
   }
  },
  {
@@ -952,6 +1351,7 @@ window.RECIPES = [
   "native_name": "红糖姜蛋",
   "title_en": "Brown Sugar Ginger Egg Soup",
   "title_fr": "Soupe au gingembre, sucre roux et œufs",
+  "title_vi": "Canh trứng gừng đường đỏ",
   "tags": [
    "soup",
    "egg",
@@ -1071,6 +1471,56 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Nước gừng ngọt nhẹ, khi đun sôi thì đổ trứng đã đánh tan vào, trứng tạo thành sợi mềm. Đây là món làm nhanh, đơn giản, ăn nóng cho các mẹ trong những tuần đầu sau sinh.</p>",
+   "summary_text": "Nước gừng ngọt nhẹ, khi đun sôi thì đổ trứng đã đánh tan vào, trứng tạo thành sợi mềm. Đây là món làm nhanh, đơn giản, ăn nóng cho các mẹ trong những tuần đầu sau sinh.",
+   "why": "<p>Gừng là một trong những thực phẩm làm ấm cơ thể được dùng nhiều nhất trong món ăn kiêng cữ sau sinh. Theo truyền thống, đường đỏ giúp bồi bổ và giữ ấm cơ thể. Trứng cung cấp đạm dưới dạng rất nhẹ. Đây là quan niệm dân gian, không phải lời khuyên y tế.</p>",
+   "ingredients": [
+    "2 quả trứng",
+    "40 g gừng tươi, thái lát mỏng",
+    "2 thìa canh đường đỏ nhạt (khoảng 30 g)",
+    "500 ml nước"
+   ],
+   "ingredients_text": "2 quả trứng | 40 g gừng tươi, thái lát mỏng | 2 thìa canh đường đỏ nhạt (khoảng 30 g) | 500 ml nước",
+   "equipment": [
+    "Nồi nhỏ có nắp (khoảng 1 lít)",
+    "Bát nhỏ và đũa hoặc nĩa, để đánh trứng",
+    "Muôi nhỏ hoặc thìa, để khuấy nước dùng theo một chiều",
+    "Hai bát nhỏ để đựng canh"
+   ],
+   "steps": [
+    "Thái gừng thật mỏng và đánh tan trứng trong bát nhỏ.",
+    "Cho gừng và nước vào nồi nhỏ, đun sôi với lửa to.",
+    "Đun sôi trong 3 phút.",
+    "Vặn lửa vừa, cho đường đỏ vào và khuấy đến khi tan.",
+    "Hầm nhẹ 5 phút để vị gừng ngấm ra.",
+    "Khuấy nước dùng theo một chiều, rồi từ từ rót trứng đã đánh vào.",
+    "Đợi khoảng 30 giây cho trứng đông thành sợi, sau đó tắt bếp và ăn nóng."
+   ],
+   "tips": [
+    "Nhiều cách làm truyền thống có thêm một ít rượu nếp (jiuniang). Ở đây bỏ đi để món đơn giản hơn.",
+    "Đường đỏ sẫm cho vị đậm hơn, có mùi caramel rõ hơn.",
+    "Ăn nóng và ăn ngay sau khi nấu.",
+    "Đừng nhầm với món trứng hầm gừng và dấm đen. Đó là món khác, vị đậm hơn. HealthHub khuyên rằng các món sau sinh có dấm không phù hợp với mẹ đang sốt sau khi sinh.",
+    "Phiên bản nhẹ hơn: dùng 1 thìa canh đường thay vì 2, hoặc thêm 2 quả táo đỏ khô vào nước để có vị ngọt tự nhiên, như gợi ý trong thực đơn 30 ngày."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Gừng già tươi (ขิงแก่, khing kae): chợ tươi hoặc quầy rau củ quả của siêu thị.",
+      "Đường đỏ (น้ำตาลทรายแดง, nam tan sai daeng): Tops, Lotus's, Villa Market."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Gừng tươi: quầy rau củ quả (fruits et légumes) của bất kỳ siêu thị nào.",
+      "Đường nâu nhạt (cassonade blonde): quầy bánh kẹo (rayon pâtisserie) ở Carrefour, Leclerc hoặc Intermarché."
+     ]
+    }
+   ]
   }
  },
  {
@@ -1079,6 +1529,7 @@ window.RECIPES = [
   "native_name": "花生猪脚汤",
   "title_en": "Peanut and Pork Trotter Soup",
   "title_fr": "Soupe de cacahuètes et de pieds de porc",
+  "title_vi": "Canh lạc chân giò lợn",
   "tags": [
    "soup",
    "pork",
@@ -1223,6 +1674,68 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Canh hầm lâu từ chân giò lợn và lạc sống, nấu cùng gừng và táo đỏ. Nhiều gia đình còn thêm đu đủ xanh. Đây là món canh truyền thống cho các mẹ mới sinh cần sức khỏe và nhiều sữa.</p>",
+   "summary_text": "Canh hầm lâu từ chân giò lợn và lạc sống, nấu cùng gừng và táo đỏ. Nhiều gia đình còn thêm đu đủ xanh. Đây là món canh truyền thống cho các mẹ mới sinh cần sức khỏe và nhiều sữa.",
+   "why": "<p>Chân giò lợn giàu collagen. Sau khi hầm lâu, collagen tạo thành nước dùng sánh và dẻo, rất bổ dưỡng. Lạc cho đạm thực vật và chất béo tốt. Theo truyền thống, gừng và táo đỏ được coi là có tính ấm và vị ngọt. Tác dụng về sữa là quan niệm dân gian, chưa được khoa học chứng minh.</p>",
+   "ingredients": [
+    "1 chân giò lợn (khoảng 1 kg), chặt thành miếng lớn",
+    "100 g lạc sống còn vỏ lụa, rửa sạch",
+    "8 lát gừng tươi",
+    "10 quả táo đỏ khô",
+    "2,5 lít nước",
+    "300 g đu đủ xanh (chưa chín), gọt vỏ và cắt miếng lớn (tùy chọn)",
+    "1 thìa canh kỷ tử khô (tùy chọn)",
+    "Muối, nêm theo vị",
+    "1 cây hành lá, băm nhỏ"
+   ],
+   "ingredients_text": "1 chân giò lợn (khoảng 1 kg), chặt thành miếng lớn | 100 g lạc sống còn vỏ lụa, rửa sạch | 8 lát gừng tươi | 10 quả táo đỏ khô | 2,5 lít nước | 300 g đu đủ xanh (chưa chín), gọt vỏ và cắt miếng lớn (tùy chọn) | 1 thìa canh kỷ tử khô (tùy chọn) | Muối, nêm theo vị | 1 cây hành lá, băm nhỏ",
+   "equipment": [
+    "Nồi lớn có nắp (khoảng 4 lít), để hầm chân giò và nước dùng. Nồi đất là lựa chọn truyền thống",
+    "Thìa lớn hoặc muôi có lỗ, để hớt bọt",
+    "Kẹp hoặc thìa có lỗ, để gắp chân giò ra",
+    "Tô lớn, để rửa và ráo nước các miếng chân giò",
+    "Nồi áp suất (tùy chọn) giúp rút ngắn thời gian nấu rất nhiều. Nồi nấu chậm cũng là lựa chọn tốt (xem Mẹo)"
+   ],
+   "steps": [
+    "Nhờ người bán thịt chặt chân giò thành miếng lớn, rồi rửa sạch các mảnh xương hoặc máu còn sót.",
+    "Cho các miếng vào nồi, đổ nước ngập, đun sôi và luộc 2 phút.",
+    "Vớt chân giò ra, rửa từng miếng dưới vòi nước chảy, rồi rửa sạch nồi.",
+    "Cho chân giò, lạc, gừng, táo đỏ và 2,5 lít nước vào nồi đã rửa sạch.",
+    "Đun sôi, vặn nhỏ lửa cho nước sôi liu riu, đậy nắp và nấu 90 phút.",
+    "Nếu dùng, cho đu đủ và kỷ tử vào, đun sôi lại rồi hầm thêm 1 tiếng, cho đến khi chân giò thật mềm.",
+    "Nêm muối và rắc hành lá trước khi ăn."
+   ],
+   "tips": [
+    "Nồi nấu chậm rất tốt. Nấu ở chế độ cao trong 6 tiếng hoặc lâu hơn, đến khi chân giò mềm.",
+    "Vớt bọt trong 10 phút đầu nấu.",
+    "Dùng đu đủ xanh để canh ít ngọt hơn. Đu đủ chín làm canh ngọt hơn.",
+    "Có thể cấp đông đồ ăn thừa trong hộp kín, tối đa khoảng 3 tháng.",
+    "Phiên bản nhẹ hơn: để canh trong tủ lạnh, rồi gạt lớp mỡ đông trên mặt trước khi hâm lại. Ăn ít da hơn. Dùng đu đủ xanh và không cho đường, vì món này không cần đường.",
+    "Ở Dordogne, nếu khó tìm đu đủ xanh, dùng su su (christophine, chayote)."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Chân giò lợn (ขาหมู, kha mu): người bán thịt ở chợ tươi bất kỳ, hoặc quầy thịt của Tops hay Lotus's. Nhờ họ chặt thành miếng lớn.",
+      "Lạc sống còn vỏ lụa (ถั่วลิสงดิบ, thua lisong dip): sạp đồ khô ở chợ tươi, hoặc Tops.",
+      "Táo đỏ (พุทราจีนแห้ง, phutsa chin haeng) và kỷ tử (เก๋ากี้, kao kao): cửa hàng thuốc bắc ở Yaowarat.",
+      "Đu đủ xanh (มะละกอดิบ, ma la ko dip): chợ tươi.",
+      "Gừng già (ขิงแก่, khing kae): bất kỳ chợ tươi nào."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Chân giò lợn (pieds de porc): hàng thịt (boucherie), hoặc quầy thịt (rayon boucherie) của Leclerc hay Carrefour. Nhờ người bán thịt chặt.",
+      "Lạc sống còn vỏ lụa (cacahuètes crues avec la peau): quầy đồ khô (rayon épicerie sèche) hoặc quầy bio.",
+      "Đu đủ xanh: cửa hàng châu Á. Thay thế: su su (christophine, chayote).",
+      "Táo đỏ và kỷ tử: xem phần thay thế trong Mẹo ở trên."
+     ]
+    }
+   ]
   }
  },
  {
@@ -1231,6 +1744,7 @@ window.RECIPES = [
   "native_name": "鲫鱼豆腐汤",
   "title_en": "Crucian Carp and Tofu Soup",
   "title_fr": "Soupe de carassin et de tofu",
+  "title_vi": "Canh cá diếc nấu đậu phụ",
   "tags": [
    "soup",
    "fish",
@@ -1393,6 +1907,78 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Món canh trắng và sánh. Cá diếc nguyên con được rán vàng trước, rồi hầm với đậu phụ, gừng, táo đỏ và kỷ tử cho đến khi nước dùng trắng đục như sữa. Đây là món canh kinh điển trong những tuần sau khi sinh.</p>",
+   "summary_text": "Món canh trắng và sánh. Cá diếc nguyên con được rán vàng trước, rồi hầm với đậu phụ, gừng, táo đỏ và kỷ tử cho đến khi nước dùng trắng đục như sữa. Đây là món canh kinh điển trong những tuần sau khi sinh.",
+   "why": "<p>Theo truyền thống, gia đình thường nấu canh này để giúp mẹ lấy lại sức và kích thích sữa về nhiều. Cá cung cấp đạm dễ tiêu, đậu phụ thêm đạm thực vật, còn gừng được cho là có tính ấm. Tác dụng về sữa là quan niệm dân gian, chưa được khoa học chứng minh.</p>",
+   "ingredients": [
+    "500 g cá diếc nguyên con, đã cạo vảy và làm sạch (khoảng 1 con)",
+    "1/2 thìa cà phê muối, chia làm hai",
+    "3 thìa canh dầu ăn trung tính",
+    "4 lát gừng tươi",
+    "1,6 lít nước sôi (khoảng 7 cốc)",
+    "2 thìa canh rượu gạo Thiệu Hưng (hoặc rượu sherry khô)",
+    "1/2 thìa cà phê đường",
+    "3 quả táo đỏ khô, bỏ hạt và chẻ đôi",
+    "1 thìa canh kỷ tử khô",
+    "450 g đậu phụ non, cắt lát dày khoảng 1,2 cm",
+    "1/2 thìa cà phê tiêu trắng",
+    "1/4 thìa cà phê dầu vừng (tùy chọn)",
+    "2 cây hành lá, băm nhỏ",
+    "1 thìa canh rau mùi băm nhỏ"
+   ],
+   "ingredients_text": "500 g cá diếc nguyên con, đã cạo vảy và làm sạch (khoảng 1 con) | 1/2 thìa cà phê muối, chia làm hai | 3 thìa canh dầu ăn trung tính | 4 lát gừng tươi | 1,6 lít nước sôi (khoảng 7 cốc) | 2 thìa canh rượu gạo Thiệu Hưng (hoặc rượu sherry khô) | 1/2 thìa cà phê đường | 3 quả táo đỏ khô, bỏ hạt và chẻ đôi | 1 thìa canh kỷ tử khô | 450 g đậu phụ non, cắt lát dày khoảng 1,2 cm | 1/2 thìa cà phê tiêu trắng | 1/4 thìa cà phê dầu vừng (tùy chọn) | 2 cây hành lá, băm nhỏ | 1 thìa canh rau mùi băm nhỏ",
+   "equipment": [
+    "Chảo (wok) có nắp, hoặc chảo sâu lòng có nắp (khoảng 28 cm)",
+    "Xẻng lật cá, để lật con cá nguyên mà không làm nát",
+    "Muôi, để múc nước dùng",
+    "Kéo nhà bếp, để cắt vây cá",
+    "Bát nhỏ để đựng canh"
+   ],
+   "steps": [
+    "Cạo nốt vảy, dùng kéo cắt hết vây và bỏ lớp màng đen bên trong bụng cá.",
+    "Lau khô cá, xoa 1/4 thìa cà phê muối lên mỗi mặt rồi để yên 30 phút.",
+    "Đun nóng chảo sạch và khô đến khi hơi bốc khói, cho dầu vào, rồi rán gừng với lửa vừa khoảng 1 phút cho đến khi mép gừng vàng. Vớt gừng ra để riêng.",
+    "Tăng lửa vừa to, đặt cá vào dầu và rán, không lật, trong 3 đến 5 phút cho đến khi cá vàng.",
+    "Lật cá cẩn thận và rán thêm 3 đến 5 phút.",
+    "Rót rượu quanh mép chảo, cho nước sôi và gừng vào, rồi đun sôi mạnh 10 phút cho đến khi nước dùng trắng đục.",
+    "Cho đường và táo đỏ vào, rồi mở nắp, thêm kỷ tử và đậu phụ.",
+    "Đậy nắp, hầm lửa vừa trong 10 phút.",
+    "Khuấy nhẹ với tiêu trắng, dầu vừng, hành lá và rau mùi. Nêm thêm muối nếu cần, rồi múc ra ăn."
+   ],
+   "tips": [
+    "Cá diếc có rất nhiều xương dăm. Kiểm tra thịt cá kỹ và gỡ hết xương trước khi cho trẻ em hoặc người già ăn.",
+    "Đậu phụ cứng cũng dùng được và giữ hình tốt hơn.",
+    "Khuấy nhẹ để cá giữ nguyên hình.",
+    "Đồ ăn thừa bảo quản trong tủ lạnh tối đa 2 ngày và hâm lại từ từ.",
+    "Phiên bản nhẹ hơn: để nước dùng trong hơn và ít béo hơn, hấp cá với gừng thay vì rán, rồi hầm với đậu phụ. Nước dùng sẽ trong hơn nhưng ít trắng đục.",
+    "Nếu khó tìm cá diếc, có thể thay bằng cá rô phi hoặc cá tráp biển. Hai loại này ít xương dăm hơn cá diếc.",
+    "Nếu ở Pháp không có rượu gạo Shaoxing, dùng rượu sherry khô thay thế."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Cá diếc (carassin): hiếm. Hỏi người bán cá ở chợ tươi để mua một con cá chép nhỏ tươi (ปลาไน, pla nai). Cá lóc (ปลาช่อน, pla chon) hoặc cá rô phi (ปลานิล, pla nin) là lựa chọn thay thế tốt.",
+      "Đậu phụ non hoặc cứng (เต้าหู้อ่อน, tao hu on / เต้าหู้แข็ง, tao hu khaeng): chợ tươi bất kỳ hoặc Tops.",
+      "Táo đỏ khô (พุทราจีนแห้ง, phutsa chin haeng) và kỷ tử (เก๋ากี้, kao kao): cửa hàng thuốc bắc ở Yaowarat, hoặc quầy sức khỏe ở Tops.",
+      "Rượu gạo Shaoxing (Chinese cooking wine): Tops hoặc Villa Market (quầy đồ châu Á), hoặc cửa hàng tạp hóa ở Yaowarat.",
+      "Dầu vừng (น้ำมันงา, nam man nga): bất kỳ siêu thị nào."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Cá diếc (carassin): hiếm. Hỏi người bán cá, hoặc quầy cá (rayon poissonnerie) của Leclerc hay Carrefour, để mua một con cá chép (carpe) nhỏ tươi. Thay thế: cá tráp biển (daurade) hoặc cá rô phi (tilapia).",
+      "Đậu phụ non hoặc cứng: quầy hàng tươi hoặc quầy bio của Carrefour, Leclerc hoặc Intermarché.",
+      "Táo đỏ khô: cửa hàng châu Á ở Périgueux hoặc Bergerac, hoặc mua online. Thay thế: chà là khô hoặc sung khô.",
+      "Kỷ tử: quầy bio hoặc quầy trái cây khô.",
+      "Rượu gạo Shaoxing: cửa hàng châu Á hoặc mua online. Thay thế: rượu sherry khô.",
+      "Dầu vừng: quầy hàng thế giới (rayon produits du monde) của siêu thị."
+     ]
+    }
+   ]
   }
  },
  {
@@ -1401,6 +1987,7 @@ window.RECIPES = [
   "native_name": "木瓜鱼汤",
   "title_en": "Papaya Fish Soup",
   "title_fr": "Soupe de poisson à la papaye verte",
+  "title_vi": "Canh cá đu đủ xanh",
   "tags": [
    "soup",
    "fish",
@@ -1544,6 +2131,68 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Canh cá trong, vị ngọt nhẹ, nấu bằng đầu cá nguyên, đu đủ xanh chưa chín, táo đỏ và kỷ tử. Đây là món canh nổi tiếng trong các gia đình Trung Quốc và Đông Nam Á trong những tuần sau khi sinh.</p>",
+   "summary_text": "Canh cá trong, vị ngọt nhẹ, nấu bằng đầu cá nguyên, đu đủ xanh chưa chín, táo đỏ và kỷ tử. Đây là món canh nổi tiếng trong các gia đình Trung Quốc và Đông Nam Á trong những tuần sau khi sinh.",
+   "why": "<p>Theo truyền thống, gia đình thường nấu canh này để giúp sữa về nhiều, và canh được coi là nhẹ và ấm. Cá cho đạm nhẹ, đu đủ xanh cho chất xơ và vitamin C, còn táo đỏ và kỷ tử từ lâu đã được dùng trong canh và trà. Chưa có bằng chứng khoa học nào cho thấy canh này làm tăng sữa, nên đây chỉ là một truyền thống.</p>",
+   "ingredients": [
+    "1 đầu cá lớn (khoảng 500 g), như cá chép hoặc cá tráp biển, đã làm sạch",
+    "300 g đu đủ xanh (chưa chín)",
+    "8 quả táo đỏ khô, bỏ hạt",
+    "15 g kỷ tử khô (khoảng 20 quả)",
+    "3 lát gừng tươi, đập dập nhẹ",
+    "1,5 lít nước",
+    "2 thìa canh dầu ăn trung tính",
+    "Muối, nêm theo vị"
+   ],
+   "ingredients_text": "1 đầu cá lớn (khoảng 500 g), như cá chép hoặc cá tráp biển, đã làm sạch | 300 g đu đủ xanh (chưa chín) | 8 quả táo đỏ khô, bỏ hạt | 15 g kỷ tử khô (khoảng 20 quả) | 3 lát gừng tươi, đập dập nhẹ | 1,5 lít nước | 2 thìa canh dầu ăn trung tính | Muối, nêm theo vị",
+   "equipment": [
+    "Nồi nặng đáy lớn có nắp (khoảng 4 lít), để nấu đầu cá, đu đủ và nước dùng. Nồi đất để hầm lâu cũng là lựa chọn truyền thống",
+    "Chảo lớn, để rán vàng đầu cá (hoặc dùng luôn nồi)",
+    "Rây mịn, hoặc rổ lót vải màn, để lọc nước dùng",
+    "Dao sắc và thớt, để gọt và thái đu đủ",
+    "Thìa lớn hoặc muôi có lỗ, để vớt bọt",
+    "Muôi múc canh"
+   ],
+   "steps": [
+    "Gọt vỏ đu đủ xanh rồi thái thành miếng lớn.",
+    "Đun nóng dầu trong nồi lớn với lửa vừa to.",
+    "Rán vàng đầu cá khoảng 2 phút mỗi mặt.",
+    "Cho đu đủ, táo đỏ, kỷ tử, gừng và nước vào nồi.",
+    "Đun sôi.",
+    "Vặn nhỏ lửa, đậy nắp và hầm khoảng 2 tiếng, cho đến khi đu đủ mềm.",
+    "Lọc canh qua rây mịn sang bát hoặc nồi sạch.",
+    "Nêm muối theo vị và ăn nóng."
+   ],
+   "tips": [
+    "Có thể thay đầu cá bằng khúc cá chép hoặc cá tráp biển nếu khó tìm đầu cá.",
+    "Đu đủ xanh cho canh ít ngọt hơn. Đu đủ chín làm canh ngọt hơn nhiều.",
+    "Có người hầm lâu hơn để nước dùng đậm hơn. Trước khi ăn, kiểm tra đu đủ đã mềm chưa.",
+    "Đồ ăn thừa đậy kín và để trong tủ lạnh tối đa 2 ngày, hâm lại nhẹ nhàng.",
+    "Nếu cho con bú khó khăn, hãy gặp chuyên gia tư vấn cho con bú (lactation consultant) hoặc bác sĩ.",
+    "Phiên bản nhẹ hơn: dùng 1 thìa cà phê dầu thay vì 2 thìa canh, hoặc rán đầu cá trong chảo chống dính không dùng dầu. Gạt bỏ mỡ trên mặt trước khi lọc.",
+    "Ở Dordogne, nếu không có đu đủ xanh, dùng su su (christophine, chayote). Su su giữ cho canh nhẹ và thanh."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Đầu cá: nhờ người bán cá lấy đầu cá lóc (ปลาช่อน, pla chon) hoặc đầu cá rô phi đỏ (ปลาทับทิม, pla thap thim). Thay thế: khúc cá.",
+      "Đu đủ xanh (มะละกอดิบ, ma la ko dip): chợ tươi. Chọn quả cứng, xanh hoàn toàn.",
+      "Táo đỏ (พุทราจีนแห้ง, phutsa chin haeng) và kỷ tử (เก๋ากี้, kao kao): cửa hàng thuốc bắc ở Yaowarat, hoặc Tops.",
+      "Gừng già (ขิงแก่, khing kae): bất kỳ chợ tươi nào."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Đầu cá: hỏi người bán cá để mua đầu cá chép (carpe) hoặc cá tráp biển (daurade). Thay thế: 500 g khúc cá chép hoặc cá tráp biển.",
+      "Đu đủ xanh: cửa hàng châu Á ở Périgueux hoặc Bergerac, hoặc một số chợ. Thay thế: su su (christophine, chayote) mua ở chợ hoặc cửa hàng châu Á.",
+      "Táo đỏ khô và kỷ tử: xem phần thay thế trong Mẹo ở trên."
+     ]
+    }
+   ]
   }
  },
  {
@@ -1552,6 +2201,7 @@ window.RECIPES = [
   "native_name": "红枣枸杞姜鸡汤",
   "title_en": "Red Date, Goji and Ginger Chicken Soup",
   "title_fr": "Soupe de poulet aux jujubes, baies de goji et gingembre",
+  "title_vi": "Canh gà táo đỏ, kỷ tử và gừng",
   "tags": [
    "soup",
    "chicken",
@@ -1689,6 +2339,66 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Canh gà trong, màu vàng óng, hầm với táo đỏ, kỷ tử và gừng già. Táo đỏ làm nước dùng có vị ngọt tự nhiên nên không cần đường. Đây là món canh bồi bổ kinh điển trong các gia đình Trung Quốc.</p>",
+   "summary_text": "Canh gà trong, màu vàng óng, hầm với táo đỏ, kỷ tử và gừng già. Táo đỏ làm nước dùng có vị ngọt tự nhiên nên không cần đường. Đây là món canh bồi bổ kinh điển trong các gia đình Trung Quốc.",
+   "why": "<p>Theo y học cổ truyền Trung Quốc, táo đỏ và gà được cho ăn sau khi sinh để bổ huyết và lấy lại sức. Gừng dùng để làm ấm cơ thể. Kỷ tử được coi trọng vì là loại quả ngọt, dễ ăn và bổ dưỡng. Canh nhẹ, ấm và dễ uống.</p>",
+   "ingredients": [
+    "600 g gà có xương (đùi và bắp chân), bỏ da",
+    "6 quả táo đỏ khô, bỏ hạt",
+    "10 g kỷ tử khô (kỷ tử, 枸杞)",
+    "25 g gừng già, thái thành 5 lát mỏng",
+    "1,5 lít nước lạnh",
+    "1/2 thìa cà phê muối tinh"
+   ],
+   "ingredients_text": "600 g gà có xương (đùi và bắp chân), bỏ da | 6 quả táo đỏ khô, bỏ hạt | 10 g kỷ tử khô (kỷ tử, 枸杞) | 25 g gừng già, thái thành 5 lát mỏng | 1,5 lít nước lạnh | 1/2 thìa cà phê muối tinh",
+   "equipment": [
+    "Nồi có nắp (3 lít)",
+    "Thìa có lỗ hoặc thìa kim loại, để hớt bọt",
+    "Rây lọc",
+    "Thớt và dao chặt hoặc dao nặng (hoặc nhờ người bán thịt chặt gà)",
+    "Muôi múc",
+    "Bát nhỏ"
+   ],
+   "steps": [
+    "Rửa miếng gà dưới vòi nước lạnh rồi cho vào nồi đựng nước lạnh.",
+    "Đun sôi và luộc 3 phút để loại bỏ bọt bẩn. Vớt gà ra, rửa lại bằng nước ấm.",
+    "Rửa táo đỏ. Rạch một đường nhỏ trên mỗi quả và lấy hạt ra, nếu vẫn còn hạt.",
+    "Rửa kỷ tử trong rây dưới vòi nước lạnh, rồi để ráo.",
+    "Cho gà, gừng và 1,5 lít nước lạnh vào nồi đã rửa sạch.",
+    "Đun sôi với lửa to, rồi hớt bọt trên mặt.",
+    "Cho táo đỏ vào, vặn lửa nhỏ để nước sôi liu riu, đậy nắp hé.",
+    "Hầm 35 phút.",
+    "Cho kỷ tử vào và hầm thêm 10 phút.",
+    "Nêm muối, nếm thử, rồi múc ra ăn nóng."
+   ],
+   "tips": [
+    "Giữ nước dùng sôi liu riu. Sôi mạnh sẽ làm nước dùng bị đục.",
+    "Đừng cho kỷ tử vào quá sớm. Kỷ tử sẽ mềm và mất hình dạng.",
+    "Ăn gà cùng canh, hoặc để dành cho bữa khác. Nếu muốn món nhẹ hơn, bỏ da trước khi ăn.",
+    "Bảo quản tối đa 2 ngày trong tủ lạnh. Hâm lại nhẹ nhàng."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Đùi và bắp chân gà (น่องไก่และสะโพกไก่, nong kai): quầy gà ở chợ tươi (talat sot), hoặc quầy gà của Tops. Yêu cầu chặt miếng có xương.",
+      "Táo đỏ khô (พุทราจีนแห้ง, phutsa chin haeng): cửa hàng thuốc bắc ở Yaowarat, hoặc quầy đồ khô của Tops hay Gourmet Market.",
+      "Kỷ tử (เก๋ากี้, kao kao): cửa hàng thuốc bắc ở Yaowarat, hoặc quầy thực phẩm lành mạnh ở Villa Market hay Gourmet Market.",
+      "Gừng già (ขิงแก่, khing kae): chợ tươi (talat sot), hoặc quầy rau củ tươi của Tops."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Đùi và bắp chân gà, bỏ da: quầy thịt gia cầm (rayon volaille) của Leclerc, Carrefour hoặc Intermarché, hoặc hàng thịt gần nhà. Yêu cầu chặt miếng có xương.",
+      "Táo đỏ khô (jujubes séchés, dattes chinoises): cửa hàng châu Á ở Périgueux hoặc Bergerac, hoặc mua online. Thay thế: 4 quả chà là khô đã bỏ hạt, lấy từ quầy trái cây khô (rayon fruits secs).",
+      "Kỷ tử: quầy bio hoặc quầy trái cây khô của Carrefour hay Leclerc. Không bắt buộc: canh vẫn ngon khi không có kỷ tử.",
+      "Gừng tươi: quầy rau củ quả (rayon fruits et légumes)."
+     ]
+    }
+   ]
   }
  },
  {
@@ -1697,6 +2407,7 @@ window.RECIPES = [
   "native_name": "乌鸡汤",
   "title_en": "Black Chicken Herbal Soup",
   "title_fr": "Soupe de poulet noir aux plantes chinoises",
+  "title_vi": "Canh gà ác hầm thuốc bắc",
   "tags": [
    "soup",
    "chicken",
@@ -1836,6 +2547,66 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Món canh hầm lâu, nhẹ nhàng, làm từ một con gà ác nguyên con, nấu cùng thuốc bắc khô, táo đỏ, kỷ tử và gừng. Nước dùng trong, chỉ nêm muối khi ăn.</p>",
+   "summary_text": "Món canh hầm lâu, nhẹ nhàng, làm từ một con gà ác nguyên con, nấu cùng thuốc bắc khô, táo đỏ, kỷ tử và gừng. Nước dùng trong, chỉ nêm muối khi ăn.",
+   "why": "<p>Theo y học cổ truyền Trung Quốc, gà ác được coi là rất bổ cho người đang hồi phục sau ốm hoặc sau sinh. Đảng sâm và củ mài là các vị thuốc nhẹ, thường dùng để lấy lại sức và cảm giác ngon miệng. Canh nhạt, đạm của gà dễ tiêu. Đây là quan niệm truyền thống, không phải phương thuốc đã được chứng minh.</p>",
+   "ingredients": [
+    "1 con gà ác nguyên con (khoảng 1,1 kg), làm sạch kỹ, hoặc dùng gà ta thông thường",
+    "40 g củ mài khô (hoài sơn)",
+    "20 g đảng sâm khô (đảng sâm, dang shen)",
+    "15 g kỷ tử khô",
+    "10 g hoàng kỳ khô (hoàng kỳ, huang qi)",
+    "10 g ngọc trúc khô (ngọc trúc, yu zhu)",
+    "3 lát gừng tươi dày",
+    "3 lít nước (khoảng 13 cốc)",
+    "Muối, nêm theo vị"
+   ],
+   "ingredients_text": "1 con gà ác nguyên con (khoảng 1,1 kg), làm sạch kỹ, hoặc dùng gà ta thông thường | 40 g củ mài khô (hoài sơn) | 20 g đảng sâm khô (đảng sâm, dang shen) | 15 g kỷ tử khô | 10 g hoàng kỳ khô (hoàng kỳ, huang qi) | 10 g ngọc trúc khô (ngọc trúc, yu zhu) | 3 lát gừng tươi dày | 3 lít nước (khoảng 13 cốc) | Muối, nêm theo vị",
+   "equipment": [
+    "Nồi súp nặng có nắp (khoảng 5 lít), đủ lớn để chứa cả con gà. Nồi đất (sandpot) là lựa chọn truyền thống, nhẹ nhàng",
+    "Muôi lớn hoặc thìa có lỗ, để hớt bọt trên mặt",
+    "Muôi múc, để múc nước dùng",
+    "Bát nhỏ để đựng canh"
+   ],
+   "steps": [
+    "Đặt gà vào nồi súp nặng, phần chân hướng xuống dưới.",
+    "Cho các vị thuốc khô, gừng và nước vào nồi.",
+    "Đun sôi với lửa to, sau đó hớt bọt nổi lên trên mặt.",
+    "Vặn lửa vừa nhỏ, đậy nắp và hầm 2 tiếng, giữ nước sôi liu riu.",
+    "Dùng thìa vớt lớp mỡ trên mặt.",
+    "Múc nước dùng ra bát, nêm muối theo vị, rồi ăn kèm với miếng gà."
+   ],
+   "tips": [
+    "Gà ác được bán ở nhiều chợ Á Đông. Gà ta hoặc gà mái cũng dùng được.",
+    "Đương quy (angelica) thường được cho vào các món canh này, nhưng ở đây không dùng vì có thể làm tăng chảy máu. Hỏi ý kiến bác sĩ trước khi dùng bất kỳ vị thuốc bắc nào.",
+    "Thuốc bắc khô bán ở tiệm thuốc bắc và siêu thị châu Á.",
+    "Làm lượng nhỏ hơn: chia đôi gà, nước và thuốc, rồi hầm khoảng 90 phút.",
+    "Nước dùng còn thừa để trong tủ lạnh tối đa 3 ngày, hâm lại từ từ.",
+    "Phiên bản nhẹ hơn: bỏ da gà trước khi hầm. Sau khi nước dùng nguội, gạt lớp mỡ đông trên mặt trước khi hâm lại.",
+    "Ở Dordogne khó tìm thuốc bắc. Nếu không có, cứ bỏ đi. Canh vẫn ngon với gà, kỷ tử và gừng."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Gà ác (ไก่ดำ, kai dam): quầy gà ở chợ tươi (talat sot), hoặc hỏi ở Yaowarat. Thay thế: gà ta thả vườn (ไก่บ้าน, kai ban).",
+      "Thuốc bắc khô (củ mài 山药, đảng sâm 党参, hoàng kỳ 黄芪, ngọc trúc 玉竹): cửa hàng thuốc bắc (ร้านยาจีน) ở Yaowarat. Đưa chữ Hán cho người bán xem.",
+      "Kỷ tử (เก๋ากี้, kao kao): cửa hàng thuốc bắc ở Yaowarat, hoặc quầy thực phẩm sức khỏe và trái cây khô ở Tops hay Villa Market.",
+      "Gừng già (ขิงแก่, khing kae): bất kỳ chợ tươi nào."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Gà ác (poulet noir): hiếm. Hỏi người nuôi gà thả vườn ở chợ, hoặc đặt mua online. Thay thế: gà fermier khoảng 1,2 kg (poulet fermier).",
+      "Thuốc bắc khô: tiệm thảo dược (herboristerie), cửa hàng châu Á ở Périgueux hoặc Bergerac, hoặc mua online. Thay thế: bỏ đi.",
+      "Kỷ tử (baies de goji): quầy trái cây khô hoặc quầy bio ở Leclerc, Carrefour hay Intermarché, hoặc cửa hàng bio.",
+      "Gừng tươi: quầy rau củ quả (fruits et légumes) của bất kỳ siêu thị nào."
+     ]
+    }
+   ]
   }
  },
  {
@@ -1844,6 +2615,7 @@ window.RECIPES = [
   "native_name": "莲藕排骨汤",
   "title_en": "Pork Rib, Lotus Root and Red Date Soup",
   "title_fr": "Soupe de travers de porc, racine de lotus et jujubes",
+  "title_vi": "Canh sườn lợn hầm củ sen",
   "tags": [
    "soup",
    "pork",
@@ -1993,6 +2765,72 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Canh trong, thanh đạm, gồm sườn lợn nhiều thịt, củ sen giòn mềm và táo đỏ. Sườn được chần trước nên nước canh trong và không bị ngấy.</p>",
+   "summary_text": "Canh trong, thanh đạm, gồm sườn lợn nhiều thịt, củ sen giòn mềm và táo đỏ. Sườn được chần trước nên nước canh trong và không bị ngấy.",
+   "why": "<p>Sườn lợn còn xương cho nước canh giàu collagen và gelatin tự nhiên. Theo truyền thống, nước canh này được coi là tốt cho việc hồi phục và bồi bổ cơ thể sau khi sinh. Củ sen là loại củ giàu tinh bột, dễ tiêu với dạ dày và được coi là món mát, giúp thanh lọc cơ thể. Táo đỏ thêm vị ngọt tự nhiên và một ít sắt. Canh đủ nhẹ để mẹ ăn từng bát nhỏ trong ngày.</p>",
+   "ingredients": [
+    "400 g sườn lợn nhiều thịt, cắt miếng 4 cm",
+    "250 g củ sen tươi, gọt vỏ và thái lát 2 cm",
+    "20 g hạt sen khô (tùy chọn)",
+    "6 quả táo đỏ khô (táo tàu), bỏ hạt",
+    "25 g gừng tươi, thái 5 lát mỏng",
+    "1,8 lít nước để chần và nấu, cộng thêm một ít nước cho nồi",
+    "1 thìa cà phê muối mịn"
+   ],
+   "ingredients_text": "400 g sườn lợn nhiều thịt, cắt miếng 4 cm | 250 g củ sen tươi, gọt vỏ và thái lát 2 cm | 20 g hạt sen khô (tùy chọn) | 6 quả táo đỏ khô (táo tàu), bỏ hạt | 25 g gừng tươi, thái 5 lát mỏng | 1,8 lít nước để chần và nấu, cộng thêm một ít nước cho nồi | 1 thìa cà phê muối mịn",
+   "equipment": [
+    "Nồi lớn có nắp (4 lít)",
+    "Bát nhỏ, để ngâm hạt sen",
+    "Muôi lọc hoặc thìa kim loại",
+    "Dao nạo vỏ",
+    "Dao chặt hoặc dao nặng, để chặt sườn và củ sen",
+    "Rổ lọc",
+    "Muôi múc canh"
+   ],
+   "steps": [
+    "Nhờ người bán thịt chặt sườn thành miếng 4 cm, hoặc tự chặt bằng dao chặt.",
+    "Cho sườn vào nồi nước lạnh, đun sôi và luộc 3 phút.",
+    "Vớt sườn ra, đổ bỏ nước luộc, rồi rửa sườn bằng nước ấm. Rửa sạch nồi.",
+    "Gọt vỏ củ sen và thái lát dày 2 cm. Ngâm ngay vào nước lạnh để củ không bị thâm.",
+    "Nếu dùng hạt sen, ngâm hạt sen trong nước ấm 30 phút, rồi vớt ra.",
+    "Rửa sạch táo đỏ.",
+    "Cho sườn đã chần, gừng thái lát và 1,8 lít nước lọc mới vào nồi sạch. Đun sôi trên lửa to.",
+    "Vớt bọt ở trên mặt nước.",
+    "Vặn nhỏ lửa, cho củ sen, hạt sen và táo đỏ vào, đậy nắp hờ.",
+    "Hầm lửa nhỏ 50 phút, đến khi sườn mềm và củ sen bở.",
+    "Nêm muối, nếm thử, rồi múc ra bát và ăn nóng."
+   ],
+   "tips": [
+    "Củ sen dễ thâm khi tiếp xúc với không khí. Giữ các lát trong nước lạnh cho đến khi cho vào nồi.",
+    "Củ sen có thể giòn hoặc mềm. Muốn mềm hơn, hầm thêm 10 phút.",
+    "Phải chần sườn, nếu không nước canh sẽ đục và ngấy.",
+    "Trước khi ăn, nếu muốn, hãy vớt bớt lớp mỡ nổi trên mặt canh.",
+    "Bảo quản được tối đa 2 ngày trong tủ lạnh. Khi hâm nóng, gạt bỏ lớp mỡ đã đông lại."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Sườn lợn nhiều thịt (ซี่โครงหมู, si khrong mu): quầy thịt lợn ở Tops, Villa Market hoặc Gourmet Market, hoặc sạp thịt lợn ở chợ tươi (talat sot). Nên nói rõ là sườn nhiều thịt để nấu canh.",
+      "Củ sen tươi (รากบัว, rak bua): cửa hàng rau củ Trung Quốc ở Yaowarat, hoặc một số chợ tươi buổi sáng.",
+      "Hạt sen khô (เม็ดบัว, met bua): cửa hàng thảo dược ở Yaowarat.",
+      "Táo đỏ khô (พุทราจีนแห้ง, phutsa chin haeng): cửa hàng thảo dược Trung Quốc ở Yaowarat, hoặc quầy hàng khô của Tops.",
+      "Gừng tươi (ขิงแก่, khing kae): chợ tươi (talat sot), hoặc quầy rau củ tươi của Tops."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Sườn lợn nhiều thịt (travers de porc): quầy thịt (rayon boucherie) của Leclerc, Carrefour hoặc Intermarché, hoặc hàng thịt ở địa phương.",
+      "Củ sen (racine de lotus): cửa hàng thực phẩm châu Á ở Périgueux hoặc Bergerac, loại đông lạnh hoặc hút chân không. Thay thế: 250 g củ panais (parsnip), gọt vỏ và thái lát. Vị không giống hẳn, nhưng củ này có vị ngọt và bở.",
+      "Hạt sen khô (graines de lotus séchées): cửa hàng thực phẩm châu Á hoặc mua trên mạng. Không bắt buộc.",
+      "Táo đỏ khô (jujubes séchés, dattes chinoises): cửa hàng thực phẩm châu Á ở Périgueux hoặc Bergerac, hoặc mua trên mạng. Thay thế: 4 quả chà là khô (dattes séchées), bỏ hạt, lấy ở quầy trái cây khô.",
+      "Gừng tươi: quầy rau củ quả (rayon fruits et légumes)."
+     ]
+    }
+   ]
   }
  },
  {
@@ -2001,6 +2839,7 @@ window.RECIPES = [
   "native_name": "红枣枸杞茶",
   "title_en": "Red Date and Goji Tea",
   "title_fr": "Thé aux jujubes rouges et aux baies de goji",
+  "title_vi": "Trà táo đỏ và kỷ tử",
   "tags": [
    "drink",
    "warming",
@@ -2124,6 +2963,59 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Một loại trà đơn giản, vị ngọt nhẹ, làm bằng cách đun táo đỏ khô, gừng và kỷ tử trong nước. Trà được uống ấm giữa các bữa trong những tuần đầu sau sinh.</p>",
+   "summary_text": "Một loại trà đơn giản, vị ngọt nhẹ, làm bằng cách đun táo đỏ khô, gừng và kỷ tử trong nước. Trà được uống ấm giữa các bữa trong những tuần đầu sau sinh.",
+   "why": "<p>Theo quan niệm truyền thống, táo đỏ là thức ăn có vị ngọt, bổ dưỡng, giúp bồi bổ máu và sức khỏe, nên thường được chọn cho sản phụ. Gừng mang tính ấm. Kỷ tử là vị thuốc bổ đã được dùng lâu đời trong các món bồi bổ của Trung Quốc. Đây là những quan niệm dân gian. Trà chỉ đơn giản là một cách uống nước nhẹ nhàng.</p>",
+   "ingredients": [
+    "6 quả táo đỏ khô (táo tàu)",
+    "700 ml nước (khoảng 3 cốc)",
+    "3 lát gừng tươi mỏng, đập dập nhẹ",
+    "1 thìa canh kỷ tử khô (khoảng 10 g)"
+   ],
+   "ingredients_text": "6 quả táo đỏ khô (táo tàu) | 700 ml nước (khoảng 3 cốc) | 3 lát gừng tươi mỏng, đập dập nhẹ | 1 thìa canh kỷ tử khô (khoảng 10 g)",
+   "equipment": [
+    "Nồi nhỏ có nắp (khoảng 1 lít)",
+    "Rây nhỏ, để lọc trà",
+    "Ly hoặc cốc nhỏ, để rót trà",
+    "Bình giữ nhiệt (tùy chọn), để đựng cốc thứ hai nhẹ hơn",
+    "Ấm đất nung Trung Quốc là cách truyền thống, nhưng một chiếc nồi nhỏ cũng dùng rất tốt"
+   ],
+   "steps": [
+    "Rửa táo đỏ, bổ đôi từng quả và bỏ hạt.",
+    "Đập dập nhẹ các lát gừng bằng sống dao.",
+    "Đun sôi nước trong nồi nhỏ trên lửa vừa.",
+    "Cho táo đỏ, gừng và kỷ tử vào nước.",
+    "Vặn lửa nhỏ vừa phải, đậy nắp và đun 20 đến 30 phút.",
+    "Tắt bếp và để nồi đậy nắp thêm 10 phút.",
+    "Lọc trà ra ly và uống khi còn ấm."
+   ],
+   "tips": [
+    "Muốn có cốc thứ hai nhẹ hơn, đổ 700 ml nước nóng mới vào số táo đỏ cũ và hãm khoảng 2 giờ trong bình giữ nhiệt.",
+    "Nếu trà bị cạn nhiều khi đun, thêm một chút nước.",
+    "Nếu thích ngọt hơn, cho thêm một thìa cà phê đường nâu hoặc đường phèn.",
+    "Trà thừa để trong tủ lạnh được tối đa 2 ngày, khi hâm lại thì đun nhỏ lửa.",
+    "Ở Pháp, nếu khó tìm táo đỏ, dùng chà là khô hoặc sung khô."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Táo đỏ khô (พุทราจีนแห้ง, phutsa chin haeng): cửa hàng thảo dược Trung Quốc ở Yaowarat, hoặc quầy hàng khô của Tops.",
+      "Kỷ tử (เก๋ากี้, kao kao): cửa hàng thảo dược ở Yaowarat, hoặc quầy thực phẩm sức khỏe của Tops.",
+      "Gừng già (ขิงแก่, khing kae): bất kỳ chợ tươi nào."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Táo đỏ khô (jujubes rouges séchés): cửa hàng châu Á ở Périgueux hoặc Bergerac, hoặc mua trên mạng. Thay thế: chà là khô hoặc sung khô.",
+      "Kỷ tử (baies de goji): quầy hữu cơ (rayon bio) hoặc quầy trái cây khô của Leclerc, Carrefour hoặc Intermarché.",
+      "Gừng tươi: quầy rau củ quả (fruits et légumes) của bất kỳ siêu thị nào."
+     ]
+    }
+   ]
   }
  },
  {
@@ -2132,6 +3024,7 @@ window.RECIPES = [
   "native_name": "葱姜鸡末蒸嫩豆腐",
   "title_en": "Steamed Silken Tofu and Minced Chicken with Scallion-Ginger Oil",
   "title_fr": "Tofu soyeux vapeur au poulet haché et huile à l'oignon vert et au gingembre",
+  "title_vi": "Đậu phụ non hấp thịt gà băm",
   "tags": [
    "main",
    "chicken",
@@ -2293,6 +3186,78 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Đậu phụ non mềm phủ thịt gà băm, hấp khoảng 12 phút, sau đó rưới dầu vừng nóng, hành lá và gừng. Món này nhanh, nhẹ và chỉ cần một xửng hấp.</p>",
+   "summary_text": "Đậu phụ non mềm phủ thịt gà băm, hấp khoảng 12 phút, sau đó rưới dầu vừng nóng, hành lá và gừng. Món này nhanh, nhẹ và chỉ cần một xửng hấp.",
+   "why": "<p>Đậu phụ non mềm và dễ tiêu, cung cấp canxi và đạm thực vật. Thịt gà băm cho đạm hoàn chỉnh mà không có nhiều mỡ. Gừng và hành lá theo truyền thống dùng để làm ấm cơ thể và làm đậm vị mà không cần nhiều muối.</p>",
+   "ingredients": [
+    "300 g đậu phụ non (1 hộp), để ráo nước",
+    "150 g thịt ức gà hoặc đùi gà không xương, băm nhuyễn",
+    "1 thìa cà phê gừng tươi, bào nhỏ",
+    "1/2 thìa cà phê bột năng (tinh bột ngô)",
+    "Một chút muối mịn",
+    "Một chút tiêu trắng xay",
+    "2 cọng hành lá: phần trắng băm nhỏ, phần xanh thái mỏng",
+    "15 g gừng tươi, thái sợi nhỏ",
+    "1 thìa canh dầu vừng ép lạnh, đã rang",
+    "1 thìa cà phê xì dầu ít natri"
+   ],
+   "ingredients_text": "300 g đậu phụ non (1 hộp), để ráo nước | 150 g thịt ức gà hoặc đùi gà không xương, băm nhuyễn | 1 thìa cà phê gừng tươi, bào nhỏ | 1/2 thìa cà phê bột năng (tinh bột ngô) | Một chút muối mịn | Một chút tiêu trắng xay | 2 cọng hành lá: phần trắng băm nhỏ, phần xanh thái mỏng | 15 g gừng tươi, thái sợi nhỏ | 1 thìa canh dầu vừng ép lạnh, đã rang | 1 thìa cà phê xì dầu ít natri",
+   "equipment": [
+    "Xửng hấp: xửng tre, hoặc chảo hay nồi có giá hấp và nắp",
+    "Đĩa nông chịu nhiệt (khoảng 20 cm), vừa để trong xửng hấp",
+    "Nồi nhỏ",
+    "Thớt và dao sắc",
+    "Bát nhỏ, để trộn thịt gà",
+    "Bát nhỏ chịu nhiệt, để làm dầu hành gừng"
+   ],
+   "steps": [
+    "Để ráo đậu phụ, cắt thành miếng 4 cm. Xếp lên đĩa chịu nhiệt.",
+    "Trong bát nhỏ, trộn thịt gà băm với gừng bào, bột năng, muối và tiêu trắng cho đều.",
+    "Múc hỗn hợp thịt gà lên trên đậu phụ.",
+    "Đun sôi nước trong xửng hấp.",
+    "Đặt đĩa vào xửng, đậy nắp và hấp lửa to 10 đến 12 phút, đến khi thịt gà hết hồng.",
+    "Trong lúc đó, cho phần trắng của hành lá và sợi gừng vào bát chịu nhiệt.",
+    "Đun dầu vừng trong nồi nhỏ trên lửa nhỏ, đến khi dầu ấm và bắt đầu óng ánh. Không để dầu bốc khói.",
+    "Rót dầu ấm lên hành và gừng trong bát. Để yên trong lúc đậu phụ hấp xong.",
+    "Nhấc đĩa ra khỏi xửng. Nghiêng nhẹ đĩa và đổ bỏ nước thừa.",
+    "Rắc phần xanh của hành lá lên đậu phụ và thịt gà.",
+    "Múc dầu hành gừng rưới lên trên, rồi nhỏ xì dầu quanh mép đĩa.",
+    "Ăn ấm với cơm trắng."
+   ],
+   "tips": [
+    "Đậu phụ non dễ vỡ. Dùng xẻng nhỏ dẹt để gắp, không dùng nĩa.",
+    "Hấp thịt gà đến khi trắng hẳn bên trong, nhưng đừng hấp quá lâu, nếu không thịt sẽ khô.",
+    "Nếu không tìm được đậu phụ non, dùng đậu phụ rất mềm và hấp ít hơn 2 phút.",
+    "Nên ăn ngay trong ngày. Đậu phụ mất độ mềm khi hâm lại."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Đậu phụ non (เต้าหู้อ่อน, tao hu on): quầy đậu phụ tươi của Tops hoặc Gourmet Market, hoặc cửa hàng đậu phụ ở chợ tươi (talat sot).",
+      "Ức gà không xương (อกไก่, ok kai): sạp gà ở chợ tươi, hoặc quầy gà tươi của Tops. Nhờ người bán băm nhuyễn.",
+      "Hành lá (ต้นหอม, ton hom): bất kỳ sạp chợ nào.",
+      "Gừng tươi (ขิงแก่, khing kae): chợ tươi (talat sot), hoặc quầy rau củ tươi của Tops.",
+      "Bột năng (แป้งข้าวโพด, paeng khao phot): quầy làm bánh (rayon pâtisserie) của Tops hoặc Lotus's.",
+      "Dầu mè ép lạnh đã rang: Gourmet Market hoặc Villa Market, hoặc cửa hàng Trung Quốc ở Yaowarat.",
+      "Xì dầu ít natri: Villa Market hoặc Gourmet Market, hoặc cửa hàng Trung Quốc ở Yaowarat."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Đậu phụ non nguyên chất (tofu soyeux nature): quầy hàng tươi hoặc quầy hữu cơ (rayon bio) của Carrefour, Leclerc hoặc Intermarché, hoặc cửa hàng châu Á ở Périgueux hoặc Bergerac.",
+      "Thịt ức gà băm (blanc de poulet haché): nhờ hàng thịt băm, hoặc tự băm bằng dao sắc. Quầy gia cầm (rayon volaille) của Leclerc, Carrefour hoặc Intermarché cũng có bán.",
+      "Hành lá (ciboule, oignons nouveaux): quầy rau củ quả (rayon fruits et légumes).",
+      "Gừng tươi: quầy rau củ quả (rayon fruits et légumes).",
+      "Bột năng (fécule de maïs, maïzena): quầy thực phẩm khô (rayon épicerie), gần quầy bột mì.",
+      "Dầu mè rang ép lạnh (huile de sésame grillé pressée à froid): quầy thực phẩm thế giới (rayon produits du monde). Không có thay thế thật sự tương đương: chính dầu này tạo nên hương vị cho món ăn, nên hãy mua nếu có thể.",
+      "Xì dầu ít muối: quầy thực phẩm thế giới (rayon produits du monde) hoặc cửa hàng châu Á."
+     ]
+    }
+   ]
   }
  },
  {
@@ -2301,6 +3266,7 @@ window.RECIPES = [
   "native_name": "Cháo móng giò",
   "title_en": "Pork Trotter Rice Porridge",
   "title_fr": "Bouillie de riz au pied de porc",
+  "title_vi": "Cháo móng giò",
   "tags": [
    "porridge",
    "pork",
@@ -2452,6 +3418,71 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Cháo gạo nấu nhừ trong nước hầm móng giò đậm đà, có thêm những miếng thịt móng giò mềm. Ăn lúc còn nóng, rắc hành lá và rau mùi.</p>",
+   "summary_text": "Cháo gạo nấu nhừ trong nước hầm móng giò đậm đà, có thêm những miếng thịt móng giò mềm. Ăn lúc còn nóng, rắc hành lá và rau mùi.",
+   "why": "<p>Cháo là món đầu tiên của mẹ sau sinh. Cháo mềm, ấm và dễ tiêu, ít làm việc cho một cơ thể đang mệt. Nước hầm móng giò cho đạm, khoáng chất và vị ngọt đậm. Người xưa cho rằng ăn cháo là cách nhẹ nhàng nhất để lấy lại sức từ từ.</p>",
+   "ingredients": [
+    "500 g móng giò (chân giò), cắt thành 3 hoặc 4 miếng",
+    "1 cốc (khoảng 150 g) gạo tẻ, vo sạch",
+    "2 lít nước",
+    "1 thìa cà phê muối",
+    "1 thìa cà phê hạt nêm",
+    "1 thìa cà phê nước mắm",
+    "2 cây hành lá, thái nhỏ",
+    "Một nắm nhỏ rau mùi, thái nhỏ",
+    "Tiêu đen xay, để ăn kèm"
+   ],
+   "ingredients_text": "500 g móng giò (chân giò), cắt thành 3 hoặc 4 miếng | 1 cốc (khoảng 150 g) gạo tẻ, vo sạch | 2 lít nước | 1 thìa cà phê muối | 1 thìa cà phê hạt nêm | 1 thìa cà phê nước mắm | 2 cây hành lá, thái nhỏ | Một nắm nhỏ rau mùi, thái nhỏ | Tiêu đen xay, để ăn kèm",
+   "equipment": [
+    "Nồi lớn, dày đáy, có vung (khoảng 4 lít). Đáy dày để cháo không bị dính. Có thể dùng nồi nấu chậm để chế độ nhỏ lửa",
+    "Rây lọc mịn, để lọc nước dùng",
+    "Muôi và thìa gỗ, để khuấy",
+    "Thìa lớn hoặc muôi vớt bọt",
+    "Bát để ăn"
+   ],
+   "steps": [
+    "Rửa móng giò, chần qua nước sôi trong 2 phút, rồi vớt ra và rửa lại cho sạch.",
+    "Cho móng giò vào nồi với 2 lít nước và đun sôi.",
+    "Hạ lửa nhỏ và đun liu riu khoảng 1 giờ, vớt bọt thường xuyên.",
+    "Vớt móng giò ra, gỡ thịt khỏi xương và để thịt vào bát.",
+    "Lọc nước dùng sang một nồi sạch, hoặc giữ nguyên nếu nước đã trong.",
+    "Cho gạo đã vo vào nồi nước dùng.",
+    "Nấu lửa nhỏ khoảng 40 phút, khuấy thường xuyên, đến khi gạo nhừ và sánh.",
+    "Cho thịt móng giò trở lại nồi và khuấy đều.",
+    "Nêm muối, hạt nêm và nước mắm, rồi nếm lại cho vừa miệng.",
+    "Múc ra bát, rắc hành lá, rau mùi và tiêu đen."
+   ],
+   "tips": [
+    "Khuấy thường xuyên ở cuối quá trình nấu để cháo không bị dính đáy.",
+    "Nếu cháo quá đặc, thêm dần nước sôi.",
+    "Cháo có thể đông lạnh thành từng phần nhỏ để ăn dần.",
+    "Ngoài Việt Nam, nếu khó tìm móng giò, dùng giò lợn (jarret) hoặc đùi gà.",
+    "Muốn cháo mịn hơn, nấu gạo lâu hơn một chút, hoặc dùng nồi nấu chậm để chế độ nhỏ lửa.",
+    "Bản nhẹ hơn: vớt hết mỡ nổi trên nước dùng trước khi cho gạo, và bỏ da khi gỡ móng giò. Giảm muối, hạt nêm và nước mắm, nếm trước khi thêm.",
+    "Ở Dordogne, dùng gạo hạt tròn (riz rond) để cháo sánh hơn. Gạo hạt dài cũng được, nhưng nấu lâu hơn một chút."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Móng giò lợn (ขาหมู, kha mu): quầy thịt lợn ở chợ tươi, hoặc quầy thịt của Tops hay Lotus's.",
+      "Gạo tẻ, hạt dài thường (ข้าวเจ้า, khao chao): siêu thị hoặc chợ nào cũng có. Gạo thơm (jasmine) cũng dùng được.",
+      "Rau mùi (ผักชี, phak chi) và hành lá (ต้นหอม, ton hom): chợ nào cũng có.",
+      "Hạt nêm: quầy hàng châu Á của Villa Market, hoặc cửa hàng đồ Việt. Thay thế: bột nêm kiểu Thái (ผงปรุงรส)."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Móng giò lợn: quầy thịt (boucherie). Hỏi mua pieds de porc.",
+      "Gạo hạt tròn (riz rond): quầy gạo (rayon riz) của siêu thị nào cũng có. Thay thế: gạo hạt dài (riz long).",
+      "Rau mùi và hành lá: quầy rau củ quả (rayon fruits et légumes).",
+      "Hạt nêm: cửa hàng châu Á. Thay thế: muối và bột nêm gà (bouillon en poudre)."
+     ]
+    }
+   ]
   }
  },
  {
@@ -2460,6 +3491,7 @@ window.RECIPES = [
   "native_name": "Cháo gà đỗ xanh",
   "title_en": "Chicken and Split Mung Bean Congee",
   "title_fr": "Congee au poulet et aux haricots mungo mondés",
+  "title_vi": "Cháo gà đỗ xanh",
   "tags": [
    "porridge",
    "chicken",
@@ -2615,6 +3647,75 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Cháo gạo mềm, sánh, nấu trong nước dùng gà, có đỗ xanh và thịt gà xé. Đây là một trong những bữa ăn nhẹ nhàng nhất của ẩm thực Việt Nam, thường được cho khi ăn kém ngon miệng.</p>",
+   "summary_text": "Cháo gạo mềm, sánh, nấu trong nước dùng gà, có đỗ xanh và thịt gà xé. Đây là một trong những bữa ăn nhẹ nhàng nhất của ẩm thực Việt Nam, thường được cho khi ăn kém ngon miệng.",
+   "why": "<p>Cháo nóng, loãng theo truyền thống là thức ăn đặc đầu tiên sau sinh, vì dễ tiêu và giúp cơ thể bổ sung nước. Đỗ xanh cung cấp protein thực vật và folate. Thịt gà cung cấp protein, và gừng trong nước dùng theo truyền thống được dùng để làm ấm cơ thể.</p>",
+   "ingredients": [
+    "250 g đùi gà rút xương, bỏ da",
+    "80 g gạo jasmine (gạo thơm), vo sạch",
+    "50 g đỗ xanh tách vỏ, rửa sạch",
+    "30 g gừng tươi, thái lát mỏng",
+    "1,5 lít nước lạnh",
+    "1 thìa cà phê muối biển mịn",
+    "1 thìa cà phê nước mắm nhạt, pha với 1 thìa cà phê nước",
+    "2 cây hành lá, thái nhỏ",
+    "Một chút tiêu trắng xay"
+   ],
+   "ingredients_text": "250 g đùi gà rút xương, bỏ da | 80 g gạo jasmine (gạo thơm), vo sạch | 50 g đỗ xanh tách vỏ, rửa sạch | 30 g gừng tươi, thái lát mỏng | 1,5 lít nước lạnh | 1 thìa cà phê muối biển mịn | 1 thìa cà phê nước mắm nhạt, pha với 1 thìa cà phê nước | 2 cây hành lá, thái nhỏ | Một chút tiêu trắng xay",
+   "equipment": [
+    "Nồi dày có nắp (3 lít), để cháo không bị dính đáy",
+    "Thìa gỗ",
+    "Thìa có lỗ (thìa vớt)",
+    "Rây",
+    "Bát, để ngâm đỗ xanh",
+    "Thớt và dao sắc",
+    "Hai dĩa, để xé gà",
+    "Môi múc canh"
+   ],
+   "steps": [
+    "Ngâm đỗ xanh trong bát nước 30 phút. Vớt ra để ráo.",
+    "Cho gà, lát gừng và 1,5 lít nước lạnh vào nồi.",
+    "Đun sôi lửa vừa đến to, rồi vớt bọt.",
+    "Hạ lửa, đậy nắp và đun liu riu 20 phút, đến khi gà chín kỹ.",
+    "Vớt gà ra để nguội 5 phút. Dùng thìa có lỗ vớt lát gừng ra.",
+    "Xé gà thành sợi mỏng bằng hai dĩa.",
+    "Cho gạo và đỗ xanh đã ráo vào nước dùng.",
+    "Nấu với lửa nhỏ nhất, đậy hờ nắp, trong 40 phút. Cứ 10 phút khuấy một lần để cháo không bị dính đáy.",
+    "Khi gạo và đỗ đã nhừ và cháo sánh mịn, cho gà xé vào khuấy đều, đun thêm 2 phút.",
+    "Nêm muối và nước mắm đã pha loãng. Nếm thử, nếu cháo quá đặc thì thêm nước.",
+    "Múc cháo ra bát, rắc hành lá và một chút tiêu trắng."
+   ],
+   "tips": [
+    "Cháo sẽ đặc lại khi nguội. Khi hâm nóng, thêm một chút nước sôi.",
+    "Dùng nồi dày và lửa nhỏ. Sôi mạnh sẽ làm cháo cháy đáy.",
+    "Muốn cháo mịn hơn, dùng thìa ép đỗ đã chín vào thành nồi.",
+    "Có thể để trong tủ lạnh 2 ngày. Hâm nóng nhẹ lửa."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Gạo jasmine (ข้าวหอมมะลิ, khao hom mali): Tops, Lotus's hoặc Gourmet Market.",
+      "Đỗ xanh tách vỏ (ถั่วเขียวผ่าซีก, thua khiao phan): quầy hàng khô ở Tops hoặc Villa Market, hoặc quầy đồ khô ở talat sot.",
+      "Đùi gà rút xương (สะโพกไก่ไม่มีกระดูก, sanphok kai mai mi kraduk): quầy gà ở talat sot, hoặc quầy gà của Tops.",
+      "Gừng tươi (ขิงแก่, khing kae): talat sot, hoặc quầy rau củ tươi ở Tops.",
+      "Hành lá (ต้นหอม, ton hom): quầy rau bất kỳ ở chợ.",
+      "Nước mắm nhạt (น้ำปลา, nam pla): quầy nước chấm ở Tops hoặc Lotus's."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Gạo jasmine (riz jasmin): quầy đồ khô (rayon épicerie) của siêu thị nào cũng có.",
+      "Đỗ mungo tách vỏ (haricots mungo mondés, dal de mungo): quầy đồ thế giới (rayon produits du monde), cửa hàng Ấn Độ hoặc châu Á ở Périgueux hoặc Bergerac, hoặc mua online. Thay thế: đậu lăng đỏ (lentilles corail), quầy đậu khô. Đậu lăng nấu nhanh hơn, nên đun 25 phút thay vì 40.",
+      "Đùi gà rút xương, không da (cuisses de poulet désossées sans peau): quầy gia cầm (rayon volaille) của Leclerc, Carrefour hoặc Intermarché, hoặc người bán thịt ở địa phương.",
+      "Gừng tươi: quầy rau củ (rayon fruits et légumes).",
+      "Nước mắm nhạt (nuoc-mâm doux): quầy đồ thế giới (rayon produits du monde) hoặc cửa hàng châu Á. Thay thế: thêm một chút muối."
+     ]
+    }
+   ]
   }
  },
  {
@@ -2623,6 +3724,7 @@ window.RECIPES = [
   "native_name": "Móng giò hầm đậu phộng",
   "title_en": "Pork Trotter Braised with Peanuts",
   "title_fr": "Pied de porc braisé aux cacahuètes",
+  "title_vi": "Móng giò hầm lạc",
   "tags": [
    "stew",
    "pork",
@@ -2770,6 +3872,70 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Móng giò được hầm chậm với lạc sống, cho đến khi thịt mềm và lạc béo bùi. Đây là món gia đình đơn giản, ăn với cơm trắng.</p>",
+   "summary_text": "Móng giò được hầm chậm với lạc sống, cho đến khi thịt mềm và lạc béo bùi. Đây là món gia đình đơn giản, ăn với cơm trắng.",
+   "why": "<p>Móng giò hầm lâu cho thịt mềm, bổ dưỡng, dễ nhai và dễ tiêu. Lạc cho đạm thực vật, chất béo tốt và một ít sắt. Trong gia đình, đây là món giúp bồi bổ cơ thể sau sinh. Đây là phong tục ăn uống chứ không phải phương thuốc chữa bệnh.</p>",
+   "ingredients": [
+    "500 g móng giò (chân giò), cắt miếng",
+    "100 g lạc sống, ngâm nước",
+    "2 củ hành khô, bóc vỏ và bổ đôi (tùy chọn)",
+    "1,5 lít nước",
+    "2 thìa cà phê muối",
+    "1 thìa canh hạt nêm (hoặc mì chính)",
+    "2 cây hành lá, cắt khúc",
+    "Tiêu đen xay, nêm theo khẩu vị"
+   ],
+   "ingredients_text": "500 g móng giò (chân giò), cắt miếng | 100 g lạc sống, ngâm nước | 2 củ hành khô, bóc vỏ và bổ đôi (tùy chọn) | 1,5 lít nước | 2 thìa cà phê muối | 1 thìa canh hạt nêm (hoặc mì chính) | 2 cây hành lá, cắt khúc | Tiêu đen xay, nêm theo khẩu vị",
+   "equipment": [
+    "Nồi lớn có vung (khoảng 3 lít), đáy dày để hầm lâu và nhỏ lửa",
+    "Thau lớn, để ngâm lạc",
+    "Muôi vớt bọt",
+    "Rổ hoặc rây, để ráo lạc và móng giò",
+    "Muôi, để múc ra bát",
+    "Nồi nhỏ, để luộc lạc trước khi chà bỏ vỏ"
+   ],
+   "steps": [
+    "Ngâm lạc trong nước 4 đến 6 tiếng, hoặc qua đêm.",
+    "Vớt lạc ra, luộc 10 phút, rồi chà cho bong vỏ.",
+    "Rửa móng giò và chần trong nước sôi 2 phút.",
+    "Vớt móng giò ra và rửa lại.",
+    "Cho móng giò và hành khô vào nồi với 1,5 lít nước.",
+    "Đun sôi và vớt bọt.",
+    "Cho lạc vào, vặn lửa nhỏ và đun liu riu khoảng 1 giờ.",
+    "Nêm muối và hạt nêm, rồi nếm thử.",
+    "Đun thêm 10 phút, đến khi móng giò rất mềm và lạc bở.",
+    "Rắc hành lá và tiêu đen, rồi tắt bếp."
+   ],
+   "tips": [
+    "Giữ lửa nhỏ suốt quá trình hầm, để thịt mềm chứ không dai.",
+    "Lạc là chất gây dị ứng phổ biến. Không dọn món này cho người dị ứng lạc. Nếu trong nhà có người dị ứng, hãy hỏi ý kiến bác sĩ trước khi cho bé bú mẹ ăn món này.",
+    "Ngoài Việt Nam, hạt điều là lựa chọn thay thế lạc, nhưng hạt điều chín nhanh hơn nên cho vào muộn.",
+    "Có thể để trong tủ lạnh 3 ngày. Hâm nhẹ lửa với một chút nước.",
+    "Bản nhẹ hơn: để nguội rồi vớt lớp mỡ đông trên mặt trước khi hâm. Dùng 1 thìa cà phê muối thay vì 2, và chỉ cho rất ít hạt nêm.",
+    "Nếu khó tìm hạt nêm, dùng một chút muối và một nhúm bột canh gà. Nếm dần."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Móng giò lợn (ขาหมู, kha mu): quầy thịt lợn ở chợ tươi, hoặc quầy thịt của Tops hay Lotus's.",
+      "Lạc sống (ถั่วลิสงดิบ, thua lisong dip): quầy hàng khô ở chợ tươi, hoặc Tops.",
+      "Hành khô (หอมแดง, hom daeng) và hành lá (ต้นหอม, ton hom): chợ nào cũng có.",
+      "Hạt nêm: quầy hàng châu Á của Villa Market, hoặc cửa hàng đồ Việt. Thay thế: bột nêm kiểu Thái (ผงปรุงรส)."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Móng giò lợn: quầy thịt (boucherie).",
+      "Lạc sống (cacahuètes crues): quầy thực phẩm khô hoặc quầy hữu cơ. Thay thế để lấy vị: hạt điều, cho vào muộn trong lúc nấu, như phần mẹo đã ghi.",
+      "Hành khô và hành lá: quầy rau củ quả.",
+      "Hạt nêm: cửa hàng châu Á. Thay thế: muối và bột nêm gà (bouillon en poudre)."
+     ]
+    }
+   ]
   }
  },
  {
@@ -2778,6 +3944,7 @@ window.RECIPES = [
   "native_name": "Cá lóc kho tộ",
   "title_en": "Clay-Pot Caramelised Snakehead Fish",
   "title_fr": "Poisson serpent caramélisé en terrine",
+  "title_vi": "Cá quả kho tộ",
   "tags": [
    "main",
    "fish",
@@ -2951,6 +4118,83 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Cá quả (cá lóc) kho chậm trong nước dừa, nước mắm và nước màu cho đến khi nước kho sánh và bóng. Người miền Nam thường kho cá trong nồi đất, và tên món ăn cũng từ đó mà ra.</p>",
+   "summary_text": "Cá quả (cá lóc) kho chậm trong nước dừa, nước mắm và nước màu cho đến khi nước kho sánh và bóng. Người miền Nam thường kho cá trong nồi đất, và tên món ăn cũng từ đó mà ra.",
+   "why": "<p>Trong truyền thống Việt Nam, cá là món đạm nhẹ, dễ tiêu, và cá quả thường được cho người đang hồi phục sức khỏe ăn. Hạt tiêu đen làm ấm cơ thể. Kho lâu làm cá mềm, dễ ăn khi mẹ còn mệt. Cá cung cấp protein và một ít chất béo tốt.</p>",
+   "ingredients": [
+    "800 g cá quả (cá lóc), đã làm sạch",
+    "1 quả dừa tươi, lấy nước (khoảng 500 ml)",
+    "1 củ tỏi, bóc vỏ",
+    "4 củ hành khô, bóc vỏ",
+    "4 quả ớt",
+    "2 cây hành lá, cắt khúc",
+    "3 thìa canh nước mắm",
+    "1 thìa canh đường",
+    "1 thìa canh nước màu (caramel)",
+    "1 thìa cà phê muối",
+    "1 thìa cà phê tiêu đen",
+    "1 thìa cà phê hạt nêm",
+    "2 thìa canh dầu ăn",
+    "Một quả chanh, để rửa cá"
+   ],
+   "ingredients_text": "800 g cá quả (cá lóc), đã làm sạch | 1 quả dừa tươi, lấy nước (khoảng 500 ml) | 1 củ tỏi, bóc vỏ | 4 củ hành khô, bóc vỏ | 4 quả ớt | 2 cây hành lá, cắt khúc | 3 thìa canh nước mắm | 1 thìa canh đường | 1 thìa canh nước màu (caramel) | 1 thìa cà phê muối | 1 thìa cà phê tiêu đen | 1 thìa cà phê hạt nêm | 2 thìa canh dầu ăn | Một quả chanh, để rửa cá",
+   "equipment": [
+    "Nồi đất (nồi kho tộ) có nắp, lựa chọn truyền thống. Thay thế: nồi gang tráng men nhỏ hoặc xoong dày có nắp",
+    "Chảo, để phi tỏi và hành khô",
+    "Cối và chày, hoặc bát dày và sống dao, để giã tỏi và hành khô",
+    "Môi hoặc thìa gỗ, để múc nước kho rưới lên cá",
+    "Thìa vớt bọt",
+    "Dao sắc và thớt, để thái ớt và hành lá"
+   ],
+   "steps": [
+    "Bỏ đầu, vảy và ruột cá, rồi rửa sạch.",
+    "Ngâm cá trong nước muối loãng pha nước cốt chanh trong 10 phút, sau đó rửa lại và để ráo.",
+    "Giã nhuyễn một nửa tỏi và hành khô, và băm nhỏ một nửa số ớt.",
+    "Trộn nước mắm, đường, nước màu, muối, tiêu đen và hạt nêm.",
+    "Trộn đều cá với hỗn hợp nước mắm, tỏi và hành đã giã cùng ớt băm, rồi ướp 30 phút.",
+    "Phi thơm phần tỏi và hành khô còn lại (giữ nguyên củ) trong dầu.",
+    "Đổ nước dừa vào và đun sôi lớn.",
+    "Cho cá và phần ớt còn lại vào, rồi kho lửa nhỏ, vớt bọt thường xuyên.",
+    "Thường xuyên múc nước kho rưới lên cá trong khoảng 15 phút, cho đến khi nước cạn bớt khoảng một phần ba.",
+    "Thêm nước dừa sôi vào và tiếp tục kho đến khi cá mềm và nước kho sánh.",
+    "Rắc tiêu đen và hành lá trước khi ăn."
+   ],
+   "tips": [
+    "Khi thêm nước vào nồi, luôn dùng nước dừa hoặc nước sôi, không dùng nước lạnh.",
+    "Cá có mùi tanh nặng có thể ngâm trong nước vo gạo trước khi nấu.",
+    "Ở ngoài Việt Nam, dùng cá rô phi hoặc cá trê, loại thịt chắc và giữ dạng tốt. Cá quả hiếm khi được bán ở đó.",
+    "Nước màu có bán ở cửa hàng tạp hóa châu Á. Nếu không có, vài giọt nước tương đậm màu cũng cho màu tương tự.",
+    "Có thể để trong tủ lạnh tối đa 2 ngày và hâm nóng nhẹ lửa.",
+    "Phiên bản nhẹ hơn: giảm một nửa đường hoặc bỏ đường, bỏ nước màu. Dùng vài giọt nước tương đậm để tạo màu. Pha loãng nước mắm với 3 thìa canh nước trước, và vớt bớt dầu trên mặt.",
+    "Nếu khó tìm hạt nêm, dùng một chút muối và một chút bột nêm gà thay thế. Nếm dần khi nấu."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Cá quả (ปลาช่อน, pla chon): chợ tươi. Nhờ người bán cá làm sạch và bỏ vảy.",
+      "Dừa xanh (มะพร้าวอ่อน, ma phrao on): chợ tươi, để lấy nước dừa.",
+      "Hành khô (หอมแดง, hom daeng) và tỏi (กระเทียม, kratiam): chợ bất kỳ.",
+      "Ớt hiểm (พริกขี้หนู, phrik khi nu): chợ bất kỳ.",
+      "Nước mắm (น้ำปลา, nam pla): siêu thị nào cũng có. Chọn loại nhạt.",
+      "Nước màu (caramel, nước màu) của Việt Nam: cửa hàng tạp hóa Việt Nam hoặc châu Á. Thay thế: nước tương đậm.",
+      "Hạt nêm: quầy đồ châu Á ở Villa Market hoặc Tops, hoặc cửa hàng Việt Nam. Thay thế: bột gia vị Thái (ผงปรุงรส, phong prung rot)."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Cá quả (cá lóc): hiếm ở Pháp. Thay thế: cá rô phi (tilapia), hoặc cá trê (silure) của người bán cá.",
+      "Dừa tươi: đôi khi có ở Carrefour hoặc Leclerc, hoặc cửa hàng châu Á. Thay thế: nước dừa đóng hộp giấy (eau de coco en brique), ở quầy đồ uống (rayon boissons).",
+      "Nước màu (caramel): cửa hàng châu Á. Thay thế: nước tương đậm.",
+      "Hạt nêm: cửa hàng châu Á. Thay thế: muối và bột nêm gà.",
+      "Nước mắm (nuoc-mâm): quầy đồ thế giới (rayon produits du monde) hoặc cửa hàng châu Á.",
+      "Hành khô, tỏi, ớt, hành lá: quầy rau củ (rayon fruits et légumes)."
+     ]
+    }
+   ]
   }
  },
  {
@@ -2959,6 +4203,7 @@ window.RECIPES = [
   "native_name": "Cá hấp thì là",
   "title_en": "Steamed Fish with Dill and Scallions",
   "title_fr": "Poisson vapeur à l'aneth et à l'oignon nouveau",
+  "title_vi": "Cá hấp thì là",
   "tags": [
    "main",
    "fish",
@@ -3108,6 +4353,72 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Cá trắng tươi hấp trên đĩa cùng gừng, hành lá và thì là. Không rán, không nước sốt nặng, vị ngon đến từ cá và rau thơm.</p>",
+   "summary_text": "Cá trắng tươi hấp trên đĩa cùng gừng, hành lá và thì là. Không rán, không nước sốt nặng, vị ngon đến từ cá và rau thơm.",
+   "why": "<p>Hấp là cách nấu cá nhẹ nhàng nhất, giữ cho thịt cá mềm và mọng nước. Cá cung cấp protein và chất béo omega-3 mà ít chất béo bão hòa. Trong gia đình Việt Nam, thì là từ lâu đã được dùng để giảm đầy hơi, chướng bụng, còn gừng dùng để làm ấm cơ thể.</p>",
+   "ingredients": [
+    "600 g cá trắng tươi dạng phi lê hoặc khúc, như cá chép, cá quả hoặc cá chẽm (khoảng 200 g mỗi người)",
+    "20 g gừng tươi, thái sợi nhỏ",
+    "4 cây hành lá: phần trắng cắt khúc 5 cm, phần xanh thái nhỏ",
+    "1 nắm to thì là tươi (khoảng 30 g), băm thô",
+    "1/2 thìa cà phê muối biển mịn",
+    "Một chút tiêu trắng xay",
+    "1 thìa cà phê nước mắm nhạt, pha với 1 thìa cà phê nước",
+    "1 thìa cà phê dầu vừng ép lạnh hoặc dầu ô liu nguyên chất"
+   ],
+   "ingredients_text": "600 g cá trắng tươi dạng phi lê hoặc khúc, như cá chép, cá quả hoặc cá chẽm (khoảng 200 g mỗi người) | 20 g gừng tươi, thái sợi nhỏ | 4 cây hành lá: phần trắng cắt khúc 5 cm, phần xanh thái nhỏ | 1 nắm to thì là tươi (khoảng 30 g), băm thô | 1/2 thìa cà phê muối biển mịn | Một chút tiêu trắng xay | 1 thìa cà phê nước mắm nhạt, pha với 1 thìa cà phê nước | 1 thìa cà phê dầu vừng ép lạnh hoặc dầu ô liu nguyên chất",
+   "equipment": [
+    "Xửng hấp: xửng tre, hoặc nồi lớn có vỉ hấp và nắp đậy",
+    "Đĩa chịu nhiệt vừa để trong xửng hấp",
+    "Giấy thấm dầu",
+    "Thớt và dao sắc",
+    "Dĩa, để thử độ chín của cá",
+    "Bát nhỏ"
+   ],
+   "steps": [
+    "Thấm khô cá bằng giấy thấm dầu. Rắc muối và tiêu trắng lên cá.",
+    "Trải một nửa sợi gừng và một nửa khúc hành lá phần trắng lên đĩa.",
+    "Đặt cá lên trên, da úp xuống dưới.",
+    "Rắc phần gừng và hành trắng còn lại lên cá.",
+    "Rưới nước mắm đã pha loãng và dầu lên cá.",
+    "Đun nước trong nồi hấp đến khi sôi sùng sục.",
+    "Đặt đĩa vào xửng hấp, đậy nắp, hấp lửa to trong 10 đến 12 phút. Cá chín khi thịt chuyển đục và tách ra dễ dàng khi chọc dĩa.",
+    "Nhấc đĩa ra cẩn thận, nghiêng nhẹ để đổ bớt nước.",
+    "Rắc thì là và phần hành lá xanh lên cá.",
+    "Ăn ngay khi còn nóng với cơm trắng."
+   ],
+   "tips": [
+    "Chỉ hấp đến khi cá tách thớt. Cá chín quá sẽ khô.",
+    "Phi lê mỏng chín trong khoảng 8 phút. Khúc dày có thể cần 15 phút.",
+    "Giữ nước sôi đều. Nếu cần, thêm nước sôi vào nồi hấp.",
+    "Ăn trong ngày. Cá hấp để lại không hâm nóng được ngon."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Cá quả (ปลาช่อน, pla chon) hoặc cá chẽm (ปลากะพง, pla kapong): quầy cá tươi ở talat sot, hoặc quầy hải sản tươi ở Tops, Gourmet Market hoặc Villa Market. Nhờ người bán lấy phi lê còn da.",
+      "Thì là tươi (ผักชีลาว, phak chi lao): talat sot, hoặc rau thơm tươi ở Villa Market hay Gourmet Market.",
+      "Hành lá (ต้นหอม, ton hom): quầy rau bất kỳ ở chợ.",
+      "Gừng tươi (ขิงแก่, khing kae): talat sot, hoặc quầy rau củ tươi ở Tops.",
+      "Dầu vừng ép lạnh đã rang: Gourmet Market hoặc Villa Market, hoặc cửa hàng tạp hóa Trung Quốc ở Yaowarat.",
+      "Nước mắm nhạt (น้ำปลา, nam pla): quầy nước chấm ở Tops hoặc Lotus's."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Cá vược (bar), cá tráp (dorade) hoặc phi lê cá tuyết (cabillaud): quầy cá (poissonnerie) của Leclerc, Carrefour hoặc Intermarché, hoặc người bán cá ở chợ địa phương.",
+      "Thì là tươi (aneth frais): quầy rau củ (rayon fruits et légumes), cùng các loại rau thơm tươi.",
+      "Hành lá (ciboule, oignons nouveaux): quầy rau củ (rayon fruits et légumes).",
+      "Gừng tươi: quầy rau củ (rayon fruits et légumes).",
+      "Dầu vừng ép lạnh (huile de sésame pressée à froid): quầy đồ thế giới (rayon produits du monde). Thay thế: dầu ô liu nguyên chất ép lạnh ở quầy dầu ăn.",
+      "Nước mắm nhạt (nuoc-mâm doux): quầy đồ thế giới (rayon produits du monde) hoặc cửa hàng châu Á ở Périgueux hoặc Bergerac. Thay thế: thêm một chút muối."
+     ]
+    }
+   ]
   }
  },
  {
@@ -3116,6 +4427,7 @@ window.RECIPES = [
   "native_name": "Thịt heo rim nhạt gừng nghệ",
   "title_en": "Light Ginger-Turmeric Braised Pork",
   "title_fr": "Porc braisé léger au gingembre et curcuma",
+  "title_vi": "Thịt lợn rim gừng nghệ",
   "tags": [
    "main",
    "pork",
@@ -3263,6 +4575,71 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Thịt thăn lợn thái mỏng, rim nhẹ với gừng tươi và nghệ tươi trong một ít nước. Không có nước hàng và không có đường, nên vị thanh và màu vàng óng.</p>",
+   "summary_text": "Thịt thăn lợn thái mỏng, rim nhẹ với gừng tươi và nghệ tươi trong một ít nước. Không có nước hàng và không có đường, nên vị thanh và màu vàng óng.",
+   "why": "<p>Gừng và nghệ từ lâu được dùng để làm ấm cơ thể và hỗ trợ hồi phục. Thịt thăn nạc cho sắt và vitamin nhóm B với ít chất béo, dễ tiêu với dạ dày đang yếu. Rim thịt từ từ trong nước giữ cho thịt mềm và dễ nhai.</p>",
+   "ingredients": [
+    "350 g thịt thăn hoặc thịt lưng lợn nạc, thái lát mỏng (khoảng 5 mm)",
+    "20 g gừng tươi, nạo",
+    "1 thìa cà phê nghệ tươi, nạo (hoặc 1/2 thìa cà phê bột nghệ)",
+    "2 củ hành khô, băm nhỏ",
+    "1 thìa canh nước mắm loại nhẹ, pha với 2 thìa canh nước",
+    "1/2 thìa cà phê tiêu đen, vừa xay vừa giã",
+    "1 thìa cà phê dầu vừng ép lạnh, đã rang",
+    "100 ml nước dừa tươi không đường, hoặc nước lọc",
+    "1 cây hành lá, thái mỏng"
+   ],
+   "ingredients_text": "350 g thịt thăn hoặc thịt lưng lợn nạc, thái lát mỏng (khoảng 5 mm) | 20 g gừng tươi, nạo | 1 thìa cà phê nghệ tươi, nạo (hoặc 1/2 thìa cà phê bột nghệ) | 2 củ hành khô, băm nhỏ | 1 thìa canh nước mắm loại nhẹ, pha với 2 thìa canh nước | 1/2 thìa cà phê tiêu đen, vừa xay vừa giã | 1 thìa cà phê dầu vừng ép lạnh, đã rang | 100 ml nước dừa tươi không đường, hoặc nước lọc | 1 cây hành lá, thái mỏng",
+   "equipment": [
+    "Chảo có vung (24 cm), hoặc nồi nhỏ dày đáy có vung",
+    "Thìa gỗ",
+    "Cái nạo",
+    "Thớt và dao sắc",
+    "Bát nhỏ để ướp"
+   ],
+   "steps": [
+    "Cho thịt thái lát vào bát nhỏ. Thêm gừng nạo, nghệ, tiêu và 1 thìa cà phê nước mắm đã pha loãng. Trộn đều và để 15 phút.",
+    "Đun nóng dầu vừng trong chảo ở lửa vừa.",
+    "Cho hành khô vào, đảo khoảng 1 phút đến khi mềm. Không để hành vàng.",
+    "Cho thịt cùng nước ướp vào. Đảo 2 phút đến khi thịt đổi màu.",
+    "Đổ nước dừa hoặc nước lọc vào.",
+    "Đậy vung, vặn nhỏ lửa và đun liu riu 20 phút, thỉnh thoảng đảo.",
+    "Kiểm tra thịt đã mềm chưa. Nếu chảo khô, thêm 2 thìa canh nước.",
+    "Cho phần nước mắm pha loãng còn lại vào và nếm thử. Giữ vị nhẹ.",
+    "Tắt bếp và rắc hành lá.",
+    "Ăn nóng với cơm trắng."
+   ],
+   "tips": [
+    "Không cho đường hay nước hàng. Vị ngọt của hành khô và nước dừa đã đủ.",
+    "Nghệ làm vàng quần áo và tay. Mặc tạp dề, và lau thớt cùng tay ngay.",
+    "Muốn dùng loại thịt khác, dùng đùi gà rút xương, bỏ da. Thời gian nấu gần như nhau.",
+    "Có thể để trong tủ lạnh tới 2 ngày. Hâm lại nhẹ lửa với chút nước."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Thịt thăn lợn (หมูสันใน, mu san nai): quầy thịt lợn của Tops, Villa Market hoặc Gourmet Market, hoặc quầy thịt lợn ở chợ tươi (talat sot).",
+      "Nghệ tươi (ขมิ้นชัน, khamin chan): quầy thảo mộc ở chợ tươi, hoặc cửa hàng thuốc bắc ở Yaowarat.",
+      "Gừng già (ขิงแก่, khing kae): chợ tươi, hoặc quầy rau củ tươi của Tops.",
+      "Hành khô (หอมแดง, hom daeng): chợ tươi.",
+      "Nước dừa tươi không đường (น้ำมะพร้าว, nam ma phrao): tủ lạnh đựng đồ uống của Tops hoặc Gourmet Market. Kiểm tra không có đường thêm.",
+      "Nước mắm loại nhẹ (น้ำปลา, nam pla): quầy nước chấm của Tops, Lotus's hoặc Gourmet Market."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Filet mignon lợn (hoặc longe de porc, thái mỏng): quầy thịt (boucherie) của Leclerc, Carrefour hoặc Intermarché, hoặc người bán thịt quanh đây.",
+      "Gừng tươi: quầy rau củ quả (rayon fruits et légumes).",
+      "Nghệ tươi (củ): cửa hàng châu Á ở Périgueux hoặc Bergerac, hoặc quầy hàng thế giới (produits du monde). Thay thế: 1/2 thìa cà phê bột nghệ, lấy ở quầy gia vị.",
+      "Nước dừa nguyên chất không đường: quầy thực phẩm hoặc quầy hàng thế giới. Thay thế: nước lọc.",
+      "Dầu vừng rang (huile de sésame grillé): quầy hàng thế giới hoặc cửa hàng châu Á. Thay thế: 1 thìa cà phê dầu thực vật nhạt."
+     ]
+    }
+   ]
   }
  },
  {
@@ -3271,6 +4648,7 @@ window.RECIPES = [
   "native_name": "Thịt kho tiêu",
   "title_en": "Black Pepper Caramelised Pork",
   "title_fr": "Porc caramélisé au poivre noir",
+  "title_vi": "Thịt kho tiêu",
   "tags": [
    "main",
    "pork",
@@ -3442,6 +4820,82 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Thịt ba chỉ kho trong nước hàng, có tiêu đen và nước dừa. Đây là món đậm đà, thơm, người Việt thường ăn với cơm trắng.</p>",
+   "summary_text": "Thịt ba chỉ kho trong nước hàng, có tiêu đen và nước dừa. Đây là món đậm đà, thơm, người Việt thường ăn với cơm trắng.",
+   "why": "<p>Tiêu đen là gia vị ấm quen thuộc trong ẩm thực Việt, và gia đình dùng để làm bữa ăn thêm ấm. Thịt ba chỉ, với lớp nạc và lớp mỡ xen kẽ, cho năng lượng, đạm và sắt. Vị đậm đà giúp mẹ ăn được nhiều cơm, là cách dễ để có đủ năng lượng khi cho con bú.</p>",
+   "ingredients": [
+    "600 g thịt ba chỉ, có lớp nạc và lớp mỡ xen kẽ",
+    "1 thìa canh hạt tiêu đen, giã dập",
+    "1 thìa canh hạt tiêu xanh (tùy chọn)",
+    "4 tép tỏi, băm nhỏ",
+    "4 củ hành khô, băm nhỏ (để phần gốc trắng lại sau)",
+    "3 thìa canh đường (1 thìa cho lúc ướp, 2 thìa để làm nước hàng)",
+    "2 thìa canh nước mắm",
+    "1 thìa cà phê muối",
+    "1 thìa cà phê hạt nêm",
+    "Khoảng 500 ml nước dừa tươi (vừa đủ ngập thịt)",
+    "2 cây hành lá, cắt khúc",
+    "2 quả ớt tươi (tùy chọn)",
+    "Tiêu đen xay, để ăn kèm"
+   ],
+   "ingredients_text": "600 g thịt ba chỉ, có lớp nạc và lớp mỡ xen kẽ | 1 thìa canh hạt tiêu đen, giã dập | 1 thìa canh hạt tiêu xanh (tùy chọn) | 4 tép tỏi, băm nhỏ | 4 củ hành khô, băm nhỏ (để phần gốc trắng lại sau) | 3 thìa canh đường (1 thìa cho lúc ướp, 2 thìa để làm nước hàng) | 2 thìa canh nước mắm | 1 thìa cà phê muối | 1 thìa cà phê hạt nêm | Khoảng 500 ml nước dừa tươi (vừa đủ ngập thịt) | 2 cây hành lá, cắt khúc | 2 quả ớt tươi (tùy chọn) | Tiêu đen xay, để ăn kèm",
+   "equipment": [
+    "Nồi đất có vung, lựa chọn truyền thống cho món kho. Thay thế: nồi gang tráng men nhỏ, hoặc nồi dày đáy có vung",
+    "Chảo sáng màu, để làm nước hàng và nhìn rõ màu",
+    "Thìa gỗ, để đảo",
+    "Cối và chày, hoặc máy xay tiêu, để giã hạt tiêu. Thay thế: cán bột hoặc sống dao dày",
+    "Muôi và muôi vớt bọt",
+    "Thớt và dao sắc"
+   ],
+   "steps": [
+    "Cạo sạch lông còn sót trên da lợn, rửa sạch, rồi thái thịt thành miếng vừa ăn.",
+    "Luộc thịt trong 2 phút, rồi vớt ra và rửa lại bằng nước sạch.",
+    "Trộn thịt với tỏi, hành khô và 1 thìa canh đường, để yên 15 phút.",
+    "Thêm nước mắm, muối, hạt nêm, tiêu đã giã và phần gốc hành khô, rồi trộn đều.",
+    "Đun 2 thìa canh đường trong chảo trên lửa nhỏ, đến khi chuyển màu nâu vàng (màu cánh gián) và nổi bọt nhỏ.",
+    "Cho thịt vào đảo đều, đến khi mỗi miếng đều được bọc nước hàng và thịt săn lại.",
+    "Đổ nước dừa vừa ngập thịt.",
+    "Đun sôi, rồi vặn nhỏ lửa và đun liu riu 30 phút.",
+    "Cho tiêu xanh và ớt nguyên quả vào, nếm xem đã vừa muối chưa.",
+    "Đun tiếp đến khi nước kho hơi sánh, rồi rắc hành lá và tiêu xay."
+   ],
+   "tips": [
+    "Nước hàng nấu quá lâu sẽ đắng, nên canh chừng kỹ.",
+    "Dùng nước của một quả dừa tươi. Có thể thay bằng nước lọc, thêm ít đường.",
+    "Tiêu xanh ngâm nước muối được bán trong lọ ở nhiều cửa hàng ngoài Việt Nam.",
+    "Ăn kèm cơm trắng và canh rau nhẹ để cân bằng vị đậm.",
+    "Có thể để trong tủ lạnh tới 3 ngày. Hâm nhẹ lửa với chút nước.",
+    "Bản nhẹ hơn: dùng thịt nạc (thịt vai hoặc thịt thăn, bỏ bớt mỡ nhìn thấy) thay cho ba chỉ. Bỏ bước làm nước hàng trong chảo: hòa tan 3 thìa canh đường trực tiếp vào nước ướp, và thêm vài giọt xì dầu đen để lấy màu. Vớt mỡ nổi trên mặt trước khi ăn. Cách này theo nguyên tắc của thực đơn: thịt nạc và ít nước hàng.",
+    "Tiêu xanh ngâm nước muối là tùy chọn. Nếu không có thì bỏ đi.",
+    "Nếu khó tìm hạt nêm, dùng một chút muối và một nhúm bột canh gà. Nếm dần."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Thịt ba chỉ (หมูสามชั้น, mu sam chan): quầy thịt ở chợ tươi, Tops hoặc Lotus's. Với bản nhẹ hơn, hỏi mua thịt cổ hoặc thịt thăn lưng (หมูสันคอ, mu san kho / หมูสันนอก, mu san nok).",
+      "Hạt tiêu đen (พริกไทยดำ, phrik thai dam): chợ hoặc siêu thị nào cũng có. Mua hạt nguyên và tự giã.",
+      "Hạt tiêu xanh ngâm nước muối (พริกไทยเขียวดอง, phrik thai khiao dong): quầy hàng nhập khẩu của Gourmet Market hoặc Villa Market. Tùy chọn.",
+      "Dừa tươi (มะพร้าวอ่อน, ma phrao on): chợ tươi, lấy nước.",
+      "Nước mắm (น้ำปลา, nam pla): siêu thị nào cũng có. Chọn loại nhẹ.",
+      "Hành khô (หอมแดง, hom daeng), tỏi (กระเทียม, kratiam), ớt (พริกขี้หนู, phrik khi nu): chợ nào cũng có.",
+      "Hạt nêm: quầy hàng châu Á của Villa Market, hoặc cửa hàng đồ Việt. Thay thế: bột nêm kiểu Thái (ผงปรุงรส)."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Thịt ba chỉ (poitrine fraîche): quầy thịt (boucherie). Hỏi mua miếng có lớp nạc và mỡ xen kẽ. Thay thế nạc: thịt vai (échine) hoặc thịt thăn (filet), xem phần Mẹo.",
+      "Hạt tiêu xanh ngâm nước muối (poivre vert en saumure): cửa hàng thực phẩm cao cấp, cửa hàng châu Á hoặc mua trực tuyến. Tùy chọn.",
+      "Hạt tiêu đen: quầy gia vị. Mua hạt nguyên.",
+      "Nước dừa: đôi khi có dừa tươi ở Carrefour hoặc Leclerc. Thay thế: nước dừa đóng hộp (eau de coco en brique), ở quầy đồ uống.",
+      "Nước mắm và hạt nêm: quầy hàng thế giới hoặc cửa hàng châu Á. Thay thế cho hạt nêm: muối và bột nêm gà.",
+      "Hành khô, tỏi, ớt, hành lá: quầy rau củ quả."
+     ]
+    }
+   ]
   }
  },
  {
@@ -3450,6 +4904,7 @@ window.RECIPES = [
   "native_name": "Gà rang gừng",
   "title_en": "Ginger Chicken",
   "title_fr": "Poulet sauté au gingembre",
+  "title_vi": "Gà rang gừng",
   "tags": [
    "main",
    "chicken",
@@ -3613,6 +5068,78 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Miếng gà nấu với nhiều gừng tươi, nước mắm và một chút rượu gạo, cho đến khi nước sốt sánh lại và bám vào thịt. Đây là món đơn giản, đậm vị, nhiều gia đình Việt nấu cho mẹ sau sinh.</p>",
+   "summary_text": "Miếng gà nấu với nhiều gừng tươi, nước mắm và một chút rượu gạo, cho đến khi nước sốt sánh lại và bám vào thịt. Đây là món đơn giản, đậm vị, nhiều gia đình Việt nấu cho mẹ sau sinh.",
+   "why": "<p>Gừng là vị ấm quen thuộc nhất trong ẩm thực Việt. Gia đình dùng gừng để làm ấm cơ thể và át mùi tanh của gà. Gà cho đạm và sắt, nhất là phần thịt sẫm màu. Cách nấu khô, ít nước sốt nên món không bị ngấy hay loãng.</p>",
+   "ingredients": [
+    "1 kg gà ta (đùi và chân gà rất hợp), cắt miếng rộng khoảng 3 đến 4 cm",
+    "100 g gừng tươi",
+    "5 lá chanh (lá chanh kaffir)",
+    "2 thìa canh rượu gạo, chia làm hai phần",
+    "1/2 thìa canh muối hạt thô, để xát gà",
+    "2 thìa canh nước mắm",
+    "1 thìa cà phê đường",
+    "1 thìa cà phê muối",
+    "1 thìa cà phê hạt nêm",
+    "1 thìa cà phê mì chính (tùy chọn)",
+    "1 thìa canh dầu ăn",
+    "120 ml nước (1/2 cốc)",
+    "Tiêu đen và hành lá thái lát, để rắc khi dọn"
+   ],
+   "ingredients_text": "1 kg gà ta (đùi và chân gà rất hợp), cắt miếng rộng khoảng 3 đến 4 cm | 100 g gừng tươi | 5 lá chanh (lá chanh kaffir) | 2 thìa canh rượu gạo, chia làm hai phần | 1/2 thìa canh muối hạt thô, để xát gà | 2 thìa canh nước mắm | 1 thìa cà phê đường | 1 thìa cà phê muối | 1 thìa cà phê hạt nêm | 1 thìa cà phê mì chính (tùy chọn) | 1 thìa canh dầu ăn | 120 ml nước (1/2 cốc) | Tiêu đen và hành lá thái lát, để rắc khi dọn",
+   "equipment": [
+    "Chảo sâu lòng hoặc chảo rán lớn có vung (khoảng 28 cm). Nồi đất cũng dùng được cho bước kho cuối",
+    "Bát, để ướp gà",
+    "Dao sắc và thớt",
+    "Thìa gỗ hoặc xẻng chảo",
+    "Cái nạo mịn (tùy chọn), để nạo gừng"
+   ],
+   "steps": [
+    "Xát gà với muối hạt và 1 thìa canh rượu gạo, rồi rửa sạch và để ráo.",
+    "Cắt gà thành miếng khoảng 3 đến 4 cm.",
+    "Giã dập một phần ba số gừng, và thái sợi nhỏ phần còn lại.",
+    "Thái nhỏ lá chanh.",
+    "Trộn gà với gừng đã giã, đường, mì chính, nước mắm, muối, hạt nêm và phần rượu gạo còn lại, rồi để ngấm 30 đến 60 phút.",
+    "Đun dầu lửa to, xào gừng thái sợi trong 2 phút.",
+    "Cho gà đã ướp vào và đảo 3 đến 4 phút, đến khi miếng thịt săn lại.",
+    "Đổ nước vào, vặn nhỏ lửa, đậy vung và nấu 15 đến 20 phút, đến khi gà mềm.",
+    "Mở vung và tiếp tục nấu đến khi nước gần cạn và sốt sánh lại.",
+    "Tắt bếp, rắc lá chanh lên gà, rồi thêm tiêu đen và hành lá."
+   ],
+   "tips": [
+    "Người nấu lâu năm thường chọn gà ta (gà mái ta) cho món này, vì thịt chắc và thơm hơn.",
+    "Không nấu gà quá lâu, nếu không thịt sẽ khô và bở.",
+    "Nếu khó tìm lá chanh, cho thêm một chút vỏ chanh xanh bào mịn vào cuối.",
+    "Có thể để trong tủ lạnh tới 3 ngày. Hâm lại với một thìa nước.",
+    "Bản nhẹ hơn: bỏ da trước khi ướp. Dùng 1 thìa cà phê dầu thay vì 1 thìa canh, giảm nước mắm còn một nửa và pha loãng với chút nước, và bỏ mì chính.",
+    "Ở Dordogne, nếu khó tìm rượu gạo, dùng rượu sherry khô hoặc rượu Thiệu Hưng (Shaoxing).",
+    "Nếu khó tìm hạt nêm, dùng một chút muối và một nhúm bột canh gà. Nếm dần."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Gà ta (ไก่บ้าน, kai ban): quầy gia cầm ở chợ tươi. Gà mái ta là lựa chọn truyền thống.",
+      "Gừng tươi, khoảng 100 g (ขิงแก่, khing kae): chợ tươi.",
+      "Lá chanh (ใบมะกรูด, bai ma kroot): chợ tươi hoặc Tops. Thay thế: một chút vỏ chanh xanh bào mịn.",
+      "Rượu gạo (rượu gạo): cửa hàng đồ Việt. Thay thế: rượu Thiệu Hưng (Shaoxing) của Tops hoặc Villa Market.",
+      "Nước mắm (น้ำปลา, nam pla): siêu thị nào cũng có.",
+      "Hạt nêm: quầy hàng châu Á của Villa Market, hoặc cửa hàng đồ Việt. Thay thế: bột nêm kiểu Thái (ผงปรุงรส)."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Gà ta (poulet fermier): đùi và chân gà ở quầy thịt của người bán thịt, hoặc quầy gia cầm.",
+      "Gừng tươi, khoảng 100 g: quầy rau củ quả (rayon fruits et légumes).",
+      "Lá chanh (feuilles de combava): cửa hàng châu Á hoặc chợ. Thay thế: vỏ chanh xanh (zeste de citron vert).",
+      "Rượu gạo: cửa hàng châu Á. Thay thế: rượu sherry khô.",
+      "Nước mắm và hạt nêm: quầy hàng thế giới (produits du monde) hoặc cửa hàng châu Á."
+     ]
+    }
+   ]
   }
  },
  {
@@ -3621,6 +5148,7 @@ window.RECIPES = [
   "native_name": "Gà ác tần thuốc bắc",
   "title_en": "Black-Bone Chicken Herbal Stew",
   "title_fr": "Ragoût de poulet noir aux herbes chinoises",
+  "title_vi": "Gà ác hầm thuốc bắc",
   "tags": [
    "stew",
    "chicken",
@@ -3777,6 +5305,74 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Một con gà ác nguyên con được hầm chậm với gói thuốc bắc, lá ngải cứu, trứng luộc, nước dừa tươi và gừng. Đây là món bổ truyền thống, thường nấu cho mẹ để lấy lại sức.</p>",
+   "summary_text": "Một con gà ác nguyên con được hầm chậm với gói thuốc bắc, lá ngải cứu, trứng luộc, nước dừa tươi và gừng. Đây là món bổ truyền thống, thường nấu cho mẹ để lấy lại sức.",
+   "why": "<p>Trong y học cổ truyền Việt Nam và Trung Quốc, gà ác được coi là món ăn giàu dinh dưỡng và có tác dụng phục hồi. Nhiều gia đình nấu món này để bồi bổ cho người yếu sau sinh hoặc sau ốm. Ngải cứu từ lâu đã được dùng để làm ấm cơ thể. Gà và trứng cho đạm, còn hầm lâu làm thịt mềm. Các vị thuốc là một phần của truyền thống, không phải là phương thuốc chữa bệnh.</p>",
+   "ingredients": [
+    "1 con gà ác, khoảng 1 kg, đã làm sạch",
+    "1 gói thuốc bắc hầm gà",
+    "1 nắm lá ngải cứu tươi",
+    "3 quả trứng",
+    "1 quả dừa tươi, lấy nước",
+    "3 lát gừng tươi",
+    "1 thìa cà phê hạt nêm",
+    "1 thìa cà phê nước mắm",
+    "Muối, nêm vừa ăn"
+   ],
+   "ingredients_text": "1 con gà ác, khoảng 1 kg, đã làm sạch | 1 gói thuốc bắc hầm gà | 1 nắm lá ngải cứu tươi | 3 quả trứng | 1 quả dừa tươi, lấy nước | 3 lát gừng tươi | 1 thìa cà phê hạt nêm | 1 thìa cà phê nước mắm | Muối, nêm vừa ăn",
+   "equipment": [
+    "Nồi lớn hoặc nồi hầm có vung (khoảng 4 lít). Nồi đất là lựa chọn truyền thống",
+    "Nồi vừa, để luộc trứng",
+    "Thau lớn và rây, để rửa gà và thuốc bắc",
+    "Muôi có lỗ hoặc thìa có lỗ, để vớt gà và ngải cứu",
+    "Muôi, để múc nước dùng",
+    "Dao nhỏ, để bổ đôi trứng"
+   ],
+   "steps": [
+    "Rửa gà bằng nước có pha ít muối, rồi để ráo.",
+    "Rửa gói thuốc bắc và để ráo.",
+    "Nhặt lấy lá ngải cứu non, rửa sạch và để ráo.",
+    "Luộc trứng 8 phút, rồi bóc vỏ.",
+    "Chần nhanh gà và ngải cứu trong nước sôi để khử mùi tanh, rồi vớt ra để ráo.",
+    "Xoa hạt nêm và nước mắm lên gà, để ngấm 5 phút.",
+    "Cho gà vào nồi cùng gói thuốc bắc, ngải cứu, trứng và gừng.",
+    "Đổ nước dừa và thêm nước sôi vừa đủ ngập gà.",
+    "Đậy vung, hầm lửa nhỏ khoảng 1 giờ, đến khi gà mềm.",
+    "Nêm muối cho vừa, rồi múc ra bát và bổ đôi trứng cho vào."
+   ],
+   "tips": [
+    "Mua gói thuốc bắc có sẵn ở hiệu thuốc bắc uy tín. Hỏi người bán loại dành cho món gà hầm.",
+    "Sau mổ đẻ, hoặc nếu có bệnh lý, hãy hỏi ý kiến bác sĩ hoặc thầy thuốc đông y trước khi dùng các vị thuốc này.",
+    "Nếu không có gà ác, dùng gà ta (gà thả vườn) khoảng 1,2 kg, và hầm thêm 1 giờ 15 phút.",
+    "Nếu không có ngải cứu, bỏ đi chứ đừng thay bằng loại rau khác.",
+    "Ăn kèm cơm trắng hoặc bánh mì nguyên vị, như trong bữa cơm gia đình Việt.",
+    "Bản nhẹ hơn: bỏ da gà trước khi hầm, và vớt mỡ nổi trên nước dùng trước khi ăn. Chỉ cho ít muối, và nếm trước.",
+    "Nếu khó tìm hạt nêm, dùng một chút muối và một nhúm bột canh gà. Nếm dần."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Gà ác: hỏi mua ไก่ดำ (kai dam) ở chợ tươi hoặc quầy gia cầm ở Yaowarat. Thay thế: gà ta (ไก่บ้าน, kai ban) khoảng 1,2 kg.",
+      "Gói thuốc bắc hầm gà: hiệu thuốc bắc ở Yaowarat (ร้านยาจีน). Hỏi mua gói có sẵn cho món gà hầm.",
+      "Ngải cứu (tiếng Thái: จิงจูฉ่าย, jing ju chai): chợ tươi ở Bangkok và quầy thảo dược Trung Quốc, như thực đơn đã ghi chú. Nếu không tìm được thì bỏ đi.",
+      "Dừa tươi (มะพร้าวอ่อน, ma phrao on): chợ tươi, lấy nước.",
+      "Hạt nêm: quầy hàng châu Á của Villa Market, hoặc cửa hàng đồ Việt. Thay thế: bột nêm kiểu Thái (ผงปรุงรส)."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Gà ác (gà ác): hiếm. Hỏi người nuôi gà (éleveur) mua poulet noir. Thay thế: gà ta (poulet fermier) khoảng 1,2 kg.",
+      "Gói thuốc bắc: hiệu thuốc thảo dược hoặc cửa hàng châu Á ở Périgueux hoặc Bergerac, hoặc mua trực tuyến. Thay thế: bỏ đi.",
+      "Ngải cứu (armoise): vườn thảo mộc hoặc hiệu thảo dược. Thay thế: bỏ đi, đừng thay bằng loại rau khác.",
+      "Dừa tươi: cửa hàng châu Á, đôi khi có ở Carrefour. Thay thế: nước dừa đóng hộp (eau de coco en brique), ở quầy đồ uống.",
+      "Hạt nêm: cửa hàng châu Á. Thay thế: muối và bột nêm gà (bouillon en poudre)."
+     ]
+    }
+   ]
   }
  },
  {
@@ -3785,6 +5381,7 @@ window.RECIPES = [
   "native_name": "Canh rau ngót thịt băm",
   "title_en": "Katuk Leaf Soup with Minced Pork",
   "title_fr": "Soupe de feuilles de katuk au porc haché",
+  "title_vi": "Canh rau ngót thịt băm",
   "tags": [
    "soup",
    "pork",
@@ -3932,6 +5529,70 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Canh rau ngót và thịt lợn băm trong nước dùng trong, vị ngọt nhẹ. Nấu nhanh, và là một trong những món canh hằng ngày phổ biến nhất trong gia đình Việt Nam.</p>",
+   "summary_text": "Canh rau ngót và thịt lợn băm trong nước dùng trong, vị ngọt nhẹ. Nấu nhanh, và là một trong những món canh hằng ngày phổ biến nhất trong gia đình Việt Nam.",
+   "why": "<p>Nhiều gia đình Việt Nam nấu canh rau ngót cho sản phụ vì tin rằng món này giúp lợi sữa. Điều này chưa có bằng chứng khoa học rõ ràng. Lá rau ngót giàu sắt, vitamin A và vitamin C, và canh nhẹ bụng, dễ tiêu. Thịt lợn cung cấp protein, nên canh ăn với cơm thành một bữa nhỏ đầy đủ.</p>",
+   "ingredients": [
+    "1 bó rau ngót, khoảng 250 g lá",
+    "200 g thịt lợn băm",
+    "2 củ hành khô, băm nhỏ",
+    "1 lít nước",
+    "1 thìa canh nước mắm",
+    "1 thìa cà phê muối",
+    "1 thìa cà phê hạt nêm",
+    "1 cây hành lá, băm nhỏ",
+    "Tiêu đen xay, nêm theo khẩu vị"
+   ],
+   "ingredients_text": "1 bó rau ngót, khoảng 250 g lá | 200 g thịt lợn băm | 2 củ hành khô, băm nhỏ | 1 lít nước | 1 thìa canh nước mắm | 1 thìa cà phê muối | 1 thìa cà phê hạt nêm | 1 cây hành lá, băm nhỏ | Tiêu đen xay, nêm theo khẩu vị",
+   "equipment": [
+    "Nồi vừa có nắp (khoảng 2 lít)",
+    "Môi múc canh và thìa vớt bọt",
+    "Thớt và dao sắc",
+    "Bát nhỏ, để trộn thịt với gia vị"
+   ],
+   "steps": [
+    "Tách lá rau ngót khỏi cuống, bỏ cuống già, rồi rửa và để ráo lá.",
+    "Trộn thịt băm với một nửa số hành khô, 1 thìa cà phê nước mắm và một chút hạt nêm.",
+    "Đun sôi nước trong nồi.",
+    "Thả thịt đã ướp vào nước sôi thành từng miếng nhỏ.",
+    "Đun khoảng 5 phút, vớt bọt nếu có.",
+    "Nêm phần nước mắm còn lại, muối và hạt nêm vào nước dùng.",
+    "Vò nhẹ lá rau ngót bằng tay cho lá hơi nát.",
+    "Cho lá vào nồi.",
+    "Nấu 2 phút, đến khi lá xanh tươi.",
+    "Tắt bếp, rắc số hành khô còn lại, hành lá và tiêu đen lên trên."
+   ],
+   "tips": [
+    "Vò lá rau ngót làm canh sánh hơn và ngọt hơn.",
+    "Không nấu rau quá lâu, nếu không lá mất màu và nhớt.",
+    "Ở ngoài Việt Nam, dùng rau bina hoặc cải cầu (blettes). Vị nhạt hơn, nên nêm thêm một chút.",
+    "Ăn cùng các món ấm, như gà hầm gừng, vì rau ngót theo truyền thống được coi là loại lá có tính mát.",
+    "Có thể để trong tủ lạnh 1 ngày. Khi hâm nóng, thêm lá tươi.",
+    "Ở Bangkok, nếu không có phak wan ban, dùng lá khoai lang (ใบมันเทศ, bai man thet) hoặc rau dền (ผักขม, phak khom), như sổ thực đơn đã gợi ý.",
+    "Nếu khó tìm hạt nêm, dùng một chút muối và một chút bột nêm gà thay thế. Nếm dần khi nấu."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Rau ngót (ผักหวานบ้าน, phak wan ban): chợ tươi (talat sot). Thay thế: lá khoai lang (ใบมันเทศ, bai man thet), hoặc rau dền (ผักขม, phak khom).",
+      "Thịt lợn băm (หมูสับ, mu sap): quầy thịt ở chợ tươi, Tops hoặc Lotus's.",
+      "Hành khô (หอมแดง, hom daeng) và hành lá (ต้นหอม, ton hom): chợ bất kỳ.",
+      "Hạt nêm: quầy đồ châu Á ở Villa Market, hoặc cửa hàng Việt Nam. Thay thế: bột gia vị Thái (ผงปรุงรส)."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Rau ngót (katuk): rất hiếm ở Pháp. Thay thế: rau bina (épinards) hoặc cải cầu (blettes), từ quầy rau củ (rayon fruits et légumes).",
+      "Thịt lợn băm: quầy thịt (boucherie) hoặc quầy thịt tươi (rayon viande fraîche).",
+      "Hành khô và hành lá: quầy rau củ (rayon fruits et légumes).",
+      "Hạt nêm: cửa hàng châu Á. Thay thế: muối và bột nêm gà."
+     ]
+    }
+   ]
   }
  },
  {
@@ -3940,6 +5601,7 @@ window.RECIPES = [
   "native_name": "Canh móng giò đu đủ xanh",
   "title_en": "Pork Trotter and Green Papaya Soup",
   "title_fr": "Soupe de pied de porc et papaye verte",
+  "title_vi": "Canh móng giò đu đủ xanh",
   "tags": [
    "soup",
    "pork",
@@ -4101,6 +5763,77 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Canh móng giò và đu đủ xanh, trong và hơi ngọt, thơm mùi hành lá và mùi tàu. Đây là món canh đơn giản mà nhiều gia đình nấu cho mẹ sau khi sinh.</p>",
+   "summary_text": "Canh móng giò và đu đủ xanh, trong và hơi ngọt, thơm mùi hành lá và mùi tàu. Đây là món canh đơn giản mà nhiều gia đình nấu cho mẹ sau khi sinh.",
+   "why": "<p>Móng giò cho nước dùng đậm và ấm, hầm lâu nên thịt mềm và dễ ăn. Theo truyền thống, trong những tuần đầu sau sinh, người ta thường cho sản phụ ăn canh nóng, nấu chín thay vì đồ lạnh. Thịt lợn cung cấp protein và sắt, còn đu đủ xanh cung cấp chất xơ và vitamin C. Nhiều gia đình cũng nấu món này vì được cho là giúp lợi sữa. Điều này chưa có bằng chứng khoa học rõ ràng, nên hãy coi đây là một bữa ăn bổ dưỡng, không phải thuốc chữa.</p>",
+   "ingredients": [
+    "500 g móng giò, chặt thành miếng",
+    "1 quả đu đủ xanh cỡ vừa (khoảng 600 g)",
+    "2 củ hành khô, băm nhỏ",
+    "2 cây hành lá, băm nhỏ",
+    "1 bó nhỏ mùi tàu (ngò gai), băm nhỏ",
+    "1 thìa canh dầu ăn",
+    "1 thìa canh nước mắm",
+    "1 thìa cà phê muối",
+    "1 thìa cà phê hạt nêm (hoặc mì chính)",
+    "2 lít nước"
+   ],
+   "ingredients_text": "500 g móng giò, chặt thành miếng | 1 quả đu đủ xanh cỡ vừa (khoảng 600 g) | 2 củ hành khô, băm nhỏ | 2 cây hành lá, băm nhỏ | 1 bó nhỏ mùi tàu (ngò gai), băm nhỏ | 1 thìa canh dầu ăn | 1 thìa canh nước mắm | 1 thìa cà phê muối | 1 thìa cà phê hạt nêm (hoặc mì chính) | 2 lít nước",
+   "equipment": [
+    "Nồi lớn có nắp (khoảng 3 lít), để nấu móng giò và nước dùng",
+    "Chảo nhỏ, để phi hành khô",
+    "Thìa lớn hoặc thìa vớt bọt, để vớt bọt",
+    "Rổ hoặc rây, để ráo móng giò và đu đủ",
+    "Môi múc canh, để múc canh",
+    "Thớt, dao sắc, và thìa để nạo hạt đu đủ"
+   ],
+   "steps": [
+    "Rửa móng giò và chặt thành miếng.",
+    "Chần móng giò trong nước sôi khoảng 2 phút, rồi vớt ra và rửa sạch.",
+    "Gọt vỏ đu đủ xanh, bỏ hạt và cắt thành miếng vừa ăn.",
+    "Ngâm đu đủ trong nước sạch 10 phút để giảm nhựa dính, rồi để ráo.",
+    "Đun nóng dầu, phi thơm hành khô.",
+    "Cho móng giò vào xào 2 phút.",
+    "Nêm nước mắm, muối và hạt nêm, rồi đổ 2 lít nước vào.",
+    "Đun sôi, hạ lửa và vớt bọt.",
+    "Đun liu riu khoảng 1 giờ, đến khi móng giò mềm.",
+    "Cho đu đủ vào nấu khoảng 10 phút, đến khi đu đủ mềm.",
+    "Cho hành lá và mùi tàu vào, đun sôi 1 phút rồi tắt bếp."
+   ],
+   "tips": [
+    "Nếm nước canh trước khi ăn, thêm chút muối hoặc nước mắm nếu cần.",
+    "Đu đủ xanh có nhựa, có thể làm rát miệng. Ngâm trước sẽ giảm nhựa.",
+    "Ở ngoài Việt Nam, dùng rau mùi thông thường hoặc mùi tây nếu khó tìm mùi tàu.",
+    "Có thể để canh trong tủ lạnh tối đa 3 ngày. Đun sôi lại trước khi ăn.",
+    "Lượng sữa phụ thuộc chủ yếu vào việc cho con bú thường xuyên, nghỉ ngơi, uống đủ nước và ăn uống đầy đủ. Nếu lo lắng về sữa, hãy hỏi bác sĩ hoặc nữ hộ sinh.",
+    "Phiên bản nhẹ hơn: để canh qua đêm trong tủ lạnh, rồi vớt lớp mỡ đã đông trên mặt trước khi hâm nóng. Giảm hạt nêm và nước mắm, và dùng hành lá và mùi tàu để tạo hương vị.",
+    "Ở Dordogne, nếu khó tìm đu đủ xanh, dùng su su (christophine), nấu cùng thời gian.",
+    "Nếu khó tìm hạt nêm, dùng một chút muối và một chút bột nêm gà thay thế. Nếm dần khi nấu."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Móng giò (ขาหมู, kha mu): quầy thịt của Tops hoặc Lotus's, hoặc người bán thịt ở chợ tươi. Nhờ họ chặt thành miếng.",
+      "Đu đủ xanh (มะละกอดิบ, ma la ko dip): chợ tươi. Chọn quả cứng, xanh hoàn toàn.",
+      "Hành khô (หอมแดง, hom daeng) và hành lá (ต้นหอม, ton hom): chợ tươi.",
+      "Ngò gai (mùi tàu): nhờ người bán tìm culantro (ผักชีฝรั่ง). Thay thế: rau mùi thông thường (ผักชี).",
+      "Hạt nêm: quầy đồ châu Á ở Villa Market, hoặc cửa hàng Việt Nam. Thay thế: bột gia vị Thái (ผงปรุงรส)."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Móng giò lợn (pieds de porc): quầy thịt (boucherie). Nhờ người bán chặt thành miếng.",
+      "Đu đủ xanh: cửa hàng châu Á ở Périgueux hoặc Bergerac. Thay thế: su su (christophine) ở chợ hoặc cửa hàng châu Á.",
+      "Hành khô và hành lá: quầy rau củ (rayon fruits et légumes).",
+      "Ngò gai: hiếm ở Pháp. Thay thế: rau mùi thông thường hoặc mùi tây lá phẳng.",
+      "Hạt nêm: cửa hàng châu Á. Thay thế: muối và bột nêm gà."
+     ]
+    }
+   ]
   }
  },
  {
@@ -4109,6 +5842,7 @@ window.RECIPES = [
   "native_name": "Canh bí đỏ nấu tôm tươi",
   "title_en": "Kabocha Pumpkin and Fresh Shrimp Soup",
   "title_fr": "Soupe de potimarron et crevettes fraîches",
+  "title_vi": "Canh bí đỏ nấu tôm tươi",
   "tags": [
    "soup",
    "seafood",
@@ -4253,6 +5987,70 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Canh bí đỏ và tôm tươi, vị ngọt tự nhiên trong nước dùng thanh. Bí đỏ tạo ra toàn bộ vị ngọt nên không cần đường.</p>",
+   "summary_text": "Canh bí đỏ và tôm tươi, vị ngọt tự nhiên trong nước dùng thanh. Bí đỏ tạo ra toàn bộ vị ngọt nên không cần đường.",
+   "why": "<p>Bí đỏ (kabocha) giàu beta-carotene, cơ thể chuyển hóa thành vitamin A, và bí mềm, dễ tiêu. Tôm cung cấp protein nạc, khoáng chất như selen, và vị nhẹ. Bí đỏ còn là loại rau giàu chất xơ, nhiều gia đình cho ăn để giúp tiêu hóa đều đặn.</p>",
+   "ingredients": [
+    "250 g bí đỏ, gọt vỏ, bỏ hạt và cắt khối vuông 3 cm",
+    "200 g tôm tươi sống, bóc vỏ và bỏ chỉ đen trên lưng",
+    "2 củ hành khô, đập dập nhẹ",
+    "1 lít nước dùng gà hoặc rau củ nhẹ (không mặn hoặc ít mặn)",
+    "1 thìa cà phê nước mắm nhạt, pha với 1 thìa cà phê nước",
+    "1/2 thìa cà phê muối biển mịn",
+    "2 cây hành lá, thái nhỏ",
+    "Một chút tiêu trắng xay"
+   ],
+   "ingredients_text": "250 g bí đỏ, gọt vỏ, bỏ hạt và cắt khối vuông 3 cm | 200 g tôm tươi sống, bóc vỏ và bỏ chỉ đen trên lưng | 2 củ hành khô, đập dập nhẹ | 1 lít nước dùng gà hoặc rau củ nhẹ (không mặn hoặc ít mặn) | 1 thìa cà phê nước mắm nhạt, pha với 1 thìa cà phê nước | 1/2 thìa cà phê muối biển mịn | 2 cây hành lá, thái nhỏ | Một chút tiêu trắng xay",
+   "equipment": [
+    "Nồi vừa có nắp (2 đến 3 lít)",
+    "Thớt và dao sắc",
+    "Dao gọt vỏ",
+    "Thìa gỗ, để dằn bí",
+    "Môi múc canh",
+    "Bát nhỏ"
+   ],
+   "steps": [
+    "Bóc vỏ tôm, bỏ vỏ và chỉ đen dọc lưng, rồi rửa sạch và để ráo.",
+    "Cho hành khô và nước dùng vào nồi, đun sôi lửa vừa đến to.",
+    "Thả bí đỏ vào, hạ lửa và đun liu riu 10 đến 12 phút, đến khi xiên dĩa xuyên qua bí dễ dàng.",
+    "Dùng thìa ấn vài miếng bí vào thành nồi để nước dùng hơi sánh.",
+    "Cho nước mắm đã pha loãng và muối vào, khuấy đều. Nếm thử.",
+    "Thả tôm vào, nấu 2 phút đến khi tôm đỏ hồng và cong lại.",
+    "Tắt bếp.",
+    "Múc canh ra bát, rắc hành lá và một chút tiêu trắng."
+   ],
+   "tips": [
+    "Để nước dùng đậm hơn, luộc vỏ tôm trong nước 10 phút, lọc lấy nước, dùng thay cho nước dùng mua sẵn.",
+    "Vỏ bí đỏ ăn được khi nấu chín, nhưng gọt vỏ sẽ làm canh mịn hơn.",
+    "Đừng nấu tôm quá lâu, nếu không tôm sẽ dai.",
+    "Có thể để trong tủ lạnh tối đa 1 ngày. Hâm nóng nhẹ lửa và không để canh sôi."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Bí đỏ (ฟักทอง, fak thong): chợ tươi ở talat sot, hoặc quầy rau củ ở Tops hoặc Gourmet Market.",
+      "Tôm tươi (กุ้งสด, kung sot): quầy hải sản ở talat sot, hoặc quầy hải sản tươi ở Tops hoặc Villa Market.",
+      "Hành khô (หอมแดง, hom daeng): talat sot.",
+      "Hành lá (ต้นหอม, ton hom): quầy rau bất kỳ ở chợ.",
+      "Nước dùng nhạt: tự nấu, hoặc bột nêm không muối ở quầy gia vị của Tops hoặc Villa Market.",
+      "Nước mắm nhạt (น้ำปลา, nam pla): quầy nước chấm ở Tops hoặc Lotus's."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Potimarron (bí đỏ loại nhỏ, thay cho kabocha): quầy rau củ (rayon fruits et légumes), vào mùa thu. Chọn quả nhỏ, thịt màu cam đậm.",
+      "Tôm sống đã bóc vỏ, tươi hoặc đông lạnh (crevettes crues décortiquées, fraîches ou surgelées): quầy hải sản (poissonnerie) hoặc quầy đông lạnh (rayon surgelés) của Leclerc, Carrefour hoặc Intermarché.",
+      "Hành khô (échalotes): quầy rau củ (rayon fruits et légumes).",
+      "Nước dùng gia cầm hoặc rau củ không thêm muối (bouillon de volaille ou de légumes, sans sel ajouté): quầy đồ khô (rayon épicerie).",
+      "Hành lá (ciboule, oignons nouveaux): quầy rau củ (rayon fruits et légumes).",
+      "Nước mắm nhạt (nuoc-mâm doux): quầy đồ thế giới (rayon produits du monde) hoặc cửa hàng châu Á. Thay thế: thêm một chút muối."
+     ]
+    }
+   ]
   }
  },
  {
@@ -4261,6 +6059,7 @@ window.RECIPES = [
   "native_name": "Canh bí đỏ thịt bằm",
   "title_en": "Pumpkin Soup with Minced Pork",
   "title_fr": "Soupe de potiron au porc haché",
+  "title_vi": "Canh bí đỏ thịt băm",
   "tags": [
    "soup",
    "pork",
@@ -4429,6 +6228,80 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Canh bí đỏ màu cam với thịt lợn băm, hành khô và rau thơm, vị ngọt mềm. Đây là một trong những món canh phổ biến nhất trong gia đình Việt Nam, và ông bà dễ nấu.</p>",
+   "summary_text": "Canh bí đỏ màu cam với thịt lợn băm, hành khô và rau thơm, vị ngọt mềm. Đây là một trong những món canh phổ biến nhất trong gia đình Việt Nam, và ông bà dễ nấu.",
+   "why": "<p>Bí đỏ mềm, có vị ngọt tự nhiên và dễ tiêu, phù hợp với cơ thể đang hồi phục. Bí giàu vitamin A và chất xơ. Thịt lợn cung cấp protein và sắt. Theo truyền thống, trong những tuần đầu sau khi sinh, mẹ thường được ăn canh nóng, nêm nhẹ thay vì đồ lạnh hay đồ sống.</p>",
+   "ingredients": [
+    "450 g bí đỏ (kabocha hoặc butternut), gọt vỏ và bỏ hạt",
+    "250 g thịt lợn băm (ba chỉ hoặc vai)",
+    "4 củ hành khô, băm nhỏ",
+    "1 lít nước",
+    "2 thìa canh dầu ăn",
+    "1 thìa cà phê hạt nêm, dùng để ướp bí",
+    "1/2 thìa cà phê mì chính (tùy chọn)",
+    "1 thìa cà phê nước mắm",
+    "Muối, nêm theo khẩu vị",
+    "1 cây hành lá, thái nhỏ",
+    "Một ít mùi tàu (ngò gai), thái nhỏ",
+    "Tiêu đen xay, nêm theo khẩu vị"
+   ],
+   "ingredients_text": "450 g bí đỏ (kabocha hoặc butternut), gọt vỏ và bỏ hạt | 250 g thịt lợn băm (ba chỉ hoặc vai) | 4 củ hành khô, băm nhỏ | 1 lít nước | 2 thìa canh dầu ăn | 1 thìa cà phê hạt nêm, dùng để ướp bí | 1/2 thìa cà phê mì chính (tùy chọn) | 1 thìa cà phê nước mắm | Muối, nêm theo khẩu vị | 1 cây hành lá, thái nhỏ | Một ít mùi tàu (ngò gai), thái nhỏ | Tiêu đen xay, nêm theo khẩu vị",
+   "equipment": [
+    "Nồi vừa có nắp (khoảng 3 lít)",
+    "Chảo, để phi hành khô và xào thịt",
+    "Thìa gỗ",
+    "Thìa vớt bọt",
+    "Thớt và dao sắc",
+    "Môi múc canh, để múc canh ra bát"
+   ],
+   "steps": [
+    "Cắt bí thành miếng vừa ăn.",
+    "Xoa đều miếng bí với 1 thìa cà phê hạt nêm.",
+    "Trộn thịt lợn băm với 1 thìa cà phê nước mắm và mì chính, rồi ướp 10 phút.",
+    "Đun nóng 1 thìa canh dầu, phi thơm một nửa số hành khô.",
+    "Cho thịt vào xào đến khi thịt săn và hơi vàng. Vớt ra để riêng.",
+    "Đun nóng thìa canh dầu còn lại trong nồi, phi thơm số hành khô còn lại.",
+    "Cho bí vào đảo nhanh.",
+    "Đổ nước vào, đun sôi khoảng 10 phút đến khi bí mềm.",
+    "Cho thịt đã xào trở lại nồi, đun liu riu 5 đến 7 phút.",
+    "Nêm muối, hạt nêm và nước mắm, rồi nếm thử.",
+    "Rắc hành lá, mùi tàu và tiêu đen, rồi tắt bếp."
+   ],
+   "tips": [
+    "Đừng đun bí quá lâu, nếu không bí sẽ nát.",
+    "Nếu có bọt nổi trên mặt, vớt bỏ để nước canh trong hơn.",
+    "Loại bí nào có ruột màu cam cũng được. Ở châu Âu, butternut hoặc kabocha là lựa chọn tốt.",
+    "Ăn nóng với cơm trắng.",
+    "Có thể để trong tủ lạnh 2 ngày. Hâm nóng nhẹ lửa.",
+    "Phiên bản nhẹ hơn: dùng thịt lợn băm nạc (thăn hoặc vai nạc), và giảm một nửa hạt nêm và mì chính. Hạn chế nước mắm. Bí tự có vị ngọt nên không cần đường.",
+    "Nếu khó tìm hạt nêm, dùng một chút muối và một chút bột nêm gà thay thế. Nếm dần khi nấu."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Bí kabocha (ฟักทอง, fak thong): chợ tươi. Thay thế: bí butternut, mua ở Tops hoặc Gourmet Market.",
+      "Thịt lợn băm (หมูสับ, mu sap): quầy thịt ở chợ tươi, Tops hoặc Lotus's.",
+      "Hành khô (หอมแดง, hom daeng) và hành lá (ต้นหอม, ton hom): chợ bất kỳ.",
+      "Ngò gai (mùi tàu): nhờ người bán tìm culantro (ผักชีฝรั่ง, phak chi farang). Thay thế: rau mùi thông thường (ผักชี, phak chi).",
+      "Hạt nêm: quầy đồ châu Á ở Villa Market, hoặc cửa hàng Việt Nam. Thay thế: bột gia vị Thái (ผงปรุงรส, phong prung rot).",
+      "Mì chính (ผงชูรส, phong chu rot): siêu thị nào cũng có. Không bắt buộc."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Kabocha (bí đỏ cam, courge kabocha): quầy rau củ (rayon fruits et légumes), hoặc chợ vào mùa thu. Thay thế: bí butternut (courge butternut).",
+      "Thịt lợn băm: quầy thịt (boucherie) hoặc quầy thịt tươi (rayon viande fraîche).",
+      "Hành khô và hành lá: quầy rau củ (rayon fruits et légumes).",
+      "Ngò gai (mùi tàu): hiếm ở Pháp. Thay thế: rau mùi thông thường hoặc mùi tây lá phẳng (persil plat).",
+      "Hạt nêm: cửa hàng châu Á. Thay thế: muối và bột nêm gà.",
+      "Mì chính (glutamate): cửa hàng châu Á. Không bắt buộc."
+     ]
+    }
+   ]
   }
  },
  {
@@ -4437,6 +6310,7 @@ window.RECIPES = [
   "native_name": "Canh gà nấu lá khoai lang",
   "title_en": "Gentle Ginger Chicken Soup with Sweet Potato Leaves",
   "title_fr": "Soupe douce de poulet au gingembre et feuilles de patate douce",
+  "title_vi": "Canh gà nấu lá khoai lang",
   "tags": [
    "soup",
    "chicken",
@@ -4584,6 +6458,71 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Canh gà nhẹ, hơi ngọt, ninh với gừng tươi và thêm lá khoai lang non. Đây là một trong những món canh hằng ngày nhẹ nhất trong gia đình miền Bắc.</p>",
+   "summary_text": "Canh gà nhẹ, hơi ngọt, ninh với gừng tươi và thêm lá khoai lang non. Đây là một trong những món canh hằng ngày nhẹ nhất trong gia đình miền Bắc.",
+   "why": "<p>Theo truyền thống, gừng và nước canh nóng được cho sản phụ sau sinh để làm ấm người và giúp dạ dày dễ chịu. Lá khoai lang mềm, dễ tiêu, giàu sắt và vitamin C. Thịt gà cung cấp protein với ít chất béo, và nước canh là cách đơn giản để bổ sung nước.</p>",
+   "ingredients": [
+    "300 g ức gà hoặc đùi gà không da (hoặc 250 g thịt lợn băm nạc, xem Mẹo)",
+    "40 g gừng tươi, thái 6 lát mỏng và đập dập nhẹ",
+    "1,2 lít nước lạnh",
+    "1 thìa canh nước mắm nhạt, pha với 2 thìa canh nước",
+    "1 thìa cà phê muối biển mịn",
+    "150 g lá khoai lang hoặc phak wan ban",
+    "2 cây hành lá, thái vòng mỏng",
+    "Một chút tiêu trắng xay"
+   ],
+   "ingredients_text": "300 g ức gà hoặc đùi gà không da (hoặc 250 g thịt lợn băm nạc, xem Mẹo) | 40 g gừng tươi, thái 6 lát mỏng và đập dập nhẹ | 1,2 lít nước lạnh | 1 thìa canh nước mắm nhạt, pha với 2 thìa canh nước | 1 thìa cà phê muối biển mịn | 150 g lá khoai lang hoặc phak wan ban | 2 cây hành lá, thái vòng mỏng | Một chút tiêu trắng xay",
+   "equipment": [
+    "Nồi vừa có nắp (3 lít)",
+    "Thìa kim loại hoặc thìa vớt bọt",
+    "Thớt và dao sắc",
+    "Hai dĩa, để xé thịt gà",
+    "Rổ, để rửa lá",
+    "Môi múc canh"
+   ],
+   "steps": [
+    "Rửa gà dưới vòi nước lạnh và thấm khô bằng giấy thấm dầu. Cho gà vào nồi cùng 1,2 lít nước lạnh.",
+    "Đun nước sôi, lửa vừa đến to.",
+    "Vớt bọt xám trên mặt bằng thìa, rồi thả gừng vào.",
+    "Hạ lửa, đun liu riu với nắp đậy hờ trong 20 phút. Gà chín khi phần giữa không còn hồng.",
+    "Vớt gà ra thớt để nguội 5 phút.",
+    "Trong lúc đó, nhặt lá non và phần ngọn của lá khoai lang. Bỏ cuống to, rồi rửa kỹ lá.",
+    "Xé gà thành miếng vừa ăn bằng hai dĩa.",
+    "Cho nước mắm đã pha loãng và muối vào nước canh, khuấy đều. Nếm thử, thêm chút muối nếu cần.",
+    "Cho gà trở lại nồi và đun canh sôi nhẹ.",
+    "Cho lá vào và nấu 2 phút, đến khi lá xanh tươi.",
+    "Tắt bếp. Rắc hành lá và một chút tiêu trắng lên trên."
+   ],
+   "tips": [
+    "Để nước canh đậm hơn, dùng gà có xương và ninh 35 phút. Vớt xương ra trước khi cho lá.",
+    "Phiên bản thịt lợn nạc: thay gà bằng 250 g thịt lợn băm nạc. Vo thành viên nhỏ, thả vào nước sôi, nấu 5 phút rồi mới cho lá.",
+    "Đừng nấu lá quá lâu, nếu không lá mất màu và nhớt.",
+    "Có thể để trong tủ lạnh tối đa 1 ngày. Khi hâm lại, cho thêm lá tươi."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Ức gà (อกไก่, ok kai): quầy gà ở chợ tươi (talat sot), hoặc quầy thịt gà tươi ở Tops hoặc Villa Market.",
+      "Lá khoai lang (ใบมันเทศ, bai man thet): quầy rau lá bất kỳ ở talat sot.",
+      "Phak wan ban (ผักหวานบ้าน): talat sot, theo mùa. Nếu không có, dùng lá khoai lang.",
+      "Gừng già (ขิงแก่, khing kae): talat sot, hoặc quầy rau củ của Tops.",
+      "Hành lá (ต้นหอม, ton hom): quầy rau bất kỳ ở chợ.",
+      "Nước mắm nhạt (น้ำปลา, nam pla): quầy nước chấm ở Tops, Lotus's hoặc Gourmet Market."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Ức gà hoặc đùi gà không da, rút xương (blanc de poulet sans peau, ou cuisse désossée): quầy gia cầm (rayon volaille) của Leclerc, Carrefour hoặc Intermarché, hoặc người bán thịt ở địa phương.",
+      "Rau bina non hoặc cải cầu non (jeunes épinards en branches ou jeunes feuilles de blettes): quầy rau củ (rayon fruits et légumes). Chúng thay cho lá khoai lang. Rau bina chín trong khoảng 1 phút nên thả vào cuối cùng.",
+      "Gừng tươi: quầy rau củ của bất kỳ siêu thị nào. Chọn củ chắc và trơn.",
+      "Nước mắm nhạt (nuoc-mâm doux): quầy đồ thế giới (rayon produits du monde) hoặc cửa hàng châu Á ở Périgueux hoặc Bergerac, hoặc mua online."
+     ]
+    }
+   ]
   }
  },
  {
@@ -4592,6 +6531,7 @@ window.RECIPES = [
   "native_name": "Chè đậu đen",
   "title_en": "Black Bean Sweet Soup",
   "title_fr": "Soupe sucrée aux haricots noirs (chè đậu đen)",
+  "title_vi": "Chè đậu đen",
   "tags": [
    "sweet",
    "vegetarian",
@@ -4733,6 +6673,67 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Chè đậu đen nấu nhừ với nước và đường, ngọt nhẹ, ăn ấm trong bát nhỏ. Đây là món tráng miệng hoặc ăn vặt nhẹ. Có thể rưới nước cốt dừa lên trên nếu thích.</p>",
+   "summary_text": "Chè đậu đen nấu nhừ với nước và đường, ngọt nhẹ, ăn ấm trong bát nhỏ. Đây là món tráng miệng hoặc ăn vặt nhẹ. Có thể rưới nước cốt dừa lên trên nếu thích.",
+   "why": "<p>Người Việt thường nấu chè ấm để lấy lại sức. Trong tháng ở cữ, người xưa khuyên dùng đồ uống và món tráng miệng ấm thay vì đồ lạnh. Đậu đen cho chất xơ, đạm thực vật và một ít sắt. Đường cho năng lượng nhanh cho người mệt. Đậu nấu kỹ thì mềm và dễ tiêu.</p>",
+   "ingredients": [
+    "300 g đậu đen khô (tốt nhất là loại có lõi xanh)",
+    "1,5 lít nước",
+    "150 đến 200 g đường trắng, tùy khẩu vị",
+    "1/2 thìa cà phê muối",
+    "Tùy chọn: 200 ml nước cốt dừa, trộn với một chút muối, để rưới lên trên",
+    "Tùy chọn: 1 thìa cà phê bột năng hòa với ít nước, để làm chè sánh hơn"
+   ],
+   "ingredients_text": "300 g đậu đen khô (tốt nhất là loại có lõi xanh) | 1,5 lít nước | 150 đến 200 g đường trắng, tùy khẩu vị | 1/2 thìa cà phê muối | Tùy chọn: 200 ml nước cốt dừa, trộn với một chút muối, để rưới lên trên | Tùy chọn: 1 thìa cà phê bột năng hòa với ít nước, để làm chè sánh hơn",
+   "equipment": [
+    "Nồi vừa, có vung (khoảng 3 lít)",
+    "Bát lớn, để ngâm đậu qua đêm",
+    "Rây hoặc rổ, để ráo đậu",
+    "Muôi và muôi vớt bọt",
+    "Cốc nhỏ, để hòa bột năng với ít nước (tùy chọn)",
+    "Bát nhỏ, để ăn chè"
+   ],
+   "steps": [
+    "Rửa đậu đen và nhặt bỏ những hạt nổi, hạt hỏng hoặc bị mốc.",
+    "Ngâm đậu trong nước lạnh 6 đến 8 tiếng, hoặc qua đêm.",
+    "Vớt đậu đã ngâm ra để ráo, rồi cho vào nồi với 1,5 lít nước.",
+    "Đun sôi trên lửa vừa.",
+    "Hạ lửa và đun liu riu 30 đến 45 phút, đến khi đậu mềm. Vừa đun vừa vớt bọt.",
+    "Cho đường và muối vào, khuấy đều.",
+    "Đun thêm 10 đến 15 phút để đậu thấm vị ngọt.",
+    "Nếm thử, điều chỉnh lượng đường, và cho bột năng đã hòa vào nếu muốn chè sánh hơn.",
+    "Múc ra bát nhỏ và ăn khi còn ấm.",
+    "Rưới một thìa nước cốt dừa lên trên, nếu dùng."
+   ],
+   "tips": [
+    "Ngâm đậu qua đêm. Đậu không ngâm sẽ lâu chín hơn nhiều và có thể vẫn cứng.",
+    "Ăn chè ấm, không ăn lạnh, để giữ đúng tập tục tháng ở cữ.",
+    "Đậu đen khô bán ở các cửa hàng đồ châu Á và Mỹ Latinh. Đậu đen đóng hộp đã rửa sạch cũng dùng được: nấu cùng đường khoảng 15 phút.",
+    "Giảm đường nếu cả nhà thích vị nhạt hơn.",
+    "Có thể để trong tủ lạnh 2 ngày. Hâm lại nhẹ lửa.",
+    "Bản nhẹ hơn: giảm đường còn khoảng 80 g, vì công thức gốc dùng 150 đến 200 g. Bỏ nước cốt dừa. Để có vị ngọt tự nhiên, thay vào đó cho 4 quả táo tàu khô vào nồi, theo gợi ý trong thực đơn sau sinh."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Đậu đen khô (ถั่วดำ, thua dam): quầy hàng khô ở chợ tươi, ở Yaowarat, hoặc ở Tops. Đậu đen đóng hộp cũng dùng được.",
+      "Nước cốt dừa (กะทิ, ka thi): chợ tươi, hoặc quầy đồ hộp của Tops hay Lotus's.",
+      "Bột năng (แป้งมันสำปะหลัง, paeng man sampalang): Tops, Lotus's hoặc chợ tươi.",
+      "Đường trắng (น้ำตาลทราย, nam tan sai): cửa hàng nào cũng có."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Đậu đen khô (haricots noirs secs): quầy đậu khô (rayon légumes secs) của Carrefour hoặc Leclerc, cửa hàng châu Á ở Périgueux hoặc Bergerac, hoặc cửa hàng thực phẩm hữu cơ. Thay thế: đậu đen đóng hộp đã rửa sạch.",
+      "Nước cốt dừa (lait de coco): đóng hộp, ở quầy thực phẩm khô hoặc quầy hàng thế giới (produits du monde).",
+      "Bột năng (fécule de manioc, bột năng): cửa hàng châu Á hoặc cửa hàng hữu cơ. Thay thế: bột ngô (fécule de maïs, Maïzena)."
+     ]
+    }
+   ]
   }
  },
  {
@@ -4741,6 +6742,7 @@ window.RECIPES = [
   "native_name": "Cabillaud en papillote aux herbes et au citron",
   "title_en": "Cod en papillote with fennel, zucchini, herbs and lemon",
   "title_fr": "Cabillaud en papillote au fenouil, à la courgette, aux herbes et au citron",
+  "title_vi": "Cá tuyết nướng giấy nến với thì là Ý, bí xanh và chanh (cabillaud en papillote)",
   "tags": [
    "main",
    "fish",
@@ -4891,6 +6893,73 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Phi lê cá trắng được nướng trong các túi giấy nến, kèm lát mỏng thì là Ý, bí xanh, chanh, thì là tươi và một chút dầu ô liu. Hơi nước giữ cho cá mềm và ẩm, không cần chiên.</p>",
+   "summary_text": "Phi lê cá trắng được nướng trong các túi giấy nến, kèm lát mỏng thì là Ý, bí xanh, chanh, thì là tươi và một chút dầu ô liu. Hơi nước giữ cho cá mềm và ẩm, không cần chiên.",
+   "why": "<p>Thì là Ý từ lâu được dùng để làm dịu đầy bụng và đầy hơi. Loại rau này cũng thường được gắn với việc lợi sữa. Cá trắng là đạm nạc, cung cấp i-ốt và phốt pho. Nướng trong giấy nến chỉ cần rất ít dầu.</p>",
+   "ingredients": [
+    "3 phi lê cá trắng, mỗi miếng khoảng 130 g (cá tuyết, cá vược châu Á hoặc cá hồng đỏ)",
+    "1 củ thì là Ý nhỏ (khoảng 200 g), thái rất mỏng",
+    "1 quả bí xanh nhỏ (khoảng 150 g), bào thành sợi mỏng bằng dao nạo",
+    "1 quả chanh vàng: 6 lát mỏng, cộng nước cốt của phần chanh còn lại (khoảng 2 thìa canh)",
+    "2 thìa canh thì là tươi (aneth), băm nhỏ (hoặc ngải Pháp tươi)",
+    "3 thìa cà phê dầu ô liu nguyên chất (tổng 15 ml), đong sẵn, mỗi túi 1 thìa cà phê",
+    "Một chút muối biển và tiêu đen"
+   ],
+   "ingredients_text": "3 phi lê cá trắng, mỗi miếng khoảng 130 g (cá tuyết, cá vược châu Á hoặc cá hồng đỏ) | 1 củ thì là Ý nhỏ (khoảng 200 g), thái rất mỏng | 1 quả bí xanh nhỏ (khoảng 150 g), bào thành sợi mỏng bằng dao nạo | 1 quả chanh vàng: 6 lát mỏng, cộng nước cốt của phần chanh còn lại (khoảng 2 thìa canh) | 2 thìa canh thì là tươi (aneth), băm nhỏ (hoặc ngải Pháp tươi) | 3 thìa cà phê dầu ô liu nguyên chất (tổng 15 ml), đong sẵn, mỗi túi 1 thìa cà phê | Một chút muối biển và tiêu đen",
+   "equipment": [
+    "Khay nướng",
+    "Giấy nến, 3 tờ khoảng 35 × 40 cm (hoặc giấy bạc)",
+    "Lò nướng",
+    "Thớt và dao sắc",
+    "Dao nạo vỏ",
+    "Dụng cụ vắt chanh",
+    "Thìa đong",
+    "Thìa xúc cá (hoặc xẻng dẹt)"
+   ],
+   "steps": [
+    "Làm nóng lò đến 190 °C.",
+    "Cắt 3 tờ giấy nến, mỗi tờ khoảng 35 × 40 cm.",
+    "Chia thì là Ý và sợi bí xanh thành 3 phần bằng nhau, đặt mỗi phần vào giữa một tờ giấy.",
+    "Đặt một miếng cá lên mỗi phần rau.",
+    "Rắc một chút muối biển và tiêu lên mỗi miếng cá.",
+    "Đặt 2 lát chanh lên mỗi miếng cá, rồi múc nước cốt chanh từ phần còn lại lên trên.",
+    "Rưới 1 thìa cà phê dầu ô liu lên mỗi miếng cá, rắc thì là.",
+    "Gấp đôi mỗi tờ giấy lên trên cá, rồi gập mép lại thành các nếp nhỏ để túi kín. Đặt các túi lên khay nướng.",
+    "Nướng 12 đến 15 phút, cho đến khi túi phồng lên và cá không còn trong, dễ tách thành thớ.",
+    "Mở từng túi thật cẩn thận, tránh để mặt gần hơi nóng vì hơi nước rất nóng. Ăn ngay trong túi."
+   ],
+   "tips": [
+    "Nếu miếng cá dày hơn 3 cm, nướng thêm 3 phút.",
+    "Có thể gói túi trước vài giờ và để trong tủ lạnh trước khi nướng.",
+    "Ăn kèm cơm trắng hấp hoặc khoai tây luộc.",
+    "Nếu không có thì là Ý, dùng 2 cuống cần tây thái thật mỏng và thêm một ít thì là."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Phi lê cá tuyết (ปลาค็อด, pla kot) hoặc cá vược châu Á (ปลากะพง, pla kapong): quầy hải sản của Gourmet Market hoặc Tops, hoặc sạp cá ở talat sot. Thay thế: cá hồng đỏ (ปลากะพงแดง, pla kapong daeng).",
+      "Củ thì là Ý (เฟนเนล, fennel): rau củ quả của Gourmet Market. Thay thế: 2 cuống cần tây (ขึ้นฉ่าย, khuen chai), thái mỏng.",
+      "Bí xanh (ซุกินี, zucchini): Tops, Villa Market hoặc rau củ quả của Gourmet Market. Thay thế: dưa chuột (แตงกวา, taeng kwa).",
+      "Chanh vàng (เลมอน, lemon): Gourmet Market hoặc Villa Market. Thay thế: chanh Thái (มะนาว, ma nao).",
+      "Thì là tươi (ผักชีลาว, phak chi lao): sạp rau thơm ở talat sot, hoặc Gourmet Market. Thay thế: mùi tây lá dẹt tươi (ผักชีฝรั่ง, phak chi farang).",
+      "Dầu ô liu nguyên chất (น้ำมันมะกอกเอ็กซ์ตร้าเวอร์จิ้น): quầy dầu ăn của Villa Market hoặc Gourmet Market."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Phi lê cá tuyết, cá vược hoặc cá tráp biển: quầy cá, hoặc quầy hải sản tươi (rayon marée) của Leclerc, Carrefour hoặc Intermarché. Thay thế: cá minh thái đen (lieu noir) hoặc cá colin.",
+      "Củ thì là Ý: quầy rau củ quả, hoặc chợ địa phương vào mùa thu và đông. Thay thế: cuống cần tây.",
+      "Bí xanh (courgette): quầy rau củ quả.",
+      "Chanh vàng: quầy rau củ quả.",
+      "Thì là tươi hoặc ngải Pháp tươi: khu rau thơm tươi hoặc chợ địa phương. Thay thế: mùi tây lá dẹt tươi.",
+      "Dầu ô liu nguyên chất: quầy dầu ăn trong khu thực phẩm khô (rayon épicerie)."
+     ]
+    }
+   ]
   }
  },
  {
@@ -4899,6 +6968,7 @@ window.RECIPES = [
   "native_name": "Compote de pommes et poires à la cannelle",
   "title_en": "Apple and pear compote with cinnamon, no added sugar",
   "title_fr": "Compote de pommes et poires à la cannelle, sans sucre ajouté",
+  "title_vi": "Compote táo và lê với quế, không thêm đường (compote de pommes et poires à la cannelle)",
   "tags": [
    "sweet",
    "vegetarian",
@@ -5033,6 +7103,65 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Táo và lê được nấu nhỏ lửa với một ít nước, một thanh quế và một dải vỏ chanh cho đến khi mềm, rồi nghiền nhẹ. Trái cây vốn đã ngọt tự nhiên nên không cần thêm đường.</p>",
+   "summary_text": "Táo và lê được nấu nhỏ lửa với một ít nước, một thanh quế và một dải vỏ chanh cho đến khi mềm, rồi nghiền nhẹ. Trái cây vốn đã ngọt tự nhiên nên không cần thêm đường.",
+   "why": "<p>Pectin, một loại chất xơ có trong táo và lê, giúp đi đại tiện đều đặn mà không phải rặn. Trái cây nấu chín thì mềm và dễ tiêu. Quế làm món ăn ấm bụng và thơm, nên compote không cần thêm đường.</p>",
+   "ingredients": [
+    "2 quả táo ngọt (khoảng 300 g), gọt vỏ, bỏ lõi và thái hạt lựu",
+    "2 quả lê chín (khoảng 300 g), gọt vỏ, bỏ lõi và thái hạt lựu",
+    "3 thìa canh nước (45 ml)",
+    "1 thanh quế (hoặc ½ thìa cà phê bột quế)",
+    "1 dải vỏ chanh, khoảng 5 cm, không lấy phần cùi trắng",
+    "Bột quế thêm để rắc lên trên (không bắt buộc)"
+   ],
+   "ingredients_text": "2 quả táo ngọt (khoảng 300 g), gọt vỏ, bỏ lõi và thái hạt lựu | 2 quả lê chín (khoảng 300 g), gọt vỏ, bỏ lõi và thái hạt lựu | 3 thìa canh nước (45 ml) | 1 thanh quế (hoặc ½ thìa cà phê bột quế) | 1 dải vỏ chanh, khoảng 5 cm, không lấy phần cùi trắng | Bột quế thêm để rắc lên trên (không bắt buộc)",
+   "equipment": [
+    "Nồi vừa có nắp (2 lít)",
+    "Dao gọt vỏ",
+    "Thớt và dao sắc",
+    "Dụng cụ bỏ lõi táo hoặc dao nhỏ",
+    "Thìa gỗ",
+    "Nĩa (dùng để nghiền)",
+    "Bát ăn"
+   ],
+   "steps": [
+    "Gọt vỏ, bỏ lõi táo và lê, thái thành miếng khoảng 1 cm.",
+    "Cho trái cây vào nồi và đổ nước vào.",
+    "Thêm thanh quế và dải vỏ chanh.",
+    "Đậy nắp, nấu nhỏ lửa trong 15 đến 20 phút, thỉnh thoảng khuấy đều, cho đến khi trái cây mềm.",
+    "Lấy thanh quế và vỏ chanh ra.",
+    "Dùng nĩa nghiền nhẹ trái cây, để lại vài miếng nhỏ.",
+    "Nếm thử compote. Nếu còn chua quá, để nguội 5 phút, vì trái cây sẽ ngọt hơn một chút khi nguội.",
+    "Ăn khi còn ấm hoặc để nguội, rắc chút bột quế nếu thích."
+   ],
+   "tips": [
+    "Chọn trái cây chín, ngọt. Trái cây càng ngọt thì compote càng ngon.",
+    "Để được 3 ngày trong tủ lạnh, hoặc cấp đông từng phần nhỏ.",
+    "Ăn kèm sữa chua Hy Lạp không đường vào bữa sáng hoặc bữa phụ.",
+    "Nếu nồi bắt đầu dính, thêm một ít nước."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Táo ngọt (แอปเปิ้ล, aep pern): quầy trái cây của Tops hoặc Gourmet Market, táo đỏ hoặc xanh nhập khẩu.",
+      "Lê chín (ลูกแพร์, luk pae): quầy trái cây của Gourmet Market hoặc Tops. Thay thế: một quả táo thứ ba.",
+      "Thanh quế (อบเชยแท่ง, op choei thaeng): quầy gia vị của Gourmet Market hoặc Villa Market, hoặc hiệu thuốc bắc Trung Quốc ở Yaowarat. Thay thế: bột quế (อบเชยผง, op choei phong), nửa thìa cà phê.",
+      "Chanh vàng (เลมอน, lemon): Gourmet Market hoặc Villa Market, lấy vỏ. Thay thế: vỏ chanh Thái (มะนาว, ma nao)."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Táo (Golden, Reinette hoặc các loại táo nấu): quầy trái cây và rau củ (rayon fruits et légumes), hoặc chợ địa phương và vườn táo ở Périgord.",
+      "Lê (Williams hoặc Conférence): quầy trái cây và rau củ, hoặc chợ địa phương. Thay thế: một quả táo thứ ba.",
+      "Thanh quế: quầy gia vị (rayon épices) hoặc khu hàng hữu cơ. Thay thế: bột quế (quầy gia vị).",
+      "Chanh vàng: quầy trái cây và rau củ, lấy vỏ."
+     ]
+    }
+   ]
   }
  },
  {
@@ -5041,6 +7170,7 @@ window.RECIPES = [
   "native_name": "Lentilles au petit salé",
   "title_en": "Green lentils with salted pork belly and sausage",
   "title_fr": "Lentilles au petit salé",
+  "title_vi": "Đậu lăng xanh với thịt ba chỉ muối và xúc xích (lentilles au petit salé)",
   "tags": [
    "stew",
    "pork",
@@ -5201,6 +7331,75 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Đậu lăng xanh được nấu cùng cà rốt, hành tây và bó gia vị, sau đó thêm thịt ba chỉ muối và xúc xích Morteau. Đây là món ăn một nồi, no bụng, giống bữa tối ở trang trại kiểu Pháp.</p>",
+   "summary_text": "Đậu lăng xanh được nấu cùng cà rốt, hành tây và bó gia vị, sau đó thêm thịt ba chỉ muối và xúc xích Morteau. Đây là món ăn một nồi, no bụng, giống bữa tối ở trang trại kiểu Pháp.",
+   "why": "<p>Chúng tôi không tìm thấy tục lệ sau sinh nào dành cho món này. Đậu lăng cung cấp sắt từ thực vật và chất xơ, còn cà rốt cung cấp vitamin. Tuy nhiên, thịt ba chỉ muối và xúc xích Morteau rất béo và mặn, trái với nguyên tắc sau sinh là ăn đạm nạc và ít muối. Bằng chứng riêng về đậu lăng còn hạn chế, nên hãy xem đây là nguồn sắt chung, không phải thuốc chữa thiếu sắt. Món ăn sẽ ngon và tốt hơn khi dùng thịt lợn nạc, như đã nêu trong mục mẹo điều chỉnh.</p>",
+   "ingredients": [
+    "400 g đậu lăng xanh (đậu lăng xanh Puy hoặc loại tương tự)",
+    "400 g thịt ba chỉ muối nhạt (poitrine demi-sel)",
+    "2 cái xúc xích Morteau",
+    "3 củ cà rốt, gọt vỏ",
+    "1 củ hành tây cắm 2 đinh hương",
+    "1 bó gia vị (lá nguyệt quế, húng tây và mùi tây)",
+    "4 củ hành khô (échalote), băm nhỏ",
+    "1 tép tỏi, băm nhỏ",
+    "15 ml dầu ô liu (1 thìa canh)",
+    "Muối và tiêu"
+   ],
+   "ingredients_text": "400 g đậu lăng xanh (đậu lăng xanh Puy hoặc loại tương tự) | 400 g thịt ba chỉ muối nhạt (poitrine demi-sel) | 2 cái xúc xích Morteau | 3 củ cà rốt, gọt vỏ | 1 củ hành tây cắm 2 đinh hương | 1 bó gia vị (lá nguyệt quế, húng tây và mùi tây) | 4 củ hành khô (échalote), băm nhỏ | 1 tép tỏi, băm nhỏ | 15 ml dầu ô liu (1 thìa canh) | Muối và tiêu",
+   "equipment": [
+    "Nồi lớn (3 đến 4 lít) để nấu đậu lăng",
+    "Nồi vừa thứ hai để nấu thịt và xúc xích",
+    "Chảo lớn",
+    "Rổ lọc hoặc rây",
+    "Thớt và dao sắc"
+   ],
+   "steps": [
+    "Cho đậu lăng vào nồi lớn, đổ nước lạnh ngập, thêm củ hành tây cắm đinh hương, cà rốt nguyên củ và bó gia vị.",
+    "Đun sôi rồi hạ lửa, nấu liu riu trong 30 phút.",
+    "Trong một nồi khác, đổ nước lạnh ngập thịt ba chỉ, nấu liu riu nhẹ trong 1 giờ.",
+    "Trước khi hết giờ 20 phút, cho xúc xích Morteau vào nồi thịt.",
+    "Trong chảo lớn, xào hành khô và tỏi với dầu ô liu trong 3 phút cho mềm.",
+    "Đổ đậu lăng và cà rốt ra rổ cho ráo nước. Lấy hành tây và bó gia vị ra. Thái cà rốt thành từng khoanh.",
+    "Cho đậu lăng và cà rốt đã thái vào chảo có hành khô. Đảo nhẹ.",
+    "Thái thịt ba chỉ và xúc xích thành miếng, rồi cho vào chảo.",
+    "Nêm muối và tiêu, đun thêm 10 phút rồi ăn nóng."
+   ],
+   "tips": [
+    "Thịt ba chỉ muối nhạt (demi-sel) vẫn khá mặn. Nếu thấy quá mặn, ngâm trong nước lạnh 1 giờ trước khi nấu, và nếm đậu lăng trước khi thêm muối.",
+    "Nhờ người bán thịt chuẩn bị sẵn thịt ba chỉ đã muối để đỡ mất thời gian.",
+    "Thức ăn thừa để được 2 ngày trong tủ lạnh, hâm lại rất ngon với chút nước.",
+    "Ăn kèm rau xanh hoặc vài giọt giấm. Chất chua giúp cơ thể hấp thu sắt từ thực vật tốt hơn.",
+    "Điều chỉnh sau sinh: thay thịt ba chỉ và xúc xích Morteau bằng khoảng 300 g thịt lợn nạc (vai, hoặc giò heo nạc xông khói), vớt bỏ mỡ trong nồi, và không thêm muối. Cuối cùng cho một nắm lớn rau bó xôi (épinards) hoặc cải cầu vồng (blettes) vào, rồi vắt chút nước chanh hoặc giấm."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Đậu lăng xanh (ถั่วเลนทิล, thua lentil): quầy hàng khô của Tops, Gourmet Market hoặc Villa Market. Thay thế: đậu lăng Puy hoặc bất kỳ loại đậu lăng xanh khô nào.",
+      "Thịt ba chỉ muối (หมูสามชั้นเค็ม, moo sam chan khem): không bán sẵn. Tự ướp thịt ba chỉ tươi (หมูสามชั้น, moo sam chan): 10 g muối cho 500 g thịt, để ngăn mát 1 ngày. Hoặc dùng thịt ba chỉ xông khói hay thịt xông khói từ Villa Market.",
+      "Xúc xích Morteau: không có ở Bangkok. Thay thế: xúc xích heo xông khói (ไส้กรอกรมควัน, sai krok rom khuan) ở quầy thịt nguội của Villa Market hoặc Gourmet Market, hoặc xúc xích xông khói kiểu Đức.",
+      "Cà rốt (แครอท, kaeroht) và hành tây (หอมใหญ่, hom yai): Tops, Lotus's hoặc talat sot nào cũng có.",
+      "Hành khô (หอมแดง, hom daeng): talat sot hoặc siêu thị nào cũng có.",
+      "Tỏi (กระเทียม, kratiem): talat sot.",
+      "Dầu ô liu (น้ำมันมะกอก, nam man makok): Villa Market hoặc Gourmet Market.",
+      "Lá nguyệt quế, húng tây và mùi tây: Villa Market hoặc Gourmet Market (quầy gia vị và rau thơm)."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Đậu lăng xanh Puy: quầy đồ khô (rayon légumes secs) của Leclerc, Intermarché, Carrefour.",
+      "Thịt ba chỉ muối nhạt: quầy charcuterie-traiteur hoặc quầy thịt của siêu thị, hoặc nhờ người bán thịt địa phương.",
+      "Xúc xích Morteau: quầy charcuterie tươi (rayon charcuterie fraîche) của Leclerc hoặc Carrefour (theo mùa, hoặc quanh năm ở siêu thị lớn). Thay thế: xúc xích xông khói (saucisse fumée).",
+      "Cà rốt, hành tây, hành khô, tỏi: quầy rau củ quả (fruits et légumes) hoặc chợ địa phương.",
+      "Dầu ô liu: quầy dầu ăn (rayon épicerie, huiles).",
+      "Rau bó xôi hoặc cải cầu vồng (cho phần điều chỉnh): quầy rau củ quả."
+     ]
+    }
+   ]
   }
  },
  {
@@ -5209,6 +7408,7 @@ window.RECIPES = [
   "native_name": "Lentilles vertes du Puy aux carottes et au thym",
   "title_en": "Green Puy lentils with carrots and thyme",
   "title_fr": "Lentilles vertes du Puy aux carottes et au thym",
+  "title_vi": "Đậu lăng xanh Puy nấu cà rốt và húng tây (lentilles vertes du Puy aux carottes et au thym)",
   "tags": [
    "side",
    "vegetarian",
@@ -5364,6 +7564,75 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Đậu lăng xanh Puy được nấu trong nước dùng nhẹ cùng cà rốt thái hạt lựu, hành khô, tỏi, một lá nguyệt quế và húng tây tươi, cho đến khi mềm nhưng vẫn giữ nguyên hạt. Cuối cùng khuấy thêm dầu ô liu và mùi tây.</p>",
+   "summary_text": "Đậu lăng xanh Puy được nấu trong nước dùng nhẹ cùng cà rốt thái hạt lựu, hành khô, tỏi, một lá nguyệt quế và húng tây tươi, cho đến khi mềm nhưng vẫn giữ nguyên hạt. Cuối cùng khuấy thêm dầu ô liu và mùi tây.",
+   "why": "<p>Đậu lăng cung cấp sắt từ thực vật, đạm, đồng và mangan, giúp cơ thể tạo hồng cầu mới. Đậu lăng còn có chất xơ giúp tiêu hóa đều đặn. Cà rốt làm món ăn có vị ngọt tự nhiên, còn húng tây thêm hương vị mà không cần muối.</p>",
+   "ingredients": [
+    "200 g đậu lăng xanh Puy, rửa sạch",
+    "2 củ cà rốt, thái hạt lựu nhỏ (khoảng 180 g)",
+    "2 củ hành khô, băm nhỏ (khoảng 60 g)",
+    "1 tép tỏi, đập dập nhẹ",
+    "1 lá nguyệt quế",
+    "3 nhánh húng tây tươi (hoặc ½ thìa cà phê húng tây khô)",
+    "500 ml nước dùng rau hoặc gà loãng",
+    "2 thìa canh mùi tây lá dẹt, thái nhỏ",
+    "1 thìa canh dầu ô liu nguyên chất (15 ml), đong đúng lượng",
+    "Muối và tiêu đen"
+   ],
+   "ingredients_text": "200 g đậu lăng xanh Puy, rửa sạch | 2 củ cà rốt, thái hạt lựu nhỏ (khoảng 180 g) | 2 củ hành khô, băm nhỏ (khoảng 60 g) | 1 tép tỏi, đập dập nhẹ | 1 lá nguyệt quế | 3 nhánh húng tây tươi (hoặc ½ thìa cà phê húng tây khô) | 500 ml nước dùng rau hoặc gà loãng | 2 thìa canh mùi tây lá dẹt, thái nhỏ | 1 thìa canh dầu ô liu nguyên chất (15 ml), đong đúng lượng | Muối và tiêu đen",
+   "equipment": [
+    "Nồi vừa có nắp (2 lít)",
+    "Rây lọc mịn",
+    "Thớt và dao sắc",
+    "Thìa gỗ",
+    "Muôi và bát ăn",
+    "Thìa đong"
+   ],
+   "steps": [
+    "Rửa đậu lăng bằng nước lạnh trong rây, rồi để ráo. Kiểm tra xem có sỏi nhỏ không.",
+    "Cho đậu lăng, cà rốt, hành khô, tỏi và lá nguyệt quế vào nồi.",
+    "Đổ nước dùng vào, sao cho ngập đậu lăng khoảng 2 cm.",
+    "Thêm nhánh húng tây, đun sôi rồi vặn lửa nhỏ, để sôi liu riu.",
+    "Đậy nắp hờ và nấu liu riu trong 25 phút, khuấy một hoặc hai lần. Nếu đậu lăng khô, thêm một ít nước nóng.",
+    "Nếm thử một hạt đậu: phải mềm nhưng vẫn giữ được hình dạng.",
+    "Lấy lá nguyệt quế và cuống húng tây ra.",
+    "Nêm muối và tiêu, rồi khuấy thêm dầu ô liu và mùi tây.",
+    "Múc ra bát, ăn khi còn ấm."
+   ],
+   "tips": [
+    "Cho muối vào gần cuối khi nấu, vì muối làm đậu lăng mềm chậm.",
+    "Để được 3 ngày trong tủ lạnh. Khi hâm lại, thêm chút nước.",
+    "Ăn kèm một ít thịt gà như thực đơn gợi ý.",
+    "Có thể dùng đậu lăng nâu nếu không có đậu lăng Puy, nhưng đậu sẽ nhừ hơn."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Đậu lăng xanh Puy (ถั่วเลนทิลเขียว, thua lenthin khiao): quầy đồ khô của Gourmet Market hoặc Villa Market. Thay thế: đậu lăng xanh của Tops, hoặc đậu lăng nâu (nhừ hơn).",
+      "Cà rốt (แครอท, kae-rot): talat sot hoặc Tops.",
+      "Hành khô (หอมแดง, hom daeng): talat sot. Thay thế: một phần tư củ hành đỏ nhỏ.",
+      "Húng tây tươi (ไทม์, thaim): rau thơm tươi của Gourmet Market hoặc Villa Market. Thay thế: húng tây khô.",
+      "Mùi tây lá dẹt (ผักชีฝรั่ง, phak chi farang): Gourmet Market hoặc Villa Market. Thay thế: bỏ qua.",
+      "Lá nguyệt quế (ใบเบย์, bai bay): quầy gia vị của Gourmet Market.",
+      "Viên nước dùng rau (ผงซุปผัก, phong sup phak): quầy gia vị của Tops hoặc Lotus's."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Đậu lăng xanh Puy (AOP): quầy đồ khô « légumes secs » (Leclerc, Carrefour, Intermarché, Super U). Thay thế: đậu lăng xanh thông thường.",
+      "Cà rốt: quầy rau củ quả.",
+      "Hành khô: quầy rau củ quả. Thay thế: một củ hành trắng nhỏ.",
+      "Húng tây tươi: quầy rau thơm ở chợ địa phương, hoặc khu rau thơm tươi. Thay thế: húng tây khô.",
+      "Mùi tây lá dẹt: khu rau thơm tươi hoặc chợ địa phương.",
+      "Nước dùng gà hoặc rau (viên hoặc dạng lỏng): quầy thực phẩm khô (rayon épicerie).",
+      "Lá nguyệt quế: quầy gia vị (rayon épices)."
+     ]
+    }
+   ]
   }
  },
  {
@@ -5372,6 +7641,7 @@ window.RECIPES = [
   "native_name": "Pot-au-feu",
   "title_en": "Pot-au-feu, French boiled beef with vegetables",
   "title_fr": "Pot-au-feu",
+  "title_vi": "Thịt bò hầm rau củ kiểu Pháp (pot-au-feu)",
   "tags": [
    "stew",
    "beef",
@@ -5538,6 +7808,79 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Nhiều phần thịt bò khác nhau và xương ống có tủy được hầm nhiều giờ cùng cà rốt, tỏi tây, củ cải trắng, cần tây và khoai tây. Nước dùng được múc ra trước. Sau đó ăn thịt và rau củ, chấm với muối hạt thô, dưa chuột ngâm chua và mù tạt.</p>",
+   "summary_text": "Nhiều phần thịt bò khác nhau và xương ống có tủy được hầm nhiều giờ cùng cà rốt, tỏi tây, củ cải trắng, cần tây và khoai tây. Nước dùng được múc ra trước. Sau đó ăn thịt và rau củ, chấm với muối hạt thô, dưa chuột ngâm chua và mù tạt.",
+   "why": "<p>Chúng tôi không tìm thấy phong tục Pháp nào dành món này cho mẹ mới sinh. Theo truyền thống, nước dùng được dọn đầu tiên như một món uống ấm, rất hợp với mẹ cần bổ sung nước. Thịt bò cung cấp đạm và sắt. Hầm lâu, lửa nhỏ giúp thịt mềm và dễ nhai. Rau củ nấu mềm thì nhẹ bụng, còn khoai tây cho năng lượng ổn định, từ từ. Xương tủy và các phần thịt béo hơn làm món ăn béo hơn mức lý tưởng, nên hãy chọn phần thịt nạc hơn và vớt bỏ mỡ.</p>",
+   "ingredients": [
+    "2,5 kg thịt bò các loại: thịt bắp bò (gîte), thịt vai bò (paleron), sườn bò (plat de côtes) và giò bò (jarret)",
+    "500 g đuôi bò, cắt miếng (không bắt buộc)",
+    "2 đến 3 xương ống có tủy (os à moelle)",
+    "4 củ cà rốt, gọt vỏ, cắt miếng to",
+    "1 củ hành tây cắm 2 đinh hương",
+    "3 củ tỏi tây, rửa sạch, buộc lại với nhau",
+    "2 cuống cần tây",
+    "3 củ cải trắng, gọt vỏ, bổ đôi",
+    "4 củ khoai tây, gọt vỏ",
+    "1 bó gia vị (lá nguyệt quế, húng tây và mùi tây)",
+    "1 thìa cà phê hạt tiêu đen (khoảng 2 g)",
+    "30 g muối hạt thô (gros sel)",
+    "Ăn kèm: dưa chuột ngâm chua (cornichons), mù tạt và bánh mì giòn"
+   ],
+   "ingredients_text": "2,5 kg thịt bò các loại: thịt bắp bò (gîte), thịt vai bò (paleron), sườn bò (plat de côtes) và giò bò (jarret) | 500 g đuôi bò, cắt miếng (không bắt buộc) | 2 đến 3 xương ống có tủy (os à moelle) | 4 củ cà rốt, gọt vỏ, cắt miếng to | 1 củ hành tây cắm 2 đinh hương | 3 củ tỏi tây, rửa sạch, buộc lại với nhau | 2 cuống cần tây | 3 củ cải trắng, gọt vỏ, bổ đôi | 4 củ khoai tây, gọt vỏ | 1 bó gia vị (lá nguyệt quế, húng tây và mùi tây) | 1 thìa cà phê hạt tiêu đen (khoảng 2 g) | 30 g muối hạt thô (gros sel) | Ăn kèm: dưa chuột ngâm chua (cornichons), mù tạt và bánh mì giòn",
+   "equipment": [
+    "Nồi lớn hoặc marmite (6 đến 8 lít) có nắp",
+    "Muôi và muôi vớt bọt (écumoire)",
+    "Thìa có lỗ, để vớt thịt và rau củ",
+    "Dây buộc bếp, để buộc tỏi tây",
+    "Thớt và dao sắc",
+    "Đĩa ấm để dọn và bát súp"
+   ],
+   "steps": [
+    "Cho thịt bò và miếng đuôi bò vào nồi lớn, đổ nước lạnh ngập, thêm muối hạt thô.",
+    "Đun sôi và vớt bọt nhiều lần trong 10 phút đầu.",
+    "Thêm cà rốt, hành tây cắm đinh hương, hạt tiêu, bó gia vị, cần tây, tỏi tây và củ cải trắng.",
+    "Hạ lửa và đun thật nhỏ lửa, không đậy nắp, trong 1 giờ.",
+    "Cho xương ống có tủy vào.",
+    "Cho khoai tây đã gọt vỏ vào và đun thêm 30 phút, cho đến khi dao cắm vào thấy dễ dàng.",
+    "Múc một ít nước dùng ra bát có vài lát bánh mì, dùng làm món đầu tiên.",
+    "Vớt thịt và rau củ ra đĩa ấm, thái thịt thành lát.",
+    "Ăn thịt và rau củ kèm tủy trên bánh mì, muối hạt thô, dưa chuột ngâm chua và mù tạt."
+   ],
+   "tips": [
+    "Hỏi người bán thịt lấy nhiều loại thịt khác nhau, và xin xương tủy. Như vậy nước dùng sẽ đậm đà hơn.",
+    "Giữ nồi sôi lăn tăn nhỏ lửa. Sôi mạnh làm thịt dai và nước dùng đục.",
+    "Nếu muốn, vớt bỏ mỡ trên mặt nước dùng trước khi ăn.",
+    "Nước dùng và thịt thừa để được 3 ngày trong tủ lạnh, hoặc cấp đông.",
+    "Điều chỉnh sau sinh: dùng các phần thịt nạc hơn (thịt bắp bò, thịt mông bò (tende de tranche), thịt vai đã tỉa mỡ) và bỏ phần sườn bò. Để nước dùng nguội rồi vớt mỡ trước khi hâm lại. Thêm một miếng bắp cải hoặc một nắm đậu cô ve xanh vào 20 phút cuối để có thêm chất xơ và vitamin K. Chỉ ăn một miếng nhỏ tủy."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Thịt bò để nấu pot-au-feu: quầy thịt của Villa Market hoặc Gourmet Market (bò nhập khẩu, hỏi thịt bắp hoặc thịt vai). Người bán thịt kiểu phương Tây ở Sukhumvit hoặc Silom cũng cắt theo yêu cầu. Thay thế: thịt giò bò (เนื้อน่อง, nuea nong) ở sạp thịt talat sot.",
+      "Đuôi bò (หางวัว, hang wua): sạp thịt ở talat sot hoặc người bán thịt kiểu phương Tây; không bắt buộc.",
+      "Xương ống có tủy (กระดูกวัว, kradook wua): nhờ người bán thịt ở talat sot lấy xương chân bò có tủy. Thay thế: bỏ qua, hoặc thêm một miếng thịt bắp bò.",
+      "Củ cải trắng: củ cải Thái (หัวไชเท้า, hua chai tao, daikon) ở talat sot. Vị nhẹ hơn nên là thay thế tốt.",
+      "Tỏi tây: quầy rau củ quả của Tops hoặc Gourmet Market. Thay thế: phần trắng của hành lá (ต้นหอม, ton hom).",
+      "Cần tây (ขึ้นฉ่าย, khuen chai): talat sot, Tops hoặc Lotus's.",
+      "Muối hạt thô: Villa Market hoặc Gourmet Market. Thay thế: muối biển mịn, dùng ít hơn.",
+      "Rau thơm cho bó gia vị: mùi tây ở Villa Market; húng tây và lá nguyệt quế khô ở quầy gia vị.",
+      "Dưa chuột ngâm chua và mù tạt Dijon: Villa Market hoặc Gourmet Market (đồ ăn kèm nhập khẩu)."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Thịt bò hỗn hợp (gîte, paleron, plat de côtes, jarret), đuôi bò và xương tủy: quầy thịt của Leclerc, Carrefour hoặc Intermarché, hoặc người bán thịt địa phương. Đặt trước xương tủy (os à moelle) vài ngày.",
+      "Cà rốt, củ cải trắng, tỏi tây, cần tây (cuống), khoai tây, hành tây: quầy rau củ quả hoặc chợ địa phương.",
+      "Muối hạt thô, hạt tiêu: quầy thực phẩm khô (rayon épicerie).",
+      "Dưa chuột ngâm chua và mù tạt: quầy đồ ăn kèm (rayon condiments).",
+      "Bánh mì quê (pain de campagne): tiệm bánh mì (boulangerie)."
+     ]
+    }
+   ]
   }
  },
  {
@@ -5546,6 +7889,7 @@ window.RECIPES = [
   "native_name": "Pot-au-feu de volaille",
   "title_en": "Poultry pot-au-feu with leeks, carrots and turnips",
   "title_fr": "Pot-au-feu de volaille aux poireaux, carottes et navets",
+  "title_vi": "Gà hầm kiểu pot-au-feu với tỏi tây, cà rốt và củ cải trắng (pot-au-feu de volaille)",
   "tags": [
    "stew",
    "chicken",
@@ -5703,6 +8047,76 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Thịt gà còn xương được hầm nhỏ lửa trong nước lạnh cùng tỏi tây, cà rốt, củ cải trắng, cần tây và bó gia vị. Nước dùng trong, vàng đẹp được múc ra trước. Sau đó ăn gà và rau củ mềm, chấm một chút mù tạt Dijon.</p>",
+   "summary_text": "Thịt gà còn xương được hầm nhỏ lửa trong nước lạnh cùng tỏi tây, cà rốt, củ cải trắng, cần tây và bó gia vị. Nước dùng trong, vàng đẹp được múc ra trước. Sau đó ăn gà và rau củ mềm, chấm một chút mù tạt Dijon.",
+   "why": "<p>Nước dùng nhẹ, ấm và dễ uống, giúp bổ sung nước. Tỏi tây có inulin, một loại chất xơ nuôi các lợi khuẩn trong ruột. Củ cải trắng cung cấp vitamin C, còn gà cho đạm dễ tiêu. Bỏ da gà thì nước dùng vẫn nhẹ.</p>",
+   "ingredients": [
+    "800 g đùi hoặc cẳng gà còn xương, có da (bỏ da trước khi ăn)",
+    "2 củ tỏi tây, chỉ lấy phần trắng và xanh nhạt, cắt khúc 5 cm",
+    "2 củ cà rốt, gọt vỏ, cắt miếng to (khoảng 200 g)",
+    "2 củ cải trắng nhỏ, gọt vỏ, bổ tư (khoảng 200 g)",
+    "1 cuống cần tây, cắt khúc (khoảng 40 g)",
+    "1 bó gia vị: 1 nhánh húng tây, 1 lá nguyệt quế và 3 cọng mùi tây, buộc lại với nhau",
+    "6 hạt tiêu đen",
+    "1,5 lít nước lạnh",
+    "1 thìa cà phê muối hạt thô (khoảng 8 g)",
+    "Ăn kèm: mù tạt Dijon và bánh mì giòn"
+   ],
+   "ingredients_text": "800 g đùi hoặc cẳng gà còn xương, có da (bỏ da trước khi ăn) | 2 củ tỏi tây, chỉ lấy phần trắng và xanh nhạt, cắt khúc 5 cm | 2 củ cà rốt, gọt vỏ, cắt miếng to (khoảng 200 g) | 2 củ cải trắng nhỏ, gọt vỏ, bổ tư (khoảng 200 g) | 1 cuống cần tây, cắt khúc (khoảng 40 g) | 1 bó gia vị: 1 nhánh húng tây, 1 lá nguyệt quế và 3 cọng mùi tây, buộc lại với nhau | 6 hạt tiêu đen | 1,5 lít nước lạnh | 1 thìa cà phê muối hạt thô (khoảng 8 g) | Ăn kèm: mù tạt Dijon và bánh mì giòn",
+   "equipment": [
+    "Nồi lớn có nắp (5 lít)",
+    "Muôi và thìa có lỗ",
+    "Thìa lớn hoặc muôi vớt bọt",
+    "Rây lọc mịn và bình rót",
+    "Dây buộc bếp (để buộc bó gia vị)",
+    "Dao nạo vỏ, thớt và dao sắc",
+    "Đĩa lớn, để sẵn và giữ ấm",
+    "Bát súp"
+   ],
+   "steps": [
+    "Cho miếng gà vào nồi, đổ nước lạnh ngập, rồi thêm muối hạt thô.",
+    "Đun từ từ trên lửa vừa cho đến khi sôi, và vớt bọt bằng thìa khi bọt nổi lên.",
+    "Cho tỏi tây, cà rốt, củ cải trắng, cần tây, hạt tiêu và bó gia vị vào.",
+    "Hạ lửa để nước chỉ sôi lăn tăn. Đậy nắp hờ và hầm trong 45 phút.",
+    "Kiểm tra gà: dùng dao chọc vào, nếu mềm là được. Nếu chưa, hầm thêm 10 phút.",
+    "Dùng thìa có lỗ vớt gà và rau củ ra đĩa đã làm nóng.",
+    "Lột bỏ da gà và bỏ đi.",
+    "Lọc nước dùng qua rây vào bình rót, nếm thử và thêm muối nếu cần.",
+    "Múc nước dùng ra bát, ăn kèm bánh mì. Sau đó dọn gà và rau củ, rưới một ít nước dùng lên, và để sẵn một thìa mù tạt Dijon bên cạnh."
+   ],
+   "tips": [
+    "Giữ nước dùng sôi lăn tăn. Sôi mạnh làm nước dùng đục và thịt bị dai.",
+    "Nước dùng thừa để được 3 ngày trong tủ lạnh hoặc cấp đông. Vớt bỏ lớp mỡ đông trên mặt.",
+    "Nếu củ cải trắng có vị hăng, chỉ dùng một củ và thêm một củ cà rốt.",
+    "Thịt gà thừa có thể xé nhỏ cho vào nước dùng ngày hôm sau."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Đùi hoặc cẳng gà còn xương (สะโพกไก่ / น่องไก่, sa-phok kai / nong kai): sạp gà ở talat sot, hoặc quầy thịt của Tops hoặc Lotus's.",
+      "Tỏi tây (ลีก, leek): rau củ quả của Gourmet Market hoặc Villa Market. Thay thế: 2 cây hành lá to (ต้นหอมใหญ่), chỉ lấy phần trắng, vị nhẹ hơn.",
+      "Củ cải trắng (เทอร์นิป, turnip): rau củ quả của Gourmet Market hoặc Villa Market. Thay thế: củ cải trắng Thái (หัวไชเท้า, hua chai tao, daikon) ở talat sot, vị nhẹ hơn và ngọt khi nấu nước dùng.",
+      "Cà rốt (แครอท, kae-rot): Tops hoặc talat sot.",
+      "Cần tây (ขึ้นฉ่าย, khuen chai): talat sot hoặc rau củ quả của Tops.",
+      "Húng tây tươi (ไทม์, thaim) và lá nguyệt quế (ใบเบย์, bai bay): Gourmet Market. Thay thế: húng tây khô.",
+      "Mù tạt Dijon (มัสตาร์ดดีฌง, mustard Dijon): quầy gia vị ăn kèm của Villa Market hoặc Gourmet Market."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Đùi hoặc cẳng gà còn xương: quầy gia cầm hoặc quầy thịt của Leclerc, Carrefour hoặc Intermarché. Thay thế: một con gà nguyên con (gà ta hoặc gà trang trại), chặt miếng.",
+      "Tỏi tây: quầy rau củ quả, hoặc chợ địa phương.",
+      "Củ cải trắng: quầy rau củ quả (ngọt hơn vào mùa thu và đông). Thay thế: thêm một củ cà rốt.",
+      "Cà rốt và cần tây (cuống): quầy rau củ quả.",
+      "Bó gia vị (húng tây, lá nguyệt quế, mùi tây): quầy gia vị, hoặc rau thơm tươi ở chợ. Thay thế: húng tây khô và một lá nguyệt quế.",
+      "Mù tạt Dijon: quầy gia vị ăn kèm (rayon condiments, khu thực phẩm khô)."
+     ]
+    }
+   ]
   }
  },
  {
@@ -5711,6 +8125,7 @@ window.RECIPES = [
   "native_name": "Poule au pot",
   "title_en": "Poached hen with vegetables and white sauce",
   "title_fr": "Poule au pot",
+  "title_vi": "Gà hầm rau củ kiểu Pháp (poule au pot)",
   "tags": [
    "stew",
    "chicken",
@@ -5892,6 +8307,86 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Một con gà mái nguyên con được hầm nhỏ lửa cùng cà rốt, củ cải trắng, củ cải Thụy Điển, cần tây và tỏi tây, cho đến khi nước dùng vàng và có vị thanh. Gà được ăn cùng rau củ, cơm trắng và một lớp sốt trắng mịn làm từ nước dùng.</p>",
+   "summary_text": "Một con gà mái nguyên con được hầm nhỏ lửa cùng cà rốt, củ cải trắng, củ cải Thụy Điển, cần tây và tỏi tây, cho đến khi nước dùng vàng và có vị thanh. Gà được ăn cùng rau củ, cơm trắng và một lớp sốt trắng mịn làm từ nước dùng.",
+   "why": "<p>Chúng tôi không tìm thấy tài liệu nào ghi lại phong tục Pháp dọn món này cho mẹ mới sinh. Ưu điểm của món này là thực tế: hầm lâu, lửa nhỏ cho nước dùng trong và ấm, dễ uống để bổ sung nước, còn thịt gà cho đạm nạc. Cà rốt, củ cải trắng và tỏi tây cho vitamin và chất xơ mềm, còn cơm trắng cho năng lượng êm dịu, ổn định. Một nhà dinh dưỡng người Pháp chuyên về giai đoạn hậu sản khuyên uống một bát nước dùng nóng mỗi ngày trong tháng đầu sau sinh, nên món này rất phù hợp với giai đoạn đó.</p>",
+   "ingredients": [
+    "1 con gà mái hoặc gà to (khoảng 1,5 đến 2 kg)",
+    "8 củ cà rốt, gọt vỏ, cắt miếng to",
+    "4 củ cải trắng, gọt vỏ, cắt miếng to",
+    "1 củ cải Thụy Điển nhỏ (rutabaga, khoảng 400 g), gọt vỏ, cắt miếng to",
+    "1 cuống cần tây",
+    "1 củ hành tây cắm 2 đinh hương",
+    "1 bó gia vị (lá nguyệt quế, húng tây và mùi tây buộc lại với nhau)",
+    "4 phần lá xanh của tỏi tây (phần xanh đậm), buộc bằng dây",
+    "200 g gạo hạt dài",
+    "25 g bơ",
+    "25 g bột mì",
+    "1 lòng đỏ trứng",
+    "30 g kem tươi (crème fraîche)",
+    "Muối và tiêu"
+   ],
+   "ingredients_text": "1 con gà mái hoặc gà to (khoảng 1,5 đến 2 kg) | 8 củ cà rốt, gọt vỏ, cắt miếng to | 4 củ cải trắng, gọt vỏ, cắt miếng to | 1 củ cải Thụy Điển nhỏ (rutabaga, khoảng 400 g), gọt vỏ, cắt miếng to | 1 cuống cần tây | 1 củ hành tây cắm 2 đinh hương | 1 bó gia vị (lá nguyệt quế, húng tây và mùi tây buộc lại với nhau) | 4 phần lá xanh của tỏi tây (phần xanh đậm), buộc bằng dây | 200 g gạo hạt dài | 25 g bơ | 25 g bột mì | 1 lòng đỏ trứng | 30 g kem tươi (crème fraîche) | Muối và tiêu",
+   "equipment": [
+    "Nồi lớn hoặc cocotte có nắp (5 đến 6 lít)",
+    "Muôi và thìa có lỗ",
+    "Thìa vớt bọt hoặc rây nhỏ, để vớt bọt",
+    "Nồi nhỏ (1 lít) có phới lồng, để làm sốt trắng",
+    "Dây buộc bếp, để buộc lá tỏi tây",
+    "Thớt và dao sắc",
+    "Bát lớn, để đựng nước dùng"
+   ],
+   "steps": [
+    "Cho gà mái vào nồi lớn, đổ nước lạnh ngập, đun sôi và vớt bọt.",
+    "Gọt vỏ rau củ và cắt miếng to.",
+    "Khi nước dùng đã trong, cho cà rốt, củ cải trắng, củ cải Thụy Điển, cần tây, hành tây cắm đinh hương và bó gia vị vào. Thêm chút muối.",
+    "Hầm nhỏ lửa trong 30 đến 35 phút.",
+    "Cho lá tỏi tây đã buộc vào và hầm thêm 1 giờ.",
+    "Múc 1,5 lít nước dùng ra bát. Đun 1 lít nước dùng này trong nồi nhỏ cho sôi, cho gạo vào và nấu 20 phút. Vớt ra để ráo nước.",
+    "Đun chảy bơ trong nồi nhỏ, cho bột mì vào và đảo nhẹ trong 2 phút.",
+    "Từ từ đổ 50 cl nước dùng còn lại vào, khuấy cho đến khi sốt mịn, rồi đun sôi.",
+    "Bắc nồi xuống khỏi bếp. Trộn lòng đỏ trứng với kem tươi, đổ vào sốt và đánh mạnh. Không đun sôi lại. Nếm và chỉnh lại muối.",
+    "Cắt gà thành miếng và ăn cùng rau củ, cơm và sốt."
+   ],
+   "tips": [
+    "Giữ nước dùng sôi lăn tăn nhỏ lửa để gà mềm và nước dùng trong.",
+    "Đổ đủ nước lạnh ngập hết con gà (khoảng 3 lít với con gà cỡ này).",
+    "Nếu thích bữa ăn nhẹ hơn, bỏ da trước khi ăn.",
+    "Nước dùng thừa để được 3 ngày trong tủ lạnh hoặc cấp đông. Dùng để nấu cơm hoặc canh.",
+    "Hâm lại từ từ. Không bao giờ đun sôi sốt khi đã cho lòng đỏ trứng vào."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Gà nguyên con (ไก่ทั้งตัว, gai tang tua): hỏi người bán thịt ở chợ (talat sot), hoặc quầy gia cầm tươi làm lạnh của Tops hoặc Lotus's. Gà mái khó tìm; dùng một con gà ta hoặc gà to nguyên con.",
+      "Củ cải trắng: củ cải Thái (หัวไชเท้า, hua chai tao, daikon) ở talat sot. Vị nhẹ hơn, dùng thay củ cải trắng.",
+      "Củ cải Thụy Điển (rutabaga): hiếm khi có bán ở Bangkok. Bỏ qua và thêm một củ cà rốt.",
+      "Tỏi tây: quầy rau củ quả nhập khẩu của Tops hoặc Gourmet Market. Thay thế: phần thân xanh và trắng của hành lá (ต้นหอม, ton hom).",
+      "Cần tây (ขึ้นฉ่าย, khuen chai): talat sot, Tops hoặc Lotus's.",
+      "Húng tây, lá nguyệt quế và mùi tây: mùi tây tươi ở Villa Market hoặc Gourmet Market; húng tây khô và lá nguyệt quế ở quầy gia vị.",
+      "Gạo jasmine (ข้าวหอมมะลิ, khao hom mali): siêu thị nào cũng có. Đây là gạo hạt dài, thay thế tốt cho gạo hạt dài.",
+      "Bơ (เนยสด, noi sot) và bột mì (แป้งสาลี, paeng sali): quầy sữa và quầy bánh của Tops hoặc Lotus's.",
+      "Kem tươi (crème fraîche): hiếm khi bán. Thay thế: kem chua (sour cream) của Villa Market hoặc Gourmet Market.",
+      "Đinh hương (กานพลู, kan phlu): quầy gia vị của Tops hoặc đồ khô ở talat sot."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Gà mái để luộc (poule à bouillir) hoặc gà ta: quầy thịt hoặc gia cầm của Leclerc, Carrefour hoặc Intermarché. Đặt trước một ngày, hoặc hỏi người bán thịt địa phương.",
+      "Cà rốt, củ cải trắng, cần tây, tỏi tây, hành tây: quầy rau củ quả, hoặc chợ địa phương.",
+      "Củ cải Thụy Điển: quầy rau củ quả vào mùa thu và đông. Thay thế: thêm một củ cà rốt.",
+      "Gạo hạt dài: quầy thực phẩm khô (rayon épicerie, riz).",
+      "Bơ, kem tươi, trứng: quầy sữa (crémerie) hoặc quầy hàng tươi (rayon frais).",
+      "Bột mì: quầy thực phẩm khô (rayon épicerie, farines).",
+      "Húng tây, lá nguyệt quế, mùi tây: rau thơm tươi ở quầy rau củ quả; lá nguyệt quế khô ở quầy gia vị.",
+      "Đinh hương: quầy gia vị (rayon épices)."
+     ]
+    }
+   ]
   }
  },
  {
@@ -5900,6 +8395,7 @@ window.RECIPES = [
   "native_name": "Ratatouille mijotée aux œufs pochés",
   "title_en": "Gently simmered ratatouille with poached eggs",
   "title_fr": "Ratatouille mijotée douce aux œufs pochés",
+  "title_vi": "Ratatouille hầm nhỏ lửa với trứng chần (ratatouille mijotée aux œufs pochés)",
   "tags": [
    "main",
    "egg",
@@ -6051,6 +8547,73 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Bí xanh, cà tím, ớt chuông đỏ, hành tây và cà chua được hầm nhỏ lửa trong một thìa canh dầu ô liu với hỗn hợp thảo mộc Provence khô. Sau đó, 3 quả trứng được chần ngay trong rau củ.</p>",
+   "summary_text": "Bí xanh, cà tím, ớt chuông đỏ, hành tây và cà chua được hầm nhỏ lửa trong một thìa canh dầu ô liu với hỗn hợp thảo mộc Provence khô. Sau đó, 3 quả trứng được chần ngay trong rau củ.",
+   "why": "<p>Trứng cung cấp choline, vitamin D và biotin, tốt cho não, dây thần kinh và da. Rau củ cung cấp kali, vitamin C và nhiều nước. Hầm lâu lửa nhỏ làm rau củ mềm, dễ tiêu hóa.</p>",
+   "ingredients": [
+    "1 quả bí xanh nhỏ (khoảng 150 g), thái hạt lựu",
+    "1 quả cà tím nhỏ (khoảng 200 g), thái hạt lựu",
+    "1 quả ớt chuông đỏ (khoảng 150 g), thái hạt lựu",
+    "1 củ hành tây vàng (khoảng 120 g), thái hạt lựu",
+    "2 tép tỏi, băm nhỏ",
+    "3 quả cà chua chín (khoảng 450 g), thái hạt lựu",
+    "1 thìa canh dầu ô liu nguyên chất (15 ml), đong đúng lượng",
+    "1 thìa cà phê hỗn hợp thảo mộc Provence khô (herbes de Provence)",
+    "3 quả trứng",
+    "Muối và tiêu đen"
+   ],
+   "ingredients_text": "1 quả bí xanh nhỏ (khoảng 150 g), thái hạt lựu | 1 quả cà tím nhỏ (khoảng 200 g), thái hạt lựu | 1 quả ớt chuông đỏ (khoảng 150 g), thái hạt lựu | 1 củ hành tây vàng (khoảng 120 g), thái hạt lựu | 2 tép tỏi, băm nhỏ | 3 quả cà chua chín (khoảng 450 g), thái hạt lựu | 1 thìa canh dầu ô liu nguyên chất (15 ml), đong đúng lượng | 1 thìa cà phê hỗn hợp thảo mộc Provence khô (herbes de Provence) | 3 quả trứng | Muối và tiêu đen",
+   "equipment": [
+    "Chảo sâu lớn có nắp (26 đến 28 cm), hoặc nồi rộng có nắp",
+    "Xẻng gỗ hoặc thìa gỗ",
+    "Thớt và dao sắc",
+    "Thìa đong",
+    "Chén nhỏ hoặc bát nhỏ (để đập từng quả trứng vào trước)",
+    "Muôi và đĩa ăn"
+   ],
+   "steps": [
+    "Thái bí xanh, cà tím, ớt chuông đỏ và cà chua thành hạt lựu khoảng 2 cm.",
+    "Đun nóng dầu ô liu trong chảo trên lửa nhỏ đến vừa.",
+    "Cho hành tây và tỏi vào, xào nhỏ lửa 3 phút, cho mềm nhưng không cháy vàng.",
+    "Cho ớt chuông đỏ, cà tím và bí xanh vào, đảo đều.",
+    "Cho cà chua, hỗn hợp thảo mộc Provence, một chút muối và tiêu vào, rồi đảo đều.",
+    "Đậy nắp, hầm nhỏ lửa trong 20 phút, thỉnh thoảng đảo, cho đến khi rau củ rất mềm.",
+    "Dùng mặt sau của thìa, ấn 3 chỗ lõm nhỏ vào rau củ.",
+    "Đập một quả trứng vào bát nhỏ, rồi trượt vào một chỗ lõm. Làm tương tự với 2 quả còn lại.",
+    "Đậy nắp, nấu 5 đến 6 phút, cho đến khi lòng trắng đông lại nhưng lòng đỏ vẫn mềm, hoặc nấu lâu hơn nếu thích.",
+    "Mỗi phần ăn kèm một quả trứng đặt lên rau củ, và một lát bánh mì."
+   ],
+   "tips": [
+    "Giữ lửa nhỏ và đậy nắp. Rau củ bị cháy vàng sẽ có vị gắt và không mềm.",
+    "Nếu chảo bị khô khi trứng đang chín, thêm 1 thìa canh nước.",
+    "Có thể nấu rau củ trước một ngày. Hâm lại nhẹ nhàng rồi mới cho trứng vào.",
+    "Cà tím hút rất nhiều dầu. Đong dầu cho đúng, và chỉ thêm đúng lượng trong công thức."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Bí xanh (ซุกินี, zucchini): Tops, Villa Market hoặc talat sot.",
+      "Cà tím (มะเขือยาว, ma kheua yao): talat sot. Thay thế: cà tím Nhật (มะเขือยาวญี่ปุ่น).",
+      "Ớt chuông đỏ (พริกหวาน, phrik wan): rau củ quả của Gourmet Market, Villa Market hoặc Tops.",
+      "Cà chua chín (มะเขือเทศ, ma kheua thet): talat sot.",
+      "Trứng (ไข่ไก่, khai kai): Tops hoặc Lotus's, hoặc sạp trứng tươi ở talat sot.",
+      "Hỗn hợp thảo mộc Provence khô (เฮิร์บเดอโพรวองซ์, herbes de Provence): quầy gia vị của Gourmet Market hoặc Villa Market. Thay thế: húng tây khô với một chút oregano khô (kinh giới tây).",
+      "Dầu ô liu nguyên chất (น้ำมันมะกอกเอ็กซ์ตร้าเวอร์จิ้น): quầy dầu ăn của Villa Market hoặc Gourmet Market."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Bí xanh (courgette), cà tím, ớt chuông đỏ, cà chua: quầy rau củ quả, hoặc chợ địa phương vào mùa hè.",
+      "Hỗn hợp thảo mộc Provence (herbes de Provence): quầy gia vị (rayon épices). Thay thế: húng tây khô với một chút oregano khô.",
+      "Trứng: quầy trứng của Leclerc, Carrefour hoặc Intermarché, hoặc trứng gà ta ở chợ địa phương.",
+      "Dầu ô liu nguyên chất: quầy dầu ăn trong khu thực phẩm khô (rayon épicerie, huiles)."
+     ]
+    }
+   ]
   }
  },
  {
@@ -6059,6 +8622,7 @@ window.RECIPES = [
   "native_name": "Riz au lait",
   "title_en": "French rice pudding with vanilla",
   "title_fr": "Riz au lait",
+  "title_vi": "Cơm sữa kiểu Pháp với vani (riz au lait)",
   "tags": [
    "sweet",
    "porridge",
@@ -6201,6 +8765,68 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Gạo tròn được nấu nhỏ lửa trong sữa nguyên kem với đường và vani, cho đến khi mềm và sánh mịn. Ăn khi còn ấm hoặc để lạnh, trong những bát nhỏ.</p>",
+   "summary_text": "Gạo tròn được nấu nhỏ lửa trong sữa nguyên kem với đường và vani, cho đến khi mềm và sánh mịn. Ăn khi còn ấm hoặc để lạnh, trong những bát nhỏ.",
+   "why": "<p>Chúng tôi không tìm thấy phong tục sau sinh nào của Pháp liên quan đến cơm sữa; đây là món tráng miệng gia đình. Sữa cung cấp đạm và canxi, còn cơm nấu kỹ, mềm thì dễ chịu với dạ dày. Tuy nhiên, 100 g đường cho 6 phần ăn khiến món này là món ngọt hơn là thực phẩm hồi phục. Vì vậy, món này chỉ phù hợp với giai đoạn sau sinh khi ăn ít và ít đường hơn, như mô tả trong mục điều chỉnh.</p>",
+   "ingredients": [
+    "1 lít sữa nguyên kem (lait entier)",
+    "100 g gạo tròn (riz rond)",
+    "100 g đường",
+    "1 quả vani",
+    "1 chút muối",
+    "1 thanh quế (không bắt buộc)"
+   ],
+   "ingredients_text": "1 lít sữa nguyên kem (lait entier) | 100 g gạo tròn (riz rond) | 100 g đường | 1 quả vani | 1 chút muối | 1 thanh quế (không bắt buộc)",
+   "equipment": [
+    "Nồi đáy dày (2 đến 3 lít), tốt nhất bằng gang hoặc inox dày",
+    "Thìa gỗ để khuấy đáy nồi",
+    "Dao nhỏ sắc, để chẻ quả vani",
+    "Muôi và bát nhỏ để dọn"
+   ],
+   "steps": [
+    "Tráng nồi đáy dày bằng nước lạnh rồi không lau khô. Cách này giúp sữa không bị dính đáy.",
+    "Đổ sữa vào nồi, cho gạo, đường và một chút muối.",
+    "Chẻ dọc quả vani làm đôi, dùng dao nạo lấy hạt vani cho vào sữa. Cho cả vỏ quả vani vào.",
+    "Cho thanh quế vào nếu dùng.",
+    "Đun lửa vừa cho đến khi sữa sôi.",
+    "Vặn lửa nhỏ nhất.",
+    "Khuấy vài phút một lần, cạo đáy nồi, trong khoảng 1 giờ, cho đến khi gạo mềm và cơm sữa sánh mịn.",
+    "Lấy quả vani và thanh quế ra. Để nguội 10 phút.",
+    "Múc ra bát, ăn khi còn ấm, hoặc để nguội rồi cho vào tủ lạnh."
+   ],
+   "tips": [
+    "Cơm sữa sẽ sệt lại khi nguội. Hãy tắt bếp khi nó còn hơi lỏng.",
+    "Nếu nướng trong lò: nướng 150 °C trong 3 giờ, không khuấy, cho đến khi mặt vàng.",
+    "Đậy kín và để trong tủ lạnh tối đa 2 ngày.",
+    "Rắc một chút quế trước khi ăn nếu thích.",
+    "Điều chỉnh sau sinh: giảm đường còn 40 g và ăn mỗi bát kèm một thìa compote táo hoặc lê (không thêm đường), giúp có chất xơ để đi đại tiện đều. Chỉ ăn phần nhỏ, như món ăn vặt chứ không phải một bữa ăn đầy đủ."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Gạo tròn: gạo risotto Arborio (ข้าวอาร์บอริโอ, arborio) ở Villa Market hoặc Gourmet Market. Thay thế: gạo jasmine (ข้าวหอมมะลิ, khao hom mali), cơm sẽ mềm và loãng hơn.",
+      "Sữa nguyên kem (นมสด, nom sot): Tops, Lotus's hoặc Villa Market. Chọn loại sữa nguyên kem.",
+      "Quả vani (วานิลลา, wa-ni-la): quầy làm bánh của Villa Market hoặc Gourmet Market. Thay thế: 1 thìa cà phê tinh chất vani.",
+      "Đường (น้ำตาลทราย, nam tan sai): siêu thị nào cũng có.",
+      "Thanh quế (อบเชยแท่ง, op choei thaeng): quầy gia vị của Tops hoặc Villa Market.",
+      "Táo hoặc lê (cho phần điều chỉnh): Tops hoặc Gourmet Market (lê nhập khẩu). Táo dễ tìm hơn ở talat sot."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Gạo tròn hoặc gạo risotto (Arborio hoặc Carnaroli): quầy thực phẩm khô (rayon épicerie, riz).",
+      "Sữa nguyên kem: quầy hàng tươi hoặc quầy sữa (crémerie).",
+      "Quả vani: quầy gia vị hoặc cửa hàng thực phẩm cao cấp (épicerie fine). Thay thế: tinh chất vani (extrait de vanille), ở quầy làm bánh.",
+      "Đường: quầy thực phẩm khô.",
+      "Thanh quế: quầy gia vị (rayon épices).",
+      "Táo hoặc lê (cho phần điều chỉnh): quầy rau củ quả, hoặc chợ địa phương vào mùa thu."
+     ]
+    }
+   ]
   }
  },
  {
@@ -6209,6 +8835,7 @@ window.RECIPES = [
   "native_name": "Velouté de potiron",
   "title_en": "Creamy pumpkin soup with chestnuts and spiced bread croutons",
   "title_fr": "Velouté de potiron",
+  "title_vi": "Súp bí đỏ kem với hạt dẻ và bánh mật gừng (velouté de potiron)",
   "tags": [
    "soup",
    "warming",
@@ -6373,6 +9000,79 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Bí đỏ được hầm nhỏ lửa cùng hành khô và nước dùng, sau đó xay nhuyễn với sữa và kem. Phía trên rắc hạt dẻ giòn và những miếng bánh pain d'épices (bánh mật gừng) có gia vị.</p>",
+   "summary_text": "Bí đỏ được hầm nhỏ lửa cùng hành khô và nước dùng, sau đó xay nhuyễn với sữa và kem. Phía trên rắc hạt dẻ giòn và những miếng bánh pain d'épices (bánh mật gừng) có gia vị.",
+   "why": "<p>Chúng tôi không tìm thấy tập tục sau sinh nào cho món súp này. Bí đỏ mềm, vị nhẹ, dễ tiêu, và giàu beta-carotene (vitamin A). Súp nóng và rất loãng, giúp bổ sung nước. Sữa và kem cho một ít đạm và canxi, còn hạt dẻ cho một chút chất xơ; bơ và bánh mật gừng chủ yếu cho năng lượng.</p>",
+   "ingredients": [
+    "1 quả bí đỏ nhỏ (khoảng 1 kg), gọt vỏ và cắt miếng",
+    "3 củ hành khô, băm nhỏ",
+    "1 viên nước dùng gà",
+    "250 ml nước nóng (dùng 200 ml nước dùng)",
+    "20 g bơ, cộng thêm 15 g để rắc lên trên",
+    "2 thìa canh hạt dẻ vụn (brisures de châtaignes)",
+    "2 lát bánh pain d'épices, cắt hạt lựu nhỏ",
+    "150 ml kem tươi lỏng",
+    "100 ml sữa tươi",
+    "1 thìa cà phê bột nghệ",
+    "1 thìa cà phê bột nhục đậu khấu",
+    "Muối"
+   ],
+   "ingredients_text": "1 quả bí đỏ nhỏ (khoảng 1 kg), gọt vỏ và cắt miếng | 3 củ hành khô, băm nhỏ | 1 viên nước dùng gà | 250 ml nước nóng (dùng 200 ml nước dùng) | 20 g bơ, cộng thêm 15 g để rắc lên trên | 2 thìa canh hạt dẻ vụn (brisures de châtaignes) | 2 lát bánh pain d'épices, cắt hạt lựu nhỏ | 150 ml kem tươi lỏng | 100 ml sữa tươi | 1 thìa cà phê bột nghệ | 1 thìa cà phê bột nhục đậu khấu | Muối",
+   "equipment": [
+    "Nồi lớn (3 lít) có nắp",
+    "Chảo nhỏ, để làm phần rắc trên",
+    "Máy xay cầm tay, máy xay sinh tố hoặc máy xay thực phẩm",
+    "Muôi và bát nhỏ",
+    "Thớt và dao sắc"
+   ],
+   "steps": [
+    "Gọt vỏ bí đỏ và cắt miếng. Băm nhỏ hành khô.",
+    "Hòa tan viên nước dùng trong nước nóng và giữ lại 200 ml nước dùng.",
+    "Đun chảy 20 g bơ trong nồi, xào bí đỏ 5 phút và đảo đều.",
+    "Cho hành khô và nước dùng vào. Nêm bột nghệ, bột nhục đậu khấu và một chút muối.",
+    "Đậy nắp, hầm lửa vừa trong 20 phút, cho đến khi bí đỏ rất mềm.",
+    "Đổ sữa và kem vào, hầm thêm 10 phút.",
+    "Đun chảy 15 g bơ trong chảo nhỏ, cho hạt dẻ vụn và bánh đã cắt vào, chiên cho vàng. Giữ ấm.",
+    "Xay súp cho thật mịn. Nếm thử và chỉnh muối.",
+    "Dọn nóng, rắc hạt dẻ và bánh mật gừng lên trên."
+   ],
+   "tips": [
+    "Nếu súp quá đặc, thêm một ít sữa ấm.",
+    "Nếu không có bí đỏ, dùng bí butternut. Kết quả vẫn mịn như vậy.",
+    "Súp thừa để được 2 ngày trong tủ lạnh, hoặc cấp đông nhưng không có phần rắc.",
+    "Hạt dẻ đóng hộp hoặc đóng lọ. Cũng có thể cho vào súp để có vị đậm đà hơn.",
+    "Điều chỉnh sau sinh: dùng sữa và chỉ một nửa lượng kem (hoặc chỉ dùng sữa), và giữ bơ ở mức 10 g. Thay bánh pain d'épices (có mật ong hoặc đường) bằng bánh mì nướng thường cắt hạt lựu, hoặc thêm hạt dẻ, vì hạt dẻ không thêm đường."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Bí đỏ (ฟักทอง, fak thong): talat sot, Tops hoặc Gourmet Market. Bí kabocha gần nhất; dùng làm bí đỏ chính.",
+      "Hành khô (หอมแดง, hom daeng): talat sot hoặc siêu thị nào cũng có.",
+      "Viên nước dùng gà: Tops hoặc Lotus's, viên Knorr vị gà (ซุปก้อนไก่).",
+      "Bơ (เนยสด, noi sot): quầy sữa của Tops, Gourmet Market hoặc Villa Market.",
+      "Kem tươi lỏng: Villa Market hoặc Gourmet Market (kem nấu ăn). Thay thế: sữa tươi với một chút bơ.",
+      "Hạt dẻ vụn (เกาลัด, kao lat): hạt dẻ đóng hộp hoặc đóng lọ ở Villa Market hoặc Gourmet Market. Thay thế: vài hạt dẻ luộc từ một cửa hàng tạp hóa Trung Quốc ở Yaowarat.",
+      "Bánh pain d'épices: Gourmet Market hoặc Villa Market (bánh mật gừng nhập khẩu). Thay thế: bánh mì thường với một chút gừng và quế.",
+      "Bột nghệ (ขมิ้นป่น, khamin pon) và bột nhục đậu khấu (ลูกจันทน์, luk chan): quầy gia vị của Tops hoặc đồ khô ở talat sot.",
+      "Sữa tươi (นมสด, nom sot): siêu thị nào cũng có."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Bí đỏ (potiron) hoặc bí butternut: quầy rau củ quả, hoặc chợ địa phương vào mùa thu.",
+      "Hành khô: quầy rau củ quả.",
+      "Viên nước dùng gà: quầy thực phẩm khô (rayon épicerie, bouillons).",
+      "Bơ, kem lỏng, sữa: quầy hàng tươi hoặc quầy sữa (crémerie).",
+      "Hạt dẻ vụn: quầy thực phẩm khô (đóng lọ hoặc hộp). Hạt dẻ là đặc sản của Périgord.",
+      "Bánh pain d'épices: quầy bánh ngọt (épicerie sucrée), hoặc tiệm bánh mì.",
+      "Bột nghệ và bột nhục đậu khấu: quầy gia vị (rayon épices)."
+     ]
+    }
+   ]
   }
  },
  {
@@ -6381,6 +9081,7 @@ window.RECIPES = [
   "native_name": "Γιαούρτι με καρύδια, λιναρόσπορο και φρούτα",
   "title_en": "Unsweetened Greek yogurt bowl with walnuts, flax and fruit",
   "title_fr": "Bol de yaourt grec nature aux noix, au lin et aux fruits",
+  "title_vi": "Bát sữa chua Hy Lạp với óc chó, hạt lanh và lê",
   "tags": [
    "sweet",
    "vegetarian",
@@ -6513,6 +9214,64 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Sữa chua Hy Lạp nguyên chất, không đường được phủ óc chó giã nhỏ, hạt lanh xay, một chút quế và lát lê. Đây là bữa sáng nhanh hoặc món ăn vặt buổi chiều, không thêm đường.</p>",
+   "summary_text": "Sữa chua Hy Lạp nguyên chất, không đường được phủ óc chó giã nhỏ, hạt lanh xay, một chút quế và lát lê. Đây là bữa sáng nhanh hoặc món ăn vặt buổi chiều, không thêm đường.",
+   "why": "<p>Sữa chua cung cấp canxi và đạm, giúp xương và cơ bắp khỏe. Sữa chua có men sống giúp đường ruột khỏe mạnh. Óc chó và hạt lanh cho axit béo omega-3 từ thực vật, còn trái cây cho vị ngọt tự nhiên và chất xơ.</p>",
+   "ingredients": [
+    "450 g sữa chua Hy Lạp nguyên chất, không đường (khoảng 150 g mỗi bát)",
+    "30 g quả óc chó, giã nhỏ",
+    "2 thìa canh hạt lanh xay (khoảng 15 g)",
+    "1 quả lê chín (khoảng 250 g), hoặc 150 g quả mọng hoặc đu đủ",
+    "Một chút quế bột"
+   ],
+   "ingredients_text": "450 g sữa chua Hy Lạp nguyên chất, không đường (khoảng 150 g mỗi bát) | 30 g quả óc chó, giã nhỏ | 2 thìa canh hạt lanh xay (khoảng 15 g) | 1 quả lê chín (khoảng 250 g), hoặc 150 g quả mọng hoặc đu đủ | Một chút quế bột",
+   "equipment": [
+    "3 bát ăn",
+    "Thớt và dao sắc",
+    "Thìa cà phê và thìa canh nhỏ",
+    "Bát nhỏ (để đựng óc chó giã)",
+    "Máy xay nhỏ hoặc máy xay cà phê (chỉ cần khi dùng hạt lanh nguyên hạt)"
+   ],
+   "steps": [
+    "Giã óc chó bằng dao hoặc bằng tay thành miếng nhỏ.",
+    "Nếu có hạt lanh nguyên hạt, xay 2 thìa canh trong máy xay nhỏ.",
+    "Rửa lê, cắt làm bốn, bỏ lõi rồi thái lát mỏng.",
+    "Chia đều sữa chua vào 3 bát.",
+    "Rải óc chó lên sữa chua trong mỗi bát.",
+    "Rắc hạt lanh xay lên mỗi bát.",
+    "Xếp lát lê lên trên.",
+    "Rắc một chút quế vào mỗi bát và ăn ngay."
+   ],
+   "tips": [
+    "Đọc kỹ nhãn: chọn sữa chua không thêm đường, chỉ có sữa và men trong thành phần.",
+    "Hạt lanh xay nhanh bị ôi. Giữ trong tủ lạnh, đựng trong hũ kín.",
+    "Hạt chia có thể thay hạt lanh và không cần xay.",
+    "Có thể làm bát này từ tối hôm trước và đậy kín để trong tủ lạnh, nhưng hãy cho trái cây vào buổi sáng để giữ được độ tươi."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Sữa chua Hy Lạp nguyên chất không đường (โยเกิร์ตกรีกไม่ใส่น้ำตาล, yoghurt krik mai sai nam tan): quầy sữa lạnh của Gourmet Market, Villa Market hoặc Tops.",
+      "Quả óc chó (วอลนัท, walnut): quầy hạt của Gourmet Market hoặc Villa Market. Có thể thay bằng hồ đào (pecan) hoặc hạnh nhân.",
+      "Hạt lanh xay (เมล็ดแฟลกซ์บด, met flax bot): quầy thực phẩm tốt cho sức khỏe của Gourmet Market hoặc Villa Market. Có thể thay bằng hạt chia xay (เมล็ดเชียบด, met chia bot).",
+      "Lê (ลูกแพร์, luk pae): rau củ quả của Tops hoặc Gourmet Market. Có thể thay bằng đu đủ chín (มะละกอ, ma la-o) hoặc quả mọng.",
+      "Quế bột (อบเชยผง, op choei phong): quầy gia vị của Villa Market hoặc Gourmet Market."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Sữa chua Hy Lạp nguyên chất không đường: khu sữa (crèmerie) của Leclerc, Carrefour hoặc Intermarché. Có thể thay bằng sữa chua nguyên chất hoặc fromage blanc nguyên chất.",
+      "Quả óc chó: óc chó Périgord (noix du Périgord, AOP) bán ở quầy trái cây khô và chợ địa phương. Có thể dùng óc chó bất kỳ.",
+      "Hạt lanh xay: quầy hữu cơ hoặc thực phẩm tốt cho sức khỏe (Biocoop, Leclerc). Có thể thay bằng hạt chia.",
+      "Lê: quầy rau củ quả, hoặc chợ địa phương. Có thể thay bằng táo.",
+      "Quế bột: quầy gia vị."
+     ]
+    }
+   ]
   }
  },
  {
@@ -6521,6 +9280,7 @@ window.RECIPES = [
   "native_name": "Ψάρι φούρνου με ντοματίνια, ελιές και άνηθο",
   "title_en": "Baked fish with cherry tomatoes, olives and dill",
   "title_fr": "Poisson au four aux tomates cerises, olives et aneth",
+  "title_vi": "Cá nướng cà chua bi, ô liu và thì là",
   "tags": [
    "main",
    "fish",
@@ -6663,6 +9423,69 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Phi lê cá được nướng trên một lớp cà chua bi bổ đôi và tỏi, cùng vài quả ô liu đã rửa sạch và ít dầu ô liu. Cuối cùng rắc thì là tươi lên trên cá.</p>",
+   "summary_text": "Phi lê cá được nướng trên một lớp cà chua bi bổ đôi và tỏi, cùng vài quả ô liu đã rửa sạch và ít dầu ô liu. Cuối cùng rắc thì là tươi lên trên cá.",
+   "why": "<p>Cá cung cấp đạm, axit béo omega-3 và vitamin D, rất có ích sau khi sinh. Thì là là loại rau thơm được dùng lâu đời trong bếp gia đình, với mong muốn giúp sữa về nhiều hơn và giảm đầy hơi. Cà chua nấu chín cho lycopene, một chất chống oxy hóa tự nhiên.</p>",
+   "ingredients": [
+    "3 phi lê cá, mỗi miếng khoảng 130 g (cá vược (sea bass), cá hồi hoặc cá hồng)",
+    "250 g cà chua bi, bổ đôi",
+    "2 tép tỏi, giã dập",
+    "6 quả ô liu Kalamata (khoảng 30 g), bỏ hạt",
+    "2 thìa canh thì là tươi, thái nhỏ",
+    "1 thìa canh dầu ô liu nguyên chất (15 ml), đong đúng lượng",
+    "Một nhúm muối nhỏ và tiêu đen"
+   ],
+   "ingredients_text": "3 phi lê cá, mỗi miếng khoảng 130 g (cá vược (sea bass), cá hồi hoặc cá hồng) | 250 g cà chua bi, bổ đôi | 2 tép tỏi, giã dập | 6 quả ô liu Kalamata (khoảng 30 g), bỏ hạt | 2 thìa canh thì là tươi, thái nhỏ | 1 thìa canh dầu ô liu nguyên chất (15 ml), đong đúng lượng | Một nhúm muối nhỏ và tiêu đen",
+   "equipment": [
+    "Khay nướng khoảng 25 × 20 cm (bằng thủy tinh hoặc gốm)",
+    "Lò nướng",
+    "Thớt và dao sắc",
+    "Rây (để rửa ô liu)",
+    "Thìa đong",
+    "Xẻng lật cá (fish slice) hoặc dụng cụ kẹp",
+    "Bát nhỏ"
+   ],
+   "steps": [
+    "Làm nóng lò đến 190 °C.",
+    "Rửa ô liu dưới vòi nước lạnh trong rây, để ráo, rồi bổ đôi từng quả.",
+    "Rải cà chua bi bổ đôi và tỏi giã dập lên đáy khay nướng.",
+    "Xếp phi lê cá lên trên cà chua.",
+    "Rưới dầu ô liu lên cá, rồi rắc một chút muối và tiêu đen.",
+    "Rải ô liu đã bổ đôi lên cá.",
+    "Nướng trong 15 phút, cho đến khi cá đục và tách dễ dàng bằng nĩa. Nếu phi lê dày thì nướng thêm 3 phút.",
+    "Lấy khay ra khỏi lò và rắc thì là thái nhỏ lên cá.",
+    "Ăn nóng, múc nước cà chua chan lên từng phần, ăn kèm cơm trắng hấp."
+   ],
+   "tips": [
+    "Cá chín khi chuyển sang màu đục. Nấu quá lâu sẽ bị khô.",
+    "Rửa ô liu sẽ bớt mặn. Nếu ô liu quá mặn thì không cần thêm muối.",
+    "Nhờ người bán cá cắt phi lê khoảng 130 g mỗi miếng.",
+    "Thức ăn thừa để được 1 ngày trong tủ lạnh. Hâm nhẹ trong bát có nắp."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Phi lê cá vược (ปลากะพง, pla kapong): quầy cá ở chợ tươi, hoặc quầy cá của Gourmet Market hay Tops. Có thể thay bằng phi lê cá hồi (ปลาแซลมอน, pla salmon) hoặc cá hồng (ปลากะพงแดง, pla kapong daeng).",
+      "Cà chua bi (มะเขือเทศเชอร์รี่, ma kheua thet cherry): quầy rau củ của Gourmet Market hoặc Villa Market. Có thể thay bằng cà chua nhỏ chín ở chợ tươi.",
+      "Ô liu Kalamata (มะกอกคาลามาตา, ma kok Kalamata): quầy ô liu hoặc quầy đồ nguội của Villa Market hoặc Gourmet Market. Có thể thay bằng ô liu đen bỏ hạt bất kỳ.",
+      "Thì là tươi (ผักชีลาว, phak chi lao): sạp rau thơm ở chợ tươi, hoặc rau thơm tươi của Gourmet Market. Có thể thay bằng ít thì là khô.",
+      "Dầu ô liu nguyên chất (น้ำมันมะกอกเอ็กซ์ตร้าเวอร์จิ้น): quầy dầu ăn của Villa Market hoặc Gourmet Market."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Phi lê cá vược, cá hồi hoặc cá tráp biển: người bán cá, hoặc quầy cá tươi (rayon marée) của Leclerc, Carrefour hoặc Intermarché. Có thể thay bằng cá tuyết nếu không có cá vược hay cá tráp.",
+      "Cà chua bi: quầy rau củ quả. Có thể thay bằng cà chua tròn nhỏ, bổ đôi.",
+      "Ô liu Kalamata: quầy thực phẩm khô, khu đồ khai vị (apéritif). Có thể thay bằng ô liu đen bỏ hạt.",
+      "Thì là tươi: quầy rau thơm tươi hoặc chợ địa phương. Có thể thay bằng thì là khô (quầy gia vị).",
+      "Dầu ô liu nguyên chất: quầy dầu của khu thực phẩm khô."
+     ]
+    }
+   ]
   }
  },
  {
@@ -6671,6 +9494,7 @@ window.RECIPES = [
   "native_name": "Κοτόπουλο λεμονάτο με γλυκοπατάτα και σέσκουλα",
   "title_en": "Lemon-herb poached chicken with roasted sweet potato and Swiss chard",
   "title_fr": "Poulet poché au citron et aux herbes, patate douce rôtie et blettes",
+  "title_vi": "Gà luộc chanh thảo mộc, khoai lang nướng và cải cầu vồng",
   "tags": [
    "main",
    "chicken",
@@ -6831,6 +9655,77 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Ức gà bỏ da được luộc nhẹ trong nước có chanh, tỏi và oregano. Món ăn kèm khoai lang nướng thành miếng dày và cải cầu vồng xào với dầu ô liu và chanh.</p>",
+   "summary_text": "Ức gà bỏ da được luộc nhẹ trong nước có chanh, tỏi và oregano. Món ăn kèm khoai lang nướng thành miếng dày và cải cầu vồng xào với dầu ô liu và chanh.",
+   "why": "<p>Ức gà là đạm nạc, giúp cơ thể hồi phục và có năng lượng đều khi cho con bú. Cải cầu vồng cung cấp sắt, magie, kali và vitamin K. Chanh cho vitamin C, giúp cơ thể hấp thu sắt từ cải. Khoai lang cho năng lượng từ từ và ổn định.</p>",
+   "ingredients": [
+    "2 ức gà bỏ da (khoảng 400 g tổng cộng)",
+    "1 lít nước, để luộc",
+    "1 quả chanh vàng: một nửa cắt lát mỏng, một nửa vắt lấy nước (khoảng 30 ml)",
+    "2 tép tỏi, giã dập",
+    "1 thìa cà phê oregano khô",
+    "1 củ khoai lang cỡ vừa (khoảng 300 g), cắt múi cau dày",
+    "2 thìa canh dầu ô liu nguyên chất (30 ml), chia làm hai phần: 1 thìa canh cho khoai lang, 1 thìa canh cho cải",
+    "200 g cải cầu vồng, thái nhỏ cả lá và cuống",
+    "Muối và tiêu đen"
+   ],
+   "ingredients_text": "2 ức gà bỏ da (khoảng 400 g tổng cộng) | 1 lít nước, để luộc | 1 quả chanh vàng: một nửa cắt lát mỏng, một nửa vắt lấy nước (khoảng 30 ml) | 2 tép tỏi, giã dập | 1 thìa cà phê oregano khô | 1 củ khoai lang cỡ vừa (khoảng 300 g), cắt múi cau dày | 2 thìa canh dầu ô liu nguyên chất (30 ml), chia làm hai phần: 1 thìa canh cho khoai lang, 1 thìa canh cho cải | 200 g cải cầu vồng, thái nhỏ cả lá và cuống | Muối và tiêu đen",
+   "equipment": [
+    "Chảo sâu lòng hoặc nồi cỡ lớn (28 cm), có nắp",
+    "Chảo vừa có nắp (để nấu cải)",
+    "Khay nướng và giấy nến nướng bánh",
+    "Lò nướng",
+    "Thớt và dao sắc",
+    "Dụng cụ vắt chanh",
+    "Thìa đong",
+    "Thìa có lỗ hoặc kẹp gắp",
+    "Đĩa và giấy bạc (lá nhôm)",
+    "Nhiệt kế thực phẩm (không bắt buộc)"
+   ],
+   "steps": [
+    "Làm nóng lò đến 200 °C và lót khay nướng bằng giấy nến.",
+    "Cho khoai lang vào khay, thêm 1 thìa canh dầu ô liu, một chút muối và tiêu, rồi đảo đều bằng tay.",
+    "Xếp khoai thành một lớp và nướng 30 đến 35 phút, lật một lần, cho đến khi mềm và vàng ở mép.",
+    "Trong lúc đó, đổ 1 lít nước vào chảo lớn. Thêm lát chanh, tỏi, oregano và một chút muối. Đun sôi rồi hạ lửa.",
+    "Giữ nước ở mức sôi rất nhẹ, chỉ có bọt nhỏ. Cho ức gà vào, đậy nắp và luộc 15 đến 18 phút.",
+    "Cắt phần dày nhất của một ức gà. Thịt phải trắng đều và nước chảy ra trong.",
+    "Vớt gà ra đĩa, đậy lỏng bằng giấy bạc và để nghỉ 5 phút.",
+    "Cho cải thái nhỏ và 30 ml nước vào chảo vừa. Đậy nắp và nấu 3 đến 4 phút, cho đến khi cải héo.",
+    "Tắt bếp dưới chảo cải. Khuấy vào 1 thìa canh dầu ô liu còn lại và nước của nửa quả chanh. Thêm tiêu và một chút muối rất ít.",
+    "Thái gà, ăn kèm khoai lang và cải, rồi múc một ít nước luộc gà còn ấm rưới lên gà."
+   ],
+   "tips": [
+    "Luộc nhẹ, đừng đun sôi mạnh. Sôi mạnh sẽ làm gà khô và dai.",
+    "Giữ lại nước luộc. Có thể dùng làm nước dùng cho món súp nhẹ.",
+    "Nếu không tìm được cải cầu vồng, dùng rau bina non và chỉ cho vào ở cuối, khoảng 1 phút.",
+    "Gà đã nấu chín để được 2 ngày trong tủ lạnh."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Ức gà bỏ da (อกไก่ไม่มีหนัง, ok kai mai mi nang): quầy gà tươi ở chợ tươi, hoặc quầy thịt của Tops hay Lotus's.",
+      "Khoai lang ruột cam (มันเทศ, man thet): chợ tươi, Tops hoặc rau củ của Gourmet Market. Có thể thay bằng khoai tây thường.",
+      "Cải cầu vồng (ผักชาร์ด, phak chat): rau củ của Gourmet Market hoặc Villa Market. Có thể thay bằng rau dền Thái (ผักขม, phak khom) ở chợ tươi, hoặc rau bina non.",
+      "Chanh vàng (เลมอน, lemon): Gourmet Market hoặc Villa Market. Có thể thay bằng chanh ta (มะนาว, ma nao).",
+      "Oregano khô (ออริกาโนแห้ง, or-ri-ga-no haeng): quầy gia vị của Villa Market hoặc Gourmet Market. Có thể thay bằng húng tây khô.",
+      "Dầu ô liu nguyên chất (น้ำมันมะกอกเอ็กซ์ตร้าเวอร์จิ้น): quầy dầu của Villa Market hoặc Gourmet Market."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Ức gà bỏ da: quầy gia cầm hoặc quầy thịt của Leclerc, Carrefour hoặc Intermarché, hoặc hàng thịt địa phương. Có thể thay bằng đùi gà phi lê bỏ da.",
+      "Khoai lang: quầy rau củ quả. Có thể thay bằng khoai tây ruột chắc.",
+      "Cải cầu vồng (blettes): quầy rau củ quả, hoặc chợ địa phương. Có thể thay bằng cuống rau bina (épinards en branches).",
+      "Chanh vàng: quầy rau củ quả.",
+      "Oregano khô: quầy gia vị. Có thể thay bằng húng tây khô.",
+      "Dầu ô liu nguyên chất: khu dầu của quầy thực phẩm khô."
+     ]
+    }
+   ]
   }
  },
  {
@@ -6839,6 +9734,7 @@ window.RECIPES = [
   "native_name": "Στιφάδο",
   "title_en": "Beef stifado with pearl onions",
   "title_fr": "Ragoût de bœuf grec aux petits oignons (stifado)",
+  "title_vi": "Bò hầm hành tây nhỏ kiểu Hy Lạp (stifado)",
   "tags": [
    "stew",
    "beef",
@@ -7012,6 +9908,82 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Thịt bò được áp chảo cho săn, rồi hầm chậm với hành tây nhỏ, rượu vang đỏ, giấm, cà chua và các gia vị ấm như lá nguyệt quế, hạt tiêu Jamaica và nhục đậu khấu. Hành tây trở nên ngọt và mềm, nước sốt đặc và đậm đà.</p>",
+   "summary_text": "Thịt bò được áp chảo cho săn, rồi hầm chậm với hành tây nhỏ, rượu vang đỏ, giấm, cà chua và các gia vị ấm như lá nguyệt quế, hạt tiêu Jamaica và nhục đậu khấu. Hành tây trở nên ngọt và mềm, nước sốt đặc và đậm đà.",
+   "why": "<p>Chúng tôi không tìm thấy phong tục Hy Lạp nào dành cho mẹ sau sinh liên quan đến món stifado. Đây là món ăn hằng ngày của gia đình và cũng dùng trong dịp lễ. Thịt bò cung cấp đạm và sắt, còn hầm lâu làm thịt rất mềm, dễ nhai. Hành tây ngọt và cà chua cho nhiều hương vị mà không cần nhiều muối. Nước sốt đặc, ấm và no bụng. Điều cần lưu ý là rượu vang đỏ: trong nước sốt hầm vẫn còn một ít cồn, nên với mẹ sau sinh hãy thay bằng nước dùng, như mẹo điều chỉnh bên dưới.</p>",
+   "ingredients": [
+    "1 kg thịt bò nạc để hầm (bắp bò hoặc thịt vai), cắt miếng lớn",
+    "1 kg hành tây nhỏ, bóc vỏ và để nguyên củ",
+    "60 ml dầu ô liu",
+    "180 ml rượu vang đỏ",
+    "45 ml giấm rượu vang đỏ (3 thìa canh)",
+    "2 quả cà chua chín, thái nhỏ, hoặc 400 g cà chua hộp thái nhỏ",
+    "1 thìa canh cà chua cô đặc (khoảng 15 g)",
+    "1 lá nguyệt quế",
+    "3 đến 4 hạt tiêu Jamaica (allspice)",
+    "Một chút nhục đậu khấu",
+    "Khoảng 250 ml nước nóng",
+    "Muối và tiêu",
+    "Mì ống, cơm hoặc khoai tây luộc để ăn kèm"
+   ],
+   "ingredients_text": "1 kg thịt bò nạc để hầm (bắp bò hoặc thịt vai), cắt miếng lớn | 1 kg hành tây nhỏ, bóc vỏ và để nguyên củ | 60 ml dầu ô liu | 180 ml rượu vang đỏ | 45 ml giấm rượu vang đỏ (3 thìa canh) | 2 quả cà chua chín, thái nhỏ, hoặc 400 g cà chua hộp thái nhỏ | 1 thìa canh cà chua cô đặc (khoảng 15 g) | 1 lá nguyệt quế | 3 đến 4 hạt tiêu Jamaica (allspice) | Một chút nhục đậu khấu | Khoảng 250 ml nước nóng | Muối và tiêu | Mì ống, cơm hoặc khoai tây luộc để ăn kèm",
+   "equipment": [
+    "Nồi gang lớn, dày, có nắp (5 lít)",
+    "Chảo rán, để áp chảo thịt bò từng mẻ",
+    "Thìa có lỗ, để vớt thịt",
+    "Thớt và dao sắc",
+    "Bát nhỏ, để đựng hành tây đã bóc"
+   ],
+   "steps": [
+    "Đun 30 ml dầu ô liu trong nồi lớn.",
+    "Áp chảo thịt bò từng mẻ để dầu luôn nóng. Vớt thịt ra để riêng.",
+    "Cho phần dầu ô liu còn lại và hành tây nhỏ vào. Xào nhỏ lửa khoảng 10 phút cho mềm, không làm vàng nhiều.",
+    "Đổ rượu vang và giấm vào. Đun liu riu 3 phút.",
+    "Cho thịt bò cùng nước rỉ ra vào lại nồi. Khuấy cà chua cô đặc vào.",
+    "Thêm cà chua, lá nguyệt quế, hạt tiêu Jamaica, nhục đậu khấu, một chút muối và tiêu, cùng đủ nước nóng để ngập thịt.",
+    "Đun sôi, rồi hạ lửa, đậy nắp và hầm khoảng 1 giờ 45 phút, cho đến khi thịt bò rất mềm.",
+    "Nếm và chỉnh muối. Nếu nước sốt bị cạn, thêm một chút nước nóng.",
+    "Ăn nóng với mì ống, cơm hoặc khoai tây luộc, cùng bánh mì để chấm nước sốt."
+   ],
+   "tips": [
+    "Công thức truyền thống dùng nhiều hành hơn. Một kilo hành cho món hầm ngọt và đậm mà không mất quá nhiều thời gian bóc vỏ.",
+    "Có thể thêm một thanh quế ở bước 6 để món ăn thơm và ngọt hơn.",
+    "Stifado ngon hơn vào ngày hôm sau. Hâm nóng nhẹ nhàng.",
+    "Để được 3 ngày trong tủ lạnh, hoặc cấp đông được.",
+    "Điều chỉnh cho mẹ sau sinh: thay 180 ml rượu vang đỏ bằng 180 ml nước dùng bò, và giữ giấm ở mức 1 thìa canh thay vì 3. Ăn kèm cơm hoặc khoai tây, và cho thêm một nắm rau bina hoặc cải cầu vồng vào cuối để bổ sung sắt và chất xơ."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Thịt bò hầm (เนื้อน่อง, nuea nong, hoặc bắp bò): quầy thịt của Villa Market hoặc Gourmet Market (thịt bò nhập khẩu, hỏi mua bắp hoặc thịt vai), hoặc hàng thịt bò kiểu phương Tây ở Sukhumvit hay Silom. Có thể thay bằng bắp bò mua ở hàng thịt chợ tươi.",
+      "Hành tây nhỏ: loại đông lạnh hoặc ngâm chua ở Villa Market hoặc Gourmet Market. Có thể thay bằng hành khô nhỏ (หอมแดง, hom daeng), đã bóc vỏ; hành khô ngọt hơn và dễ mua ở chợ tươi.",
+      "Dầu ô liu (น้ำมันมะกอก, nam man makok): Villa Market hoặc Gourmet Market.",
+      "Rượu vang đỏ (ไวน์แดง, wine daeng): quầy rượu của Villa Market hoặc Gourmet Market. Với bản dành cho mẹ sau sinh, dùng nước dùng bò thay thế.",
+      "Giấm rượu vang đỏ: Villa Market hoặc Gourmet Market. Có thể thay bằng giấm táo.",
+      "Cà chua (มะเขือเทศ, ma khuea thet): chợ tươi hoặc Tops. Cà chua thái hạt đóng hộp có ở quầy đồ hộp của Tops hoặc Lotus's.",
+      "Cà chua cô đặc (ทอมาโตเพสต์, tomato paste): Tops, Lotus's hoặc Villa Market, quầy đồ hộp.",
+      "Lá nguyệt quế (ใบเบย์, bay leaf) và hạt tiêu Jamaica (ออลสไปซ์, allspice): quầy gia vị của Villa Market hoặc Gourmet Market. Có thể thay hạt tiêu Jamaica bằng một chút quế bột cộng một chút đinh hương.",
+      "Nhục đậu khấu (ลูกจันทน์, luk chan): quầy gia vị của Tops hoặc Villa Market.",
+      "Mì ống, cơm hoặc khoai tây: siêu thị nào cũng có."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Thịt bò để hầm (paleron, jumeau hoặc gîte): quầy thịt (boucherie) của Leclerc, Carrefour hoặc Intermarché, hoặc hàng thịt địa phương.",
+      "Hành tây nhỏ trắng: quầy đông lạnh (rayon surgelés, Picard hoặc Leclerc), hoặc quầy rau củ quả vào mùa thu. Có thể thay bằng hành khô đã bóc vỏ (échalotes).",
+      "Dầu ô liu: khu dầu (rayon épicerie, huiles).",
+      "Rượu vang đỏ: khu rượu vang (rayon vins) của Leclerc hoặc Carrefour, hoặc cửa hàng rượu (caviste) ở Bergerac. Với bản cho mẹ sau sinh, dùng nước dùng bò (bouillon de bœuf) thay thế.",
+      "Giấm rượu vang đỏ: khu giấm (rayon épicerie, vinaigres).",
+      "Cà chua chín kỹ hoặc cà chua thái hạt đóng hộp: quầy rau củ quả hoặc quầy thực phẩm khô.",
+      "Cà chua cô đặc: quầy thực phẩm khô (rayon conserves).",
+      "Lá nguyệt quế, hạt tiêu Jamaica, nhục đậu khấu: quầy gia vị (rayon épices)."
+     ]
+    }
+   ]
   }
  },
  {
@@ -7020,6 +9992,7 @@ window.RECIPES = [
   "native_name": "Φασολάδα",
   "title_en": "Light Greek white bean and herb stew (fasolada)",
   "title_fr": "Ragoût léger de haricots blancs aux herbes (fasolada)",
+  "title_vi": "Món hầm đậu trắng nhẹ với rau thơm (fasolada)",
   "tags": [
    "stew",
    "vegetarian",
@@ -7176,6 +10149,74 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Đậu cannellini được hầm liu riu cùng hành tây, cần tây, cà rốt, cà chua và húng tây trong nước dùng nhạt cho đến khi sánh mịn. Món hầm nhẹ và thơm này được hoàn thiện bằng mùi tây và một thìa dầu ô liu rưới lên trên.</p>",
+   "summary_text": "Đậu cannellini được hầm liu riu cùng hành tây, cần tây, cà rốt, cà chua và húng tây trong nước dùng nhạt cho đến khi sánh mịn. Món hầm nhẹ và thơm này được hoàn thiện bằng mùi tây và một thìa dầu ô liu rưới lên trên.",
+   "why": "<p>Đậu cung cấp đạm thực vật, chất xơ và sắt, nên món hầm no bụng mà không có nhiều chất béo. Chất xơ giúp đại tiện mềm và đều đặn. Húng tây và mùi tây cho hương vị mà không cần nhiều muối, còn dầu ô liu cho chất béo lành mạnh để có năng lượng.</p>",
+   "ingredients": [
+    "1 hộp (400 g) đậu cannellini hoặc đậu navy, để ráo (khoảng 250 g đậu đã nấu chín)",
+    "1 củ hành tây vàng, thái hạt lựu (khoảng 120 g)",
+    "1 cây cần tây, thái hạt lựu (khoảng 60 g)",
+    "1 củ cà rốt, thái hạt lựu (khoảng 80 g)",
+    "1 quả cà chua chín, thái hạt lựu (khoảng 120 g)",
+    "1 thìa cà phê lá húng tây tươi (hoặc ½ thìa cà phê húng tây khô)",
+    "1 lá nguyệt quế",
+    "600 ml nước dùng rau củ hoặc gà loãng, nóng",
+    "2 thìa canh mùi tây lá phẳng, thái nhỏ",
+    "1 thìa canh dầu ô liu nguyên chất (15 ml), đong đúng lượng",
+    "Một nhúm muối nhỏ và tiêu đen"
+   ],
+   "ingredients_text": "1 hộp (400 g) đậu cannellini hoặc đậu navy, để ráo (khoảng 250 g đậu đã nấu chín) | 1 củ hành tây vàng, thái hạt lựu (khoảng 120 g) | 1 cây cần tây, thái hạt lựu (khoảng 60 g) | 1 củ cà rốt, thái hạt lựu (khoảng 80 g) | 1 quả cà chua chín, thái hạt lựu (khoảng 120 g) | 1 thìa cà phê lá húng tây tươi (hoặc ½ thìa cà phê húng tây khô) | 1 lá nguyệt quế | 600 ml nước dùng rau củ hoặc gà loãng, nóng | 2 thìa canh mùi tây lá phẳng, thái nhỏ | 1 thìa canh dầu ô liu nguyên chất (15 ml), đong đúng lượng | Một nhúm muối nhỏ và tiêu đen",
+   "equipment": [
+    "Nồi vừa có nắp (3 lít)",
+    "Rây lọc",
+    "Thớt và dao sắc",
+    "Đồ nghiền khoai tây",
+    "Thìa gỗ và môi",
+    "Thìa đong"
+   ],
+   "steps": [
+    "Cho đậu vào rây và rửa dưới vòi nước lạnh. Để ráo kỹ.",
+    "Cho hành tây, cần tây, cà rốt và cà chua vào nồi cùng 100 ml nước dùng.",
+    "Đậy nắp và nấu trên lửa vừa nhỏ trong 8 phút, cho rau mềm.",
+    "Cho đậu, húng tây, lá nguyệt quế và phần nước dùng còn lại (500 ml) vào.",
+    "Đun sôi nhẹ và nấu không đậy nắp trong 15 phút.",
+    "Vớt lá nguyệt quế ra.",
+    "Dùng đồ nghiền ép khoảng một phần ba số đậu vào thành nồi, cho đến khi món hầm sánh mịn.",
+    "Thêm một nhúm muối và tiêu đen, rồi đun liu riu thêm 5 phút.",
+    "Tắt bếp, khuấy mùi tây vào, rồi múc ra bát. Rưới dầu ô liu lên món hầm và ăn nóng."
+   ],
+   "tips": [
+    "Nếu dùng đậu khô thay thế, ngâm 200 g qua đêm, để ráo, rồi đun trong nước mới 60 đến 70 phút cho đến khi mềm. Cần khoảng 250 g đậu đã nấu chín.",
+    "Nếu món hầm quá đặc, thêm một chút nước dùng nóng hoặc nước lọc.",
+    "Bỏ muối nếu nước dùng đã mặn.",
+    "Để được 3 ngày trong tủ lạnh. Hâm nhẹ và thêm một chút nước."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Đậu cannellini hoặc đậu navy đóng hộp (ถั่วขาวกระป๋อง, thua khao kraphong): quầy đồ hộp của Villa Market, Gourmet Market hoặc Tops. Đậu khô: quầy thực phẩm khô của Tops. Có thể thay bằng đậu trắng bất kỳ.",
+      "Cần tây (ขึ้นฉ่าย, khuen chai): chợ tươi hoặc quầy rau của Tops.",
+      "Cà chua chín (มะเขือเทศ, ma kheua thet): chợ tươi.",
+      "Húng tây tươi (ไทม์, thaim): rau thơm tươi của Gourmet Market hoặc Villa Market. Có thể thay bằng húng tây khô.",
+      "Mùi tây lá phẳng (ผักชีฝรั่ง, phak chi farang): Gourmet Market hoặc Villa Market. Có thể thay bằng ít thì là tươi (ผักชีลาว, phak chi lao).",
+      "Lá nguyệt quế (ใบเบย์, bai bay): quầy gia vị của Gourmet Market."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Đậu trắng đóng hộp (cannellini hoặc lingots): khu rau đóng hộp ở Leclerc, Carrefour hoặc Intermarché. Đậu khô: quầy rau khô (légumes secs).",
+      "Cần tây cây: quầy rau củ quả.",
+      "Cà chua: quầy rau củ quả, hoặc chợ địa phương.",
+      "Húng tây tươi: sạp thảo mộc ở chợ, hoặc quầy rau thơm tươi. Có thể thay bằng húng tây khô (quầy gia vị).",
+      "Mùi tây lá phẳng: quầy rau thơm tươi hoặc chợ địa phương. Có thể thay bằng thì là tươi.",
+      "Lá nguyệt quế: quầy gia vị."
+     ]
+    }
+   ]
   }
  },
  {
@@ -7184,6 +10225,7 @@ window.RECIPES = [
   "native_name": "Ρυζόγαλο",
   "title_en": "Greek rice pudding with cinnamon (rizogalo)",
   "title_fr": "Ryzogalo, riz au lait grec à la cannelle",
+  "title_vi": "Cơm sữa Hy Lạp với quế (rizogalo)",
   "tags": [
    "sweet",
    "porridge",
@@ -7337,6 +10379,73 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Gạo được luộc sơ trong nước cho mềm, rồi nấu tiếp trong sữa với đường và một chút bột ngô cho đến khi đặc và béo. Rắc quế lên trên, ăn ấm hoặc lạnh đều được.</p>",
+   "summary_text": "Gạo được luộc sơ trong nước cho mềm, rồi nấu tiếp trong sữa với đường và một chút bột ngô cho đến khi đặc và béo. Rắc quế lên trên, ăn ấm hoặc lạnh đều được.",
+   "why": "<p>Chúng tôi không tìm thấy phong tục Hy Lạp nào dành cho mẹ sau sinh liên quan đến món rizogalo. Sữa cung cấp đạm và canxi, còn gạo mềm dễ tiêu, nên hợp với mẹ muốn ăn gì đó nhẹ và ấm. Điểm yếu là đường: 100 g cho sáu phần là nhiều đối với chế độ ăn sau sinh. Hãy giảm đường và ăn kèm trái cây hầm, như mẹo điều chỉnh bên dưới, để món ăn phù hợp hơn.</p>",
+   "ingredients": [
+    "150 g gạo hạt ngắn hoặc gạo risotto",
+    "Một chút muối",
+    "500 ml nước",
+    "1,2 lít sữa tươi nguyên kem",
+    "100 g đường",
+    "20 g bột ngô (tinh bột ngô)",
+    "120 ml nước lạnh, để pha bột ngô",
+    "¼ thìa cà phê nhựa mastic xay (không bắt buộc)",
+    "Quế bột, để rắc khi ăn"
+   ],
+   "ingredients_text": "150 g gạo hạt ngắn hoặc gạo risotto | Một chút muối | 500 ml nước | 1,2 lít sữa tươi nguyên kem | 100 g đường | 20 g bột ngô (tinh bột ngô) | 120 ml nước lạnh, để pha bột ngô | ¼ thìa cà phê nhựa mastic xay (không bắt buộc) | Quế bột, để rắc khi ăn",
+   "equipment": [
+    "Nồi đáy dày (3 lít)",
+    "Thìa gỗ, để khuấy sát đáy nồi",
+    "Cốc nhỏ, để pha bột ngô",
+    "Môi và bát nhỏ để múc ra ăn",
+    "Dụng cụ nạo hoặc cối nhỏ, nếu dùng nhựa mastic"
+   ],
+   "steps": [
+    "Vo gạo rồi để ráo.",
+    "Đun sôi 500 ml nước với chút muối trong nồi. Cho gạo vào.",
+    "Nấu lửa rất nhỏ khoảng 12 phút, cho đến khi gạo mềm.",
+    "Đổ sữa vào, thêm đường và nhựa mastic (nếu dùng).",
+    "Trong cốc, pha bột ngô với nước lạnh cho đều.",
+    "Đổ hỗn hợp bột ngô vào nồi và đun, vừa đun vừa khuấy, cho đến khi món ăn sánh lại.",
+    "Múc ra bát và để nguội. Sau đó cho vào tủ lạnh.",
+    "Rắc quế ngay trước khi ăn. Có thể ăn ấm hoặc lạnh."
+   ],
+   "tips": [
+    "Khuấy thường xuyên, nhất là ở đáy nồi, để sữa không bị cháy.",
+    "Nhựa mastic là loại nhựa cây bán ở cửa hàng đồ Hy Lạp. Không bắt buộc, nhưng cho mùi vị rất thơm.",
+    "Đậy kín và để được 2 ngày trong tủ lạnh.",
+    "Muốn món béo hơn, khi ăn thêm một thìa mật ong, hạt băm nhỏ hoặc nho khô.",
+    "Điều chỉnh cho mẹ sau sinh: giảm đường còn 50 g, hoặc 30 g nếu thêm lê hoặc táo hầm. Hầm 2 quả lê với một thanh quế và một chút nước, nghiền nhuyễn rồi múc lên món cơm sữa thay cho đường thêm. Ăn ấm, từng phần nhỏ."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Gạo hạt ngắn hoặc gạo risotto: gạo Arborio (ข้าวอาร์บอริโอ, arborio) ở Villa Market hoặc Gourmet Market. Có thể thay bằng gạo thơm (ข้าวหอมมะลิ, khao hom mali), gạo này mềm hơn và cho món loãng hơn.",
+      "Sữa tươi nguyên kem (นมสด, nom sot): Tops, Lotus's hoặc Villa Market. Chọn sữa nhiều béo.",
+      "Đường (น้ำตาลทราย, nam tan sai): siêu thị nào cũng có.",
+      "Bột ngô (แป้งข้าวโพด, paeng khao phot): quầy bánh nướng của Tops hoặc Villa Market.",
+      "Quế bột (อบเชยป่น, op choei pon): quầy gia vị của Tops hoặc Villa Market.",
+      "Lê (ลูกแพร์, luk pear): Tops, Gourmet Market hoặc Villa Market (hàng nhập khẩu). Có thể thay bằng táo, dễ mua.",
+      "Nhựa mastic (มาสติก, mastic): khó tìm. Đặt mua từ cửa hàng Hy Lạp trên mạng, hoặc bỏ qua."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Gạo risotto (Arborio hoặc Carnaroli) hoặc gạo tròn: quầy gạo (rayon épicerie, riz).",
+      "Sữa tươi nguyên kem: quầy sữa tươi (rayon frais hoặc crémerie).",
+      "Đường: quầy thực phẩm khô (rayon épicerie).",
+      "Bột ngô (fécule de maïs, maïzena): quầy thực phẩm khô hoặc quầy bánh (pâtisserie).",
+      "Quế bột: quầy gia vị (rayon épices).",
+      "Lê hoặc táo: quầy rau củ quả, hoặc chợ địa phương vào mùa thu.",
+      "Nhựa mastic: cửa hàng đồ Hy Lạp (ở Périgueux hoặc Bergerac nếu có) hoặc mua trên mạng. Không bắt buộc."
+     ]
+    }
+   ]
   }
  },
  {
@@ -7345,6 +10454,7 @@ window.RECIPES = [
   "native_name": "Κοτόσουπα αυγολέμονο",
   "title_en": "Chicken soup with egg-lemon sauce (avgolemono)",
   "title_fr": "Soupe au poulet et sauce œuf-citron (avgolemono)",
+  "title_vi": "Súp gà sốt trứng chanh (avgolemono)",
   "tags": [
    "soup",
    "chicken",
@@ -7510,6 +10620,79 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Một con gà nguyên con được hầm cùng cà rốt, hành tây và cần tây cho đến khi nước dùng trong và đậm đà. Gạo hoặc nui nhỏ được nấu trong nước dùng, rồi khuấy vào một loại sốt mịn làm từ trứng và chanh, tạo thành món súp béo ngậy, chua thanh.</p>",
+   "summary_text": "Một con gà nguyên con được hầm cùng cà rốt, hành tây và cần tây cho đến khi nước dùng trong và đậm đà. Gạo hoặc nui nhỏ được nấu trong nước dùng, rồi khuấy vào một loại sốt mịn làm từ trứng và chanh, tạo thành món súp béo ngậy, chua thanh.",
+   "why": "<p>Chúng tôi chưa tìm được tài liệu nào xác nhận phong tục Hy Lạp cho mẹ sau sinh ăn món súp này. Một blog ẩm thực nói đây là món dành cho mẹ sau sinh, nhưng không có nguồn lịch sử nào chứng minh. Điểm mạnh của món này rất thực tế: nước dùng gà nóng, trong, dễ uống để bù nước; đạm nạc từ gà và trứng; và vitamin C từ chanh. Gạo hoặc nui nhỏ cho năng lượng nhẹ nhàng, còn sốt thì dịu, không cay, hợp với dạ dày nhạy cảm.</p>",
+   "ingredients": [
+    "1 con gà nguyên con (khoảng 1,7 kg)",
+    "1 củ cà rốt",
+    "1 củ hành tây",
+    "1 cây cần tây",
+    "Khoảng 3 lít nước",
+    "120 g gạo hoặc nui nhỏ (orzo)",
+    "2 quả trứng",
+    "2 quả chanh (chỉ lấy nước)",
+    "1 thìa cà phê bột ngô (khoảng 3 g)",
+    "Muối và tiêu"
+   ],
+   "ingredients_text": "1 con gà nguyên con (khoảng 1,7 kg) | 1 củ cà rốt | 1 củ hành tây | 1 cây cần tây | Khoảng 3 lít nước | 120 g gạo hoặc nui nhỏ (orzo) | 2 quả trứng | 2 quả chanh (chỉ lấy nước) | 1 thìa cà phê bột ngô (khoảng 3 g) | Muối và tiêu",
+   "equipment": [
+    "Nồi sâu lòng, cỡ lớn (5 lít), có nắp",
+    "Rây lọc mịn, để lọc nước dùng",
+    "Môi (muôi múc canh)",
+    "Hai bát vừa và một cái phới đánh trứng, để làm sốt trứng chanh",
+    "Cốc nhỏ, để pha bột ngô",
+    "Thớt và dao sắc"
+   ],
+   "steps": [
+    "Cho gà, cà rốt, hành tây và cần tây vào nồi sâu lòng. Đổ khoảng 3 lít nước ngập gà.",
+    "Đun sôi và vớt bọt trong vài phút đầu.",
+    "Hạ lửa nhỏ, đậy nắp và hầm khoảng 1 giờ 15 phút, cho đến khi gà mềm.",
+    "Vớt gà ra, giữ ấm và để riêng.",
+    "Lọc nước dùng rồi đổ lại vào nồi. Bỏ rau củ.",
+    "Cho gạo hoặc nui vào, đun sôi đến khi chín. Nêm muối và tiêu, rồi bắc nồi xuống khỏi bếp.",
+    "Trong một cái bát, hòa bột ngô với nước cốt chanh. Đánh tan trứng rồi khuấy hỗn hợp chanh vào.",
+    "Múc một môi nước dùng nóng, từ từ khuấy vào hỗn hợp trứng để làm ấm dần.",
+    "Đổ hỗn hợp trứng trở lại nồi, vừa đổ vừa khuấy liên tục. Đun thật nhỏ lửa vài phút cho sốt hơi sánh. Không được đun sôi.",
+    "Xé một ít thịt gà cho vào mỗi bát và chan súp lên trên."
+   ],
+   "tips": [
+    "Không để súp sôi sau khi cho trứng vào, nếu không sốt sẽ bị vón.",
+    "Nếu sốt hơi vón, hãy đánh mạnh khi đã tắt bếp, hoặc xay nhanh bằng máy xay.",
+    "Hâm nóng nhẹ nhàng. Súp sẽ đặc lại khi để trong tủ lạnh, nên khi hâm hãy thêm một chút nước ấm.",
+    "Dùng thịt gà đã luộc để làm món khác, hoặc cho lại vào súp.",
+    "Cách điều chỉnh cho mẹ sau sinh: để nguội nước dùng và vớt bỏ lớp mỡ trước khi cho gạo và sốt trứng chanh vào. Trong 3 phút cuối, thêm một nắm rau bina hoặc cải cầu vồng vào nước dùng, để bổ sung sắt và chất xơ."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Gà nguyên con (ไก่ทั้งตัว, gai tang tua): chợ tươi (talat sot), hoặc quầy gia cầm ướp lạnh của Tops hoặc Lotus's. Nếu tìm được thì dùng gà ta nguyên con.",
+      "Cà rốt (แครอท, kaeroht) và hành tây (หอมใหญ่, hom yai): Tops, Lotus's hoặc chợ tươi nào cũng có.",
+      "Cần tây (ขึ้นฉ่าย, khuen chai): chợ tươi, Tops hoặc Lotus's.",
+      "Gạo (ข้าวหอมมะลิ, khao hom mali): siêu thị nào cũng có. Dùng gạo thơm (jasmine) làm gạo.",
+      "Nui orzo: quầy nui của Villa Market hoặc Gourmet Market. Có thể thay bằng nui ditalini hoặc loại nui nhỏ bất kỳ.",
+      "Trứng (ไข่ไก่, khai kai): siêu thị nào cũng có.",
+      "Chanh vàng: Villa Market hoặc Gourmet Market (hàng nhập khẩu). Có thể thay bằng chanh ta (มะนาว, ma nao), chua hơn nên vắt ít nước và nếm thử.",
+      "Bột ngô (แป้งข้าวโพด, paeng khao phot): quầy bánh nướng của Tops hoặc Villa Market.",
+      "Rau bina hoặc cải cầu vồng (cho cách điều chỉnh): rau củ của Villa Market hoặc Gourmet Market. Có thể thay bằng rau dền Thái (ผักขม, phak khom) ở chợ tươi."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Gà nguyên con nuôi thả: quầy thịt (boucherie) hoặc quầy gia cầm (volaille) của Leclerc, Carrefour hoặc Intermarché, hoặc chợ địa phương.",
+      "Cà rốt, hành tây, cần tây cây (céleri en branche): quầy rau củ quả (fruits et légumes).",
+      "Gạo: quầy thực phẩm khô (rayon épicerie). Orzo: quầy mì ống (rayon pâtes), hoặc nui nhỏ bất kỳ.",
+      "Trứng: quầy trứng (rayon œufs).",
+      "Chanh: quầy rau củ quả.",
+      "Bột ngô (fécule de maïs, maïzena): quầy thực phẩm khô (rayon épicerie) hoặc quầy bánh (pâtisserie).",
+      "Rau bina hoặc cải cầu vồng (cho cách điều chỉnh): quầy rau củ quả (épinards ou blettes)."
+     ]
+    }
+   ]
   }
  },
  {
@@ -7518,6 +10701,7 @@ window.RECIPES = [
   "native_name": "Φακές",
   "title_en": "Greek lentil soup with lemon (fakes)",
   "title_fr": "Soupe grecque aux lentilles et au citron (fakes)",
+  "title_vi": "Súp đậu lăng Hy Lạp với chanh (fakes)",
   "tags": [
    "soup",
    "vegetarian",
@@ -7679,6 +10863,77 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Đậu lăng nâu hoặc xanh được hầm trong nước dùng rau củ cùng hành tây, cà rốt, tỏi, cà chua và lá nguyệt quế. Khi đã tắt bếp, khuấy vào một thìa canh dầu ô liu, nước cốt chanh tươi và oregano khô.</p>",
+   "summary_text": "Đậu lăng nâu hoặc xanh được hầm trong nước dùng rau củ cùng hành tây, cà rốt, tỏi, cà chua và lá nguyệt quế. Khi đã tắt bếp, khuấy vào một thìa canh dầu ô liu, nước cốt chanh tươi và oregano khô.",
+   "why": "<p>Đậu lăng cung cấp sắt từ thực vật, axit folic và kẽm, giúp cơ thể phục hồi sức lực sau khi sinh. Nước cốt chanh cho vitamin C, giúp cơ thể hấp thu sắt từ thực vật tốt hơn. Món súp ấm, mềm và dễ tiêu.</p>",
+   "ingredients": [
+    "200 g đậu lăng nâu hoặc xanh",
+    "1 củ hành tây vàng, thái hạt lựu (khoảng 120 g)",
+    "1 củ cà rốt, thái hạt lựu (khoảng 80 g)",
+    "2 tép tỏi, băm nhỏ",
+    "1 lá nguyệt quế",
+    "200 g cà chua nghiền đóng hộp (khoảng nửa hộp 400 g)",
+    "1,2 lít nước dùng rau củ, nóng",
+    "1 thìa canh dầu ô liu nguyên chất vắt đầu (15 ml), đong đúng lượng",
+    "Nước của 1 quả chanh (khoảng 30 ml)",
+    "1 thìa cà phê oregano khô",
+    "Muối và tiêu đen"
+   ],
+   "ingredients_text": "200 g đậu lăng nâu hoặc xanh | 1 củ hành tây vàng, thái hạt lựu (khoảng 120 g) | 1 củ cà rốt, thái hạt lựu (khoảng 80 g) | 2 tép tỏi, băm nhỏ | 1 lá nguyệt quế | 200 g cà chua nghiền đóng hộp (khoảng nửa hộp 400 g) | 1,2 lít nước dùng rau củ, nóng | 1 thìa canh dầu ô liu nguyên chất vắt đầu (15 ml), đong đúng lượng | Nước của 1 quả chanh (khoảng 30 ml) | 1 thìa cà phê oregano khô | Muối và tiêu đen",
+   "equipment": [
+    "Nồi vừa có nắp (3 lít)",
+    "Rây lọc mịn",
+    "Thớt và dao sắc",
+    "Thìa đong (1 thìa canh, 1 thìa cà phê)",
+    "Thìa gỗ",
+    "Dụng cụ vắt chanh",
+    "Môi và bát súp"
+   ],
+   "steps": [
+    "Cho đậu lăng vào rây và rửa dưới vòi nước lạnh. Để ráo kỹ.",
+    "Cho đậu lăng, hành tây, cà rốt, tỏi, lá nguyệt quế và cà chua nghiền vào nồi.",
+    "Đổ nước dùng rau củ nóng vào và khuấy một lần.",
+    "Đun sôi trên lửa vừa, rồi hạ lửa.",
+    "Đậy nắp và đun liu riu trong 30 đến 35 phút, cho đến khi đậu lăng mềm.",
+    "Vớt lá nguyệt quế ra, rồi tắt bếp.",
+    "Khuấy vào 1 thìa canh dầu ô liu, nước cốt chanh và oregano.",
+    "Thêm muối và tiêu, rồi nếm thử và chỉnh lại gia vị.",
+    "Để súp nghỉ 5 phút, rồi ăn nóng."
+   ],
+   "tips": [
+    "Muốn súp đặc hơn, để không đậy nắp trong 5 phút cuối khi nấu. Nếu súp quá đặc, thêm một chút nước nóng.",
+    "Cho dầu và chanh khi đã tắt bếp để giữ được vị tươi.",
+    "Đậu lăng xanh giữ hình dạng tốt hơn; đậu lăng nâu thì mềm nhừ hơn.",
+    "Để được 3 ngày trong tủ lạnh. Hâm nhẹ và thêm một chút nước."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Đậu lăng nâu hoặc xanh (ถั่วเลนทิล, thua lenthin): quầy thực phẩm khô của Tops hoặc Villa Market.",
+      "Cà chua nghiền đóng hộp (มะเขือเทศกระป๋อง, ma kheua thet kraphong): quầy đồ hộp của Tops, Lotus's hoặc Villa Market.",
+      "Viên hoặc bột bouillon rau củ (ผงซุปผัก, phong sup phak): quầy gia vị của Tops hoặc Lotus's.",
+      "Oregano khô (ออริกาโนแห้ง, or-ri-ga-no haeng): quầy gia vị của Villa Market hoặc Gourmet Market. Có thể thay bằng một ít húng tây khô (thyme).",
+      "Chanh vàng (เลมอน, lemon): Gourmet Market hoặc Villa Market. Có thể thay bằng chanh ta (มะนาว, ma nao), chỉ lấy nước.",
+      "Dầu ô liu nguyên chất (น้ำมันมะกอกเอ็กซ์ตร้าเวอร์จิ้น): quầy dầu của Villa Market hoặc Gourmet Market.",
+      "Lá nguyệt quế (ใบเบย์, bai bay): quầy gia vị của Gourmet Market. Có thể thay bằng cách bỏ qua."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Đậu lăng nâu hoặc xanh: quầy rau khô (légumes secs) ở Leclerc, Carrefour, Intermarché hoặc Super U.",
+      "Cà chua nghiền đóng hộp: quầy thực phẩm khô, cùng khu cà chua hộp.",
+      "Bouillon rau củ (viên hoặc hữu cơ): quầy thực phẩm khô, gần khu súp.",
+      "Oregano khô: quầy gia vị. Có thể thay bằng húng tây khô (thym séché).",
+      "Chanh vàng: quầy rau củ quả.",
+      "Dầu ô liu nguyên chất: khu dầu của quầy thực phẩm khô.",
+      "Lá nguyệt quế: quầy gia vị."
+     ]
+    }
+   ]
   }
  },
  {
@@ -7687,6 +10942,7 @@ window.RECIPES = [
   "native_name": "Acquacotta",
   "title_en": "Tuscan Chard, Carrot and Poached Egg Soup",
   "title_fr": "Acquacotta toscane, soupe aux blettes, carottes et œufs pochés",
+  "title_vi": "Súp rau Toscana với cải cầu vồng và trứng chần (acquacotta)",
   "tags": [
    "soup",
    "egg",
@@ -7860,6 +11116,82 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Một món súp rau Toscana nhẹ gồm hành tây, cần tây, cà rốt, cải cầu vồng và cà chua, chan lên một lát bánh mì và đặt một quả trứng chần lên trên. Món được rưới một chút dầu ô liu và mất khoảng 35 phút.</p>",
+   "summary_text": "Một món súp rau Toscana nhẹ gồm hành tây, cần tây, cà rốt, cải cầu vồng và cà chua, chan lên một lát bánh mì và đặt một quả trứng chần lên trên. Món được rưới một chút dầu ô liu và mất khoảng 35 phút.",
+   "why": "<p>Rau lá xanh đậm như cải cầu vồng cung cấp magie, kali và vitamin K. Trứng cung cấp đạm đầy đủ và choline, còn cà rốt có vitamin A. Nước dùng ấm và nhẹ là cách dễ để bù nước, và rau mềm nên dễ tiêu hóa.</p>",
+   "ingredients": [
+    "15 ml dầu ô liu ép lạnh nguyên chất, và thêm 5 ml để rưới khi ăn",
+    "1 củ hành tây vàng nhỏ (khoảng 100 g), thái nhỏ",
+    "1 cây cần tây (khoảng 50 g), thái nhỏ",
+    "1 củ cà rốt cỡ vừa (khoảng 80 g), thái nhỏ",
+    "150 g cải cầu vồng, cả lá và cuống non, thái nhỏ",
+    "2 quả cà chua nhỏ chín (khoảng 150 g), thái nhỏ",
+    "750 ml nước hoặc nước dùng rau loãng",
+    "2 lát bánh mì dày, đã để qua ngày (khoảng 60 g)",
+    "2 quả trứng gà to",
+    "Một nhúm muối mịn nhỏ",
+    "Một nhúm tiêu đen nhỏ"
+   ],
+   "ingredients_text": "15 ml dầu ô liu ép lạnh nguyên chất, và thêm 5 ml để rưới khi ăn | 1 củ hành tây vàng nhỏ (khoảng 100 g), thái nhỏ | 1 cây cần tây (khoảng 50 g), thái nhỏ | 1 củ cà rốt cỡ vừa (khoảng 80 g), thái nhỏ | 150 g cải cầu vồng, cả lá và cuống non, thái nhỏ | 2 quả cà chua nhỏ chín (khoảng 150 g), thái nhỏ | 750 ml nước hoặc nước dùng rau loãng | 2 lát bánh mì dày, đã để qua ngày (khoảng 60 g) | 2 quả trứng gà to | Một nhúm muối mịn nhỏ | Một nhúm tiêu đen nhỏ",
+   "equipment": [
+    "Nồi vừa có nắp (2 lít)",
+    "Nồi nhỏ (1 lít), để chần trứng",
+    "Thớt và dao sắc",
+    "Thìa gỗ",
+    "Thìa có lỗ",
+    "Hai bát súp sâu lòng",
+    "Cốc nhỏ, để đập trứng"
+   ],
+   "steps": [
+    "Đun dầu ô liu trong nồi vừa trên lửa vừa nhỏ trong 1 phút.",
+    "Cho hành, cần tây và cà rốt vào, đảo 5 phút cho mềm, không làm vàng.",
+    "Cho cải cầu vồng và cà chua vào, đảo 2 phút cho cải héo.",
+    "Đổ nước hoặc nước dùng vào, đun sôi liu riu, đậy nắp và nấu 20 phút.",
+    "Trong lúc đó, đổ khoảng 5 cm nước vào nồi nhỏ và đun đến khi nổi bọt nhỏ nhẹ.",
+    "Đặt một lát bánh mì vào mỗi bát.",
+    "Đập một quả trứng vào cốc nhỏ, rồi trượt nhẹ vào nước đang liu riu.",
+    "Chần 3 phút, rồi dùng thìa có lỗ vớt ra đĩa.",
+    "Lặp lại bước 7 và 8 với quả trứng thứ hai.",
+    "Nếm súp và thêm một nhúm muối và tiêu nhỏ.",
+    "Múc súp chan lên bánh mì trong mỗi bát.",
+    "Đặt một quả trứng chần lên mỗi bát và rưới 2,5 ml dầu ô liu."
+   ],
+   "tips": [
+    "Nấu rau lửa nhỏ để rau mềm và ngọt, không bị cháy vàng.",
+    "Cuống cải cầu vồng khá dai: thái thật nhỏ, hoặc chỉ dùng lá.",
+    "Có thể chần trứng trước: giữ trong bát nước ấm, khi ăn hâm lại 30 giây.",
+    "Súp còn thừa (không có bánh mì hay trứng) để được 2 ngày trong tủ lạnh. Khi ăn, thêm bánh mì mới và trứng mới.",
+    "Bánh mì cũ là cách làm truyền thống. Nếu không có bánh mì, ăn súp kèm một thìa cơm nấu chín."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Cải cầu vồng: Gourmet Market hoặc Villa Market. Có thể thay bằng rau dền Thái (ผักขม, phak khom) ở chợ tươi, hoặc rau bina non ở Tops.",
+      "Hành tây vàng (หอมใหญ่, hom yai): chợ tươi, Tops hoặc Lotus's.",
+      "Cần tây: Villa Market hoặc Gourmet Market.",
+      "Cà rốt (แครอท, khae-rot): Tops, Lotus's hoặc chợ tươi.",
+      "Cà chua chín (มะเขือเทศ, makhuea thet): chợ tươi hoặc Tops.",
+      "Bánh mì để qua ngày: quầy bánh của Villa Market hoặc Gourmet Market. Có thể thay bằng bánh mì quê thái lát.",
+      "Trứng (ไข่ไก่, khai kai): quầy trứng của Tops hoặc Lotus's, hoặc người bán trứng ở chợ tươi.",
+      "Dầu ô liu ép lạnh nguyên chất: Villa Market hoặc Gourmet Market."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Cải cầu vồng (blettes): quầy rau củ quả, hoặc chợ địa phương. Có thể thay bằng cuống rau bina (épinards en branche).",
+      "Hành tây vàng, cà rốt, cần tây cây: quầy rau củ quả.",
+      "Cà chua chín: quầy rau củ quả, hoặc chợ địa phương vào mùa hè.",
+      "Bánh mì quê để qua ngày: tiệm bánh (boulangerie). Có thể thay bằng bánh mì gối (pain de mie) nướng.",
+      "Trứng: quầy trứng, hoặc trứng gà thả vườn.",
+      "Nước dùng rau củ ít muối (nếu không dùng nước lọc): quầy đồ hộp, loại hộp giấy.",
+      "Dầu ô liu vierge extra ép lạnh: quầy thực phẩm khô, hoặc chợ địa phương."
+     ]
+    }
+   ]
   }
  },
  {
@@ -7868,6 +11200,7 @@ window.RECIPES = [
   "native_name": "Pasta e ceci",
   "title_en": "Chickpea and Rosemary Stew with Small Pasta",
   "title_fr": "Pasta e ceci, ragoût de pois chiches au romarin et petites pâtes",
+  "title_vi": "Súp đậu gà với nui và hương thảo (pasta e ceci)",
   "tags": [
    "stew",
    "carbs",
@@ -8029,6 +11362,76 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Một món hầm đặc, sánh mịn gồm đậu gà, tỏi và hương thảo tươi, cùng nui nhỏ và một chút cà chua. Đây là bữa ăn đủ chất chỉ trong một nồi, nấu khoảng 45 phút.</p>",
+   "summary_text": "Một món hầm đặc, sánh mịn gồm đậu gà, tỏi và hương thảo tươi, cùng nui nhỏ và một chút cà chua. Đây là bữa ăn đủ chất chỉ trong một nồi, nấu khoảng 45 phút.",
+   "why": "<p>Đậu gà cung cấp tinh bột giải phóng chậm, đạm thực vật, sắt, kẽm và vitamin B6, giúp giữ năng lượng ổn định trong những ngày dài cho con bú. Hương thảo cho hương vị tươi và ấm. Nui và đậu gà được nấu mềm nên dễ tiêu.</p>",
+   "ingredients": [
+    "2 hộp (mỗi hộp 400 g) đậu gà, để ráo",
+    "90 g nui ditalini (nui ống nhỏ)",
+    "2 tép tỏi, bóc vỏ và đập dập nhẹ",
+    "1 nhánh hương thảo tươi, lấy lá thái nhỏ (khoảng 1 thìa cà phê)",
+    "150 g cà chua nghiền (passata hoặc cà chua hộp)",
+    "600 ml nước dùng gà hoặc rau loãng",
+    "15 ml dầu ô liu ép lạnh nguyên chất, để nấu",
+    "5 ml dầu ô liu ép lạnh nguyên chất, để rưới khi ăn",
+    "Một nhúm muối mịn nhỏ",
+    "Một nhúm tiêu đen nhỏ"
+   ],
+   "ingredients_text": "2 hộp (mỗi hộp 400 g) đậu gà, để ráo | 90 g nui ditalini (nui ống nhỏ) | 2 tép tỏi, bóc vỏ và đập dập nhẹ | 1 nhánh hương thảo tươi, lấy lá thái nhỏ (khoảng 1 thìa cà phê) | 150 g cà chua nghiền (passata hoặc cà chua hộp) | 600 ml nước dùng gà hoặc rau loãng | 15 ml dầu ô liu ép lạnh nguyên chất, để nấu | 5 ml dầu ô liu ép lạnh nguyên chất, để rưới khi ăn | Một nhúm muối mịn nhỏ | Một nhúm tiêu đen nhỏ",
+   "equipment": [
+    "Nồi dày có nắp (3 lít)",
+    "Ca đong (1 lít)",
+    "Rây (khoảng 20 cm), để rửa đậu gà",
+    "Đồ nghiền khoai tây, hoặc mặt sau của thìa gỗ",
+    "Thìa gỗ",
+    "Dao nhỏ và thớt",
+    "Môi và ba bát ấm"
+   ],
+   "steps": [
+    "Đổ dầu ô liu vào nồi và hâm nóng trên lửa vừa trong 1 phút.",
+    "Cho tỏi và hương thảo vào, đảo 1 phút cho thơm. Không để vàng.",
+    "Cho cà chua nghiền vào, nấu 3 phút và khuấy đều.",
+    "Cho đậu gà đã để ráo và nước dùng vào, đun sôi liu riu.",
+    "Dùng đồ nghiền ép khoảng một phần ba số đậu gà vào thành nồi.",
+    "Đậy nắp hờ và đun liu riu 15 phút.",
+    "Vớt tỏi và các cọng hương thảo to ra.",
+    "Cho nui vào, đun 8 đến 10 phút, khuấy thường xuyên, cho đến khi nui mềm. Nếu món quá đặc, thêm một chút nước nóng.",
+    "Nếm và thêm một nhúm muối và tiêu nhỏ.",
+    "Tắt bếp và để món hầm nghỉ 3 phút cho đặc lại.",
+    "Múc ra ba bát ấm và cho 5 ml dầu ô liu vào mỗi bát."
+   ],
+   "tips": [
+    "Giữ lửa liu riu để nui không bị nát.",
+    "Để được 2 ngày trong tủ lạnh. Nui sẽ nở ra, nên khi hâm thêm một chút nước.",
+    "Nếu thích món mịn hơn, nghiền một nửa đậu gà thay vì một phần ba.",
+    "Dùng hương thảo tươi nếu có; hương thảo khô chỉ cần khoảng ½ thìa cà phê."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Đậu gà đóng hộp (ถั่วลูกไก่, thua luk kai): quầy đồ hộp đậu của Tops, Lotus's, Villa Market hoặc Gourmet Market. Đậu gà khô cũng có, nhưng phải ngâm qua đêm.",
+      "Nui ditalini: quầy nui của Villa Market, Gourmet Market hoặc Tops. Có thể thay bằng nui khuỷu nhỏ (elbow macaroni) hoặc tubetti.",
+      "Hương thảo tươi: rau thơm tươi ở Gourmet Market hoặc Villa Market. Có thể thay bằng hương thảo khô ở quầy gia vị.",
+      "Cà chua nghiền (passata): quầy cà chua của Villa Market hoặc Gourmet Market. Có thể thay bằng 1 quả cà chua chín, nghiền nhuyễn.",
+      "Nước dùng gà hoặc rau ít muối: hộp giấy ở quầy súp của Tops, Gourmet Market hoặc Villa Market.",
+      "Dầu ô liu ép lạnh nguyên chất: Villa Market hoặc Gourmet Market."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Đậu gà đóng hộp (2 hộp 400 g): quầy rau khô và đồ hộp (rayon légumes secs et conserves). Có thể thay bằng đậu gà khô ngâm qua đêm.",
+      "Nui ditalini: quầy mì ống (rayon pâtes). Có thể thay bằng nui khuỷu nhỏ (coudes) hoặc tubetti.",
+      "Hương thảo tươi: khay thảo mộc tươi ở quầy rau củ quả. Có thể thay bằng hương thảo khô (quầy gia vị).",
+      "Cà chua hộp nghiền hoặc passata: quầy đồ hộp.",
+      "Nước dùng rau hoặc gà ít muối: hộp giấy ở quầy đồ hộp.",
+      "Dầu ô liu vierge extra ép lạnh: quầy thực phẩm khô, hoặc chợ địa phương."
+     ]
+    }
+   ]
   }
  },
  {
@@ -8037,6 +11440,7 @@ window.RECIPES = [
   "native_name": "Pesce all'acqua pazza",
   "title_en": "Sea Bass Poached in Crazy Water with Cherry Tomatoes",
   "title_fr": "Poisson à l'acqua pazza, tomates cerises, ail et persil",
+  "title_vi": "Cá nấu kiểu acqua pazza với cà chua bi và mùi tây (pesce all'acqua pazza)",
   "tags": [
    "main",
    "fish",
@@ -8188,6 +11592,71 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Phi lê cá được hầm nhẹ trong nước dùng loãng với cà chua bi, tỏi và mùi tây, gần như không dùng dầu. Tên món có nghĩa là &quot;nước điên&quot; vì cá chín trong rất ít nước. Món nấu khoảng 25 phút.</p>",
+   "summary_text": "Phi lê cá được hầm nhẹ trong nước dùng loãng với cà chua bi, tỏi và mùi tây, gần như không dùng dầu. Tên món có nghĩa là \"nước điên\" vì cá chín trong rất ít nước. Món nấu khoảng 25 phút.",
+   "why": "<p>Cá cung cấp đạm nạc chất lượng cao và axit béo omega-3, tốt cho tim và não. Cá biển còn có i-ốt, giúp tuyến giáp hoạt động bình thường. Cà chua cho vitamin C, còn tỏi và mùi tây tạo hương vị và chất chống oxy hóa, mà không có nhiều chất béo hay muối.</p>",
+   "ingredients": [
+    "2 phi lê cá, mỗi miếng khoảng 150 g: cá vược (sea bass), cá hồi hoặc cá tuyết, đã bỏ da",
+    "200 g cà chua bi, bổ đôi",
+    "2 tép tỏi, thái lát mỏng",
+    "15 g mùi tây lá phẳng, thái nhỏ (khoảng 2 thìa canh)",
+    "120 ml nước",
+    "5 ml dầu ô liu ép lạnh nguyên chất (1 thìa cà phê)",
+    "Một nhúm muối mịn nhỏ",
+    "Một nhúm tiêu đen nhỏ"
+   ],
+   "ingredients_text": "2 phi lê cá, mỗi miếng khoảng 150 g: cá vược (sea bass), cá hồi hoặc cá tuyết, đã bỏ da | 200 g cà chua bi, bổ đôi | 2 tép tỏi, thái lát mỏng | 15 g mùi tây lá phẳng, thái nhỏ (khoảng 2 thìa canh) | 120 ml nước | 5 ml dầu ô liu ép lạnh nguyên chất (1 thìa cà phê) | Một nhúm muối mịn nhỏ | Một nhúm tiêu đen nhỏ",
+   "equipment": [
+    "Chảo sâu rộng có nắp (28 cm)",
+    "Thớt và dao sắc",
+    "Giấy thấm dầu",
+    "Thìa gỗ",
+    "Xẻng lật cá (fish turner)",
+    "Thìa đong và ca đong",
+    "Hai đĩa ấm"
+   ],
+   "steps": [
+    "Lau khô phi lê cá bằng giấy thấm dầu.",
+    "Đun dầu ô liu trong chảo trên lửa vừa nhỏ trong 1 phút.",
+    "Cho tỏi vào, đảo 1 phút cho thơm. Không để vàng.",
+    "Cho cà chua bi vào, nấu 3 phút cho cà chua mềm.",
+    "Đổ nước vào và đun sôi liu riu.",
+    "Xếp phi lê cá cách nhau trong chảo, nằm trong nước đang liu riu.",
+    "Rắc mùi tây thái nhỏ và một nhúm muối lên cá.",
+    "Đậy nắp và nấu lửa nhỏ 8 đến 10 phút, cho đến khi cá đục và tách dễ bằng nĩa.",
+    "Múc một ít nước cà chua rưới lên cá.",
+    "Nếm nước sốt, thêm chút tiêu, và chỉ thêm muối nếu cần.",
+    "Dùng xẻng vớt từng miếng cá ra đĩa ấm, múc cà chua và nước sốt xung quanh."
+   ],
+   "tips": [
+    "Giữ nước ở mức liu riu. Sôi mạnh sẽ làm nát cá.",
+    "Nếu chảo bị khô, thêm 1 thìa canh nước.",
+    "Ăn với cơm gạo thơm (jasmine) hoặc cơm gạo lứt hấp, hoặc một lát bánh mì để chấm nước sốt.",
+    "Cá thừa để được 1 ngày trong tủ lạnh. Hâm nhẹ trong nước sốt, đậy nắp, khoảng 2 phút.",
+    "Cá tuyết và cá hồi nấu theo cách tương tự. Phi lê dày có thể cần thêm 2 phút."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Cá vược (ปลากะพง, pla kapong): quầy hải sản tươi ở chợ tươi, hoặc quầy cá của Tops, Gourmet Market hay Villa Market. Có thể thay bằng phi lê cá hồi của Villa Market hoặc Gourmet Market, hoặc cá hồng (ปลากะพงแดง, pla kaphong daeng).",
+      "Cà chua bi (มะเขือเทศเชอร์รี่): Gourmet Market, Villa Market hoặc Tops. Có thể thay bằng 2 quả cà chua chín nhỏ, bổ đôi.",
+      "Mùi tây lá phẳng: rau thơm tươi ở Gourmet Market hoặc Villa Market. Có thể thay bằng một ít rau mùi (ผักชี, phak chi) ở chợ tươi.",
+      "Dầu ô liu ép lạnh nguyên chất: Villa Market hoặc Gourmet Market."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Cá vược (loup de mer) phi lê: quầy cá (poissonnerie) hoặc quầy cá tươi của Leclerc, Carrefour hoặc Intermarché. Có thể thay bằng miếng cá hồi hoặc cá tuyết (cabillaud).",
+      "Cà chua bi: quầy rau củ quả, đóng khay.",
+      "Mùi tây lá phẳng: quầy rau củ quả. Có thể thay bằng mùi tây xoăn (persil frisé).",
+      "Dầu ô liu ép lạnh nguyên chất: quầy thực phẩm khô."
+     ]
+    }
+   ]
   }
  },
  {
@@ -8196,6 +11665,7 @@ window.RECIPES = [
   "native_name": "Pollo alla cacciatora bianco",
   "title_en": "Light Herb-Braised Chicken with Peppers and Mushrooms",
   "title_fr": "Poulet cacciatora blanc, mijoté aux herbes, poivrons et champignons",
+  "title_vi": "Gà hầm trắng kiểu thợ săn với thảo mộc, ớt chuông và nấm (pollo alla cacciatora bianco)",
   "tags": [
    "main",
    "chicken",
@@ -8372,6 +11842,84 @@ window.RECIPES = [
      ]
     }
    ]
+  },
+  "vi": {
+   "summary": "<p>Thịt gà bỏ da được hầm nhẹ với tỏi, hương thảo, cây xô thơm, ớt chuông đỏ và vàng, cùng nấm trong nước dùng loãng, vắt thêm chút chanh. Món không có cà chua và rượu vang nên nước sốt thanh và nhẹ. Món nấu khoảng 50 phút.</p>",
+   "summary_text": "Thịt gà bỏ da được hầm nhẹ với tỏi, hương thảo, cây xô thơm, ớt chuông đỏ và vàng, cùng nấm trong nước dùng loãng, vắt thêm chút chanh. Món không có cà chua và rượu vang nên nước sốt thanh và nhẹ. Món nấu khoảng 50 phút.",
+   "why": "<p>Thịt gà nạc cung cấp đạm để hồi phục và có sức khỏe hằng ngày. Ớt chuông giàu vitamin C, giúp cơ thể hấp thu sắt từ thịt gà và rau. Nấm cung cấp vitamin nhóm B để có năng lượng. Hương thảo và xô thơm cho hương vị mà không cần thêm muối.</p>",
+   "ingredients": [
+    "600 g đùi gà phi lê bỏ da, cắt miếng lớn",
+    "15 ml dầu ô liu ép lạnh nguyên chất",
+    "2 tép tỏi, thái lát",
+    "1 nhánh hương thảo tươi, lấy lá thái nhỏ (khoảng 1 thìa cà phê)",
+    "4 lá xô thơm tươi, thái nhỏ",
+    "1 quả ớt chuông đỏ, thái lát (khoảng 150 g)",
+    "1 quả ớt chuông vàng, thái lát (khoảng 150 g)",
+    "150 g nấm cremini hoặc nấm mỡ, chia tư",
+    "250 ml nước dùng gà loãng, thêm chút nữa nếu cần",
+    "6 quả ô liu xanh, bỏ hạt và rửa sạch",
+    "15 ml nước cốt chanh tươi (khoảng 1 thìa canh)",
+    "Một nhúm muối mịn nhỏ",
+    "Một nhúm tiêu đen nhỏ"
+   ],
+   "ingredients_text": "600 g đùi gà phi lê bỏ da, cắt miếng lớn | 15 ml dầu ô liu ép lạnh nguyên chất | 2 tép tỏi, thái lát | 1 nhánh hương thảo tươi, lấy lá thái nhỏ (khoảng 1 thìa cà phê) | 4 lá xô thơm tươi, thái nhỏ | 1 quả ớt chuông đỏ, thái lát (khoảng 150 g) | 1 quả ớt chuông vàng, thái lát (khoảng 150 g) | 150 g nấm cremini hoặc nấm mỡ, chia tư | 250 ml nước dùng gà loãng, thêm chút nữa nếu cần | 6 quả ô liu xanh, bỏ hạt và rửa sạch | 15 ml nước cốt chanh tươi (khoảng 1 thìa canh) | Một nhúm muối mịn nhỏ | Một nhúm tiêu đen nhỏ",
+   "equipment": [
+    "Chảo rán lớn có nắp (28 cm)",
+    "Thớt và dao sắc",
+    "Giấy thấm dầu",
+    "Thìa gỗ",
+    "Kẹp gắp",
+    "Đĩa để đựng gà",
+    "Thìa đong",
+    "Ba đĩa ấm"
+   ],
+   "steps": [
+    "Lau khô các miếng gà bằng giấy thấm dầu.",
+    "Đun dầu ô liu trong chảo trên lửa vừa trong 1 phút.",
+    "Xếp gà thành một lớp và áp chảo 2 đến 3 phút, lật một lần, cho đến khi vàng nhạt.",
+    "Vớt gà sang đĩa.",
+    "Cho tỏi, hương thảo và xô thơm vào chảo, đảo 1 phút.",
+    "Cho ớt chuông và nấm vào, xào 3 phút.",
+    "Cho gà và nước chảy ra vào lại chảo, rồi đổ nước dùng vào.",
+    "Đun sôi liu riu, đậy nắp và hầm lửa nhỏ 25 phút.",
+    "Cắt thử một miếng để kiểm tra gà đã chín kỹ, bên trong không còn hồng.",
+    "Cho ô liu và nước cốt chanh vào, đảo đều.",
+    "Nếm, thêm một nhúm muối và tiêu nhỏ, rồi múc ra ba đĩa ấm."
+   ],
+   "tips": [
+    "Nếu nước sốt bị cạn nhiều, thêm một chút nước dùng.",
+    "Có thể dùng đùi gà còn xương; thêm 10 phút nấu.",
+    "Để được 2 ngày trong tủ lạnh. Khi hâm nóng, thêm một chút nước dùng.",
+    "Ăn kèm cơm gạo thơm hấp hoặc cơm gạo lứt, hoặc một lát bánh mì để chấm nước sốt."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Đùi gà phi lê bỏ da (ไก่, kai): quầy thịt gà tươi của Tops, Lotus's hoặc Villa Market; hoặc quầy gà ở chợ tươi.",
+      "Hương thảo và xô thơm tươi: quầy rau thơm của Gourmet Market hoặc Villa Market. Có thể thay bằng hương thảo khô và xô thơm khô ở quầy gia vị (dùng khoảng 1/3 lượng).",
+      "Ớt chuông đỏ và vàng (พริกหวาน, phrik wan): Gourmet Market, Villa Market hoặc Tops. Ớt ngọt Thái ở chợ tươi cũng dùng được.",
+      "Nấm cremini hoặc nấm mỡ (เห็ด, het): Gourmet Market hoặc Villa Market. Có thể thay bằng nấm mỡ tươi ở chợ tươi.",
+      "Ô liu xanh bỏ hạt: quầy ô liu của Villa Market hoặc Gourmet Market.",
+      "Chanh vàng (เลมอน): Tops hoặc Lotus's. Có thể thay bằng chanh ta (มะนาว, manao) ở chợ tươi.",
+      "Nước dùng gà ít muối: hộp giấy ở quầy súp của Tops, Gourmet Market hoặc Villa Market.",
+      "Dầu ô liu ép lạnh nguyên chất: Villa Market hoặc Gourmet Market."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Đùi gà phi lê bỏ da: quầy gia cầm tự chọn hoặc quầy thịt (boucherie). Có thể thay bằng đùi gà còn xương, bỏ da (thêm 10 phút nấu).",
+      "Ớt chuông đỏ và vàng: quầy rau củ quả.",
+      "Nấm cremini: quầy rau củ quả, hoặc chợ địa phương.",
+      "Hương thảo và xô thơm tươi: khay thảo mộc tươi ở quầy rau củ quả. Có thể thay bằng hương thảo và xô thơm khô (quầy gia vị), khoảng một phần ba lượng.",
+      "Ô liu xanh bỏ hạt: quầy apéritif của khu thực phẩm khô. Có thể thay bằng ô liu xanh ngâm nước muối, rửa sạch.",
+      "Chanh vàng: quầy rau củ quả.",
+      "Nước dùng gà ít muối: hộp giấy ở quầy đồ hộp.",
+      "Dầu ô liu ép lạnh nguyên chất: quầy thực phẩm khô, hoặc chợ địa phương."
+     ]
+    }
+   ]
   }
  },
  {
@@ -8380,6 +11928,7 @@ window.RECIPES = [
   "native_name": "Stracciatella alla romana",
   "title_en": "Roman Egg-Drop and Spinach Broth",
   "title_fr": "Stracciatella à la romaine, bouillon d'œufs et épinards",
+  "title_vi": "Canh trứng rau bina kiểu La Mã (stracciatella alla romana)",
   "tags": [
    "soup",
    "egg",
@@ -8528,6 +12077,71 @@ window.RECIPES = [
       "Parmigiano-Reggiano : rayon crèmerie-fromages (Leclerc, Intermarché, Super U). Substitut : Comté affiné 18 mois ou Grana Padano.",
       "Muscade moulue : rayon épices (Leclerc, Carrefour). Substitut : on peut l'omettre.",
       "Bouillon de volaille ou de légumes peu salé : rayon conserves, en brique."
+     ]
+    }
+   ]
+  },
+  "vi": {
+   "summary": "<p>Một món nước dùng nhẹ và ấm với rau bina non, sợi trứng mịn và một chút phô mai Parmigiano-Reggiano, thơm nhẹ nhờ một nhúm nhục đậu khấu. Món nấu khoảng 15 phút.</p>",
+   "summary_text": "Một món nước dùng nhẹ và ấm với rau bina non, sợi trứng mịn và một chút phô mai Parmigiano-Reggiano, thơm nhẹ nhờ một nhúm nhục đậu khấu. Món nấu khoảng 15 phút.",
+   "why": "<p>Nước dùng ấm và nhẹ dễ chịu cho dạ dày trong những ngày đầu sau sinh, khi thường ăn ít ngon miệng. Trứng cung cấp đạm đầy đủ và choline, rau bina cho sắt và folate, còn Parmigiano cho canxi. Đun nhỏ lửa giữ cho món canh được nhẹ nhàng.</p>",
+   "ingredients": [
+    "800 ml nước dùng gà hoặc rau ít muối",
+    "80 g rau bina non, rửa sạch",
+    "2 quả trứng gà to",
+    "25 g phô mai Parmigiano-Reggiano, bào thật mịn",
+    "Một nhúm nhục đậu khấu xay (dưới 1 g)",
+    "Một nhúm muối mịn nhỏ",
+    "Một nhúm tiêu đen nhỏ",
+    "5 ml dầu ô liu ép lạnh nguyên chất, để rưới khi ăn"
+   ],
+   "ingredients_text": "800 ml nước dùng gà hoặc rau ít muối | 80 g rau bina non, rửa sạch | 2 quả trứng gà to | 25 g phô mai Parmigiano-Reggiano, bào thật mịn | Một nhúm nhục đậu khấu xay (dưới 1 g) | Một nhúm muối mịn nhỏ | Một nhúm tiêu đen nhỏ | 5 ml dầu ô liu ép lạnh nguyên chất, để rưới khi ăn",
+   "equipment": [
+    "Nồi vừa có nắp (2 lít)",
+    "Bát nhỏ (khoảng 500 ml)",
+    "Nĩa hoặc phới đánh nhỏ",
+    "Môi",
+    "Dụng cụ bào mịn",
+    "Hai bát súp ấm"
+   ],
+   "steps": [
+    "Đổ nước dùng vào nồi và đun trên lửa vừa cho đến khi nổi bọt nhỏ ở mép, khoảng 5 phút.",
+    "Trong lúc nước dùng nóng lên, rửa rau bina và thái sơ.",
+    "Cho rau bina vào nước dùng, nấu 1 đến 2 phút cho đến khi héo.",
+    "Hạ lửa để nước dùng chỉ rung nhẹ, không sôi mạnh.",
+    "Đập trứng vào bát nhỏ và đánh tan bằng nĩa.",
+    "Cho phô mai bào, nhục đậu khấu, một nhúm muối và một nhúm tiêu vào trứng, trộn đều.",
+    "Từ từ đổ hỗn hợp trứng vào nước dùng thành dòng mỏng.",
+    "Khuấy nhẹ bằng nĩa khoảng 30 giây, cho đến khi trứng thành sợi mịn.",
+    "Tắt bếp và để canh nghỉ 1 phút.",
+    "Nếm, chỉ thêm muối nếu cần.",
+    "Múc ra hai bát ấm và rưới 2,5 ml dầu ô liu vào mỗi bát."
+   ],
+   "tips": [
+    "Không đun sôi mạnh, nếu không trứng sẽ bị dai.",
+    "Để thừa trong tủ lạnh tối đa 1 ngày. Hâm nhẹ, không đun sôi; nếu canh bị đặc, thêm một chút nước dùng.",
+    "Cải cầu vồng thái nhỏ có thể thay cho rau bina.",
+    "Ở La Mã, món này thường ăn kèm một lát bánh mì nướng."
+   ],
+   "where": [
+    {
+     "label": "Bangkok",
+     "items": [
+      "Rau bina non: quầy rau tươi của Gourmet Market hoặc Villa Market; cũng có ở Tops và Lotus's.",
+      "Trứng (ไข่ไก่, khai kai): quầy trứng của Tops hoặc Lotus's, hoặc người bán trứng ở chợ tươi. Villa Market thường có trứng gà thả vườn.",
+      "Parmigiano-Reggiano: quầy phô mai của Villa Market hoặc Gourmet Market. Có thể thay bằng Grana Padano ở cùng quầy.",
+      "Nhục đậu khấu xay (จันทน์เทศ, chan thet): quầy gia vị của Tops, Villa Market hoặc Gourmet Market.",
+      "Nước dùng gà hoặc rau ít muối: hộp giấy ở quầy súp của Tops, Gourmet Market hoặc Villa Market."
+     ]
+    },
+    {
+     "label": "Pháp (Dordogne)",
+     "items": [
+      "Rau bina non (épinards pousses, tươi): quầy rau củ quả. Rau bina đông lạnh (rayon surgelés) cũng dùng được: rã đông và vắt bớt nước.",
+      "Trứng: quầy trứng, chợ địa phương, hoặc trứng tươi ở quầy bán lẻ của trang trại.",
+      "Parmigiano-Reggiano: quầy phô mai (rayon crèmerie-fromages) của Leclerc, Intermarché hoặc Super U. Có thể thay bằng Comté ủ 18 tháng hoặc Grana Padano.",
+      "Nhục đậu khấu xay (noix de muscade moulue): quầy gia vị của Leclerc hoặc Carrefour. Có thể bỏ qua.",
+      "Nước dùng gà hoặc rau ít muối: hộp giấy ở quầy đồ hộp."
      ]
     }
    ]

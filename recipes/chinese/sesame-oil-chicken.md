@@ -4,6 +4,7 @@ cuisine: chinese
 native_name: 麻油鸡
 title_en: Sesame Oil Chicken
 title_fr: Poulet sauté à l'huile de sésame et au gingembre
+title_vi: Gà om dầu vừng gừng
 tags: [stew, chicken, meat, warming]
 prep_minutes: 10
 cook_minutes: 20
@@ -133,3 +134,61 @@ Selon la tradition chinoise, l'huile de sésame et le gingembre sont des aliment
 - Huile de sésame : rayon produits du monde des supermarchés.
 - Sauce soja foncée et claire : rayon produits du monde ou épicerie asiatique.
 - Vin de riz Shaoxing : épicerie asiatique ou en ligne. Substitut : xérès sec.
+
+## VI
+
+### Tóm tắt
+Món gà thơm kiểu Đài Loan, om với gừng trong dầu vừng và xì dầu. Đây là một trong những món nổi tiếng nhất cho những tuần đầu sau sinh.
+
+### Vì sao tốt cho mẹ sau sinh
+Dầu mè và gừng theo truyền thống được coi là thức ăn có tính ấm, và món này được dùng để giúp mẹ thấy ấm áp và có sức. Thịt gà cung cấp đạm dễ tiêu, còn dầu vừng cho chất béo để tạo năng lượng. Rượu gạo trong công thức truyền thống là tùy chọn ở đây.
+
+### Nguyên liệu
+- 500 g thịt gà, chặt miếng nhỏ (nửa con gà, hoặc đùi và cẳng gà)
+- 2 thìa canh dầu vừng
+- 1 thìa canh dầu ăn không mùi
+- 5 lát gừng tươi (khoảng 40 g), thái sợi mỏng
+- 50 ml nước
+- 1 thìa cà phê xì dầu đen
+- 1/2 thìa cà phê xì dầu nhạt
+- 2 thìa canh rượu gạo Thiệu Hưng (Shaoxing) (tùy chọn)
+- Rau mùi, để trang trí
+- Cơm trắng, để ăn kèm
+
+### Dụng cụ
+- Chảo sâu lòng có nắp, hoặc chảo rán to có nắp (khoảng 28 cm)
+- Xẻng chảo hoặc thìa gỗ
+- Kẹp, để lật miếng gà
+- Nồi cơm điện, hoặc nồi có nắp kín, để nấu cơm trắng
+- Đĩa để bày món
+
+### Cách làm
+1. Đun dầu vừng và dầu ăn trong chảo trên lửa vừa.
+2. Cho gừng thái sợi vào xào khoảng 2 phút, đến khi thơm.
+3. Cho gà vào xào 3 đến 4 phút, đến khi mặt thịt chuyển sang màu trắng.
+4. Đổ nước và cả hai loại xì dầu vào, đảo đều để thịt thấm đều.
+5. Đậy nắp, om lửa nhỏ 5 phút.
+6. Lật miếng gà bằng kẹp. Nếu nước sốt bị cạn, thêm một chút nước, đậy nắp và om thêm 5 phút.
+7. Nếu dùng rượu, đổ vào và để sôi lục bục khoảng 30 giây cho cồn bay hết.
+8. Rắc rau mùi lên trên và ăn nóng với cơm trắng.
+
+### Mẹo
+- Nếu bỏ rượu, cho thêm một thìa giấm đen Trấn Giang vào cuối nồi để có vị chua tương tự.
+- Đừng để dầu vừng bốc khói. Giữ lửa vừa phải.
+- Thức ăn thừa giữ được 2 ngày trong tủ lạnh. Khi hâm lại, đun nhỏ lửa và thêm một chút nước.
+- Phiên bản nhẹ hơn: chỉ dùng 1 thìa canh dầu vừng và bỏ dầu ăn. Bỏ da gà trước khi nấu, và nếu chảo khô thì thêm một chút nước thay vì dầu.
+- Ở Pháp, nếu khó tìm rượu Thiệu Hưng, dùng rượu xérès khô thay thế.
+
+### Mua ở đâu
+**Bangkok**
+- Gà ta (ไก่บ้าน, kai ban): quầy hàng ở chợ tươi, hoặc đùi và cẳng gà của Tops hoặc Lotus's.
+- Dầu mè (น้ำมันงา, nam man nga): Tops, Lotus's hoặc Villa Market. Chọn loại dầu vừng nguyên chất.
+- Gừng già (ขิงแก่, khing kae): bất kỳ chợ tươi nào.
+- Xì dầu đen (ซีอิ๊วดำ, si-iu dam) và xì dầu nhạt (ซีอิ๊วขาว, si-iu khao): bất kỳ siêu thị nào hoặc cửa hàng tạp hóa ở Yaowarat.
+- Rượu gạo Thiệu Hưng (Shaoxing): Tops, Villa Market hoặc cửa hàng tạp hóa ở Yaowarat.
+
+**Pháp (Dordogne)**
+- Đùi và cẳng gà (cuisses et pilons): hàng thịt (boucherie) hoặc quầy thịt gia cầm. Thay thế: gà nông trại (poulet fermier).
+- Dầu mè (huile de sésame): quầy thực phẩm thế giới (rayon produits du monde) của siêu thị.
+- Xì dầu đen và xì dầu nhạt: quầy thực phẩm thế giới (rayon produits du monde) hoặc cửa hàng châu Á.
+- Rượu gạo Thiệu Hưng (Shaoxing): cửa hàng châu Á hoặc mua trên mạng. Thay thế: rượu xérès khô.

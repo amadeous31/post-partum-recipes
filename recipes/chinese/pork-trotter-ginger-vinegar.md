@@ -4,6 +4,7 @@ cuisine: chinese
 native_name: 猪脚姜
 title_en: Pork Trotters in Ginger and Black Vinegar
 title_fr: Pieds de porc au gingembre et au vinaigre noir
+title_vi: Móng giò hầm gừng với giấm đen
 tags: [stew, pork, meat, warming, recovery]
 prep_minutes: 20
 cook_minutes: 150
@@ -138,3 +139,63 @@ Selon la tradition, le gingembre et le vinaigre sont des aliments « chauds » q
 - Gingembre frais, environ 450 g : rayon fruits et légumes de tous les supermarchés.
 - Vinaigre noir chinois (Chinkiang) et vinaigre noir sucré : épicerie asiatique à Périgueux ou Bergerac, ou en ligne. Substitut : vinaigre balsamique avec 1 c. à soupe de cassonade, plus doux et plus sucré.
 - Vin de riz Shaoxing : épicerie asiatique ou en ligne. Substitut : xérès sec.
+
+## VI
+
+### Tóm tắt
+Món hầm kiểu Quảng Đông: móng giò lợn được om nhỏ lửa trong giấm đen ngọt và giấm đen, có nhiều gừng và trứng luộc. Món được nấu trước một ngày rồi hâm lại. Theo truyền thống, món này được dùng cho sản phụ trong những tuần đầu sau sinh.
+
+### Vì sao tốt cho mẹ sau sinh
+Theo quan niệm truyền thống, gừng và giấm là thức ăn có tính ấm, và món này được cho là giúp cơ thể phục hồi sau khi sinh. Móng giò giàu collagen, khi hầm sẽ thành gelatin mềm và dẻo, còn trứng cung cấp đạm. Đây là phong tục trong gia đình, không phải phương thuốc đã được chứng minh.
+
+### Nguyên liệu
+- 450 g gừng tươi
+- 1,2 lít giấm đen Trung Quốc có vị ngọt (khoảng 5 cốc)
+- 120 ml giấm đen Trung Quốc, loại Trấn Giang (Chinkiang) (1/2 cốc)
+- 1 cái móng giò có ống chân (khoảng 1 kg), chặt miếng
+- 2 thìa canh rượu gạo Thiệu Hưng (Shaoxing) (tùy chọn)
+- 6 quả trứng gà
+- Muối, nêm theo khẩu vị
+
+### Dụng cụ
+- Nồi đất, nồi men hoặc nồi inox, khoảng 5 lít, có nắp. Tránh nồi nhôm, nồi gang và nồi đồng vì chúng phản ứng với giấm
+- Chảo (wok) để rang khô gừng (hoặc chảo rán to không dầu)
+- Xẻng chảo hoặc thìa gỗ, để đảo gừng
+- Nồi nhỏ, để luộc trứng
+- Muôi có lỗ, để vớt móng giò và trứng
+- Tô lớn đựng nước đá, để làm nguội trứng
+
+### Cách làm
+1. Dùng mặt sau của thìa cạo lớp vỏ gừng, rồi rửa sạch và lau khô.
+2. Dùng sống dao đập dẹp nhẹ từng miếng gừng, giữ miếng gừng to.
+3. Rang khô gừng trong chảo sạch trên lửa vừa khoảng 10 phút, đảo đều, đến khi vàng nhẹ.
+4. Cho gừng và cả hai loại giấm vào nồi đất, nồi men hoặc nồi inox, đậy nắp rồi đun sôi.
+5. Vặn nhỏ lửa, hầm đậy nắp 90 phút.
+6. Trong lúc đó, đổ nước lạnh ngập móng giò, đun sôi 3 phút, rồi vớt ra và rửa sạch.
+7. Cho móng giò vào nồi giấm, hầm đậy nắp 60 đến 90 phút, đến khi đũa xuyên qua lớp da dễ dàng.
+8. Luộc trứng 11 phút, ngâm ngay vào nước đá, rồi bóc vỏ.
+9. Cho trứng vào nồi, đun sôi, tắt bếp và để qua đêm.
+10. Hôm sau, đun nóng thật kỹ, nêm muối cho vừa miệng rồi ăn.
+
+### Mẹo
+- Dùng nồi đất, nồi men hoặc nồi inox. Tránh nồi nhôm, nồi gang và nồi đồng vì chúng phản ứng với giấm.
+- Có thể làm trước phần gừng và giấm, đậy kín rồi để trong tủ lạnh. Trước khi cho móng giò vào, đun sôi lại.
+- Muốn vị dịu hơn, thêm một chút đường thốt nốt hoặc đường nâu.
+- Món đã nấu xong giữ được khoảng 1 tuần trong tủ lạnh. Chỉ hâm phần sẽ ăn.
+- Rượu là tùy chọn, có thể bỏ.
+- Nếu mẹ có bệnh nền, hãy hỏi ý kiến bác sĩ về chế độ ăn trước.
+- Phiên bản nhẹ hơn: không thêm đường thốt nốt hay đường nâu, và dùng giấm đen Trấn Giang thường cho một phần chất lỏng để giảm đường. Để nguội món qua đêm, gạt bỏ lớp mỡ đã đông lại trước khi hâm, và chỉ ăn phần da với lượng nhỏ.
+- Nếu ở Pháp khó tìm rượu Thiệu Hưng, dùng rượu xérès khô thay thế. Dù sao rượu cũng không bắt buộc.
+
+### Mua ở đâu
+**Bangkok**
+- Móng giò có ống chân (ขาหมู, kha mu): người bán thịt ở bất kỳ chợ tươi (talat sot) nào, hoặc quầy thịt của Tops hoặc Lotus's.
+- Gừng già khoảng 450 g (ขิงแก่, khing kae): bất kỳ chợ tươi nào.
+- Giấm đen Trung Quốc (น้ำส้มสายชูดำ, nam som sa chu dam): cửa hàng tạp hóa và cửa hàng Trung Quốc ở Yaowarat. Tìm giấm đen Trấn Giang, và giấm đen ngọt nếu có.
+- Rượu gạo Thiệu Hưng (Shaoxing): Tops hoặc Villa Market (quầy hàng châu Á), hoặc cửa hàng tạp hóa ở Yaowarat.
+
+**Pháp (Dordogne)**
+- Móng giò có ống chân (pied de porc avec jarret): hàng thịt (boucherie). Nhờ người bán chặt thành miếng.
+- Gừng tươi, khoảng 450 g: quầy rau củ quả (fruits et légumes) của bất kỳ siêu thị nào.
+- Giấm đen Trung Quốc (Chinkiang) và giấm đen ngọt: cửa hàng châu Á ở Périgueux hoặc Bergerac, hoặc mua trên mạng. Thay thế: giấm balsamic với 1 thìa canh đường nâu, vị dịu và ngọt hơn.
+- Rượu gạo Thiệu Hưng (Shaoxing): cửa hàng châu Á hoặc mua trên mạng. Thay thế: rượu xérès khô.

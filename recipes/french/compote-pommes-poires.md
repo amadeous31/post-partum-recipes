@@ -4,6 +4,7 @@ cuisine: french
 native_name: Compote de pommes et poires à la cannelle
 title_en: Apple and pear compote with cinnamon, no added sugar
 title_fr: Compote de pommes et poires à la cannelle, sans sucre ajouté
+title_vi: Compote táo và lê với quế, không thêm đường (compote de pommes et poires à la cannelle)
 tags: [sweet, vegetarian, digestion, recovery]
 prep_minutes: 10
 cook_minutes: 20
@@ -124,3 +125,57 @@ La pectine, une fibre présente dans les pommes et les poires, aide à garder un
 - Poires (Williams ou Conférence) : rayon fruits et légumes, ou marché local. Substitut : une troisième pomme.
 - Bâton de cannelle : rayon épices ou épicerie bio. Substitut : cannelle moulue (rayon épices).
 - Citron : rayon fruits et légumes, pour le zeste.
+
+## VI
+
+### Tóm tắt
+Táo và lê được nấu nhỏ lửa với một ít nước, một thanh quế và một dải vỏ chanh cho đến khi mềm, rồi nghiền nhẹ. Trái cây vốn đã ngọt tự nhiên nên không cần thêm đường.
+
+### Vì sao tốt cho mẹ sau sinh
+Pectin, một loại chất xơ có trong táo và lê, giúp đi đại tiện đều đặn mà không phải rặn. Trái cây nấu chín thì mềm và dễ tiêu. Quế làm món ăn ấm bụng và thơm, nên compote không cần thêm đường.
+
+### Nguyên liệu
+- 2 quả táo ngọt (khoảng 300 g), gọt vỏ, bỏ lõi và thái hạt lựu
+- 2 quả lê chín (khoảng 300 g), gọt vỏ, bỏ lõi và thái hạt lựu
+- 3 thìa canh nước (45 ml)
+- 1 thanh quế (hoặc ½ thìa cà phê bột quế)
+- 1 dải vỏ chanh, khoảng 5 cm, không lấy phần cùi trắng
+- Bột quế thêm để rắc lên trên (không bắt buộc)
+
+### Dụng cụ
+- Nồi vừa có nắp (2 lít)
+- Dao gọt vỏ
+- Thớt và dao sắc
+- Dụng cụ bỏ lõi táo hoặc dao nhỏ
+- Thìa gỗ
+- Nĩa (dùng để nghiền)
+- Bát ăn
+
+### Cách làm
+1. Gọt vỏ, bỏ lõi táo và lê, thái thành miếng khoảng 1 cm.
+2. Cho trái cây vào nồi và đổ nước vào.
+3. Thêm thanh quế và dải vỏ chanh.
+4. Đậy nắp, nấu nhỏ lửa trong 15 đến 20 phút, thỉnh thoảng khuấy đều, cho đến khi trái cây mềm.
+5. Lấy thanh quế và vỏ chanh ra.
+6. Dùng nĩa nghiền nhẹ trái cây, để lại vài miếng nhỏ.
+7. Nếm thử compote. Nếu còn chua quá, để nguội 5 phút, vì trái cây sẽ ngọt hơn một chút khi nguội.
+8. Ăn khi còn ấm hoặc để nguội, rắc chút bột quế nếu thích.
+
+### Mẹo
+- Chọn trái cây chín, ngọt. Trái cây càng ngọt thì compote càng ngon.
+- Để được 3 ngày trong tủ lạnh, hoặc cấp đông từng phần nhỏ.
+- Ăn kèm sữa chua Hy Lạp không đường vào bữa sáng hoặc bữa phụ.
+- Nếu nồi bắt đầu dính, thêm một ít nước.
+
+### Mua ở đâu
+**Bangkok**
+- Táo ngọt (แอปเปิ้ล, aep pern): quầy trái cây của Tops hoặc Gourmet Market, táo đỏ hoặc xanh nhập khẩu.
+- Lê chín (ลูกแพร์, luk pae): quầy trái cây của Gourmet Market hoặc Tops. Thay thế: một quả táo thứ ba.
+- Thanh quế (อบเชยแท่ง, op choei thaeng): quầy gia vị của Gourmet Market hoặc Villa Market, hoặc hiệu thuốc bắc Trung Quốc ở Yaowarat. Thay thế: bột quế (อบเชยผง, op choei phong), nửa thìa cà phê.
+- Chanh vàng (เลมอน, lemon): Gourmet Market hoặc Villa Market, lấy vỏ. Thay thế: vỏ chanh Thái (มะนาว, ma nao).
+
+**Pháp (Dordogne)**
+- Táo (Golden, Reinette hoặc các loại táo nấu): quầy trái cây và rau củ (rayon fruits et légumes), hoặc chợ địa phương và vườn táo ở Périgord.
+- Lê (Williams hoặc Conférence): quầy trái cây và rau củ, hoặc chợ địa phương. Thay thế: một quả táo thứ ba.
+- Thanh quế: quầy gia vị (rayon épices) hoặc khu hàng hữu cơ. Thay thế: bột quế (quầy gia vị).
+- Chanh vàng: quầy trái cây và rau củ, lấy vỏ.

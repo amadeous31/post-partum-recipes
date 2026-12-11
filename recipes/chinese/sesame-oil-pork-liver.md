@@ -4,6 +4,7 @@ cuisine: chinese
 native_name: 麻油猪肝
 title_en: Sesame Oil Pork Liver with Ginger
 title_fr: Foie de porc sauté au gingembre et à l'huile de sésame
+title_vi: Gan lợn xào dầu vừng gừng
 tags: [main, pork, meat, iron-rich, warming]
 prep_minutes: 20
 cook_minutes: 10
@@ -147,3 +148,68 @@ Le foie est une bonne source de fer, et le fer est important après les pertes d
 - Poivre blanc : rayon épices. Substitut : poivre noir, plus fort.
 - Vin de riz Shaoxing : épicerie asiatique. Substitut : xérès sec.
 - Pak choï : rayon fruits et légumes de Leclerc ou Carrefour, souvent dans la section asiatique. Substitut : épinards.
+
+## VI
+
+### Tóm tắt
+Những lát gan lợn mỏng được xào nhanh với gừng trong dầu vừng và một chút rượu gạo. Đây là món truyền thống giàu sắt cho những tuần sau sinh, chỉ mất khoảng mười phút để nấu.
+
+### Vì sao tốt cho mẹ sau sinh
+Gan là nguồn sắt dồi dào, và sắt rất quan trọng sau khi mất máu lúc sinh. Theo truyền thống, người ta ăn gan cùng gừng và dầu vừng, đều là thức ăn có tính ấm. Gừng cũng được dùng trong nhiều món ăn ở cữ để giúp dạ dày dễ chịu. Gan có nhiều cholesterol nên không nên ăn mỗi ngày.
+
+### Nguyên liệu
+- 225 g gan lợn
+- 3 thìa cà phê rượu gạo Thiệu Hưng (Shaoxing), chia làm 2 phần (2 thìa cà phê để ướp, 1 thìa cà phê cho chảo)
+- 1 thìa cà phê xì dầu nhạt
+- 1/4 thìa cà phê muối, cộng thêm một chút muối để nếm
+- 1/4 thìa cà phê tiêu trắng
+- 2 thìa cà phê bột năng (bột ngô)
+- 30 g gừng tươi, thái sợi mỏng
+- 2 thìa canh dầu vừng
+- 1 thìa canh dầu ăn không mùi
+- 2 cọng hành lá, cắt khúc ngắn
+
+### Dụng cụ
+- Chảo (wok) hoặc chảo rán to
+- Nồi nước vừa, để chần gan
+- Muôi có lỗ hoặc rây nhỏ, để vớt gan ra khỏi nước
+- Dao sắc và thớt, để thái gan thật mỏng
+- Hai bát: một bát để ngâm, một bát để ướp
+
+### Cách làm
+1. Rửa gan, ngâm ngập nước lạnh 15 phút để máu ra bớt.
+2. Vớt gan, đổ bỏ nước, rồi thái gan thành lát dày khoảng 4 mm.
+3. Trộn gan với 2 thìa cà phê rượu, xì dầu, 1/4 thìa cà phê muối, tiêu trắng và bột năng, để yên 10 phút.
+4. Đun sôi nhẹ một nồi nước, thả gan vào trong 30 giây, rồi vớt ra và rửa dưới nước lạnh.
+5. Đun dầu vừng và dầu ăn trong chảo trên lửa vừa nhỏ. Cho gừng vào xào khoảng 1 phút, đến khi thơm.
+6. Vặn lửa vừa to, cho gan vào xào khoảng 1 phút, đến khi vừa chín tới.
+7. Đổ 1 thìa cà phê rượu còn lại vào, đảo một lần, rồi cho hành lá vào.
+8. Nêm thêm một chút muối nếu cần, rồi ăn nóng ngay.
+
+### Mẹo
+- Chỉ nấu gan đến khi giữa miếng không còn hồng. Gan chín quá sẽ dai.
+- Ăn kèm rau xanh như cải thìa hoặc rau bina (cải bó xôi). Vitamin C trong rau giúp cơ thể hấp thu sắt từ gan.
+- Hàm lượng sắt thay đổi tùy công thức. Một ước tính trên mạng cho một món canh gan tương tự là khoảng 18 mg mỗi khẩu phần.
+- Đừng để dầu vừng bốc khói. Giữ lửa vừa phải.
+- Nếu mẹ bị cholesterol cao hoặc thiếu máu, hãy hỏi ý kiến bác sĩ trước khi ăn món này thường xuyên.
+- Phiên bản nhẹ hơn: dùng 1 thìa canh dầu vừng thay vì 2, và bỏ dầu ăn. Chảo chống dính nóng sẽ giúp nấu với rất ít mỡ.
+- Nếu không có gan lợn, có thể thay bằng gan gà. Xào ngắn hơn, khoảng 30 giây mỗi mặt.
+- Ở Pháp, nếu khó tìm rượu Thiệu Hưng, dùng rượu xérès khô thay thế.
+
+### Mua ở đâu
+**Bangkok**
+- Gan lợn (ตับหมู, tap mu): quầy thịt ở chợ tươi (talat sot), hoặc quầy thịt tươi của Tops hoặc Lotus's. Mua tươi trong ngày.
+- Gừng già (ขิงแก่, khing kae): bất kỳ chợ tươi nào.
+- Dầu mè (น้ำมันงา, nam man nga): Tops hoặc Lotus's.
+- Rượu gạo Thiệu Hưng (Shaoxing): Tops, Villa Market hoặc cửa hàng tạp hóa ở Yaowarat.
+- Xì dầu nhạt (ซีอิ๊วขาว, si-iu khao): bất kỳ siêu thị nào.
+- Cải thìa non (pak choi, ผักกวางตุ้ง): chợ tươi và Tops.
+- Tiêu trắng (พริกไทยขาว, phrik thai khao): bất kỳ siêu thị nào.
+
+**Pháp (Dordogne)**
+- Gan lợn: hàng thịt (boucherie), hoặc quầy thịt tươi của siêu thị. Hỏi mua gan lợn tươi (foie de porc), không phải gan ngỗng (foie gras). Thay thế: gan gà.
+- Dầu mè: quầy thực phẩm thế giới (rayon produits du monde).
+- Bột năng (fécule de maïs, Maïzena): quầy làm bánh (rayon pâtisserie).
+- Tiêu trắng (poivre blanc): quầy gia vị (rayon épices). Thay thế: tiêu đen, cay hơn.
+- Rượu gạo Thiệu Hưng (Shaoxing): cửa hàng châu Á. Thay thế: rượu xérès khô.
+- Cải thìa non (pak choi): quầy rau củ quả (rayon fruits et légumes) của Leclerc hoặc Carrefour, thường ở khu đồ châu Á. Thay thế: rau bina (épinards).

@@ -4,6 +4,7 @@ cuisine: chinese
 native_name: 红枣枸杞茶
 title_en: Red Date and Goji Tea
 title_fr: Thé aux jujubes rouges et aux baies de goji
+title_vi: Trà táo đỏ và kỷ tử
 tags: [drink, warming, recovery]
 prep_minutes: 5
 cook_minutes: 25
@@ -112,3 +113,51 @@ Selon la tradition, les jujubes rouges sont des aliments sucrés et nourrissants
 - Jujubes rouges séchés : épicerie asiatique à Périgueux ou Bergerac, ou en ligne. Substitut : dattes séchées ou figues.
 - Baies de goji : rayon bio ou fruits secs de Leclerc, Carrefour ou Intermarché.
 - Gingembre frais : rayon fruits et légumes de tous les supermarchés.
+
+## VI
+
+### Tóm tắt
+Một loại trà đơn giản, vị ngọt nhẹ, làm bằng cách đun táo đỏ khô, gừng và kỷ tử trong nước. Trà được uống ấm giữa các bữa trong những tuần đầu sau sinh.
+
+### Vì sao tốt cho mẹ sau sinh
+Theo quan niệm truyền thống, táo đỏ là thức ăn có vị ngọt, bổ dưỡng, giúp bồi bổ máu và sức khỏe, nên thường được chọn cho sản phụ. Gừng mang tính ấm. Kỷ tử là vị thuốc bổ đã được dùng lâu đời trong các món bồi bổ của Trung Quốc. Đây là những quan niệm dân gian. Trà chỉ đơn giản là một cách uống nước nhẹ nhàng.
+
+### Nguyên liệu
+- 6 quả táo đỏ khô (táo tàu)
+- 700 ml nước (khoảng 3 cốc)
+- 3 lát gừng tươi mỏng, đập dập nhẹ
+- 1 thìa canh kỷ tử khô (khoảng 10 g)
+
+### Dụng cụ
+- Nồi nhỏ có nắp (khoảng 1 lít)
+- Rây nhỏ, để lọc trà
+- Ly hoặc cốc nhỏ, để rót trà
+- Bình giữ nhiệt (tùy chọn), để đựng cốc thứ hai nhẹ hơn
+- Ấm đất nung Trung Quốc là cách truyền thống, nhưng một chiếc nồi nhỏ cũng dùng rất tốt
+
+### Cách làm
+1. Rửa táo đỏ, bổ đôi từng quả và bỏ hạt.
+2. Đập dập nhẹ các lát gừng bằng sống dao.
+3. Đun sôi nước trong nồi nhỏ trên lửa vừa.
+4. Cho táo đỏ, gừng và kỷ tử vào nước.
+5. Vặn lửa nhỏ vừa phải, đậy nắp và đun 20 đến 30 phút.
+6. Tắt bếp và để nồi đậy nắp thêm 10 phút.
+7. Lọc trà ra ly và uống khi còn ấm.
+
+### Mẹo
+- Muốn có cốc thứ hai nhẹ hơn, đổ 700 ml nước nóng mới vào số táo đỏ cũ và hãm khoảng 2 giờ trong bình giữ nhiệt.
+- Nếu trà bị cạn nhiều khi đun, thêm một chút nước.
+- Nếu thích ngọt hơn, cho thêm một thìa cà phê đường nâu hoặc đường phèn.
+- Trà thừa để trong tủ lạnh được tối đa 2 ngày, khi hâm lại thì đun nhỏ lửa.
+- Ở Pháp, nếu khó tìm táo đỏ, dùng chà là khô hoặc sung khô.
+
+### Mua ở đâu
+**Bangkok**
+- Táo đỏ khô (พุทราจีนแห้ง, phutsa chin haeng): cửa hàng thảo dược Trung Quốc ở Yaowarat, hoặc quầy hàng khô của Tops.
+- Kỷ tử (เก๋ากี้, kao kao): cửa hàng thảo dược ở Yaowarat, hoặc quầy thực phẩm sức khỏe của Tops.
+- Gừng già (ขิงแก่, khing kae): bất kỳ chợ tươi nào.
+
+**Pháp (Dordogne)**
+- Táo đỏ khô (jujubes rouges séchés): cửa hàng châu Á ở Périgueux hoặc Bergerac, hoặc mua trên mạng. Thay thế: chà là khô hoặc sung khô.
+- Kỷ tử (baies de goji): quầy hữu cơ (rayon bio) hoặc quầy trái cây khô của Leclerc, Carrefour hoặc Intermarché.
+- Gừng tươi: quầy rau củ quả (fruits et légumes) của bất kỳ siêu thị nào.

@@ -4,6 +4,7 @@ cuisine: italian
 native_name: Acquacotta
 title_en: Tuscan Chard, Carrot and Poached Egg Soup
 title_fr: Acquacotta toscane, soupe aux blettes, carottes et œufs pochés
+title_vi: Súp rau Toscana với cải cầu vồng và trứng chần (acquacotta)
 tags: [soup, egg, vegetarian, iron-rich, digestion]
 prep_minutes: 10
 cook_minutes: 25
@@ -161,3 +162,74 @@ Les légumes-feuilles verts comme les blettes apportent du magnésium, du potass
 - Œufs : rayon œufs, ou œufs fermiers.
 - Bouillon de légumes peu salé (facultatif) : rayon conserves, en brique.
 - Huile d'olive vierge extra pressée à froid : rayon épicerie, ou marché local.
+
+## VI
+
+### Tóm tắt
+Một món súp rau Toscana nhẹ gồm hành tây, cần tây, cà rốt, cải cầu vồng và cà chua, chan lên một lát bánh mì và đặt một quả trứng chần lên trên. Món được rưới một chút dầu ô liu và mất khoảng 35 phút.
+
+### Vì sao tốt cho mẹ sau sinh
+Rau lá xanh đậm như cải cầu vồng cung cấp magie, kali và vitamin K. Trứng cung cấp đạm đầy đủ và choline, còn cà rốt có vitamin A. Nước dùng ấm và nhẹ là cách dễ để bù nước, và rau mềm nên dễ tiêu hóa.
+
+### Nguyên liệu
+- 15 ml dầu ô liu ép lạnh nguyên chất, và thêm 5 ml để rưới khi ăn
+- 1 củ hành tây vàng nhỏ (khoảng 100 g), thái nhỏ
+- 1 cây cần tây (khoảng 50 g), thái nhỏ
+- 1 củ cà rốt cỡ vừa (khoảng 80 g), thái nhỏ
+- 150 g cải cầu vồng, cả lá và cuống non, thái nhỏ
+- 2 quả cà chua nhỏ chín (khoảng 150 g), thái nhỏ
+- 750 ml nước hoặc nước dùng rau loãng
+- 2 lát bánh mì dày, đã để qua ngày (khoảng 60 g)
+- 2 quả trứng gà to
+- Một nhúm muối mịn nhỏ
+- Một nhúm tiêu đen nhỏ
+
+### Dụng cụ
+- Nồi vừa có nắp (2 lít)
+- Nồi nhỏ (1 lít), để chần trứng
+- Thớt và dao sắc
+- Thìa gỗ
+- Thìa có lỗ
+- Hai bát súp sâu lòng
+- Cốc nhỏ, để đập trứng
+
+### Cách làm
+1. Đun dầu ô liu trong nồi vừa trên lửa vừa nhỏ trong 1 phút.
+2. Cho hành, cần tây và cà rốt vào, đảo 5 phút cho mềm, không làm vàng.
+3. Cho cải cầu vồng và cà chua vào, đảo 2 phút cho cải héo.
+4. Đổ nước hoặc nước dùng vào, đun sôi liu riu, đậy nắp và nấu 20 phút.
+5. Trong lúc đó, đổ khoảng 5 cm nước vào nồi nhỏ và đun đến khi nổi bọt nhỏ nhẹ.
+6. Đặt một lát bánh mì vào mỗi bát.
+7. Đập một quả trứng vào cốc nhỏ, rồi trượt nhẹ vào nước đang liu riu.
+8. Chần 3 phút, rồi dùng thìa có lỗ vớt ra đĩa.
+9. Lặp lại bước 7 và 8 với quả trứng thứ hai.
+10. Nếm súp và thêm một nhúm muối và tiêu nhỏ.
+11. Múc súp chan lên bánh mì trong mỗi bát.
+12. Đặt một quả trứng chần lên mỗi bát và rưới 2,5 ml dầu ô liu.
+
+### Mẹo
+- Nấu rau lửa nhỏ để rau mềm và ngọt, không bị cháy vàng.
+- Cuống cải cầu vồng khá dai: thái thật nhỏ, hoặc chỉ dùng lá.
+- Có thể chần trứng trước: giữ trong bát nước ấm, khi ăn hâm lại 30 giây.
+- Súp còn thừa (không có bánh mì hay trứng) để được 2 ngày trong tủ lạnh. Khi ăn, thêm bánh mì mới và trứng mới.
+- Bánh mì cũ là cách làm truyền thống. Nếu không có bánh mì, ăn súp kèm một thìa cơm nấu chín.
+
+### Mua ở đâu
+**Bangkok**
+- Cải cầu vồng: Gourmet Market hoặc Villa Market. Có thể thay bằng rau dền Thái (ผักขม, phak khom) ở chợ tươi, hoặc rau bina non ở Tops.
+- Hành tây vàng (หอมใหญ่, hom yai): chợ tươi, Tops hoặc Lotus's.
+- Cần tây: Villa Market hoặc Gourmet Market.
+- Cà rốt (แครอท, khae-rot): Tops, Lotus's hoặc chợ tươi.
+- Cà chua chín (มะเขือเทศ, makhuea thet): chợ tươi hoặc Tops.
+- Bánh mì để qua ngày: quầy bánh của Villa Market hoặc Gourmet Market. Có thể thay bằng bánh mì quê thái lát.
+- Trứng (ไข่ไก่, khai kai): quầy trứng của Tops hoặc Lotus's, hoặc người bán trứng ở chợ tươi.
+- Dầu ô liu ép lạnh nguyên chất: Villa Market hoặc Gourmet Market.
+
+**Pháp (Dordogne)**
+- Cải cầu vồng (blettes): quầy rau củ quả, hoặc chợ địa phương. Có thể thay bằng cuống rau bina (épinards en branche).
+- Hành tây vàng, cà rốt, cần tây cây: quầy rau củ quả.
+- Cà chua chín: quầy rau củ quả, hoặc chợ địa phương vào mùa hè.
+- Bánh mì quê để qua ngày: tiệm bánh (boulangerie). Có thể thay bằng bánh mì gối (pain de mie) nướng.
+- Trứng: quầy trứng, hoặc trứng gà thả vườn.
+- Nước dùng rau củ ít muối (nếu không dùng nước lọc): quầy đồ hộp, loại hộp giấy.
+- Dầu ô liu vierge extra ép lạnh: quầy thực phẩm khô, hoặc chợ địa phương.

@@ -4,6 +4,7 @@ cuisine: vietnamese
 native_name: Canh rau ngót thịt băm
 title_en: Katuk Leaf Soup with Minced Pork
 title_fr: Soupe de feuilles de katuk au porc haché
+title_vi: Canh rau ngót thịt băm
 tags: [soup, pork, meat, milk-supply]
 prep_minutes: 15
 cook_minutes: 15
@@ -135,3 +136,62 @@ Beaucoup de familles vietnamiennes servent cette soupe aux jeunes mères, car on
 - Porc haché : boucherie ou rayon viande fraîche.
 - Échalotes et oignon nouveau : rayon fruits et légumes.
 - Hạt nêm : épicerie asiatique. Substitut : sel et bouillon en poudre.
+
+## VI
+
+### Tóm tắt
+Canh rau ngót và thịt lợn băm trong nước dùng trong, vị ngọt nhẹ. Nấu nhanh, và là một trong những món canh hằng ngày phổ biến nhất trong gia đình Việt Nam.
+
+### Vì sao tốt cho mẹ sau sinh
+Nhiều gia đình Việt Nam nấu canh rau ngót cho sản phụ vì tin rằng món này giúp lợi sữa. Điều này chưa có bằng chứng khoa học rõ ràng. Lá rau ngót giàu sắt, vitamin A và vitamin C, và canh nhẹ bụng, dễ tiêu. Thịt lợn cung cấp protein, nên canh ăn với cơm thành một bữa nhỏ đầy đủ.
+
+### Nguyên liệu
+- 1 bó rau ngót, khoảng 250 g lá
+- 200 g thịt lợn băm
+- 2 củ hành khô, băm nhỏ
+- 1 lít nước
+- 1 thìa canh nước mắm
+- 1 thìa cà phê muối
+- 1 thìa cà phê hạt nêm
+- 1 cây hành lá, băm nhỏ
+- Tiêu đen xay, nêm theo khẩu vị
+
+### Dụng cụ
+- Nồi vừa có nắp (khoảng 2 lít)
+- Môi múc canh và thìa vớt bọt
+- Thớt và dao sắc
+- Bát nhỏ, để trộn thịt với gia vị
+
+### Cách làm
+1. Tách lá rau ngót khỏi cuống, bỏ cuống già, rồi rửa và để ráo lá.
+2. Trộn thịt băm với một nửa số hành khô, 1 thìa cà phê nước mắm và một chút hạt nêm.
+3. Đun sôi nước trong nồi.
+4. Thả thịt đã ướp vào nước sôi thành từng miếng nhỏ.
+5. Đun khoảng 5 phút, vớt bọt nếu có.
+6. Nêm phần nước mắm còn lại, muối và hạt nêm vào nước dùng.
+7. Vò nhẹ lá rau ngót bằng tay cho lá hơi nát.
+8. Cho lá vào nồi.
+9. Nấu 2 phút, đến khi lá xanh tươi.
+10. Tắt bếp, rắc số hành khô còn lại, hành lá và tiêu đen lên trên.
+
+### Mẹo
+- Vò lá rau ngót làm canh sánh hơn và ngọt hơn.
+- Không nấu rau quá lâu, nếu không lá mất màu và nhớt.
+- Ở ngoài Việt Nam, dùng rau bina hoặc cải cầu (blettes). Vị nhạt hơn, nên nêm thêm một chút.
+- Ăn cùng các món ấm, như gà hầm gừng, vì rau ngót theo truyền thống được coi là loại lá có tính mát.
+- Có thể để trong tủ lạnh 1 ngày. Khi hâm nóng, thêm lá tươi.
+- Ở Bangkok, nếu không có phak wan ban, dùng lá khoai lang (ใบมันเทศ, bai man thet) hoặc rau dền (ผักขม, phak khom), như sổ thực đơn đã gợi ý.
+- Nếu khó tìm hạt nêm, dùng một chút muối và một chút bột nêm gà thay thế. Nếm dần khi nấu.
+
+### Mua ở đâu
+**Bangkok**
+- Rau ngót (ผักหวานบ้าน, phak wan ban): chợ tươi (talat sot). Thay thế: lá khoai lang (ใบมันเทศ, bai man thet), hoặc rau dền (ผักขม, phak khom).
+- Thịt lợn băm (หมูสับ, mu sap): quầy thịt ở chợ tươi, Tops hoặc Lotus's.
+- Hành khô (หอมแดง, hom daeng) và hành lá (ต้นหอม, ton hom): chợ bất kỳ.
+- Hạt nêm: quầy đồ châu Á ở Villa Market, hoặc cửa hàng Việt Nam. Thay thế: bột gia vị Thái (ผงปรุงรส).
+
+**Pháp (Dordogne)**
+- Rau ngót (katuk): rất hiếm ở Pháp. Thay thế: rau bina (épinards) hoặc cải cầu (blettes), từ quầy rau củ (rayon fruits et légumes).
+- Thịt lợn băm: quầy thịt (boucherie) hoặc quầy thịt tươi (rayon viande fraîche).
+- Hành khô và hành lá: quầy rau củ (rayon fruits et légumes).
+- Hạt nêm: cửa hàng châu Á. Thay thế: muối và bột nêm gà.

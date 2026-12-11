@@ -4,6 +4,7 @@ cuisine: french
 native_name: Cabillaud en papillote aux herbes et au citron
 title_en: Cod en papillote with fennel, zucchini, herbs and lemon
 title_fr: Cabillaud en papillote au fenouil, à la courgette, aux herbes et au citron
+title_vi: Cá tuyết nướng giấy nến với thì là Ý, bí xanh và chanh (cabillaud en papillote)
 tags: [main, fish, milk-supply, digestion]
 prep_minutes: 20
 cook_minutes: 15
@@ -140,3 +141,65 @@ Le fenouil est traditionnellement consommé pour apaiser les ballonnements et le
 - Citron : rayon fruits et légumes.
 - Aneth frais ou estragon frais : rayon fines herbes, ou marché local. Substitut : persil plat frais.
 - Huile d'olive vierge extra : rayon épicerie, huiles.
+
+## VI
+
+### Tóm tắt
+Phi lê cá trắng được nướng trong các túi giấy nến, kèm lát mỏng thì là Ý, bí xanh, chanh, thì là tươi và một chút dầu ô liu. Hơi nước giữ cho cá mềm và ẩm, không cần chiên.
+
+### Vì sao tốt cho mẹ sau sinh
+Thì là Ý từ lâu được dùng để làm dịu đầy bụng và đầy hơi. Loại rau này cũng thường được gắn với việc lợi sữa. Cá trắng là đạm nạc, cung cấp i-ốt và phốt pho. Nướng trong giấy nến chỉ cần rất ít dầu.
+
+### Nguyên liệu
+- 3 phi lê cá trắng, mỗi miếng khoảng 130 g (cá tuyết, cá vược châu Á hoặc cá hồng đỏ)
+- 1 củ thì là Ý nhỏ (khoảng 200 g), thái rất mỏng
+- 1 quả bí xanh nhỏ (khoảng 150 g), bào thành sợi mỏng bằng dao nạo
+- 1 quả chanh vàng: 6 lát mỏng, cộng nước cốt của phần chanh còn lại (khoảng 2 thìa canh)
+- 2 thìa canh thì là tươi (aneth), băm nhỏ (hoặc ngải Pháp tươi)
+- 3 thìa cà phê dầu ô liu nguyên chất (tổng 15 ml), đong sẵn, mỗi túi 1 thìa cà phê
+- Một chút muối biển và tiêu đen
+
+### Dụng cụ
+- Khay nướng
+- Giấy nến, 3 tờ khoảng 35 × 40 cm (hoặc giấy bạc)
+- Lò nướng
+- Thớt và dao sắc
+- Dao nạo vỏ
+- Dụng cụ vắt chanh
+- Thìa đong
+- Thìa xúc cá (hoặc xẻng dẹt)
+
+### Cách làm
+1. Làm nóng lò đến 190 °C.
+2. Cắt 3 tờ giấy nến, mỗi tờ khoảng 35 × 40 cm.
+3. Chia thì là Ý và sợi bí xanh thành 3 phần bằng nhau, đặt mỗi phần vào giữa một tờ giấy.
+4. Đặt một miếng cá lên mỗi phần rau.
+5. Rắc một chút muối biển và tiêu lên mỗi miếng cá.
+6. Đặt 2 lát chanh lên mỗi miếng cá, rồi múc nước cốt chanh từ phần còn lại lên trên.
+7. Rưới 1 thìa cà phê dầu ô liu lên mỗi miếng cá, rắc thì là.
+8. Gấp đôi mỗi tờ giấy lên trên cá, rồi gập mép lại thành các nếp nhỏ để túi kín. Đặt các túi lên khay nướng.
+9. Nướng 12 đến 15 phút, cho đến khi túi phồng lên và cá không còn trong, dễ tách thành thớ.
+10. Mở từng túi thật cẩn thận, tránh để mặt gần hơi nóng vì hơi nước rất nóng. Ăn ngay trong túi.
+
+### Mẹo
+- Nếu miếng cá dày hơn 3 cm, nướng thêm 3 phút.
+- Có thể gói túi trước vài giờ và để trong tủ lạnh trước khi nướng.
+- Ăn kèm cơm trắng hấp hoặc khoai tây luộc.
+- Nếu không có thì là Ý, dùng 2 cuống cần tây thái thật mỏng và thêm một ít thì là.
+
+### Mua ở đâu
+**Bangkok**
+- Phi lê cá tuyết (ปลาค็อด, pla kot) hoặc cá vược châu Á (ปลากะพง, pla kapong): quầy hải sản của Gourmet Market hoặc Tops, hoặc sạp cá ở talat sot. Thay thế: cá hồng đỏ (ปลากะพงแดง, pla kapong daeng).
+- Củ thì là Ý (เฟนเนล, fennel): rau củ quả của Gourmet Market. Thay thế: 2 cuống cần tây (ขึ้นฉ่าย, khuen chai), thái mỏng.
+- Bí xanh (ซุกินี, zucchini): Tops, Villa Market hoặc rau củ quả của Gourmet Market. Thay thế: dưa chuột (แตงกวา, taeng kwa).
+- Chanh vàng (เลมอน, lemon): Gourmet Market hoặc Villa Market. Thay thế: chanh Thái (มะนาว, ma nao).
+- Thì là tươi (ผักชีลาว, phak chi lao): sạp rau thơm ở talat sot, hoặc Gourmet Market. Thay thế: mùi tây lá dẹt tươi (ผักชีฝรั่ง, phak chi farang).
+- Dầu ô liu nguyên chất (น้ำมันมะกอกเอ็กซ์ตร้าเวอร์จิ้น): quầy dầu ăn của Villa Market hoặc Gourmet Market.
+
+**Pháp (Dordogne)**
+- Phi lê cá tuyết, cá vược hoặc cá tráp biển: quầy cá, hoặc quầy hải sản tươi (rayon marée) của Leclerc, Carrefour hoặc Intermarché. Thay thế: cá minh thái đen (lieu noir) hoặc cá colin.
+- Củ thì là Ý: quầy rau củ quả, hoặc chợ địa phương vào mùa thu và đông. Thay thế: cuống cần tây.
+- Bí xanh (courgette): quầy rau củ quả.
+- Chanh vàng: quầy rau củ quả.
+- Thì là tươi hoặc ngải Pháp tươi: khu rau thơm tươi hoặc chợ địa phương. Thay thế: mùi tây lá dẹt tươi.
+- Dầu ô liu nguyên chất: quầy dầu ăn trong khu thực phẩm khô (rayon épicerie).

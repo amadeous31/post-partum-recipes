@@ -4,6 +4,7 @@ cuisine: chinese
 native_name: 黑豆小米红枣粥
 title_en: Black Bean, Millet and Red Date Porridge
 title_fr: Bouillie de haricots noirs, millet et jujubes
+title_vi: Cháo đậu đen, kê và táo đỏ
 tags: [porridge, vegetarian, iron-rich, digestion]
 prep_minutes: 15
 cook_minutes: 50
@@ -120,3 +121,55 @@ Dans la tradition chinoise, les haricots noirs sont mangés pour nourrir les rei
 - Haricots noirs secs : rayon épicerie, ou rayon des légumes secs de Carrefour, Leclerc ou Intermarché. Versions bio au rayon bio.
 - Millet en grains : rayon bio ou rayon épicerie de Carrefour ou Leclerc. Substitut : flocons d'avoine, au rayon petit-déjeuner.
 - Jujubes séchés (dattes chinoises) : épicerie asiatique à Périgueux ou Bergerac, ou en ligne. Substitut : 4 dattes séchées dénoyautées, du rayon fruits secs.
+
+## VI
+
+### Tóm tắt
+Cháo đặc và sánh, nấu từ đậu đen, kê vàng và táo đỏ. Táo đỏ làm cháo có vị ngọt tự nhiên nên không cần thêm đường. Món này hợp để ăn sáng hoặc ăn xế.
+
+### Vì sao tốt cho mẹ sau sinh
+Theo y học cổ truyền, đậu đen giúp bổ thận và bổ huyết, đồng thời là nguồn sắt và khoáng chất tốt. Kê là loại ngũ cốc mềm, dễ tiêu. Táo đỏ thêm vị ngọt và tính ấm. Cháo nóng cũng là cách đơn giản để mẹ uống thêm nước giữa các lần cho con bú.
+
+### Nguyên liệu
+- 80 g đậu đen, ngâm qua đêm (ít nhất 8 tiếng) rồi vớt ra
+- 60 g kê vàng đã bóc vỏ (hoặc yến mạch cán dẹt)
+- 6 quả táo đỏ khô, bỏ hạt và chẻ đôi
+- 1,5 lít nước, thêm nước để pha loãng
+
+### Dụng cụ
+- Nồi nặng đáy có nắp (3 lít), để cháo không bị dính đáy
+- Muôi gỗ
+- Rây lọc
+- Tô lớn, để ngâm đậu qua đêm
+- Muôi múc
+- Bát ăn
+
+### Cách làm
+1. Tối hôm trước, cho đậu đen vào tô lớn, đổ nước lạnh ngập đậu. Để ngâm qua đêm.
+2. Vớt đậu ra và rửa lại dưới vòi nước lạnh.
+3. Cho kê vào rây, rửa dưới nước lạnh rồi để ráo.
+4. Cho đậu và 1,5 lít nước vào nồi. Đun sôi với lửa vừa to.
+5. Vặn nhỏ lửa, đậy nắp, hầm 30 phút cho đến khi đậu bắt đầu mềm.
+6. Cho kê và táo đỏ vào. Khuấy đều.
+7. Hầm lửa nhỏ, để nắp hé, khoảng 15 đến 20 phút. Cứ vài phút lại khuấy một lần để cháo không cháy đáy.
+8. Khi đậu đã mềm và cháo đặc, sánh, nếm thử.
+9. Nếu cháo quá đặc, thêm một chút nước sôi rồi khuấy đều.
+10. Múc ra bát và ăn khi còn ấm.
+
+### Mẹo
+- Ngâm đậu qua đêm giúp rút ngắn thời gian nấu và dễ tiêu hơn. Thời gian ngâm không tính vào thời gian chuẩn bị ở trên.
+- Dùng nồi nặng đáy và lửa nhỏ. Đậu đen dễ bị cháy đáy.
+- Muốn làm nhanh hơn, dùng cùng lượng đậu nhưng hầm 45 phút trước khi cho kê.
+- Bảo quản được 2 ngày trong tủ lạnh. Khi hâm lại, thêm một chút nước sôi.
+
+### Mua ở đâu
+**Bangkok**
+- Đậu đen khô (ถั่วดำ, thua dam): quầy đồ khô ở Tops hoặc Villa Market, hoặc sạp đồ khô ở chợ tươi (talat sot).
+- Kê vàng đã bóc vỏ (ข้าวฟ่างเหลือง, khao fang lueang): cửa hàng đồ khô ở Yaowarat, hoặc Gourmet Market. Nếu không có, dùng yến mạch cán dẹt.
+- Yến mạch cán dẹt (ข้าวโอ๊ต, khao o): quầy bữa sáng ở Tops, Lotus's hoặc Villa Market.
+- Táo đỏ khô (พุทราจีนแห้ง, phutsa chin haeng): cửa hàng thuốc bắc ở Yaowarat, hoặc quầy đồ khô ở Tops.
+
+**Pháp (Dordogne)**
+- Đậu đen khô (haricots noirs secs): quầy épicerie, hoặc quầy légumes secs ở Carrefour, Leclerc hay Intermarché. Loại hữu cơ ở quầy bio.
+- Kê hạt (millet en grains): quầy bio hoặc quầy épicerie ở Carrefour hay Leclerc. Thay thế: yến mạch cán dẹt (flocons d'avoine), ở quầy bữa sáng (rayon petit-déjeuner).
+- Táo đỏ khô (jujubes séchés, dattes chinoises): cửa hàng châu Á ở Périgueux hoặc Bergerac, hoặc mua online. Thay thế: 4 quả chà là khô đã bỏ hạt, ở quầy trái cây khô (rayon fruits secs).

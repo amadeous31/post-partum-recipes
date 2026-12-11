@@ -4,6 +4,7 @@ cuisine: greek
 native_name: Φασολάδα
 title_en: Light Greek white bean and herb stew (fasolada)
 title_fr: Ragoût léger de haricots blancs aux herbes (fasolada)
+title_vi: Món hầm đậu trắng nhẹ với rau thơm (fasolada)
 tags: [stew, vegetarian, iron-rich, warming, recovery, digestion]
 prep_minutes: 15
 cook_minutes: 35
@@ -143,3 +144,66 @@ Les haricots apportent des protéines végétales, des fibres et du fer, et ils 
 - Thym frais : étal d'aromates du marché, ou rayon fines herbes. Substitut : thym séché (rayon épices).
 - Persil plat : rayon fines herbes ou marché local. Substitut : aneth frais.
 - Feuille de laurier : rayon épices.
+
+## VI
+
+### Tóm tắt
+Đậu cannellini được hầm liu riu cùng hành tây, cần tây, cà rốt, cà chua và húng tây trong nước dùng nhạt cho đến khi sánh mịn. Món hầm nhẹ và thơm này được hoàn thiện bằng mùi tây và một thìa dầu ô liu rưới lên trên.
+
+### Vì sao tốt cho mẹ sau sinh
+Đậu cung cấp đạm thực vật, chất xơ và sắt, nên món hầm no bụng mà không có nhiều chất béo. Chất xơ giúp đại tiện mềm và đều đặn. Húng tây và mùi tây cho hương vị mà không cần nhiều muối, còn dầu ô liu cho chất béo lành mạnh để có năng lượng.
+
+### Nguyên liệu
+- 1 hộp (400 g) đậu cannellini hoặc đậu navy, để ráo (khoảng 250 g đậu đã nấu chín)
+- 1 củ hành tây vàng, thái hạt lựu (khoảng 120 g)
+- 1 cây cần tây, thái hạt lựu (khoảng 60 g)
+- 1 củ cà rốt, thái hạt lựu (khoảng 80 g)
+- 1 quả cà chua chín, thái hạt lựu (khoảng 120 g)
+- 1 thìa cà phê lá húng tây tươi (hoặc ½ thìa cà phê húng tây khô)
+- 1 lá nguyệt quế
+- 600 ml nước dùng rau củ hoặc gà loãng, nóng
+- 2 thìa canh mùi tây lá phẳng, thái nhỏ
+- 1 thìa canh dầu ô liu nguyên chất (15 ml), đong đúng lượng
+- Một nhúm muối nhỏ và tiêu đen
+
+### Dụng cụ
+- Nồi vừa có nắp (3 lít)
+- Rây lọc
+- Thớt và dao sắc
+- Đồ nghiền khoai tây
+- Thìa gỗ và môi
+- Thìa đong
+
+### Cách làm
+1. Cho đậu vào rây và rửa dưới vòi nước lạnh. Để ráo kỹ.
+2. Cho hành tây, cần tây, cà rốt và cà chua vào nồi cùng 100 ml nước dùng.
+3. Đậy nắp và nấu trên lửa vừa nhỏ trong 8 phút, cho rau mềm.
+4. Cho đậu, húng tây, lá nguyệt quế và phần nước dùng còn lại (500 ml) vào.
+5. Đun sôi nhẹ và nấu không đậy nắp trong 15 phút.
+6. Vớt lá nguyệt quế ra.
+7. Dùng đồ nghiền ép khoảng một phần ba số đậu vào thành nồi, cho đến khi món hầm sánh mịn.
+8. Thêm một nhúm muối và tiêu đen, rồi đun liu riu thêm 5 phút.
+9. Tắt bếp, khuấy mùi tây vào, rồi múc ra bát. Rưới dầu ô liu lên món hầm và ăn nóng.
+
+### Mẹo
+- Nếu dùng đậu khô thay thế, ngâm 200 g qua đêm, để ráo, rồi đun trong nước mới 60 đến 70 phút cho đến khi mềm. Cần khoảng 250 g đậu đã nấu chín.
+- Nếu món hầm quá đặc, thêm một chút nước dùng nóng hoặc nước lọc.
+- Bỏ muối nếu nước dùng đã mặn.
+- Để được 3 ngày trong tủ lạnh. Hâm nhẹ và thêm một chút nước.
+
+### Mua ở đâu
+**Bangkok**
+- Đậu cannellini hoặc đậu navy đóng hộp (ถั่วขาวกระป๋อง, thua khao kraphong): quầy đồ hộp của Villa Market, Gourmet Market hoặc Tops. Đậu khô: quầy thực phẩm khô của Tops. Có thể thay bằng đậu trắng bất kỳ.
+- Cần tây (ขึ้นฉ่าย, khuen chai): chợ tươi hoặc quầy rau của Tops.
+- Cà chua chín (มะเขือเทศ, ma kheua thet): chợ tươi.
+- Húng tây tươi (ไทม์, thaim): rau thơm tươi của Gourmet Market hoặc Villa Market. Có thể thay bằng húng tây khô.
+- Mùi tây lá phẳng (ผักชีฝรั่ง, phak chi farang): Gourmet Market hoặc Villa Market. Có thể thay bằng ít thì là tươi (ผักชีลาว, phak chi lao).
+- Lá nguyệt quế (ใบเบย์, bai bay): quầy gia vị của Gourmet Market.
+
+**Pháp (Dordogne)**
+- Đậu trắng đóng hộp (cannellini hoặc lingots): khu rau đóng hộp ở Leclerc, Carrefour hoặc Intermarché. Đậu khô: quầy rau khô (légumes secs).
+- Cần tây cây: quầy rau củ quả.
+- Cà chua: quầy rau củ quả, hoặc chợ địa phương.
+- Húng tây tươi: sạp thảo mộc ở chợ, hoặc quầy rau thơm tươi. Có thể thay bằng húng tây khô (quầy gia vị).
+- Mùi tây lá phẳng: quầy rau thơm tươi hoặc chợ địa phương. Có thể thay bằng thì là tươi.
+- Lá nguyệt quế: quầy gia vị.

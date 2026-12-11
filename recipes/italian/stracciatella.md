@@ -4,6 +4,7 @@ cuisine: italian
 native_name: Stracciatella alla romana
 title_en: Roman Egg-Drop and Spinach Broth
 title_fr: Stracciatella à la romaine, bouillon d'œufs et épinards
+title_vi: Canh trứng rau bina kiểu La Mã (stracciatella alla romana)
 tags: [soup, egg, warming, iron-rich, recovery]
 prep_minutes: 5
 cook_minutes: 10
@@ -139,3 +140,63 @@ Un bouillon chaud et léger, doux pour l'estomac pendant les premiers jours apr�
 - Parmigiano-Reggiano : rayon crèmerie-fromages (Leclerc, Intermarché, Super U). Substitut : Comté affiné 18 mois ou Grana Padano.
 - Muscade moulue : rayon épices (Leclerc, Carrefour). Substitut : on peut l'omettre.
 - Bouillon de volaille ou de légumes peu salé : rayon conserves, en brique.
+
+## VI
+
+### Tóm tắt
+Một món nước dùng nhẹ và ấm với rau bina non, sợi trứng mịn và một chút phô mai Parmigiano-Reggiano, thơm nhẹ nhờ một nhúm nhục đậu khấu. Món nấu khoảng 15 phút.
+
+### Vì sao tốt cho mẹ sau sinh
+Nước dùng ấm và nhẹ dễ chịu cho dạ dày trong những ngày đầu sau sinh, khi thường ăn ít ngon miệng. Trứng cung cấp đạm đầy đủ và choline, rau bina cho sắt và folate, còn Parmigiano cho canxi. Đun nhỏ lửa giữ cho món canh được nhẹ nhàng.
+
+### Nguyên liệu
+- 800 ml nước dùng gà hoặc rau ít muối
+- 80 g rau bina non, rửa sạch
+- 2 quả trứng gà to
+- 25 g phô mai Parmigiano-Reggiano, bào thật mịn
+- Một nhúm nhục đậu khấu xay (dưới 1 g)
+- Một nhúm muối mịn nhỏ
+- Một nhúm tiêu đen nhỏ
+- 5 ml dầu ô liu ép lạnh nguyên chất, để rưới khi ăn
+
+### Dụng cụ
+- Nồi vừa có nắp (2 lít)
+- Bát nhỏ (khoảng 500 ml)
+- Nĩa hoặc phới đánh nhỏ
+- Môi
+- Dụng cụ bào mịn
+- Hai bát súp ấm
+
+### Cách làm
+1. Đổ nước dùng vào nồi và đun trên lửa vừa cho đến khi nổi bọt nhỏ ở mép, khoảng 5 phút.
+2. Trong lúc nước dùng nóng lên, rửa rau bina và thái sơ.
+3. Cho rau bina vào nước dùng, nấu 1 đến 2 phút cho đến khi héo.
+4. Hạ lửa để nước dùng chỉ rung nhẹ, không sôi mạnh.
+5. Đập trứng vào bát nhỏ và đánh tan bằng nĩa.
+6. Cho phô mai bào, nhục đậu khấu, một nhúm muối và một nhúm tiêu vào trứng, trộn đều.
+7. Từ từ đổ hỗn hợp trứng vào nước dùng thành dòng mỏng.
+8. Khuấy nhẹ bằng nĩa khoảng 30 giây, cho đến khi trứng thành sợi mịn.
+9. Tắt bếp và để canh nghỉ 1 phút.
+10. Nếm, chỉ thêm muối nếu cần.
+11. Múc ra hai bát ấm và rưới 2,5 ml dầu ô liu vào mỗi bát.
+
+### Mẹo
+- Không đun sôi mạnh, nếu không trứng sẽ bị dai.
+- Để thừa trong tủ lạnh tối đa 1 ngày. Hâm nhẹ, không đun sôi; nếu canh bị đặc, thêm một chút nước dùng.
+- Cải cầu vồng thái nhỏ có thể thay cho rau bina.
+- Ở La Mã, món này thường ăn kèm một lát bánh mì nướng.
+
+### Mua ở đâu
+**Bangkok**
+- Rau bina non: quầy rau tươi của Gourmet Market hoặc Villa Market; cũng có ở Tops và Lotus's.
+- Trứng (ไข่ไก่, khai kai): quầy trứng của Tops hoặc Lotus's, hoặc người bán trứng ở chợ tươi. Villa Market thường có trứng gà thả vườn.
+- Parmigiano-Reggiano: quầy phô mai của Villa Market hoặc Gourmet Market. Có thể thay bằng Grana Padano ở cùng quầy.
+- Nhục đậu khấu xay (จันทน์เทศ, chan thet): quầy gia vị của Tops, Villa Market hoặc Gourmet Market.
+- Nước dùng gà hoặc rau ít muối: hộp giấy ở quầy súp của Tops, Gourmet Market hoặc Villa Market.
+
+**Pháp (Dordogne)**
+- Rau bina non (épinards pousses, tươi): quầy rau củ quả. Rau bina đông lạnh (rayon surgelés) cũng dùng được: rã đông và vắt bớt nước.
+- Trứng: quầy trứng, chợ địa phương, hoặc trứng tươi ở quầy bán lẻ của trang trại.
+- Parmigiano-Reggiano: quầy phô mai (rayon crèmerie-fromages) của Leclerc, Intermarché hoặc Super U. Có thể thay bằng Comté ủ 18 tháng hoặc Grana Padano.
+- Nhục đậu khấu xay (noix de muscade moulue): quầy gia vị của Leclerc hoặc Carrefour. Có thể bỏ qua.
+- Nước dùng gà hoặc rau ít muối: hộp giấy ở quầy đồ hộp.

@@ -4,6 +4,7 @@ cuisine: italian
 native_name: Pollo alla cacciatora bianco
 title_en: Light Herb-Braised Chicken with Peppers and Mushrooms
 title_fr: Poulet cacciatora blanc, mijoté aux herbes, poivrons et champignons
+title_vi: Gà hầm trắng kiểu thợ săn với thảo mộc, ớt chuông và nấm (pollo alla cacciatora bianco)
 tags: [main, chicken, meat, warming, recovery]
 prep_minutes: 15
 cook_minutes: 35
@@ -164,3 +165,76 @@ Le poulet maigre apporte des protéines pour la récupération et la force de to
 - Citron : rayon fruits et légumes.
 - Bouillon de volaille peu salé : rayon conserves, en brique.
 - Huile d'olive vierge extra pressée à froid : rayon épicerie, ou marché local.
+
+## VI
+
+### Tóm tắt
+Thịt gà bỏ da được hầm nhẹ với tỏi, hương thảo, cây xô thơm, ớt chuông đỏ và vàng, cùng nấm trong nước dùng loãng, vắt thêm chút chanh. Món không có cà chua và rượu vang nên nước sốt thanh và nhẹ. Món nấu khoảng 50 phút.
+
+### Vì sao tốt cho mẹ sau sinh
+Thịt gà nạc cung cấp đạm để hồi phục và có sức khỏe hằng ngày. Ớt chuông giàu vitamin C, giúp cơ thể hấp thu sắt từ thịt gà và rau. Nấm cung cấp vitamin nhóm B để có năng lượng. Hương thảo và xô thơm cho hương vị mà không cần thêm muối.
+
+### Nguyên liệu
+- 600 g đùi gà phi lê bỏ da, cắt miếng lớn
+- 15 ml dầu ô liu ép lạnh nguyên chất
+- 2 tép tỏi, thái lát
+- 1 nhánh hương thảo tươi, lấy lá thái nhỏ (khoảng 1 thìa cà phê)
+- 4 lá xô thơm tươi, thái nhỏ
+- 1 quả ớt chuông đỏ, thái lát (khoảng 150 g)
+- 1 quả ớt chuông vàng, thái lát (khoảng 150 g)
+- 150 g nấm cremini hoặc nấm mỡ, chia tư
+- 250 ml nước dùng gà loãng, thêm chút nữa nếu cần
+- 6 quả ô liu xanh, bỏ hạt và rửa sạch
+- 15 ml nước cốt chanh tươi (khoảng 1 thìa canh)
+- Một nhúm muối mịn nhỏ
+- Một nhúm tiêu đen nhỏ
+
+### Dụng cụ
+- Chảo rán lớn có nắp (28 cm)
+- Thớt và dao sắc
+- Giấy thấm dầu
+- Thìa gỗ
+- Kẹp gắp
+- Đĩa để đựng gà
+- Thìa đong
+- Ba đĩa ấm
+
+### Cách làm
+1. Lau khô các miếng gà bằng giấy thấm dầu.
+2. Đun dầu ô liu trong chảo trên lửa vừa trong 1 phút.
+3. Xếp gà thành một lớp và áp chảo 2 đến 3 phút, lật một lần, cho đến khi vàng nhạt.
+4. Vớt gà sang đĩa.
+5. Cho tỏi, hương thảo và xô thơm vào chảo, đảo 1 phút.
+6. Cho ớt chuông và nấm vào, xào 3 phút.
+7. Cho gà và nước chảy ra vào lại chảo, rồi đổ nước dùng vào.
+8. Đun sôi liu riu, đậy nắp và hầm lửa nhỏ 25 phút.
+9. Cắt thử một miếng để kiểm tra gà đã chín kỹ, bên trong không còn hồng.
+10. Cho ô liu và nước cốt chanh vào, đảo đều.
+11. Nếm, thêm một nhúm muối và tiêu nhỏ, rồi múc ra ba đĩa ấm.
+
+### Mẹo
+- Nếu nước sốt bị cạn nhiều, thêm một chút nước dùng.
+- Có thể dùng đùi gà còn xương; thêm 10 phút nấu.
+- Để được 2 ngày trong tủ lạnh. Khi hâm nóng, thêm một chút nước dùng.
+- Ăn kèm cơm gạo thơm hấp hoặc cơm gạo lứt, hoặc một lát bánh mì để chấm nước sốt.
+
+### Mua ở đâu
+**Bangkok**
+- Đùi gà phi lê bỏ da (ไก่, kai): quầy thịt gà tươi của Tops, Lotus's hoặc Villa Market; hoặc quầy gà ở chợ tươi.
+- Hương thảo và xô thơm tươi: quầy rau thơm của Gourmet Market hoặc Villa Market. Có thể thay bằng hương thảo khô và xô thơm khô ở quầy gia vị (dùng khoảng 1/3 lượng).
+- Ớt chuông đỏ và vàng (พริกหวาน, phrik wan): Gourmet Market, Villa Market hoặc Tops. Ớt ngọt Thái ở chợ tươi cũng dùng được.
+- Nấm cremini hoặc nấm mỡ (เห็ด, het): Gourmet Market hoặc Villa Market. Có thể thay bằng nấm mỡ tươi ở chợ tươi.
+- Ô liu xanh bỏ hạt: quầy ô liu của Villa Market hoặc Gourmet Market.
+- Chanh vàng (เลมอน): Tops hoặc Lotus's. Có thể thay bằng chanh ta (มะนาว, manao) ở chợ tươi.
+- Nước dùng gà ít muối: hộp giấy ở quầy súp của Tops, Gourmet Market hoặc Villa Market.
+- Dầu ô liu ép lạnh nguyên chất: Villa Market hoặc Gourmet Market.
+
+**Pháp (Dordogne)**
+- Đùi gà phi lê bỏ da: quầy gia cầm tự chọn hoặc quầy thịt (boucherie). Có thể thay bằng đùi gà còn xương, bỏ da (thêm 10 phút nấu).
+- Ớt chuông đỏ và vàng: quầy rau củ quả.
+- Nấm cremini: quầy rau củ quả, hoặc chợ địa phương.
+- Hương thảo và xô thơm tươi: khay thảo mộc tươi ở quầy rau củ quả. Có thể thay bằng hương thảo và xô thơm khô (quầy gia vị), khoảng một phần ba lượng.
+- Ô liu xanh bỏ hạt: quầy apéritif của khu thực phẩm khô. Có thể thay bằng ô liu xanh ngâm nước muối, rửa sạch.
+- Chanh vàng: quầy rau củ quả.
+- Nước dùng gà ít muối: hộp giấy ở quầy đồ hộp.
+- Dầu ô liu ép lạnh nguyên chất: quầy thực phẩm khô, hoặc chợ địa phương.

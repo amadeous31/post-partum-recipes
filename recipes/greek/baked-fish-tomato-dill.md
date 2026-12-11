@@ -4,6 +4,7 @@ cuisine: greek
 native_name: Ψάρι φούρνου με ντοματίνια, ελιές και άνηθο
 title_en: Baked fish with cherry tomatoes, olives and dill
 title_fr: Poisson au four aux tomates cerises, olives et aneth
+title_vi: Cá nướng cà chua bi, ô liu và thì là
 tags: [main, fish, milk-supply, recovery]
 prep_minutes: 15
 cook_minutes: 18
@@ -132,3 +133,61 @@ Le poisson apporte des protéines, des oméga-3 et de la vitamine D, utiles apr�
 - Olives Kalamata : rayon épicerie (apéritifs). Substitut : olives noires dénoyautées.
 - Aneth frais : rayon fines herbes ou marché local. Substitut : aneth séché (rayon épices).
 - Huile d'olive vierge extra : rayon épicerie, huiles.
+
+## VI
+
+### Tóm tắt
+Phi lê cá được nướng trên một lớp cà chua bi bổ đôi và tỏi, cùng vài quả ô liu đã rửa sạch và ít dầu ô liu. Cuối cùng rắc thì là tươi lên trên cá.
+
+### Vì sao tốt cho mẹ sau sinh
+Cá cung cấp đạm, axit béo omega-3 và vitamin D, rất có ích sau khi sinh. Thì là là loại rau thơm được dùng lâu đời trong bếp gia đình, với mong muốn giúp sữa về nhiều hơn và giảm đầy hơi. Cà chua nấu chín cho lycopene, một chất chống oxy hóa tự nhiên.
+
+### Nguyên liệu
+- 3 phi lê cá, mỗi miếng khoảng 130 g (cá vược (sea bass), cá hồi hoặc cá hồng)
+- 250 g cà chua bi, bổ đôi
+- 2 tép tỏi, giã dập
+- 6 quả ô liu Kalamata (khoảng 30 g), bỏ hạt
+- 2 thìa canh thì là tươi, thái nhỏ
+- 1 thìa canh dầu ô liu nguyên chất (15 ml), đong đúng lượng
+- Một nhúm muối nhỏ và tiêu đen
+
+### Dụng cụ
+- Khay nướng khoảng 25 × 20 cm (bằng thủy tinh hoặc gốm)
+- Lò nướng
+- Thớt và dao sắc
+- Rây (để rửa ô liu)
+- Thìa đong
+- Xẻng lật cá (fish slice) hoặc dụng cụ kẹp
+- Bát nhỏ
+
+### Cách làm
+1. Làm nóng lò đến 190 °C.
+2. Rửa ô liu dưới vòi nước lạnh trong rây, để ráo, rồi bổ đôi từng quả.
+3. Rải cà chua bi bổ đôi và tỏi giã dập lên đáy khay nướng.
+4. Xếp phi lê cá lên trên cà chua.
+5. Rưới dầu ô liu lên cá, rồi rắc một chút muối và tiêu đen.
+6. Rải ô liu đã bổ đôi lên cá.
+7. Nướng trong 15 phút, cho đến khi cá đục và tách dễ dàng bằng nĩa. Nếu phi lê dày thì nướng thêm 3 phút.
+8. Lấy khay ra khỏi lò và rắc thì là thái nhỏ lên cá.
+9. Ăn nóng, múc nước cà chua chan lên từng phần, ăn kèm cơm trắng hấp.
+
+### Mẹo
+- Cá chín khi chuyển sang màu đục. Nấu quá lâu sẽ bị khô.
+- Rửa ô liu sẽ bớt mặn. Nếu ô liu quá mặn thì không cần thêm muối.
+- Nhờ người bán cá cắt phi lê khoảng 130 g mỗi miếng.
+- Thức ăn thừa để được 1 ngày trong tủ lạnh. Hâm nhẹ trong bát có nắp.
+
+### Mua ở đâu
+**Bangkok**
+- Phi lê cá vược (ปลากะพง, pla kapong): quầy cá ở chợ tươi, hoặc quầy cá của Gourmet Market hay Tops. Có thể thay bằng phi lê cá hồi (ปลาแซลมอน, pla salmon) hoặc cá hồng (ปลากะพงแดง, pla kapong daeng).
+- Cà chua bi (มะเขือเทศเชอร์รี่, ma kheua thet cherry): quầy rau củ của Gourmet Market hoặc Villa Market. Có thể thay bằng cà chua nhỏ chín ở chợ tươi.
+- Ô liu Kalamata (มะกอกคาลามาตา, ma kok Kalamata): quầy ô liu hoặc quầy đồ nguội của Villa Market hoặc Gourmet Market. Có thể thay bằng ô liu đen bỏ hạt bất kỳ.
+- Thì là tươi (ผักชีลาว, phak chi lao): sạp rau thơm ở chợ tươi, hoặc rau thơm tươi của Gourmet Market. Có thể thay bằng ít thì là khô.
+- Dầu ô liu nguyên chất (น้ำมันมะกอกเอ็กซ์ตร้าเวอร์จิ้น): quầy dầu ăn của Villa Market hoặc Gourmet Market.
+
+**Pháp (Dordogne)**
+- Phi lê cá vược, cá hồi hoặc cá tráp biển: người bán cá, hoặc quầy cá tươi (rayon marée) của Leclerc, Carrefour hoặc Intermarché. Có thể thay bằng cá tuyết nếu không có cá vược hay cá tráp.
+- Cà chua bi: quầy rau củ quả. Có thể thay bằng cà chua tròn nhỏ, bổ đôi.
+- Ô liu Kalamata: quầy thực phẩm khô, khu đồ khai vị (apéritif). Có thể thay bằng ô liu đen bỏ hạt.
+- Thì là tươi: quầy rau thơm tươi hoặc chợ địa phương. Có thể thay bằng thì là khô (quầy gia vị).
+- Dầu ô liu nguyên chất: quầy dầu của khu thực phẩm khô.

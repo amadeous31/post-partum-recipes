@@ -4,6 +4,7 @@ cuisine: greek
 native_name: Κοτόπουλο λεμονάτο με γλυκοπατάτα και σέσκουλα
 title_en: Lemon-herb poached chicken with roasted sweet potato and Swiss chard
 title_fr: Poulet poché au citron et aux herbes, patate douce rôtie et blettes
+title_vi: Gà luộc chanh thảo mộc, khoai lang nướng và cải cầu vồng
 tags: [main, chicken, meat, iron-rich, recovery, carbs]
 prep_minutes: 15
 cook_minutes: 40
@@ -148,3 +149,69 @@ Le poulet apporte des protéines maigres pour la récupération et une énergie 
 - Citron : rayon fruits et légumes.
 - Origan séché : rayon épices. Substitut : thym séché.
 - Huile d'olive vierge extra : rayon épicerie, huiles.
+
+## VI
+
+### Tóm tắt
+Ức gà bỏ da được luộc nhẹ trong nước có chanh, tỏi và oregano. Món ăn kèm khoai lang nướng thành miếng dày và cải cầu vồng xào với dầu ô liu và chanh.
+
+### Vì sao tốt cho mẹ sau sinh
+Ức gà là đạm nạc, giúp cơ thể hồi phục và có năng lượng đều khi cho con bú. Cải cầu vồng cung cấp sắt, magie, kali và vitamin K. Chanh cho vitamin C, giúp cơ thể hấp thu sắt từ cải. Khoai lang cho năng lượng từ từ và ổn định.
+
+### Nguyên liệu
+- 2 ức gà bỏ da (khoảng 400 g tổng cộng)
+- 1 lít nước, để luộc
+- 1 quả chanh vàng: một nửa cắt lát mỏng, một nửa vắt lấy nước (khoảng 30 ml)
+- 2 tép tỏi, giã dập
+- 1 thìa cà phê oregano khô
+- 1 củ khoai lang cỡ vừa (khoảng 300 g), cắt múi cau dày
+- 2 thìa canh dầu ô liu nguyên chất (30 ml), chia làm hai phần: 1 thìa canh cho khoai lang, 1 thìa canh cho cải
+- 200 g cải cầu vồng, thái nhỏ cả lá và cuống
+- Muối và tiêu đen
+
+### Dụng cụ
+- Chảo sâu lòng hoặc nồi cỡ lớn (28 cm), có nắp
+- Chảo vừa có nắp (để nấu cải)
+- Khay nướng và giấy nến nướng bánh
+- Lò nướng
+- Thớt và dao sắc
+- Dụng cụ vắt chanh
+- Thìa đong
+- Thìa có lỗ hoặc kẹp gắp
+- Đĩa và giấy bạc (lá nhôm)
+- Nhiệt kế thực phẩm (không bắt buộc)
+
+### Cách làm
+1. Làm nóng lò đến 200 °C và lót khay nướng bằng giấy nến.
+2. Cho khoai lang vào khay, thêm 1 thìa canh dầu ô liu, một chút muối và tiêu, rồi đảo đều bằng tay.
+3. Xếp khoai thành một lớp và nướng 30 đến 35 phút, lật một lần, cho đến khi mềm và vàng ở mép.
+4. Trong lúc đó, đổ 1 lít nước vào chảo lớn. Thêm lát chanh, tỏi, oregano và một chút muối. Đun sôi rồi hạ lửa.
+5. Giữ nước ở mức sôi rất nhẹ, chỉ có bọt nhỏ. Cho ức gà vào, đậy nắp và luộc 15 đến 18 phút.
+6. Cắt phần dày nhất của một ức gà. Thịt phải trắng đều và nước chảy ra trong.
+7. Vớt gà ra đĩa, đậy lỏng bằng giấy bạc và để nghỉ 5 phút.
+8. Cho cải thái nhỏ và 30 ml nước vào chảo vừa. Đậy nắp và nấu 3 đến 4 phút, cho đến khi cải héo.
+9. Tắt bếp dưới chảo cải. Khuấy vào 1 thìa canh dầu ô liu còn lại và nước của nửa quả chanh. Thêm tiêu và một chút muối rất ít.
+10. Thái gà, ăn kèm khoai lang và cải, rồi múc một ít nước luộc gà còn ấm rưới lên gà.
+
+### Mẹo
+- Luộc nhẹ, đừng đun sôi mạnh. Sôi mạnh sẽ làm gà khô và dai.
+- Giữ lại nước luộc. Có thể dùng làm nước dùng cho món súp nhẹ.
+- Nếu không tìm được cải cầu vồng, dùng rau bina non và chỉ cho vào ở cuối, khoảng 1 phút.
+- Gà đã nấu chín để được 2 ngày trong tủ lạnh.
+
+### Mua ở đâu
+**Bangkok**
+- Ức gà bỏ da (อกไก่ไม่มีหนัง, ok kai mai mi nang): quầy gà tươi ở chợ tươi, hoặc quầy thịt của Tops hay Lotus's.
+- Khoai lang ruột cam (มันเทศ, man thet): chợ tươi, Tops hoặc rau củ của Gourmet Market. Có thể thay bằng khoai tây thường.
+- Cải cầu vồng (ผักชาร์ด, phak chat): rau củ của Gourmet Market hoặc Villa Market. Có thể thay bằng rau dền Thái (ผักขม, phak khom) ở chợ tươi, hoặc rau bina non.
+- Chanh vàng (เลมอน, lemon): Gourmet Market hoặc Villa Market. Có thể thay bằng chanh ta (มะนาว, ma nao).
+- Oregano khô (ออริกาโนแห้ง, or-ri-ga-no haeng): quầy gia vị của Villa Market hoặc Gourmet Market. Có thể thay bằng húng tây khô.
+- Dầu ô liu nguyên chất (น้ำมันมะกอกเอ็กซ์ตร้าเวอร์จิ้น): quầy dầu của Villa Market hoặc Gourmet Market.
+
+**Pháp (Dordogne)**
+- Ức gà bỏ da: quầy gia cầm hoặc quầy thịt của Leclerc, Carrefour hoặc Intermarché, hoặc hàng thịt địa phương. Có thể thay bằng đùi gà phi lê bỏ da.
+- Khoai lang: quầy rau củ quả. Có thể thay bằng khoai tây ruột chắc.
+- Cải cầu vồng (blettes): quầy rau củ quả, hoặc chợ địa phương. Có thể thay bằng cuống rau bina (épinards en branches).
+- Chanh vàng: quầy rau củ quả.
+- Oregano khô: quầy gia vị. Có thể thay bằng húng tây khô.
+- Dầu ô liu nguyên chất: khu dầu của quầy thực phẩm khô.

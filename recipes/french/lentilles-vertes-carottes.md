@@ -4,6 +4,7 @@ cuisine: french
 native_name: Lentilles vertes du Puy aux carottes et au thym
 title_en: Green Puy lentils with carrots and thyme
 title_fr: Lentilles vertes du Puy aux carottes et au thym
+title_vi: Đậu lăng xanh Puy nấu cà rốt và húng tây (lentilles vertes du Puy aux carottes et au thym)
 tags: [side, vegetarian, iron-rich, recovery, digestion]
 prep_minutes: 10
 cook_minutes: 30
@@ -144,3 +145,67 @@ Les lentilles apportent du fer végétal, des protéines, du cuivre et du mangan
 - Persil plat : rayon fines herbes ou marché local.
 - Bouillon de volaille ou de légumes (cube ou liquide) : rayon épicerie.
 - Feuille de laurier : rayon épices.
+
+## VI
+
+### Tóm tắt
+Đậu lăng xanh Puy được nấu trong nước dùng nhẹ cùng cà rốt thái hạt lựu, hành khô, tỏi, một lá nguyệt quế và húng tây tươi, cho đến khi mềm nhưng vẫn giữ nguyên hạt. Cuối cùng khuấy thêm dầu ô liu và mùi tây.
+
+### Vì sao tốt cho mẹ sau sinh
+Đậu lăng cung cấp sắt từ thực vật, đạm, đồng và mangan, giúp cơ thể tạo hồng cầu mới. Đậu lăng còn có chất xơ giúp tiêu hóa đều đặn. Cà rốt làm món ăn có vị ngọt tự nhiên, còn húng tây thêm hương vị mà không cần muối.
+
+### Nguyên liệu
+- 200 g đậu lăng xanh Puy, rửa sạch
+- 2 củ cà rốt, thái hạt lựu nhỏ (khoảng 180 g)
+- 2 củ hành khô, băm nhỏ (khoảng 60 g)
+- 1 tép tỏi, đập dập nhẹ
+- 1 lá nguyệt quế
+- 3 nhánh húng tây tươi (hoặc ½ thìa cà phê húng tây khô)
+- 500 ml nước dùng rau hoặc gà loãng
+- 2 thìa canh mùi tây lá dẹt, thái nhỏ
+- 1 thìa canh dầu ô liu nguyên chất (15 ml), đong đúng lượng
+- Muối và tiêu đen
+
+### Dụng cụ
+- Nồi vừa có nắp (2 lít)
+- Rây lọc mịn
+- Thớt và dao sắc
+- Thìa gỗ
+- Muôi và bát ăn
+- Thìa đong
+
+### Cách làm
+1. Rửa đậu lăng bằng nước lạnh trong rây, rồi để ráo. Kiểm tra xem có sỏi nhỏ không.
+2. Cho đậu lăng, cà rốt, hành khô, tỏi và lá nguyệt quế vào nồi.
+3. Đổ nước dùng vào, sao cho ngập đậu lăng khoảng 2 cm.
+4. Thêm nhánh húng tây, đun sôi rồi vặn lửa nhỏ, để sôi liu riu.
+5. Đậy nắp hờ và nấu liu riu trong 25 phút, khuấy một hoặc hai lần. Nếu đậu lăng khô, thêm một ít nước nóng.
+6. Nếm thử một hạt đậu: phải mềm nhưng vẫn giữ được hình dạng.
+7. Lấy lá nguyệt quế và cuống húng tây ra.
+8. Nêm muối và tiêu, rồi khuấy thêm dầu ô liu và mùi tây.
+9. Múc ra bát, ăn khi còn ấm.
+
+### Mẹo
+- Cho muối vào gần cuối khi nấu, vì muối làm đậu lăng mềm chậm.
+- Để được 3 ngày trong tủ lạnh. Khi hâm lại, thêm chút nước.
+- Ăn kèm một ít thịt gà như thực đơn gợi ý.
+- Có thể dùng đậu lăng nâu nếu không có đậu lăng Puy, nhưng đậu sẽ nhừ hơn.
+
+### Mua ở đâu
+**Bangkok**
+- Đậu lăng xanh Puy (ถั่วเลนทิลเขียว, thua lenthin khiao): quầy đồ khô của Gourmet Market hoặc Villa Market. Thay thế: đậu lăng xanh của Tops, hoặc đậu lăng nâu (nhừ hơn).
+- Cà rốt (แครอท, kae-rot): talat sot hoặc Tops.
+- Hành khô (หอมแดง, hom daeng): talat sot. Thay thế: một phần tư củ hành đỏ nhỏ.
+- Húng tây tươi (ไทม์, thaim): rau thơm tươi của Gourmet Market hoặc Villa Market. Thay thế: húng tây khô.
+- Mùi tây lá dẹt (ผักชีฝรั่ง, phak chi farang): Gourmet Market hoặc Villa Market. Thay thế: bỏ qua.
+- Lá nguyệt quế (ใบเบย์, bai bay): quầy gia vị của Gourmet Market.
+- Viên nước dùng rau (ผงซุปผัก, phong sup phak): quầy gia vị của Tops hoặc Lotus's.
+
+**Pháp (Dordogne)**
+- Đậu lăng xanh Puy (AOP): quầy đồ khô « légumes secs » (Leclerc, Carrefour, Intermarché, Super U). Thay thế: đậu lăng xanh thông thường.
+- Cà rốt: quầy rau củ quả.
+- Hành khô: quầy rau củ quả. Thay thế: một củ hành trắng nhỏ.
+- Húng tây tươi: quầy rau thơm ở chợ địa phương, hoặc khu rau thơm tươi. Thay thế: húng tây khô.
+- Mùi tây lá dẹt: khu rau thơm tươi hoặc chợ địa phương.
+- Nước dùng gà hoặc rau (viên hoặc dạng lỏng): quầy thực phẩm khô (rayon épicerie).
+- Lá nguyệt quế: quầy gia vị (rayon épices).

@@ -4,6 +4,7 @@ cuisine: chinese
 native_name: 鲫鱼豆腐汤
 title_en: Crucian Carp and Tofu Soup
 title_fr: Soupe de carassin et de tofu
+title_vi: Canh cá diếc nấu đậu phụ
 tags: [soup, fish, milk-supply, recovery]
 prep_minutes: 40
 cook_minutes: 35
@@ -150,3 +151,70 @@ Selon la tradition, cette soupe aide la mère à reprendre des forces et favoris
 - Baies de goji : rayon bio ou fruits secs.
 - Vin de riz Shaoxing : épicerie asiatique ou en ligne. Substitut : xérès sec.
 - Huile de sésame : rayon produits du monde des supermarchés.
+
+## VI
+
+### Tóm tắt
+Món canh trắng và sánh. Cá diếc nguyên con được rán vàng trước, rồi hầm với đậu phụ, gừng, táo đỏ và kỷ tử cho đến khi nước dùng trắng đục như sữa. Đây là món canh kinh điển trong những tuần sau khi sinh.
+
+### Vì sao tốt cho mẹ sau sinh
+Theo truyền thống, gia đình thường nấu canh này để giúp mẹ lấy lại sức và kích thích sữa về nhiều. Cá cung cấp đạm dễ tiêu, đậu phụ thêm đạm thực vật, còn gừng được cho là có tính ấm. Tác dụng về sữa là quan niệm dân gian, chưa được khoa học chứng minh.
+
+### Nguyên liệu
+- 500 g cá diếc nguyên con, đã cạo vảy và làm sạch (khoảng 1 con)
+- 1/2 thìa cà phê muối, chia làm hai
+- 3 thìa canh dầu ăn trung tính
+- 4 lát gừng tươi
+- 1,6 lít nước sôi (khoảng 7 cốc)
+- 2 thìa canh rượu gạo Thiệu Hưng (hoặc rượu sherry khô)
+- 1/2 thìa cà phê đường
+- 3 quả táo đỏ khô, bỏ hạt và chẻ đôi
+- 1 thìa canh kỷ tử khô
+- 450 g đậu phụ non, cắt lát dày khoảng 1,2 cm
+- 1/2 thìa cà phê tiêu trắng
+- 1/4 thìa cà phê dầu vừng (tùy chọn)
+- 2 cây hành lá, băm nhỏ
+- 1 thìa canh rau mùi băm nhỏ
+
+### Dụng cụ
+- Chảo (wok) có nắp, hoặc chảo sâu lòng có nắp (khoảng 28 cm)
+- Xẻng lật cá, để lật con cá nguyên mà không làm nát
+- Muôi, để múc nước dùng
+- Kéo nhà bếp, để cắt vây cá
+- Bát nhỏ để đựng canh
+
+### Cách làm
+1. Cạo nốt vảy, dùng kéo cắt hết vây và bỏ lớp màng đen bên trong bụng cá.
+2. Lau khô cá, xoa 1/4 thìa cà phê muối lên mỗi mặt rồi để yên 30 phút.
+3. Đun nóng chảo sạch và khô đến khi hơi bốc khói, cho dầu vào, rồi rán gừng với lửa vừa khoảng 1 phút cho đến khi mép gừng vàng. Vớt gừng ra để riêng.
+4. Tăng lửa vừa to, đặt cá vào dầu và rán, không lật, trong 3 đến 5 phút cho đến khi cá vàng.
+5. Lật cá cẩn thận và rán thêm 3 đến 5 phút.
+6. Rót rượu quanh mép chảo, cho nước sôi và gừng vào, rồi đun sôi mạnh 10 phút cho đến khi nước dùng trắng đục.
+7. Cho đường và táo đỏ vào, rồi mở nắp, thêm kỷ tử và đậu phụ.
+8. Đậy nắp, hầm lửa vừa trong 10 phút.
+9. Khuấy nhẹ với tiêu trắng, dầu vừng, hành lá và rau mùi. Nêm thêm muối nếu cần, rồi múc ra ăn.
+
+### Mẹo
+- Cá diếc có rất nhiều xương dăm. Kiểm tra thịt cá kỹ và gỡ hết xương trước khi cho trẻ em hoặc người già ăn.
+- Đậu phụ cứng cũng dùng được và giữ hình tốt hơn.
+- Khuấy nhẹ để cá giữ nguyên hình.
+- Đồ ăn thừa bảo quản trong tủ lạnh tối đa 2 ngày và hâm lại từ từ.
+- Phiên bản nhẹ hơn: để nước dùng trong hơn và ít béo hơn, hấp cá với gừng thay vì rán, rồi hầm với đậu phụ. Nước dùng sẽ trong hơn nhưng ít trắng đục.
+- Nếu khó tìm cá diếc, có thể thay bằng cá rô phi hoặc cá tráp biển. Hai loại này ít xương dăm hơn cá diếc.
+- Nếu ở Pháp không có rượu gạo Shaoxing, dùng rượu sherry khô thay thế.
+
+### Mua ở đâu
+**Bangkok**
+- Cá diếc (carassin): hiếm. Hỏi người bán cá ở chợ tươi để mua một con cá chép nhỏ tươi (ปลาไน, pla nai). Cá lóc (ปลาช่อน, pla chon) hoặc cá rô phi (ปลานิล, pla nin) là lựa chọn thay thế tốt.
+- Đậu phụ non hoặc cứng (เต้าหู้อ่อน, tao hu on / เต้าหู้แข็ง, tao hu khaeng): chợ tươi bất kỳ hoặc Tops.
+- Táo đỏ khô (พุทราจีนแห้ง, phutsa chin haeng) và kỷ tử (เก๋ากี้, kao kao): cửa hàng thuốc bắc ở Yaowarat, hoặc quầy sức khỏe ở Tops.
+- Rượu gạo Shaoxing (Chinese cooking wine): Tops hoặc Villa Market (quầy đồ châu Á), hoặc cửa hàng tạp hóa ở Yaowarat.
+- Dầu vừng (น้ำมันงา, nam man nga): bất kỳ siêu thị nào.
+
+**Pháp (Dordogne)**
+- Cá diếc (carassin): hiếm. Hỏi người bán cá, hoặc quầy cá (rayon poissonnerie) của Leclerc hay Carrefour, để mua một con cá chép (carpe) nhỏ tươi. Thay thế: cá tráp biển (daurade) hoặc cá rô phi (tilapia).
+- Đậu phụ non hoặc cứng: quầy hàng tươi hoặc quầy bio của Carrefour, Leclerc hoặc Intermarché.
+- Táo đỏ khô: cửa hàng châu Á ở Périgueux hoặc Bergerac, hoặc mua online. Thay thế: chà là khô hoặc sung khô.
+- Kỷ tử: quầy bio hoặc quầy trái cây khô.
+- Rượu gạo Shaoxing: cửa hàng châu Á hoặc mua online. Thay thế: rượu sherry khô.
+- Dầu vừng: quầy hàng thế giới (rayon produits du monde) của siêu thị.

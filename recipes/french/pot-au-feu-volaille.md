@@ -4,6 +4,7 @@ cuisine: french
 native_name: Pot-au-feu de volaille
 title_en: Poultry pot-au-feu with leeks, carrots and turnips
 title_fr: Pot-au-feu de volaille aux poireaux, carottes et navets
+title_vi: Gà hầm kiểu pot-au-feu với tỏi tây, cà rốt và củ cải trắng (pot-au-feu de volaille)
 tags: [stew, chicken, meat, warming, recovery]
 prep_minutes: 20
 cook_minutes: 60
@@ -146,3 +147,68 @@ Le bouillon est léger, chaud et facile à boire, ce qui aide à bien s'hydrater
 - Carottes et céleri branche : rayon fruits et légumes.
 - Bouquet garni (thym, laurier, persil) : rayon épices, ou herbes fraîches au marché. Substitut : thym séché et feuille de laurier.
 - Moutarde de Dijon : rayon condiments (épicerie).
+
+## VI
+
+### Tóm tắt
+Thịt gà còn xương được hầm nhỏ lửa trong nước lạnh cùng tỏi tây, cà rốt, củ cải trắng, cần tây và bó gia vị. Nước dùng trong, vàng đẹp được múc ra trước. Sau đó ăn gà và rau củ mềm, chấm một chút mù tạt Dijon.
+
+### Vì sao tốt cho mẹ sau sinh
+Nước dùng nhẹ, ấm và dễ uống, giúp bổ sung nước. Tỏi tây có inulin, một loại chất xơ nuôi các lợi khuẩn trong ruột. Củ cải trắng cung cấp vitamin C, còn gà cho đạm dễ tiêu. Bỏ da gà thì nước dùng vẫn nhẹ.
+
+### Nguyên liệu
+- 800 g đùi hoặc cẳng gà còn xương, có da (bỏ da trước khi ăn)
+- 2 củ tỏi tây, chỉ lấy phần trắng và xanh nhạt, cắt khúc 5 cm
+- 2 củ cà rốt, gọt vỏ, cắt miếng to (khoảng 200 g)
+- 2 củ cải trắng nhỏ, gọt vỏ, bổ tư (khoảng 200 g)
+- 1 cuống cần tây, cắt khúc (khoảng 40 g)
+- 1 bó gia vị: 1 nhánh húng tây, 1 lá nguyệt quế và 3 cọng mùi tây, buộc lại với nhau
+- 6 hạt tiêu đen
+- 1,5 lít nước lạnh
+- 1 thìa cà phê muối hạt thô (khoảng 8 g)
+- Ăn kèm: mù tạt Dijon và bánh mì giòn
+
+### Dụng cụ
+- Nồi lớn có nắp (5 lít)
+- Muôi và thìa có lỗ
+- Thìa lớn hoặc muôi vớt bọt
+- Rây lọc mịn và bình rót
+- Dây buộc bếp (để buộc bó gia vị)
+- Dao nạo vỏ, thớt và dao sắc
+- Đĩa lớn, để sẵn và giữ ấm
+- Bát súp
+
+### Cách làm
+1. Cho miếng gà vào nồi, đổ nước lạnh ngập, rồi thêm muối hạt thô.
+2. Đun từ từ trên lửa vừa cho đến khi sôi, và vớt bọt bằng thìa khi bọt nổi lên.
+3. Cho tỏi tây, cà rốt, củ cải trắng, cần tây, hạt tiêu và bó gia vị vào.
+4. Hạ lửa để nước chỉ sôi lăn tăn. Đậy nắp hờ và hầm trong 45 phút.
+5. Kiểm tra gà: dùng dao chọc vào, nếu mềm là được. Nếu chưa, hầm thêm 10 phút.
+6. Dùng thìa có lỗ vớt gà và rau củ ra đĩa đã làm nóng.
+7. Lột bỏ da gà và bỏ đi.
+8. Lọc nước dùng qua rây vào bình rót, nếm thử và thêm muối nếu cần.
+9. Múc nước dùng ra bát, ăn kèm bánh mì. Sau đó dọn gà và rau củ, rưới một ít nước dùng lên, và để sẵn một thìa mù tạt Dijon bên cạnh.
+
+### Mẹo
+- Giữ nước dùng sôi lăn tăn. Sôi mạnh làm nước dùng đục và thịt bị dai.
+- Nước dùng thừa để được 3 ngày trong tủ lạnh hoặc cấp đông. Vớt bỏ lớp mỡ đông trên mặt.
+- Nếu củ cải trắng có vị hăng, chỉ dùng một củ và thêm một củ cà rốt.
+- Thịt gà thừa có thể xé nhỏ cho vào nước dùng ngày hôm sau.
+
+### Mua ở đâu
+**Bangkok**
+- Đùi hoặc cẳng gà còn xương (สะโพกไก่ / น่องไก่, sa-phok kai / nong kai): sạp gà ở talat sot, hoặc quầy thịt của Tops hoặc Lotus's.
+- Tỏi tây (ลีก, leek): rau củ quả của Gourmet Market hoặc Villa Market. Thay thế: 2 cây hành lá to (ต้นหอมใหญ่), chỉ lấy phần trắng, vị nhẹ hơn.
+- Củ cải trắng (เทอร์นิป, turnip): rau củ quả của Gourmet Market hoặc Villa Market. Thay thế: củ cải trắng Thái (หัวไชเท้า, hua chai tao, daikon) ở talat sot, vị nhẹ hơn và ngọt khi nấu nước dùng.
+- Cà rốt (แครอท, kae-rot): Tops hoặc talat sot.
+- Cần tây (ขึ้นฉ่าย, khuen chai): talat sot hoặc rau củ quả của Tops.
+- Húng tây tươi (ไทม์, thaim) và lá nguyệt quế (ใบเบย์, bai bay): Gourmet Market. Thay thế: húng tây khô.
+- Mù tạt Dijon (มัสตาร์ดดีฌง, mustard Dijon): quầy gia vị ăn kèm của Villa Market hoặc Gourmet Market.
+
+**Pháp (Dordogne)**
+- Đùi hoặc cẳng gà còn xương: quầy gia cầm hoặc quầy thịt của Leclerc, Carrefour hoặc Intermarché. Thay thế: một con gà nguyên con (gà ta hoặc gà trang trại), chặt miếng.
+- Tỏi tây: quầy rau củ quả, hoặc chợ địa phương.
+- Củ cải trắng: quầy rau củ quả (ngọt hơn vào mùa thu và đông). Thay thế: thêm một củ cà rốt.
+- Cà rốt và cần tây (cuống): quầy rau củ quả.
+- Bó gia vị (húng tây, lá nguyệt quế, mùi tây): quầy gia vị, hoặc rau thơm tươi ở chợ. Thay thế: húng tây khô và một lá nguyệt quế.
+- Mù tạt Dijon: quầy gia vị ăn kèm (rayon condiments, khu thực phẩm khô).

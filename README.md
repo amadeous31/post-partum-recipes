@@ -1,7 +1,7 @@
 # Recettes du mois d'or / Golden Month Recipes
 
-Recettes traditionnelles pour l'après-accouchement (chinoises, vietnamiennes, françaises, grecques, italiennes).
-Traditional postpartum "golden month" recipes (Chinese, Vietnamese, French, Greek, Italian).
+Recettes traditionnelles pour l'après-accouchement (chinoises, vietnamiennes, françaises, grecques, italiennes). Site en français (par défaut), anglais et vietnamien (FR / EN / VI).
+Traditional postpartum "golden month" recipes (Chinese, Vietnamese, French, Greek, Italian). The site is in French (default), English and Vietnamese (FR / EN / VI).
 
 ## 👵👴 Le plus simple : un seul fichier / The easiest way: one single file
 
@@ -19,7 +19,7 @@ Après chaque modification des recettes / after changing recipes:
 
 ### Ouvrir le site
 Double-cliquez sur **`Recettes-du-mois-d-or.html`** (un seul fichier), ou sur **`index.html`** (version en plusieurs fichiers). Le site fonctionne hors ligne, sans serveur ni installation.
-Choisissez la langue (FR / EN) et la taille du texte (A / A+ / A++) en haut de la page.
+Choisissez la langue (FR / EN / VI) et la taille du texte (A / A+ / A++) en haut de la page.
 
 ### Ajouter ou modifier une recette
 1. Copiez une fiche existante, par exemple `recipes/vietnamese/ga-rang-gung.md`, dans le bon dossier de cuisine
@@ -28,6 +28,12 @@ Choisissez la langue (FR / EN) et la taille du texte (A / A+ / A++) en haut de l
 3. Lancez `node tools/build.js` (Node.js est nécessaire, uniquement pour cette étape).
    Le script affiche des avertissements si une fiche est incomplète, puis met à jour `assets/data/recipes.js`.
 4. Rouvrez (ou rafraîchissez) `index.html`.
+
+### Langues : FR / EN / VI
+Chaque fiche contient `title_fr`, `title_en`, `title_vi` et trois sections de corps : `## EN`, `## FR` et `## VI` (vietnamien du Nord, avec les sous-titres
+`### Tóm tắt`, `### Vì sao tốt cho mẹ sau sinh`, `### Nguyên liệu`, `### Dụng cụ`, `### Cách làm`, `### Mẹo`, `### Mua ở đâu` ; dans « Mua ở đâu », les blocs `**Bangkok**` et `**Pháp (Dordogne)**`).
+La section `## VI` est facultative pour l'instant : si elle manque, `node tools/build.js` avertit (« missing VI section ») et le site affiche la version anglaise avec une petite note.
+La recherche ignore les accents (y compris le vietnamien, đ = d). Les notes du plan (`assets/data/plan.js`) peuvent aussi avoir `vi: "..."` (sinon l'anglais est utilisé).
 
 ### Ajouter une photo
 1. Mettez une image JPG dans le dossier `images/`, par exemple `images/ga-rang-gung.jpg`.
@@ -42,8 +48,8 @@ L'étiquette `quick` n'existe plus : elle est ignorée.
 
 ### Le plan de 30 jours (`assets/data/plan.js`)
 Le fichier `assets/data/plan.js` se modifie à la main (aucune compilation) : `start` est la date de naissance par défaut (`AAAA-MM-JJ`),
-puis 30 jours, chacun avec `b` (petit-déjeuner), `l` (déjeuner) et `d` (dîner). Un repas est `{ recipe: "id-de-la-recette", en: "note", fr: "note" }`
-ou, sans page de recette, un texte libre `{ en: "...", fr: "..." }`. Si l'identifiant n'existe pas encore, le plan affiche simplement le texte de l'identifiant, sans lien.
+puis 30 jours, chacun avec `b` (petit-déjeuner), `l` (déjeuner) et `d` (dîner). Un repas est `{ recipe: "id-de-la-recette", en: "note", fr: "note", vi: "ghi chú" }`
+ou, sans page de recette, un texte libre `{ en: "...", fr: "...", vi: "..." }`. Si l'identifiant n'existe pas encore, le plan affiche simplement le texte de l'identifiant, sans lien.
 Sur la page « Plan 30 jours », la maman choisit la date de naissance (enregistrée dans le navigateur) ; tout se décale.
 
 ### Photos libres (Wikimedia)
@@ -52,7 +58,7 @@ Sur la page « Plan 30 jours », la maman choisit la date de naissance (enregist
 
 ### Imprimer
 Le bouton « 🖨 Imprimer la recette » (page d'une recette) ouvre un **aperçu avant impression** (`#/print`) : on voit exactement les feuilles A4 qui sortiront de l'imprimante.
-En haut : le grand bouton « Imprimer », puis des choix simples (mémorisés pour la prochaine fois) : **Où acheter** (les deux / France / Bangkok / aucun), **Image du plat** (non / oui), **Taille du texte** (normale 13 pt / grande 16 pt).
+En haut : le grand bouton « Imprimer », puis des choix simples (mémorisés pour la prochaine fois) : **Où acheter** (les deux / France (« Pháp ») / Bangkok / aucun), **Image du plat** (non / oui), **Taille du texte** (normale 13 pt / grande 16 pt).
 On peut aussi imprimer plusieurs recettes d'un coup, avec une page de garde et un sommaire : « Imprimer ces recettes (N) » sur la page d'accueil (liste filtrée), « Imprimer le livre complet », et, dans le plan, « Imprimer les recettes de la semaine » ou « … du plan ».
 Chaque fiche commence sur une nouvelle page, avec cases à cocher pour les ingrédients, étapes numérotées et un cadre « Mes notes » ; les liens et crédits photo ne sont pas imprimés. Une fiche tient sur 1 à 2 pages A4 (la plupart sur 2 avec « Où acheter » ; choisir « Aucun » ou « France » en économise souvent une).
 L'adresse de l'aperçu accepte : `#/print?ids=a,b,c&where=both|fr|bkk|none&img=0|1&big=0|1&title=Mon%20titre`.
@@ -65,7 +71,7 @@ Savoirs traditionnels, pas un avis médical. Suivez les conseils de la sage-femm
 
 ### Open the site
 Double-click **`index.html`**. It works offline, with no server and nothing to install.
-Pick the language (FR / EN) and text size (A / A+ / A++) in the top bar.
+Pick the language (FR / EN / VI) and text size (A / A+ / A++) in the top bar.
 
 ### Add or edit a recipe
 1. Copy an existing file, e.g. `recipes/vietnamese/ga-rang-gung.md`, into the right cuisine folder
@@ -74,6 +80,12 @@ Pick the language (FR / EN) and text size (A / A+ / A++) in the top bar.
 3. Run `node tools/build.js` (Node.js is needed for this step only). It prints warnings for incomplete recipes
    and regenerates `assets/data/recipes.js`.
 4. Reopen or refresh `index.html`.
+
+### Languages: FR / EN / VI
+Each recipe has `title_fr`, `title_en`, `title_vi` and three body sections: `## EN`, `## FR` and `## VI` (Northern Vietnamese, with the subsections
+`### Tóm tắt`, `### Vì sao tốt cho mẹ sau sinh`, `### Nguyên liệu`, `### Dụng cụ`, `### Cách làm`, `### Mẹo`, `### Mua ở đâu`; inside "Mua ở đâu", the blocks `**Bangkok**` and `**Pháp (Dordogne)**`).
+The `## VI` section is optional for now: when it is missing, `node tools/build.js` warns ("missing VI section") and the site shows the English version with a small note.
+Search ignores accents (including Vietnamese, đ = d). Plan notes (`assets/data/plan.js`) can also carry `vi: "..."` (English is used otherwise).
 
 ### Add a photo
 1. Put a JPG in `images/`, e.g. `images/ga-rang-gung.jpg`.
@@ -93,8 +105,8 @@ The `quick` tag no longer exists: it is silently dropped.
 
 ### The 30-day plan (`assets/data/plan.js`)
 Edit `assets/data/plan.js` by hand (no build step): `start` is the default birth date (`YYYY-MM-DD`), followed by 30 days, each with
-`b` (breakfast), `l` (lunch) and `d` (dinner). A meal is `{ recipe: "recipe-id", en: "note", fr: "note" }`, or free text without a recipe page:
-`{ en: "...", fr: "..." }`. If a recipe id does not exist (yet), the plan just shows the id as plain text, without a link.
+`b` (breakfast), `l` (lunch) and `d` (dinner). A meal is `{ recipe: "recipe-id", en: "note", fr: "note", vi: "ghi chú" }`, or free text without a recipe page:
+`{ en: "...", fr: "...", vi: "..." }`. If a recipe id does not exist (yet), the plan just shows the id as plain text, without a link.
 On the "30-day plan" page the mother picks the birth date (saved in the browser); all dates shift.
 
 ### Free photos (Wikimedia)

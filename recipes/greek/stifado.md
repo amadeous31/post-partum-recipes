@@ -4,6 +4,7 @@ cuisine: greek
 native_name: Στιφάδο
 title_en: Beef stifado with pearl onions
 title_fr: Ragoût de bœuf grec aux petits oignons (stifado)
+title_vi: Bò hầm hành tây nhỏ kiểu Hy Lạp (stifado)
 tags: [stew, beef, meat, iron-rich, warming, recovery]
 prep_minutes: 30
 cook_minutes: 120
@@ -159,3 +160,74 @@ Nous n'avons trouvé aucune coutume grecque post-partum pour le stifado ; c'est 
 - Tomates mûres ou tomates concassées en boîte : fruits et légumes ou rayon épicerie.
 - Concentré de tomates : rayon épicerie (conserves).
 - Laurier, piment de la Jamaïque, muscade : rayon épices.
+
+## VI
+
+### Tóm tắt
+Thịt bò được áp chảo cho săn, rồi hầm chậm với hành tây nhỏ, rượu vang đỏ, giấm, cà chua và các gia vị ấm như lá nguyệt quế, hạt tiêu Jamaica và nhục đậu khấu. Hành tây trở nên ngọt và mềm, nước sốt đặc và đậm đà.
+
+### Vì sao tốt cho mẹ sau sinh
+Chúng tôi không tìm thấy phong tục Hy Lạp nào dành cho mẹ sau sinh liên quan đến món stifado. Đây là món ăn hằng ngày của gia đình và cũng dùng trong dịp lễ. Thịt bò cung cấp đạm và sắt, còn hầm lâu làm thịt rất mềm, dễ nhai. Hành tây ngọt và cà chua cho nhiều hương vị mà không cần nhiều muối. Nước sốt đặc, ấm và no bụng. Điều cần lưu ý là rượu vang đỏ: trong nước sốt hầm vẫn còn một ít cồn, nên với mẹ sau sinh hãy thay bằng nước dùng, như mẹo điều chỉnh bên dưới.
+
+### Nguyên liệu
+- 1 kg thịt bò nạc để hầm (bắp bò hoặc thịt vai), cắt miếng lớn
+- 1 kg hành tây nhỏ, bóc vỏ và để nguyên củ
+- 60 ml dầu ô liu
+- 180 ml rượu vang đỏ
+- 45 ml giấm rượu vang đỏ (3 thìa canh)
+- 2 quả cà chua chín, thái nhỏ, hoặc 400 g cà chua hộp thái nhỏ
+- 1 thìa canh cà chua cô đặc (khoảng 15 g)
+- 1 lá nguyệt quế
+- 3 đến 4 hạt tiêu Jamaica (allspice)
+- Một chút nhục đậu khấu
+- Khoảng 250 ml nước nóng
+- Muối và tiêu
+- Mì ống, cơm hoặc khoai tây luộc để ăn kèm
+
+### Dụng cụ
+- Nồi gang lớn, dày, có nắp (5 lít)
+- Chảo rán, để áp chảo thịt bò từng mẻ
+- Thìa có lỗ, để vớt thịt
+- Thớt và dao sắc
+- Bát nhỏ, để đựng hành tây đã bóc
+
+### Cách làm
+1. Đun 30 ml dầu ô liu trong nồi lớn.
+2. Áp chảo thịt bò từng mẻ để dầu luôn nóng. Vớt thịt ra để riêng.
+3. Cho phần dầu ô liu còn lại và hành tây nhỏ vào. Xào nhỏ lửa khoảng 10 phút cho mềm, không làm vàng nhiều.
+4. Đổ rượu vang và giấm vào. Đun liu riu 3 phút.
+5. Cho thịt bò cùng nước rỉ ra vào lại nồi. Khuấy cà chua cô đặc vào.
+6. Thêm cà chua, lá nguyệt quế, hạt tiêu Jamaica, nhục đậu khấu, một chút muối và tiêu, cùng đủ nước nóng để ngập thịt.
+7. Đun sôi, rồi hạ lửa, đậy nắp và hầm khoảng 1 giờ 45 phút, cho đến khi thịt bò rất mềm.
+8. Nếm và chỉnh muối. Nếu nước sốt bị cạn, thêm một chút nước nóng.
+9. Ăn nóng với mì ống, cơm hoặc khoai tây luộc, cùng bánh mì để chấm nước sốt.
+
+### Mẹo
+- Công thức truyền thống dùng nhiều hành hơn. Một kilo hành cho món hầm ngọt và đậm mà không mất quá nhiều thời gian bóc vỏ.
+- Có thể thêm một thanh quế ở bước 6 để món ăn thơm và ngọt hơn.
+- Stifado ngon hơn vào ngày hôm sau. Hâm nóng nhẹ nhàng.
+- Để được 3 ngày trong tủ lạnh, hoặc cấp đông được.
+- Điều chỉnh cho mẹ sau sinh: thay 180 ml rượu vang đỏ bằng 180 ml nước dùng bò, và giữ giấm ở mức 1 thìa canh thay vì 3. Ăn kèm cơm hoặc khoai tây, và cho thêm một nắm rau bina hoặc cải cầu vồng vào cuối để bổ sung sắt và chất xơ.
+
+### Mua ở đâu
+**Bangkok**
+- Thịt bò hầm (เนื้อน่อง, nuea nong, hoặc bắp bò): quầy thịt của Villa Market hoặc Gourmet Market (thịt bò nhập khẩu, hỏi mua bắp hoặc thịt vai), hoặc hàng thịt bò kiểu phương Tây ở Sukhumvit hay Silom. Có thể thay bằng bắp bò mua ở hàng thịt chợ tươi.
+- Hành tây nhỏ: loại đông lạnh hoặc ngâm chua ở Villa Market hoặc Gourmet Market. Có thể thay bằng hành khô nhỏ (หอมแดง, hom daeng), đã bóc vỏ; hành khô ngọt hơn và dễ mua ở chợ tươi.
+- Dầu ô liu (น้ำมันมะกอก, nam man makok): Villa Market hoặc Gourmet Market.
+- Rượu vang đỏ (ไวน์แดง, wine daeng): quầy rượu của Villa Market hoặc Gourmet Market. Với bản dành cho mẹ sau sinh, dùng nước dùng bò thay thế.
+- Giấm rượu vang đỏ: Villa Market hoặc Gourmet Market. Có thể thay bằng giấm táo.
+- Cà chua (มะเขือเทศ, ma khuea thet): chợ tươi hoặc Tops. Cà chua thái hạt đóng hộp có ở quầy đồ hộp của Tops hoặc Lotus's.
+- Cà chua cô đặc (ทอมาโตเพสต์, tomato paste): Tops, Lotus's hoặc Villa Market, quầy đồ hộp.
+- Lá nguyệt quế (ใบเบย์, bay leaf) và hạt tiêu Jamaica (ออลสไปซ์, allspice): quầy gia vị của Villa Market hoặc Gourmet Market. Có thể thay hạt tiêu Jamaica bằng một chút quế bột cộng một chút đinh hương.
+- Nhục đậu khấu (ลูกจันทน์, luk chan): quầy gia vị của Tops hoặc Villa Market.
+- Mì ống, cơm hoặc khoai tây: siêu thị nào cũng có.
+
+**Pháp (Dordogne)**
+- Thịt bò để hầm (paleron, jumeau hoặc gîte): quầy thịt (boucherie) của Leclerc, Carrefour hoặc Intermarché, hoặc hàng thịt địa phương.
+- Hành tây nhỏ trắng: quầy đông lạnh (rayon surgelés, Picard hoặc Leclerc), hoặc quầy rau củ quả vào mùa thu. Có thể thay bằng hành khô đã bóc vỏ (échalotes).
+- Dầu ô liu: khu dầu (rayon épicerie, huiles).
+- Rượu vang đỏ: khu rượu vang (rayon vins) của Leclerc hoặc Carrefour, hoặc cửa hàng rượu (caviste) ở Bergerac. Với bản cho mẹ sau sinh, dùng nước dùng bò (bouillon de bœuf) thay thế.
+- Giấm rượu vang đỏ: khu giấm (rayon épicerie, vinaigres).
+- Cà chua chín kỹ hoặc cà chua thái hạt đóng hộp: quầy rau củ quả hoặc quầy thực phẩm khô.
+- Cà chua cô đặc: quầy thực phẩm khô (rayon conserves).
+- Lá nguyệt quế, hạt tiêu Jamaica, nhục đậu khấu: quầy gia vị (rayon épices).

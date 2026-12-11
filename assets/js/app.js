@@ -14,7 +14,8 @@
   function sset(k, v) { smem[k] = v; try { window.sessionStorage.setItem(k, v); } catch (e) { /* ignore */ } }
 
   /* ---------- state ---------- */
-  var lang = lget('gm_lang') === 'en' ? 'en' : 'fr';
+  var LANGS = ['fr', 'en', 'vi'];
+  var lang = LANGS.indexOf(lget('gm_lang')) >= 0 ? lget('gm_lang') : 'fr';
   var size = ['0', '1', '2'].indexOf(lget('gm_size')) >= 0 ? lget('gm_size') : '0';
   var filters = { cuisine: '', tags: [], q: '', diff: [], time: [] };
   var homeHash = '#/';
@@ -22,7 +23,10 @@
   var wakeLock = null;
 
   function T(k) { return I.ui[lang][k] || I.ui.fr[k] || k; }
-  function other(l) { return l === 'fr' ? 'en' : 'fr'; }
+  /* fallback language: English for FR and VI, French for EN */
+  function other(l) { return l === 'en' ? 'fr' : 'en'; }
+  var LOCALES = { fr: 'fr-FR', en: 'en-GB', vi: 'vi-VN' };
+  var SKIP = { fr: 'Aller au contenu', en: 'Skip to content', vi: 'Bỏ qua, đến nội dung' };
 
   /* ---------- tiny DOM helper ---------- */
   function h(tag, attrs, kids) {
@@ -44,12 +48,14 @@
   function clear(n) { while (n.firstChild) n.removeChild(n.firstChild); }
 
   function norm(s) {
-    return String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+    return String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[đĐ]/g, 'd').toLowerCase();
   }
   function fmtTime(m) {
     if (!m) return '';
-    if (m < 60) return m + ' min';
+    var vi = lang === 'vi';
+    if (m < 60) return m + (vi ? ' phút' : ' min');
     var hh = Math.floor(m / 60), mm = m % 60;
+    if (vi) return hh + ' giờ' + (mm ? ' ' + mm + ' phút' : '');
     return hh + ' h' + (mm ? ' ' + (mm < 10 ? '0' : '') + mm : '');
   }
   function title(r) { return r['title_' + lang] || r['title_' + other(lang)] || r.id; }
@@ -160,17 +166,18 @@
   function applySize() {
     document.documentElement.className = size === '0' ? '' : 'size-' + size;
   }
+  var LANG_NAMES = { fr: 'Français', en: 'English', vi: 'Tiếng Việt' };
   function renderChrome() {
     document.documentElement.lang = lang;
-    document.getElementById('skip').textContent = lang === 'fr' ? 'Aller au contenu' : 'Skip to content';
+    document.getElementById('skip').textContent = SKIP[lang];
     var bar = document.getElementById('topbar');
     clear(bar);
     var isGuide = currentRoute && currentRoute.name === 'guide';
     var isPlan = currentRoute && currentRoute.name === 'plan';
-    var langSeg = h('div', { class: 'seg', role: 'group', 'aria-label': T('language') }, [
-      h('button', { type: 'button', 'aria-pressed': String(lang === 'fr'), lang: 'fr', onclick: function () { setLang('fr'); } }, ['FR']),
-      h('button', { type: 'button', 'aria-pressed': String(lang === 'en'), lang: 'en', onclick: function () { setLang('en'); } }, ['EN'])
-    ]);
+    var langSeg = h('div', { class: 'seg', role: 'group', 'aria-label': T('language') },
+      ['fr', 'en', 'vi'].map(function (l) {
+        return h('button', { type: 'button', 'aria-pressed': String(lang === l), lang: l, title: LANG_NAMES[l], onclick: function () { setLang(l); } }, [l.toUpperCase()]);
+      }));
     var sizeSeg = h('div', { class: 'seg size', role: 'group', 'aria-label': T('textSize') }, [
       ['0', 'A', 'sizeSmall'], ['1', 'A+', 'sizeMed'], ['2', 'A++', 'sizeLarge']
     ].map(function (s) {
@@ -230,8 +237,8 @@
     if (filters.time.length && filters.time.indexOf(r.time_category) < 0) return false;
     var q = norm(filters.q).trim();
     if (q) {
-      var hay = r._hay || (r._hay = norm([r.title_en, r.title_fr, r.native_name,
-        (r.en && r.en.ingredients_text) || '', (r.fr && r.fr.ingredients_text) || ''].join(' | ')));
+      var hay = r._hay || (r._hay = norm([r.title_en, r.title_fr, r.title_vi, r.native_name,
+        (r.en && r.en.ingredients_text) || '', (r.fr && r.fr.ingredients_text) || '', (r.vi && r.vi.ingredients_text) || ''].join(' | ')));
       if (!q.split(/\s+/).every(function (w) { return hay.indexOf(w) >= 0; })) return false;
     }
     return true;
@@ -544,7 +551,7 @@
   function dayDiff(a, b) { return Math.round((a.getTime() - b.getTime()) / 864e5); }
   function fmtDate(d, withWeekday) {
     var opts = withWeekday ? { weekday: 'long', day: 'numeric', month: 'long' } : { day: 'numeric', month: 'long', year: 'numeric' };
-    try { return d.toLocaleDateString(lang === 'fr' ? 'fr-FR' : 'en-GB', opts); } catch (e) { return d.toDateString(); }
+    try { return d.toLocaleDateString(LOCALES[lang], opts); } catch (e) { return d.toDateString(); }
   }
   function iso(d) {
     function p(n) { return (n < 10 ? '0' : '') + n; }
@@ -556,7 +563,7 @@
     try { el.scrollIntoView({ behavior: 'auto', block: 'center' }); } catch (e) { el.scrollIntoView(); }
     el.focus && el.focus({ preventScroll: true });
   }
-  function planNote(m) { return m[lang] || m[other(lang)] || ''; }
+  function planNote(m) { return m[lang] || m.en || m.fr || ''; }
   function mealContent(m) {
     if (!m) return h('span', {}, ['—']);
     var note = planNote(m);
@@ -718,7 +725,7 @@
     return ids;
   }
   function fmtRange(d1, d2) {
-    var loc = lang === 'fr' ? 'fr-FR' : 'en-GB';
+    var loc = LOCALES[lang];
     try {
       var m1 = d1.toLocaleDateString(loc, { month: 'long' }), m2 = d2.toLocaleDateString(loc, { month: 'long' });
       if (m1 === m2) return d1.getDate() + '–' + d2.getDate() + ' ' + m1;
@@ -730,8 +737,8 @@
   function whereKind(label) {
     var l = norm(label);
     if (l.indexOf('bangkok') >= 0) return 'bkk';
-    if (l.indexOf('france') >= 0 || l.indexOf('dordogne') >= 0) return 'fr';
-    return '';
+    if (l.indexOf('france') >= 0 || l.indexOf('phap') >= 0 || l.indexOf('dordogne') >= 0) return 'fr';
+    return l.trim() ? 'fr' : ''; // any other labelled group = the France side
   }
   function langAttr(r) { return r.cuisine === 'chinese' ? 'zh' : r.cuisine === 'vietnamese' ? 'vi' : r.cuisine === 'greek' ? 'el' : null; }
 

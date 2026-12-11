@@ -4,6 +4,7 @@ cuisine: chinese
 native_name: 红糖姜蛋
 title_en: Brown Sugar Ginger Egg Soup
 title_fr: Soupe au gingembre, sucre roux et œufs
+title_vi: Canh trứng gừng đường đỏ
 tags: [soup, egg, sweet, warming]
 prep_minutes: 5
 cook_minutes: 10
@@ -107,3 +108,48 @@ Le gingembre est l'un des aliments les plus utilisés pour réchauffer dans la c
 **France (Dordogne)**
 - Gingembre frais : rayon fruits et légumes de tous les supermarchés.
 - Cassonade blonde : rayon pâtisserie de Carrefour, Leclerc ou Intermarché.
+
+## VI
+
+### Tóm tắt
+Nước gừng ngọt nhẹ, khi đun sôi thì đổ trứng đã đánh tan vào, trứng tạo thành sợi mềm. Đây là món làm nhanh, đơn giản, ăn nóng cho các mẹ trong những tuần đầu sau sinh.
+
+### Vì sao tốt cho mẹ sau sinh
+Gừng là một trong những thực phẩm làm ấm cơ thể được dùng nhiều nhất trong món ăn kiêng cữ sau sinh. Theo truyền thống, đường đỏ giúp bồi bổ và giữ ấm cơ thể. Trứng cung cấp đạm dưới dạng rất nhẹ. Đây là quan niệm dân gian, không phải lời khuyên y tế.
+
+### Nguyên liệu
+- 2 quả trứng
+- 40 g gừng tươi, thái lát mỏng
+- 2 thìa canh đường đỏ nhạt (khoảng 30 g)
+- 500 ml nước
+
+### Dụng cụ
+- Nồi nhỏ có nắp (khoảng 1 lít)
+- Bát nhỏ và đũa hoặc nĩa, để đánh trứng
+- Muôi nhỏ hoặc thìa, để khuấy nước dùng theo một chiều
+- Hai bát nhỏ để đựng canh
+
+### Cách làm
+1. Thái gừng thật mỏng và đánh tan trứng trong bát nhỏ.
+2. Cho gừng và nước vào nồi nhỏ, đun sôi với lửa to.
+3. Đun sôi trong 3 phút.
+4. Vặn lửa vừa, cho đường đỏ vào và khuấy đến khi tan.
+5. Hầm nhẹ 5 phút để vị gừng ngấm ra.
+6. Khuấy nước dùng theo một chiều, rồi từ từ rót trứng đã đánh vào.
+7. Đợi khoảng 30 giây cho trứng đông thành sợi, sau đó tắt bếp và ăn nóng.
+
+### Mẹo
+- Nhiều cách làm truyền thống có thêm một ít rượu nếp (jiuniang). Ở đây bỏ đi để món đơn giản hơn.
+- Đường đỏ sẫm cho vị đậm hơn, có mùi caramel rõ hơn.
+- Ăn nóng và ăn ngay sau khi nấu.
+- Đừng nhầm với món trứng hầm gừng và dấm đen. Đó là món khác, vị đậm hơn. HealthHub khuyên rằng các món sau sinh có dấm không phù hợp với mẹ đang sốt sau khi sinh.
+- Phiên bản nhẹ hơn: dùng 1 thìa canh đường thay vì 2, hoặc thêm 2 quả táo đỏ khô vào nước để có vị ngọt tự nhiên, như gợi ý trong thực đơn 30 ngày.
+
+### Mua ở đâu
+**Bangkok**
+- Gừng già tươi (ขิงแก่, khing kae): chợ tươi hoặc quầy rau củ quả của siêu thị.
+- Đường đỏ (น้ำตาลทรายแดง, nam tan sai daeng): Tops, Lotus's, Villa Market.
+
+**Pháp (Dordogne)**
+- Gừng tươi: quầy rau củ quả (fruits et légumes) của bất kỳ siêu thị nào.
+- Đường nâu nhạt (cassonade blonde): quầy bánh kẹo (rayon pâtisserie) ở Carrefour, Leclerc hoặc Intermarché.

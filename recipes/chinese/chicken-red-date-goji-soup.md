@@ -4,6 +4,7 @@ cuisine: chinese
 native_name: 红枣枸杞姜鸡汤
 title_en: Red Date, Goji and Ginger Chicken Soup
 title_fr: Soupe de poulet aux jujubes, baies de goji et gingembre
+title_vi: Canh gà táo đỏ, kỷ tử và gừng
 tags: [soup, chicken, meat, warming, recovery]
 prep_minutes: 15
 cook_minutes: 50
@@ -126,3 +127,58 @@ Dans la tradition chinoise, les jujubes et le poulet sont donnés après la nais
 - Jujubes séchés (dattes chinoises) : épicerie asiatique à Périgueux ou Bergerac, ou en ligne. Substitut : 4 dattes séchées dénoyautées, du rayon fruits secs.
 - Baies de goji : rayon bio ou rayon fruits secs de Carrefour ou Leclerc. Facultatif : la soupe reste bonne sans elles.
 - Gingembre frais : rayon fruits et légumes.
+
+## VI
+
+### Tóm tắt
+Canh gà trong, màu vàng óng, hầm với táo đỏ, kỷ tử và gừng già. Táo đỏ làm nước dùng có vị ngọt tự nhiên nên không cần đường. Đây là món canh bồi bổ kinh điển trong các gia đình Trung Quốc.
+
+### Vì sao tốt cho mẹ sau sinh
+Theo y học cổ truyền Trung Quốc, táo đỏ và gà được cho ăn sau khi sinh để bổ huyết và lấy lại sức. Gừng dùng để làm ấm cơ thể. Kỷ tử được coi trọng vì là loại quả ngọt, dễ ăn và bổ dưỡng. Canh nhẹ, ấm và dễ uống.
+
+### Nguyên liệu
+- 600 g gà có xương (đùi và bắp chân), bỏ da
+- 6 quả táo đỏ khô, bỏ hạt
+- 10 g kỷ tử khô (kỷ tử, 枸杞)
+- 25 g gừng già, thái thành 5 lát mỏng
+- 1,5 lít nước lạnh
+- 1/2 thìa cà phê muối tinh
+
+### Dụng cụ
+- Nồi có nắp (3 lít)
+- Thìa có lỗ hoặc thìa kim loại, để hớt bọt
+- Rây lọc
+- Thớt và dao chặt hoặc dao nặng (hoặc nhờ người bán thịt chặt gà)
+- Muôi múc
+- Bát nhỏ
+
+### Cách làm
+1. Rửa miếng gà dưới vòi nước lạnh rồi cho vào nồi đựng nước lạnh.
+2. Đun sôi và luộc 3 phút để loại bỏ bọt bẩn. Vớt gà ra, rửa lại bằng nước ấm.
+3. Rửa táo đỏ. Rạch một đường nhỏ trên mỗi quả và lấy hạt ra, nếu vẫn còn hạt.
+4. Rửa kỷ tử trong rây dưới vòi nước lạnh, rồi để ráo.
+5. Cho gà, gừng và 1,5 lít nước lạnh vào nồi đã rửa sạch.
+6. Đun sôi với lửa to, rồi hớt bọt trên mặt.
+7. Cho táo đỏ vào, vặn lửa nhỏ để nước sôi liu riu, đậy nắp hé.
+8. Hầm 35 phút.
+9. Cho kỷ tử vào và hầm thêm 10 phút.
+10. Nêm muối, nếm thử, rồi múc ra ăn nóng.
+
+### Mẹo
+- Giữ nước dùng sôi liu riu. Sôi mạnh sẽ làm nước dùng bị đục.
+- Đừng cho kỷ tử vào quá sớm. Kỷ tử sẽ mềm và mất hình dạng.
+- Ăn gà cùng canh, hoặc để dành cho bữa khác. Nếu muốn món nhẹ hơn, bỏ da trước khi ăn.
+- Bảo quản tối đa 2 ngày trong tủ lạnh. Hâm lại nhẹ nhàng.
+
+### Mua ở đâu
+**Bangkok**
+- Đùi và bắp chân gà (น่องไก่และสะโพกไก่, nong kai): quầy gà ở chợ tươi (talat sot), hoặc quầy gà của Tops. Yêu cầu chặt miếng có xương.
+- Táo đỏ khô (พุทราจีนแห้ง, phutsa chin haeng): cửa hàng thuốc bắc ở Yaowarat, hoặc quầy đồ khô của Tops hay Gourmet Market.
+- Kỷ tử (เก๋ากี้, kao kao): cửa hàng thuốc bắc ở Yaowarat, hoặc quầy thực phẩm lành mạnh ở Villa Market hay Gourmet Market.
+- Gừng già (ขิงแก่, khing kae): chợ tươi (talat sot), hoặc quầy rau củ tươi của Tops.
+
+**Pháp (Dordogne)**
+- Đùi và bắp chân gà, bỏ da: quầy thịt gia cầm (rayon volaille) của Leclerc, Carrefour hoặc Intermarché, hoặc hàng thịt gần nhà. Yêu cầu chặt miếng có xương.
+- Táo đỏ khô (jujubes séchés, dattes chinoises): cửa hàng châu Á ở Périgueux hoặc Bergerac, hoặc mua online. Thay thế: 4 quả chà là khô đã bỏ hạt, lấy từ quầy trái cây khô (rayon fruits secs).
+- Kỷ tử: quầy bio hoặc quầy trái cây khô của Carrefour hay Leclerc. Không bắt buộc: canh vẫn ngon khi không có kỷ tử.
+- Gừng tươi: quầy rau củ quả (rayon fruits et légumes).

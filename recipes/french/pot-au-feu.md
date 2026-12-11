@@ -4,6 +4,7 @@ cuisine: french
 native_name: Pot-au-feu
 title_en: Pot-au-feu, French boiled beef with vegetables
 title_fr: Pot-au-feu
+title_vi: Thịt bò hầm rau củ kiểu Pháp (pot-au-feu)
 tags: [stew, beef, meat, iron-rich, warming, recovery]
 prep_minutes: 30
 cook_minutes: 240
@@ -152,3 +153,71 @@ Nous n'avons trouvé aucune coutume française de ce plat pour les jeunes mères
 - Gros sel, poivre en grains : rayon épicerie.
 - Cornichons et moutarde : rayon condiments.
 - Pain de campagne : boulangerie.
+
+## VI
+
+### Tóm tắt
+Nhiều phần thịt bò khác nhau và xương ống có tủy được hầm nhiều giờ cùng cà rốt, tỏi tây, củ cải trắng, cần tây và khoai tây. Nước dùng được múc ra trước. Sau đó ăn thịt và rau củ, chấm với muối hạt thô, dưa chuột ngâm chua và mù tạt.
+
+### Vì sao tốt cho mẹ sau sinh
+Chúng tôi không tìm thấy phong tục Pháp nào dành món này cho mẹ mới sinh. Theo truyền thống, nước dùng được dọn đầu tiên như một món uống ấm, rất hợp với mẹ cần bổ sung nước. Thịt bò cung cấp đạm và sắt. Hầm lâu, lửa nhỏ giúp thịt mềm và dễ nhai. Rau củ nấu mềm thì nhẹ bụng, còn khoai tây cho năng lượng ổn định, từ từ. Xương tủy và các phần thịt béo hơn làm món ăn béo hơn mức lý tưởng, nên hãy chọn phần thịt nạc hơn và vớt bỏ mỡ.
+
+### Nguyên liệu
+- 2,5 kg thịt bò các loại: thịt bắp bò (gîte), thịt vai bò (paleron), sườn bò (plat de côtes) và giò bò (jarret)
+- 500 g đuôi bò, cắt miếng (không bắt buộc)
+- 2 đến 3 xương ống có tủy (os à moelle)
+- 4 củ cà rốt, gọt vỏ, cắt miếng to
+- 1 củ hành tây cắm 2 đinh hương
+- 3 củ tỏi tây, rửa sạch, buộc lại với nhau
+- 2 cuống cần tây
+- 3 củ cải trắng, gọt vỏ, bổ đôi
+- 4 củ khoai tây, gọt vỏ
+- 1 bó gia vị (lá nguyệt quế, húng tây và mùi tây)
+- 1 thìa cà phê hạt tiêu đen (khoảng 2 g)
+- 30 g muối hạt thô (gros sel)
+- Ăn kèm: dưa chuột ngâm chua (cornichons), mù tạt và bánh mì giòn
+
+### Dụng cụ
+- Nồi lớn hoặc marmite (6 đến 8 lít) có nắp
+- Muôi và muôi vớt bọt (écumoire)
+- Thìa có lỗ, để vớt thịt và rau củ
+- Dây buộc bếp, để buộc tỏi tây
+- Thớt và dao sắc
+- Đĩa ấm để dọn và bát súp
+
+### Cách làm
+1. Cho thịt bò và miếng đuôi bò vào nồi lớn, đổ nước lạnh ngập, thêm muối hạt thô.
+2. Đun sôi và vớt bọt nhiều lần trong 10 phút đầu.
+3. Thêm cà rốt, hành tây cắm đinh hương, hạt tiêu, bó gia vị, cần tây, tỏi tây và củ cải trắng.
+4. Hạ lửa và đun thật nhỏ lửa, không đậy nắp, trong 1 giờ.
+5. Cho xương ống có tủy vào.
+6. Cho khoai tây đã gọt vỏ vào và đun thêm 30 phút, cho đến khi dao cắm vào thấy dễ dàng.
+7. Múc một ít nước dùng ra bát có vài lát bánh mì, dùng làm món đầu tiên.
+8. Vớt thịt và rau củ ra đĩa ấm, thái thịt thành lát.
+9. Ăn thịt và rau củ kèm tủy trên bánh mì, muối hạt thô, dưa chuột ngâm chua và mù tạt.
+
+### Mẹo
+- Hỏi người bán thịt lấy nhiều loại thịt khác nhau, và xin xương tủy. Như vậy nước dùng sẽ đậm đà hơn.
+- Giữ nồi sôi lăn tăn nhỏ lửa. Sôi mạnh làm thịt dai và nước dùng đục.
+- Nếu muốn, vớt bỏ mỡ trên mặt nước dùng trước khi ăn.
+- Nước dùng và thịt thừa để được 3 ngày trong tủ lạnh, hoặc cấp đông.
+- Điều chỉnh sau sinh: dùng các phần thịt nạc hơn (thịt bắp bò, thịt mông bò (tende de tranche), thịt vai đã tỉa mỡ) và bỏ phần sườn bò. Để nước dùng nguội rồi vớt mỡ trước khi hâm lại. Thêm một miếng bắp cải hoặc một nắm đậu cô ve xanh vào 20 phút cuối để có thêm chất xơ và vitamin K. Chỉ ăn một miếng nhỏ tủy.
+
+### Mua ở đâu
+**Bangkok**
+- Thịt bò để nấu pot-au-feu: quầy thịt của Villa Market hoặc Gourmet Market (bò nhập khẩu, hỏi thịt bắp hoặc thịt vai). Người bán thịt kiểu phương Tây ở Sukhumvit hoặc Silom cũng cắt theo yêu cầu. Thay thế: thịt giò bò (เนื้อน่อง, nuea nong) ở sạp thịt talat sot.
+- Đuôi bò (หางวัว, hang wua): sạp thịt ở talat sot hoặc người bán thịt kiểu phương Tây; không bắt buộc.
+- Xương ống có tủy (กระดูกวัว, kradook wua): nhờ người bán thịt ở talat sot lấy xương chân bò có tủy. Thay thế: bỏ qua, hoặc thêm một miếng thịt bắp bò.
+- Củ cải trắng: củ cải Thái (หัวไชเท้า, hua chai tao, daikon) ở talat sot. Vị nhẹ hơn nên là thay thế tốt.
+- Tỏi tây: quầy rau củ quả của Tops hoặc Gourmet Market. Thay thế: phần trắng của hành lá (ต้นหอม, ton hom).
+- Cần tây (ขึ้นฉ่าย, khuen chai): talat sot, Tops hoặc Lotus's.
+- Muối hạt thô: Villa Market hoặc Gourmet Market. Thay thế: muối biển mịn, dùng ít hơn.
+- Rau thơm cho bó gia vị: mùi tây ở Villa Market; húng tây và lá nguyệt quế khô ở quầy gia vị.
+- Dưa chuột ngâm chua và mù tạt Dijon: Villa Market hoặc Gourmet Market (đồ ăn kèm nhập khẩu).
+
+**Pháp (Dordogne)**
+- Thịt bò hỗn hợp (gîte, paleron, plat de côtes, jarret), đuôi bò và xương tủy: quầy thịt của Leclerc, Carrefour hoặc Intermarché, hoặc người bán thịt địa phương. Đặt trước xương tủy (os à moelle) vài ngày.
+- Cà rốt, củ cải trắng, tỏi tây, cần tây (cuống), khoai tây, hành tây: quầy rau củ quả hoặc chợ địa phương.
+- Muối hạt thô, hạt tiêu: quầy thực phẩm khô (rayon épicerie).
+- Dưa chuột ngâm chua và mù tạt: quầy đồ ăn kèm (rayon condiments).
+- Bánh mì quê (pain de campagne): tiệm bánh mì (boulangerie).

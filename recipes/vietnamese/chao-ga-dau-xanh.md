@@ -4,6 +4,7 @@ cuisine: vietnamese
 native_name: Cháo gà đỗ xanh
 title_en: Chicken and Split Mung Bean Congee
 title_fr: Congee au poulet et aux haricots mungo mondés
+title_vi: Cháo gà đỗ xanh
 tags: [porridge, chicken, meat, recovery, digestion]
 prep_minutes: 15
 cook_minutes: 60
@@ -144,3 +145,67 @@ Une bouillie chaude et très liquide est traditionnellement le premier aliment s
 - Cuisses de poulet désossées sans peau : rayon volaille de Leclerc, Carrefour ou Intermarché, ou le boucher du quartier.
 - Gingembre frais : rayon fruits et légumes.
 - Nuoc-mâm doux : rayon produits du monde ou épicerie asiatique. Substitut : une pincée de sel en plus.
+
+## VI
+
+### Tóm tắt
+Cháo gạo mềm, sánh, nấu trong nước dùng gà, có đỗ xanh và thịt gà xé. Đây là một trong những bữa ăn nhẹ nhàng nhất của ẩm thực Việt Nam, thường được cho khi ăn kém ngon miệng.
+
+### Vì sao tốt cho mẹ sau sinh
+Cháo nóng, loãng theo truyền thống là thức ăn đặc đầu tiên sau sinh, vì dễ tiêu và giúp cơ thể bổ sung nước. Đỗ xanh cung cấp protein thực vật và folate. Thịt gà cung cấp protein, và gừng trong nước dùng theo truyền thống được dùng để làm ấm cơ thể.
+
+### Nguyên liệu
+- 250 g đùi gà rút xương, bỏ da
+- 80 g gạo jasmine (gạo thơm), vo sạch
+- 50 g đỗ xanh tách vỏ, rửa sạch
+- 30 g gừng tươi, thái lát mỏng
+- 1,5 lít nước lạnh
+- 1 thìa cà phê muối biển mịn
+- 1 thìa cà phê nước mắm nhạt, pha với 1 thìa cà phê nước
+- 2 cây hành lá, thái nhỏ
+- Một chút tiêu trắng xay
+
+### Dụng cụ
+- Nồi dày có nắp (3 lít), để cháo không bị dính đáy
+- Thìa gỗ
+- Thìa có lỗ (thìa vớt)
+- Rây
+- Bát, để ngâm đỗ xanh
+- Thớt và dao sắc
+- Hai dĩa, để xé gà
+- Môi múc canh
+
+### Cách làm
+1. Ngâm đỗ xanh trong bát nước 30 phút. Vớt ra để ráo.
+2. Cho gà, lát gừng và 1,5 lít nước lạnh vào nồi.
+3. Đun sôi lửa vừa đến to, rồi vớt bọt.
+4. Hạ lửa, đậy nắp và đun liu riu 20 phút, đến khi gà chín kỹ.
+5. Vớt gà ra để nguội 5 phút. Dùng thìa có lỗ vớt lát gừng ra.
+6. Xé gà thành sợi mỏng bằng hai dĩa.
+7. Cho gạo và đỗ xanh đã ráo vào nước dùng.
+8. Nấu với lửa nhỏ nhất, đậy hờ nắp, trong 40 phút. Cứ 10 phút khuấy một lần để cháo không bị dính đáy.
+9. Khi gạo và đỗ đã nhừ và cháo sánh mịn, cho gà xé vào khuấy đều, đun thêm 2 phút.
+10. Nêm muối và nước mắm đã pha loãng. Nếm thử, nếu cháo quá đặc thì thêm nước.
+11. Múc cháo ra bát, rắc hành lá và một chút tiêu trắng.
+
+### Mẹo
+- Cháo sẽ đặc lại khi nguội. Khi hâm nóng, thêm một chút nước sôi.
+- Dùng nồi dày và lửa nhỏ. Sôi mạnh sẽ làm cháo cháy đáy.
+- Muốn cháo mịn hơn, dùng thìa ép đỗ đã chín vào thành nồi.
+- Có thể để trong tủ lạnh 2 ngày. Hâm nóng nhẹ lửa.
+
+### Mua ở đâu
+**Bangkok**
+- Gạo jasmine (ข้าวหอมมะลิ, khao hom mali): Tops, Lotus's hoặc Gourmet Market.
+- Đỗ xanh tách vỏ (ถั่วเขียวผ่าซีก, thua khiao phan): quầy hàng khô ở Tops hoặc Villa Market, hoặc quầy đồ khô ở talat sot.
+- Đùi gà rút xương (สะโพกไก่ไม่มีกระดูก, sanphok kai mai mi kraduk): quầy gà ở talat sot, hoặc quầy gà của Tops.
+- Gừng tươi (ขิงแก่, khing kae): talat sot, hoặc quầy rau củ tươi ở Tops.
+- Hành lá (ต้นหอม, ton hom): quầy rau bất kỳ ở chợ.
+- Nước mắm nhạt (น้ำปลา, nam pla): quầy nước chấm ở Tops hoặc Lotus's.
+
+**Pháp (Dordogne)**
+- Gạo jasmine (riz jasmin): quầy đồ khô (rayon épicerie) của siêu thị nào cũng có.
+- Đỗ mungo tách vỏ (haricots mungo mondés, dal de mungo): quầy đồ thế giới (rayon produits du monde), cửa hàng Ấn Độ hoặc châu Á ở Périgueux hoặc Bergerac, hoặc mua online. Thay thế: đậu lăng đỏ (lentilles corail), quầy đậu khô. Đậu lăng nấu nhanh hơn, nên đun 25 phút thay vì 40.
+- Đùi gà rút xương, không da (cuisses de poulet désossées sans peau): quầy gia cầm (rayon volaille) của Leclerc, Carrefour hoặc Intermarché, hoặc người bán thịt ở địa phương.
+- Gừng tươi: quầy rau củ (rayon fruits et légumes).
+- Nước mắm nhạt (nuoc-mâm doux): quầy đồ thế giới (rayon produits du monde) hoặc cửa hàng châu Á. Thay thế: thêm một chút muối.

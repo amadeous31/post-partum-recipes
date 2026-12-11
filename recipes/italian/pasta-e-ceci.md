@@ -4,6 +4,7 @@ cuisine: italian
 native_name: Pasta e ceci
 title_en: Chickpea and Rosemary Stew with Small Pasta
 title_fr: Pasta e ceci, ragoût de pois chiches au romarin et petites pâtes
+title_vi: Súp đậu gà với nui và hương thảo (pasta e ceci)
 tags: [stew, carbs, vegetarian, iron-rich, digestion]
 prep_minutes: 10
 cook_minutes: 35
@@ -149,3 +150,68 @@ Les pois chiches apportent des glucides à libération lente, des protéines vé
 - Tomates concassées en boîte ou passata : rayon conserves.
 - Bouillon de volaille ou de légumes peu salé : rayon conserves, en brique.
 - Huile d'olive vierge extra pressée à froid : rayon épicerie, ou marché local.
+
+## VI
+
+### Tóm tắt
+Một món hầm đặc, sánh mịn gồm đậu gà, tỏi và hương thảo tươi, cùng nui nhỏ và một chút cà chua. Đây là bữa ăn đủ chất chỉ trong một nồi, nấu khoảng 45 phút.
+
+### Vì sao tốt cho mẹ sau sinh
+Đậu gà cung cấp tinh bột giải phóng chậm, đạm thực vật, sắt, kẽm và vitamin B6, giúp giữ năng lượng ổn định trong những ngày dài cho con bú. Hương thảo cho hương vị tươi và ấm. Nui và đậu gà được nấu mềm nên dễ tiêu.
+
+### Nguyên liệu
+- 2 hộp (mỗi hộp 400 g) đậu gà, để ráo
+- 90 g nui ditalini (nui ống nhỏ)
+- 2 tép tỏi, bóc vỏ và đập dập nhẹ
+- 1 nhánh hương thảo tươi, lấy lá thái nhỏ (khoảng 1 thìa cà phê)
+- 150 g cà chua nghiền (passata hoặc cà chua hộp)
+- 600 ml nước dùng gà hoặc rau loãng
+- 15 ml dầu ô liu ép lạnh nguyên chất, để nấu
+- 5 ml dầu ô liu ép lạnh nguyên chất, để rưới khi ăn
+- Một nhúm muối mịn nhỏ
+- Một nhúm tiêu đen nhỏ
+
+### Dụng cụ
+- Nồi dày có nắp (3 lít)
+- Ca đong (1 lít)
+- Rây (khoảng 20 cm), để rửa đậu gà
+- Đồ nghiền khoai tây, hoặc mặt sau của thìa gỗ
+- Thìa gỗ
+- Dao nhỏ và thớt
+- Môi và ba bát ấm
+
+### Cách làm
+1. Đổ dầu ô liu vào nồi và hâm nóng trên lửa vừa trong 1 phút.
+2. Cho tỏi và hương thảo vào, đảo 1 phút cho thơm. Không để vàng.
+3. Cho cà chua nghiền vào, nấu 3 phút và khuấy đều.
+4. Cho đậu gà đã để ráo và nước dùng vào, đun sôi liu riu.
+5. Dùng đồ nghiền ép khoảng một phần ba số đậu gà vào thành nồi.
+6. Đậy nắp hờ và đun liu riu 15 phút.
+7. Vớt tỏi và các cọng hương thảo to ra.
+8. Cho nui vào, đun 8 đến 10 phút, khuấy thường xuyên, cho đến khi nui mềm. Nếu món quá đặc, thêm một chút nước nóng.
+9. Nếm và thêm một nhúm muối và tiêu nhỏ.
+10. Tắt bếp và để món hầm nghỉ 3 phút cho đặc lại.
+11. Múc ra ba bát ấm và cho 5 ml dầu ô liu vào mỗi bát.
+
+### Mẹo
+- Giữ lửa liu riu để nui không bị nát.
+- Để được 2 ngày trong tủ lạnh. Nui sẽ nở ra, nên khi hâm thêm một chút nước.
+- Nếu thích món mịn hơn, nghiền một nửa đậu gà thay vì một phần ba.
+- Dùng hương thảo tươi nếu có; hương thảo khô chỉ cần khoảng ½ thìa cà phê.
+
+### Mua ở đâu
+**Bangkok**
+- Đậu gà đóng hộp (ถั่วลูกไก่, thua luk kai): quầy đồ hộp đậu của Tops, Lotus's, Villa Market hoặc Gourmet Market. Đậu gà khô cũng có, nhưng phải ngâm qua đêm.
+- Nui ditalini: quầy nui của Villa Market, Gourmet Market hoặc Tops. Có thể thay bằng nui khuỷu nhỏ (elbow macaroni) hoặc tubetti.
+- Hương thảo tươi: rau thơm tươi ở Gourmet Market hoặc Villa Market. Có thể thay bằng hương thảo khô ở quầy gia vị.
+- Cà chua nghiền (passata): quầy cà chua của Villa Market hoặc Gourmet Market. Có thể thay bằng 1 quả cà chua chín, nghiền nhuyễn.
+- Nước dùng gà hoặc rau ít muối: hộp giấy ở quầy súp của Tops, Gourmet Market hoặc Villa Market.
+- Dầu ô liu ép lạnh nguyên chất: Villa Market hoặc Gourmet Market.
+
+**Pháp (Dordogne)**
+- Đậu gà đóng hộp (2 hộp 400 g): quầy rau khô và đồ hộp (rayon légumes secs et conserves). Có thể thay bằng đậu gà khô ngâm qua đêm.
+- Nui ditalini: quầy mì ống (rayon pâtes). Có thể thay bằng nui khuỷu nhỏ (coudes) hoặc tubetti.
+- Hương thảo tươi: khay thảo mộc tươi ở quầy rau củ quả. Có thể thay bằng hương thảo khô (quầy gia vị).
+- Cà chua hộp nghiền hoặc passata: quầy đồ hộp.
+- Nước dùng rau hoặc gà ít muối: hộp giấy ở quầy đồ hộp.
+- Dầu ô liu vierge extra ép lạnh: quầy thực phẩm khô, hoặc chợ địa phương.
